@@ -2086,7 +2086,7 @@
     "files": [
       {
         "path": "2026-11/wk49/p05_no_attachments_mint.png",
-        "alt": "No attachments on a first note. A stranger's attachment is a file nobody opens. Three lines in the body. Send the resume when asked."
+        "alt": "No attachments on a first note: a stranger's file goes unopened. Three lines in the body. Send the resume when asked."
       }
     ],
     "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nApproved by HQ (Nov 27); fills an empty slot in the week of Nov 30. Load at Sunday Nov 29 top-up.\nGives way to Philip's priority post if it fits Facebook (HQ, Nov 27).",
@@ -2147,7 +2147,7 @@
     "files": [
       {
         "path": "2026-11/wk49/p05_no_attachments_mint.png",
-        "alt": "No attachments on a first note. A stranger's attachment is a file nobody opens. Three lines in the body. Send the resume when asked."
+        "alt": "No attachments on a first note: a stranger's file goes unopened. Three lines in the body. Send the resume when asked."
       }
     ],
     "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nApproved by HQ (Nov 27); fills an empty slot in the week of Nov 30. Load at Sunday Nov 29 top-up.\nFacebook reuses this card Fri Dec 4.",
@@ -2169,7 +2169,7 @@
     "files": [
       {
         "path": "2026-11/wk49/p06_make_stronger_cobalt.png",
-        "alt": "Your best results are in your head. Example question: have you tracked which accounts might not renew? Answer its questions. Only what's true goes in."
+        "alt": "Resume builder: your best results are in your head. Answer its questions, and only what's true goes in."
       }
     ],
     "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nApproved by HQ (Nov 27); fills an empty slot in the week of Nov 30. Load at Sunday Nov 29 top-up.",
@@ -2247,10 +2247,27 @@
     "files": [
       {
         "path": "2026-11/wk49/p06_make_stronger_cobalt.png",
-        "alt": "Your best results are in your head. Example question: have you tracked which accounts might not renew? Answer its questions. Only what's true goes in."
+        "alt": "Resume builder: your best results are in your head. Answer its questions, and only what's true goes in."
       }
     ],
     "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nApproved by HQ (Nov 27); fills an empty slot in the week of Nov 30. Load at Sunday Nov 29 top-up.\nThe question on the card is illustrative, labeled \"Example question\".\nFacebook reuses this card Sat Dec 5.",
+    "postedVia": ""
+  },
+  {
+    "id": "2026-w50-LI-H-renew",
+    "week": "2026-w50",
+    "channel": "linkedin",
+    "topic": "h",
+    "date": "2026-12-07",
+    "time": "12:14",
+    "status": "draft",
+    "title": "Before you renew: 10 questions",
+    "format": "text",
+    "text": "\"If your automation renewal falls in the first half of 2027, the useful work happens now, before the quote arrives.\"\n\nThat's how H Company opens its checklist for automation and operations leaders. It lists ten questions to answer first, and in H's words, \"Most can be answered from data you already have.\"\n\nA few of them:\n\n- How many licensed bots ran in the last 30 days?\n- Which ten bots broke most often this year, and why?\n- How many items do bots hand to people each month?\n- Can we test an alternative on one process before we sign?\n\nOn the first question, H's note is short: \"The gap between licensed and active is often the first saving.\"\n\nWhich of the ten could your team answer today?\n\n#automation #RPA #AIagents\n\nThe full checklist: https://hcompany.ai/newsroom/before-you-renew-automation-questions",
+    "firstComment": "",
+    "link": "",
+    "files": [],
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nH day. Entirely professional, H's own words and facts, from H's newsroom. Hashtags above the link; the article link ends the post (HQ, Nov 27).\nNo tags: no verified LinkedIn ID for H Company.\nDraft for HQ (Social, Nov 29).\nSource: hcompany.ai newsroom, Nov 10 article, read Nov 29.",
     "postedVia": ""
   },
   {
@@ -2441,6 +2458,23 @@
     "postedVia": ""
   },
   {
+    "id": "2026-w50-LI-research",
+    "week": "2026-w50",
+    "channel": "linkedin",
+    "topic": "pipeline",
+    "date": "2026-12-09",
+    "time": "09:37",
+    "status": "draft",
+    "title": "Ten minutes of research",
+    "format": "text",
+    "text": "Ten minutes of research per account is enough.\n\nThe trap is the hour-long deep dive that ends with no email sent.\n\nBefore the first touch, find three things and stop:\n\n1. What changed for them recently: a launch, a new leader, a hiring push, a result they reported.\n2. Who owns the problem that change creates.\n3. One line in their own words, from a post, a release or a job description, that you can point to.\n\nCan't find all three in ten minutes? Park the account and move to the next one.\n\nHow long does your team spend on research before the first touch?\n\n#prospecting #salesdevelopment #pipeline",
+    "firstComment": "",
+    "link": "",
+    "files": [],
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nPipeline best practices day. No link and no Day60 (playbook §4).\nDraft for HQ (Social, Nov 29).",
+    "postedVia": ""
+  },
+  {
     "id": "2026-w50-IG-rounds",
     "week": "2026-w50",
     "channel": "instagram",
@@ -2524,6 +2558,23 @@
       }
     ],
     "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe links stay in the text, as written.\nhumor\nDraft for HQ (Social, Nov 27): week 50 batch, HQ approves in one pass. Nothing in Buffer yet.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.",
+    "postedVia": ""
+  },
+  {
+    "id": "2026-w50-LI-H-ciso",
+    "week": "2026-w50",
+    "channel": "linkedin",
+    "topic": "h",
+    "date": "2026-12-10",
+    "time": "11:51",
+    "status": "draft",
+    "title": "Eight questions your CISO asks",
+    "format": "text",
+    "text": "\"Every pilot we run reaches the same meeting.\"\n\nThat's how H Company opens its answers to the eight security questions asked before a computer-use agent touches a production system.\n\nSome of the answers:\n\n- \"Agents are read-only by default.\"\n- \"Write actions are turned on step by step, only after you approve them, and usually after a sandbox phase.\"\n- The network link is \"an outbound-only connection from a sidecar in your environment.\"\n- \"By default, we don't use your data to train our models.\"\n- H holds SOC 2 Type II.\n\nH adds that specific commitments depend on your configuration and are set out in your agreement.\n\nIf you lead security, which question do you ask first?\n\n#cybersecurity #AIagents #computeruse\n\nThe eight questions and answers: https://hcompany.ai/newsroom/ciso-questions-computer-use-agents",
+    "firstComment": "",
+    "link": "",
+    "files": [],
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nH day. Entirely professional, H's own words and facts, from H's newsroom. Hashtags above the link; the article link ends the post (HQ, Nov 27).\nNo tags: no verified LinkedIn ID for H Company.\nDraft for HQ (Social, Nov 29).\nSource: hcompany.ai newsroom, Nov 10 article, read Nov 29.",
     "postedVia": ""
   },
   {
@@ -2669,6 +2720,23 @@
     "link": "https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w50-LI-week",
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag Day60: annotation on the first \"Day60\" (page 144030699, linkedin-company-ids.md; Philip, Nov 26).\nSunday plan-your-week lane.\nDraft for HQ (Social, Nov 27): week 50 batch, HQ approves in one pass. Nothing in Buffer yet.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nPhilip's weekday rule (Nov 27): LinkedIn is H on Mon and Thu, Day60 on Tue and Fri, pipeline on Wed and Sun. RETIRED (Nov 27): Sunday plan post; Sunday is now pipeline.",
+    "postedVia": ""
+  },
+  {
+    "id": "2026-w50-LI-reasons",
+    "week": "2026-w50",
+    "channel": "linkedin",
+    "topic": "pipeline",
+    "date": "2026-12-13",
+    "time": "12:03",
+    "status": "draft",
+    "title": "Reasons to reach out, ranked",
+    "format": "text",
+    "text": "Reasons to reach out, ranked from worst to best:\n\n5. \"Just following up.\"\n4. \"I hope this finds you well.\"\n3. \"We help companies like yours.\"\n2. \"I saw you're hiring.\"\n1. \"You opened a second office in Denver last month. Who's building the team there?\"\n\nOnly number one is about them.\n\nBefore your first touch this week, write the number one for each account. If you can't, it's not time to send yet.\n\nWhat's the worst opener you've received this year?\n\n#salesdevelopment #prospecting #pipeline",
+    "firstComment": "",
+    "link": "",
+    "files": [],
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nPipeline best practices day. No link and no Day60 (playbook §4).\nDraft for HQ (Social, Nov 29).\nhumor",
     "postedVia": ""
   },
   {

@@ -520,7 +520,7 @@ Day60 finds the 4 people closest to the hire and drafts a short first note to ea
 ### IG-attach · Sat Dec 5 · 8:44 PM · APPROVED (HQ, Nov 27) · NO ATTACHMENTS ON A FIRST NOTE (message craft)
 - Status: approved (HQ, Nov 27, with edits to IG-review and LI-week). Drafted by Social Nov 27. Message craft (HQ's verdict, Nov 26: short message-craft lessons).
 - Image: `2026-11/wk49/p05_no_attachments_mint.png` (1080x1350, mint). Safe area passes. No "Link in bio", so FB-attach reuses it.
-- Alt text: No attachments on a first note. A stranger's attachment is a file nobody opens. Three lines in the body. Send the resume when asked.
+- Alt text: No attachments on a first note: a stranger's file goes unopened. Three lines in the body. Send the resume when asked.
 - Link: the bio link stays /try. No link in the caption.
 
 ```
@@ -543,7 +543,7 @@ Day60 drafts a short first note to each of the 4 people closest to the hire. You
 - Status: approved (HQ, Nov 27, with edits to IG-review and LI-week). Drafted by Social Nov 27. Instagram resume-tool post (HQ's verdict, Nov 26).
 - Product claim: the resume builder's "Make it stronger" step asks about the work, and "Rebuild with my answers" uses only what you tell it (playbook §1, HQ Nov 11). Never a new skill, number or title. Free; the user downloads a Word file or copies the text; "Day60 keeps none of it."
 - Image: `2026-11/wk49/p06_make_stronger_cobalt.png` (1080x1350, cobalt). The question on the card is illustrative and labeled "Example question". No "Link in bio", so FB-stronger reuses it.
-- Alt text: Your best results are in your head. Example question: have you tracked which accounts might not renew? Answer its questions. Only what's true goes in.
+- Alt text: Resume builder: your best results are in your head. Answer its questions, and only what's true goes in.
 - Link: the bio link stays /try. The caption names getday60.com/resume-builder as plain text, like IG6-r2 names the checker.
 
 ```
@@ -587,7 +587,7 @@ https://getday60.com/message-checker?utm_source=facebook&utm_medium=social&utm_c
 ### FB-attach · Fri Dec 4 · 6:47 AM · APPROVED (HQ, Nov 27) · NO ATTACHMENTS ON A FIRST NOTE (Facebook)
 - Status: approved (HQ, Nov 27, with edits to IG-review and LI-week). Drafted by Social Nov 27. IG-attach's card, the day before Instagram posts it. If Philip's priority post fits Facebook, it takes this slot and FB-attach moves to the next open day.
 - Image: `2026-11/wk49/p05_no_attachments_mint.png` (1080x1350).
-- Alt text: No attachments on a first note. A stranger's attachment is a file nobody opens. Three lines in the body. Send the resume when asked.
+- Alt text: No attachments on a first note: a stranger's file goes unopened. Three lines in the body. Send the resume when asked.
 - Link: `https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w49-FB-attach`
 
 ```
@@ -608,7 +608,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026
 ### FB-stronger · Sat Dec 5 · 9:21 PM · APPROVED (HQ, Nov 27) · YOUR BEST RESULTS ARE IN YOUR HEAD (Facebook)
 - Status: approved (HQ, Nov 27, with edits to IG-review and LI-week). Drafted by Social Nov 27. IG-stronger's card, the day before Instagram posts it.
 - Image: `2026-11/wk49/p06_make_stronger_cobalt.png` (1080x1350).
-- Alt text: Your best results are in your head. Example question: have you tracked which accounts might not renew? Answer its questions. Only what's true goes in.
+- Alt text: Resume builder: your best results are in your head. Answer its questions, and only what's true goes in.
 - Link: the resume builder, `https://getday60.com/resume-builder?utm_source=facebook&utm_medium=social&utm_campaign=2026-w49-FB-stronger`. The post is about the free tool, so the tool is the link.
 
 ```

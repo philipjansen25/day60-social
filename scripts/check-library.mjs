@@ -280,6 +280,8 @@ for (const p of toPost) {
   if (p.postedVia !== 'native' && Number(p.time.slice(3)) % 5 === 0) err(p.id, `time ${p.time}: the minute is a multiple of 5; pick one with scripts/pick_time.py (playbook §5)`);
   // "resume", never the accented spelling (Philip, Nov 25)
   if (/r[ée]sum[ée]/i.test(JSON.stringify(p)) && /[éÉ]/.test(JSON.stringify(p).match(/r[ée]sum[ée]/gi)?.join('') ?? '')) err(p.id, 'accented "resume" spelling: write "resume" (Philip, Nov 25)');
+  // alt text says what each image is for, in 125 characters or less (playbook §10c)
+  for (const f of p.files ?? []) if (typeof f.alt === 'string' && f.alt.length > 125) err(p.id, `alt text for ${f.path} is ${f.alt.length} characters (125 or less, playbook §10c)`);
   const bad = checkSizes(p);
   for (const b of bad) err(p.id, `size: ${b}`);
   // an Instagram Reel's cover: key content inside the center 1080x1440 the grid shows (HQ, Nov 22)

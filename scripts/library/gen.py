@@ -588,6 +588,7 @@ from batch_w50 import specs as _b50; _w50 = _b50(entry, _one); SPECS = [e for e 
 from batch_w52 import specs as _b52; SPECS += _b52(entry, _one)  # noqa: E402  (December batch, week 52)
 from batch_w49fill import specs as _b49f; SPECS += _b49f(entry, _one)  # noqa: E402  week 49 fill-ins (Social, Nov 27)
 from batch_w49lanes import specs as _b49l; SPECS += _b49l(entry, _one)  # noqa: E402  H and pipeline drafts (Social, Nov 27)
+from batch_w50lanes import specs as _b50l; SPECS += _b50l(entry, _one)  # noqa: E402  H and pipeline drafts Dec 7 to 13 (Social, Nov 29)
 from notes import NOTES  # noqa: E402
 _missing = [e["id"] for e in SPECS if e["id"] not in NOTES]
 assert not _missing, _missing
@@ -596,8 +597,12 @@ for e in SPECS:
 
 # HQ, Nov 27: the Dec 7 to Jan 3 batch is approved in one pass, except three "I tried it" posts held
 # until Philip says he did them (HQ puts them to him on Monday's list).
+from batch_w50lanes import NOTES_L as _w50l  # noqa: E402
+_LATER_DRAFTS = set(_w50l)
 _HELD_NOV27 = {"2026-w50-LI-checker", "2026-w51-LI-fourpeople", "2026-w53-LI-extension"}
 for e in SPECS:
+    if e["id"] in _LATER_DRAFTS:  # drafted after the Nov 27 one-pass approval; HQ approves these separately
+        continue
     if e["status"] == "draft" and (e["id"].startswith(("2026-w50-", "2026-w51-", "2026-w52-", "2026-w53-")) or e["id"] == "2026-w48-LI-story"):
         if e["id"] in _HELD_NOV27:
             e["notes"] += "\nHELD by HQ (Nov 27): stays a draft until Philip confirms he did this; HQ asks him on Monday's list."

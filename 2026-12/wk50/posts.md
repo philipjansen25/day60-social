@@ -537,3 +537,103 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026
 ```
 
 <!-- BATCH-W50 END -->
+
+## LinkedIn H and pipeline days, Dec 7 to Dec 13: drafts for HQ (Social, Sun Nov 29)
+
+Philip's weekday rule (Nov 27): H on Mon and Thu, pipeline on Wed and Sun. H posts use H's newsroom only, newest not yet posted, H's words word for word in quotes, hashtags above the link, the article link last. Pipeline posts have no link and no Day60. Times from `scripts/pick_time.py`.
+
+### LI-H-renew · Mon Dec 7 · 12:14 PM · DRAFT · BEFORE YOU RENEW: 10 QUESTIONS (H)
+- Status: draft for HQ (Social, Nov 29). H day. Entirely professional, H's own words.
+- Source: hcompany.ai/newsroom, "Before you renew: 10 questions to ask about your automation estate" (Nov 10, Insights), read Nov 29. Next newest article not yet posted after the AWS release.
+- Quotes and questions are word for word from the article. No tags (no verified ID for H Company).
+
+```
+"If your automation renewal falls in the first half of 2027, the useful work happens now, before the quote arrives."
+
+That's how H Company opens its checklist for automation and operations leaders. It lists ten questions to answer first, and in H's words, "Most can be answered from data you already have."
+
+A few of them:
+
+- How many licensed bots ran in the last 30 days?
+- Which ten bots broke most often this year, and why?
+- How many items do bots hand to people each month?
+- Can we test an alternative on one process before we sign?
+
+On the first question, H's note is short: "The gap between licensed and active is often the first saving."
+
+Which of the ten could your team answer today?
+
+#automation #RPA #AIagents
+
+The full checklist: https://hcompany.ai/newsroom/before-you-renew-automation-questions
+```
+
+### LI-research · Wed Dec 9 · 9:37 AM · DRAFT · TEN MINUTES OF RESEARCH IS ENOUGH (pipeline)
+- Status: draft for HQ (Social, Nov 29). Pipeline best practices. No link, no Day60.
+
+```
+Ten minutes of research per account is enough.
+
+The trap is the hour-long deep dive that ends with no email sent.
+
+Before the first touch, find three things and stop:
+
+1. What changed for them recently: a launch, a new leader, a hiring push, a result they reported.
+2. Who owns the problem that change creates.
+3. One line in their own words, from a post, a release or a job description, that you can point to.
+
+Can't find all three in ten minutes? Park the account and move to the next one.
+
+How long does your team spend on research before the first touch?
+
+#prospecting #salesdevelopment #pipeline
+```
+
+### LI-H-ciso · Thu Dec 10 · 11:51 AM · DRAFT · EIGHT QUESTIONS YOUR CISO WILL ASK (H)
+- Status: draft for HQ (Social, Nov 29). H day. Entirely professional, H's own words.
+- Source: hcompany.ai/newsroom, "Eight questions your CISO will ask about computer-use agents, and the answers" (Nov 10, Insights), read Nov 29.
+- Quotes are word for word. The article's own caveat is kept: specific commitments depend on configuration and the agreement. No tags.
+
+```
+"Every pilot we run reaches the same meeting."
+
+That's how H Company opens its answers to the eight security questions asked before a computer-use agent touches a production system.
+
+Some of the answers:
+
+- "Agents are read-only by default."
+- "Write actions are turned on step by step, only after you approve them, and usually after a sandbox phase."
+- The network link is "an outbound-only connection from a sidecar in your environment."
+- "By default, we don't use your data to train our models."
+- H holds SOC 2 Type II.
+
+H adds that specific commitments depend on your configuration and are set out in your agreement.
+
+If you lead security, which question do you ask first?
+
+#cybersecurity #AIagents #computeruse
+
+The eight questions and answers: https://hcompany.ai/newsroom/ciso-questions-computer-use-agents
+```
+
+### LI-reasons · Sun Dec 13 · 12:03 PM · DRAFT · REASONS TO REACH OUT, RANKED (pipeline, humor)
+- Status: draft for HQ (Social, Nov 29). Pipeline best practices, humor (about 1 in 4). The joke is on lazy openers, never on the reader. No link, no Day60.
+- The Denver example is invented, as an example line.
+
+```
+Reasons to reach out, ranked from worst to best:
+
+5. "Just following up."
+4. "I hope this finds you well."
+3. "We help companies like yours."
+2. "I saw you're hiring."
+1. "You opened a second office in Denver last month. Who's building the team there?"
+
+Only number one is about them.
+
+Before your first touch this week, write the number one for each account. If you can't, it's not time to send yet.
+
+What's the worst opener you've received this year?
+
+#salesdevelopment #prospecting #pipeline
+```
