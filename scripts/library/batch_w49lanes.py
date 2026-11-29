@@ -93,6 +93,14 @@ def apply(SPECS):
         if i in by:
             by[i]["postedVia"] = "buffer"
             by[i]["notes"] += f"\nIn Buffer: scheduled by HQ Nov 27, 20:02Z, post {bid}."
+    # Sunday top-up Nov 29: scheduled in Buffer by HQ from Social's SCHEDULE message.
+    for i, bid in {"2026-w49-FB-checker": "6b0cb2437409e3e862bf4777", "2026-w49-FB-attach": "6b0cb24dccd88670283c51d3",
+                   "2026-w49-IG-review": "6b0cb25029c771e720e83449", "2026-w49-IG-attach": "6b0cb25329c771e720e8349f",
+                   "2026-w49-FB-stronger": "6b0cb257f3fb620256777bb5", "2026-w49-FB-review": "6b0cb25accd88670283c557b",
+                   "2026-w49-IG-stronger": "6b0cb25e3e3c740122f68747"}.items():
+        if i in by:
+            by[i]["postedVia"] = "buffer"
+            by[i]["notes"] += f"\nIn Buffer: scheduled by HQ Nov 29 (Sunday top-up), post {bid}."
     if "2026-w48-FB-onelink" in by:
         by["2026-w48-FB-onelink"]["notes"] += ("\nEmail promise fixed (HQ, Nov 27): \"Each comes with a short note in your voice, and a verified "
                                                "work email when Day60 finds one. Tick checks every draft.\" HQ saved it to Buffer post 6b0430c3433e6368c8a53c50.")

@@ -5,7 +5,7 @@ import notes
 W = "2026-w50"
 LI_N = ["Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.",
         "No first comment: Buffer's plan doesn't allow one (HQ, Nov 19).", "Inside 8 AM to 12:59 PM CT (Philip, Nov 24)."]
-DRAFT = "Draft for HQ (Social, Nov 29)."
+DRAFT = "Approved by HQ (Nov 29) as written; HQ checked every H quote against the newsroom pages. Load at Wednesday Dec 2 top-up."
 H_N = ["H day. Entirely professional, H's own words and facts, from H's newsroom. Hashtags above the link; the article link ends the post (HQ, Nov 27).",
        "No tags: no verified LinkedIn ID for H Company."]
 P_N = ["Pipeline best practices day. No link and no Day60 (playbook §4)."]
@@ -26,7 +26,7 @@ def specs(entry, one):
         ("LI-H-ciso", "2026-12-10", "11:51", "Eight questions your CISO asks", "h"),
         ("LI-reasons", "2026-12-13", "12:03", "Reasons to reach out, ranked", "pipeline"),
     ]:
-        e = entry(W, pid, channel="linkedin", date=date, time=time, title=title, format="text", status="draft")
+        e = entry(W, pid, channel="linkedin", date=date, time=time, title=title, format="text", status="approved")
         e["topic"] = topic
         out.append(e)
     return out

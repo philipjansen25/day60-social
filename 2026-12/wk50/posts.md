@@ -542,8 +542,8 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026
 
 Philip's weekday rule (Nov 27): H on Mon and Thu, pipeline on Wed and Sun. H posts use H's newsroom only, newest not yet posted, H's words word for word in quotes, hashtags above the link, the article link last. Pipeline posts have no link and no Day60. Times from `scripts/pick_time.py`.
 
-### LI-H-renew · Mon Dec 7 · 12:14 PM · DRAFT · BEFORE YOU RENEW: 10 QUESTIONS (H)
-- Status: draft for HQ (Social, Nov 29). H day. Entirely professional, H's own words.
+### LI-H-renew · Mon Dec 7 · 12:14 PM · APPROVED (HQ, Nov 29) · BEFORE YOU RENEW: 10 QUESTIONS (H)
+- Status: approved (HQ, Nov 29, as written). Drafted by Social Nov 29. H day. Entirely professional, H's own words.
 - Source: hcompany.ai/newsroom, "Before you renew: 10 questions to ask about your automation estate" (Nov 10, Insights), read Nov 29. Next newest article not yet posted after the AWS release.
 - Quotes and questions are word for word from the article. No tags (no verified ID for H Company).
 
@@ -568,8 +568,8 @@ Which of the ten could your team answer today?
 The full checklist: https://hcompany.ai/newsroom/before-you-renew-automation-questions
 ```
 
-### LI-research · Wed Dec 9 · 9:37 AM · DRAFT · TEN MINUTES OF RESEARCH IS ENOUGH (pipeline)
-- Status: draft for HQ (Social, Nov 29). Pipeline best practices. No link, no Day60.
+### LI-research · Wed Dec 9 · 9:37 AM · APPROVED (HQ, Nov 29) · TEN MINUTES OF RESEARCH IS ENOUGH (pipeline)
+- Status: approved (HQ, Nov 29, as written). Drafted by Social Nov 29. Pipeline best practices. No link, no Day60.
 
 ```
 Ten minutes of research per account is enough.
@@ -589,8 +589,8 @@ How long does your team spend on research before the first touch?
 #prospecting #salesdevelopment #pipeline
 ```
 
-### LI-H-ciso · Thu Dec 10 · 11:51 AM · DRAFT · EIGHT QUESTIONS YOUR CISO WILL ASK (H)
-- Status: draft for HQ (Social, Nov 29). H day. Entirely professional, H's own words.
+### LI-H-ciso · Thu Dec 10 · 11:51 AM · APPROVED (HQ, Nov 29) · EIGHT QUESTIONS YOUR CISO WILL ASK (H)
+- Status: approved (HQ, Nov 29, as written). Drafted by Social Nov 29. H day. Entirely professional, H's own words.
 - Source: hcompany.ai/newsroom, "Eight questions your CISO will ask about computer-use agents, and the answers" (Nov 10, Insights), read Nov 29.
 - Quotes are word for word. The article's own caveat is kept: specific commitments depend on configuration and the agreement. No tags.
 
@@ -616,8 +616,8 @@ If you lead security, which question do you ask first?
 The eight questions and answers: https://hcompany.ai/newsroom/ciso-questions-computer-use-agents
 ```
 
-### LI-reasons · Sun Dec 13 · 12:03 PM · DRAFT · REASONS TO REACH OUT, RANKED (pipeline, humor)
-- Status: draft for HQ (Social, Nov 29). Pipeline best practices, humor (about 1 in 4). The joke is on lazy openers, never on the reader. No link, no Day60.
+### LI-reasons · Sun Dec 13 · 12:03 PM · APPROVED (HQ, Nov 29) · REASONS TO REACH OUT, RANKED (pipeline, humor)
+- Status: approved (HQ, Nov 29, as written). Drafted by Social Nov 29. Pipeline best practices, humor (about 1 in 4). The joke is on lazy openers, never on the reader. No link, no Day60.
 - The Denver example is invented, as an example line.
 
 ```
