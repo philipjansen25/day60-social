@@ -5,7 +5,8 @@ Drafts for HQ to review by Dec 11. Library only, not Buffer.
 2027-01/wk01/p02_buys_1-6.png        1080x1350  Tue Jan 5   "What under $3 a day buys", Day 1 to Day 60
 2027-01/wk01/p03_buys_reel.mp4       1080x1920  Wed Jan 6   the vertical cut of p02 for Instagram and Facebook Reels (TikTok later)
 2027-01/wk01/p04_45min_1-6.png       1080x1350  Fri Jan 8   "What 45 minutes a day looks like", Day 1 to Day 60
-product-hunt/01_hero_3aday.png       1270x760   Tue Jan 12  first gallery image, led by the line
+product-hunt/01_hero_3aday.png       1270x760   Tue Jan 12  first gallery image, led by the line (approved by HQ Nov 30 with two fixes:
+                                                            "Message the 4 people", "Work email when Day60 can find one")
 
 Each carousel's slide 6 has a Facebook copy (_6_fb) that names getday60.com instead of "Link in bio".
 The rules (HQ, Nov 30): the line is "60 days. Under $3 a day."; "$179, one time. No subscription." where there's room;
@@ -197,14 +198,14 @@ def role_card(x, y, w, h, role, name):
             f'<div style="display:flex;gap:10px;align-items:center;margin-top:14px;font-size:19px;font-weight:700">'
             f'{check(28)}<span>Short note drafted</span></div>'
             f'<div style="display:flex;gap:10px;align-items:center;margin-top:8px;font-size:19px;font-weight:700">'
-            f'{check(28)}<span>Work email, when found</span></div></div>')
+            f'{check(28)}<span>Work email when Day60 can find one</span></div></div>')
 
 
 ph = (f'<div class="d" style="position:absolute;left:60px;top:64px;width:560px;font-size:76px">60 days.<br>'
       f'<span class="fill" style="white-space:nowrap">Under $3 a day.</span></div>'
       + f'<div class="d" style="position:absolute;left:62px;top:262px;width:540px;font-size:34px">$179, one time. No subscription.</div>'
       + f'<div style="position:absolute;left:62px;top:326px;width:420px;font-size:24px;font-weight:600;line-height:1.35">'
-        f'Paste a job link. Meet the 4 people closest to the hire. A short note to each, in your voice.</div>'
+        f'Paste a job link. Message the 4 people closest to the hire. A short note to each, in your voice.</div>'
       + f'<div style="position:absolute;left:60px;top:462px"><span class="sticker" style="background:{MINT};font-size:21px;'
         f'padding:9px 20px;border-width:3px">You send every message</span></div>'
       + f'<div style="position:absolute;left:470px;top:440px">{tick("pointing", 140)}</div>'
@@ -217,8 +218,13 @@ ph = (f'<div class="d" style="position:absolute;left:60px;top:64px;width:560px;f
 save("01_hero_3aday", page(ph, 1270, 760), 1270, 760)
 
 if __name__ == "__main__":
+    only = sys.argv[1:]  # e.g. 01_hero_3aday: render just those, and skip the Reel
+    if only:
+        jobs = [j for j in jobs if os.path.basename(j["png"])[:-4] in only]
     jf = os.path.join(TMP, "jobs.json"); json.dump(jobs, open(jf, "w"))
     subprocess.run(["node", os.path.join(ROOT, "templates", "render_many.js"), jf], check=True)
+    if only:
+        sys.exit(0)
     make_reel(REEL, os.path.join(WK, "p03_buys_reel.mp4"), os.path.join(TMP, "reel"))
     import shutil
     shutil.copy(os.path.join(TMP, "reel", "reel_1.png"), os.path.join(WK, "p03_buys_reel_cover.png"))

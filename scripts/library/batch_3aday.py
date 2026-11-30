@@ -122,10 +122,10 @@ def apply(SPECS):
     for i in DATED:
         by[i]["notes"] += ("\n$3-a-day push (HQ, Nov 30): the dated line now reads \"Free sprints end January 5. Start yours now and "
                            "keep all 60 days.\" and adds \"From January 5, a sprint is $179. Under $3 a day.\" (HQ's two lines for "
-                           "Dec 15 to Jan 4). The try link carries utm_campaign=3aday, the post id as utm_content.")
+                           "Dec 15 to Jan 4). The try link carries utm_campaign=3aday, the post id as utm_content. Re-approved as written by HQ (Nov 30).")
     for i in ("2026-w49-IG-PH", "2026-w49-FB-PH"):
         by[i]["notes"] += "\nNew price (HQ, Nov 30): \"$79\" became \"$179, one time. Under $3 a day.\""
     by["2026-w49-FB-PH"]["notes"] += " The try link carries utm_campaign=3aday, the post id as utm_content."
-    by["2026-w49-LI-PH"]["notes"] += ("\nNew price (HQ, Nov 30), proposed: \"A 60-day sprint is $179, one time: under $3 a day.\" "
-                                      "after \"You send every message.\" HQ's yes needed.")
-    by["2026-w53-LI-nudge"]["notes"] += "\nNov 30: \"Free sprints end January 5. Start yours now.\" taken out; it's benched past Jan 5."
+    by["2026-w49-LI-PH"]["notes"] += ("\nNew price (HQ, Nov 30): \"A 60-day sprint is $179, one time: under $3 a day.\" "
+                                      "after \"You send every message.\" HQ said yes (Nov 30).")
+    by["2026-w53-LI-nudge"]["notes"] += "\nNov 30: \"Free sprints end January 5. Start yours now.\" taken out; it's benched past Jan 5 (HQ: fine, Nov 30)."

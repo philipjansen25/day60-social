@@ -19,7 +19,7 @@ They keep the library ids they had in week 49 (`2026-w49-LI-PH`, `2026-w49-IG-PH
 **When the launch link comes:** HQ asks Social to replace `<Product Hunt launch link>` in LI-PH's last line and FB-PH's text. Product Hunt gives the link once the launch is scheduled. Nothing with the placeholder goes into Buffer.
 
 ### LI-PH · Tue Jan 12 · 8:21 AM · DRAFT (rewritten Nov 19; approved Nov 11 before that) · PRODUCT HUNT LAUNCH · MOVED FROM TUE DEC 1 (Philip, Nov 11)
-- **New price (HQ, Nov 30), proposed:** "A 60-day sprint is $179, one time: under $3 a day." added after "You send every message." From Jan 5 every channel leads with the line; this is the lightest way in. HQ's yes needed.
+- **New price (HQ, Nov 30):** "A 60-day sprint is $179, one time: under $3 a day." added after "You send every message." HQ said yes (Nov 30).
 - Paid launch (HQ, Nov 27): the experienced-reader paragraph approved; still a draft until the launch link exists.
 - Status: draft. Approved by Philip on Nov 11; rewritten Nov 19 for HQ's LinkedIn rules, and HQ approved the structure that day. The same day, it got a new opening from Phil's own founder.ts line ("Your resume goes into a pile..."; HQ: keep it), the Day60 line followed, and the hashtags now start with #jobsearch. It stays a draft until the launch link exists; then Social sends HQ the final line.
 - **Text only from Nov 19 (HQ: no more LinkedIn images).** It used `product-hunt/01_hero.png`, which stays in the repo.
