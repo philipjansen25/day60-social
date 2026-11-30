@@ -268,6 +268,7 @@ Philip published the guides on Nov 3. Besides /try, LinkedIn and Facebook posts 
 | https://getday60.com/guides/follow-up-after-no-reply | 3-touch / follow-up posts |
 | https://getday60.com/message-checker | Tick's Red Pen / "check your message" posts |
 - **Never link from social:** the 4 `/guides/day60-vs-*` pages and `/guides/auto-apply-tools-vs-prospecting`. They're for people who search those names.
+- **Link rule (HQ, Mon Nov 30, 2026):** every Day60 Instagram caption says "Link in bio"; a typed address (getday60.com/resume-builder) is optional and goes beside it, never in its place. Every Day60 LinkedIn and Facebook post ends with the utm-tagged /try link; a tool or guide link can come before it. Posts whose notes say "no link" (Phil's personal posts and greetings) are the exception. `check-library.mjs` enforces both.
 - Instagram stays "link in bio". Reddit replies never carry a link (HQ, Nov 19).
 - Match the link to the post: a teaching post links its guide, and a product post links /try.
 - **Guide-of-the-week order (HQ, Nov 19):** the reading order on getday60.com/guides (checked Nov 19), without the five comparison guides. Guide 1 is split across weeks 49 and 50 (see §5); from week 51 each week takes the next guide.

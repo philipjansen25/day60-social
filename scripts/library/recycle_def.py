@@ -21,7 +21,7 @@ It only runs when you click it, and it never reads LinkedIn.
 
 Free: search "Day60" in the Chrome Web Store.
 
-Today: open one job on a company's own careers page and give it one click.
+Today: open one job on a company's own careers page and give it one click. Link in bio.
 
 #day60 #jobsearch #jobsearchtips #careertips #networking"""),
  dict(orig="2026-w46-IG4", pid="IG4-r2", week="2026-w51", dir="2026-12/wk51", date="2026-12-14", time="20:21", day="Mon Dec 14", t="8:21 PM",
@@ -87,7 +87,7 @@ Pick what you're sending (a cold email, a LinkedIn connection note, or the messa
 
 (The sender, recipient and company are invented.)
 
-Today: paste the next message you're about to send. Free, no sign-up: getday60.com/message-checker
+Today: paste the next message you're about to send. Free, no sign-up. Link in bio, or type getday60.com/message-checker
 
 #day60 #jobsearch #careeradvice #networkingtips #coverletter"""),
  dict(orig="2026-w48-IG-which", pid="IG-which-r2", week="2026-w53", dir="2026-12/wk53", date="2027-01-02", time="10:00", day="Sat Jan 2", t="10:00 AM",

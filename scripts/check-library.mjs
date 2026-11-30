@@ -311,6 +311,17 @@ for (const p of toPost) {
     else if (p.topic !== want) err(p.id, `LinkedIn ${p.date} is a "${want}" day, but the post's topic is "${p.topic}" (Philip, Nov 27; playbook §4)`);
   }
 }
+// Link rule (HQ, Nov 30): every Day60 Instagram caption says "Link in bio" (a typed address may sit beside it, never
+// in its place); every Day60 LinkedIn and Facebook post ends with the utm-tagged /try link, a tool or guide link before it.
+// A post whose notes say "no link" (Phil's personal posts and greetings, HQ's ruling) or a Product Hunt post is exempt.
+for (const p of toPost) {
+  if (p.topic !== 'day60' || /no link/i.test(p.notes ?? '') || /-PH$/.test(p.id)) continue;
+  if (p.channel === 'instagram' && !/link in bio/i.test(p.text)) err(p.id, 'Day60 Instagram caption without "Link in bio" (HQ, Nov 30)');
+  if (p.channel !== 'instagram') {
+    const last = p.text.split(/\n\n#/)[0].trimEnd().split('\n').pop();
+    if (!new RegExp(`^https://getday60\\.com/try\\?utm_source=${p.channel}&utm_medium=social&utm_campaign=`).test(last)) err(p.id, `Day60 ${p.channel} post does not end with the utm-tagged /try link (HQ, Nov 30)`);
+  }
+}
 for (const [k, ids] of perDay) if (ids.length > 1) err(ids.join(', '), `two posts on ${k}: one post a day on each platform (Philip, Nov 27)`);
 
 // feed safe area

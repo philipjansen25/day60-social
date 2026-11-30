@@ -37,7 +37,7 @@ Pick what you're sending (a cold email, a LinkedIn connection note, or the messa
 
 (The sender, recipient and company are invented.)
 
-Today: paste the next message you're about to send. Free, no sign-up: getday60.com/message-checker
+Today: paste the next message you're about to send. Free, no sign-up. Link in bio, or type getday60.com/message-checker
 
 #day60 #jobsearch #careeradvice #networkingtips #coverletter
 ```

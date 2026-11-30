@@ -232,7 +232,7 @@ The posting holds more clues than most people use. Here's how to find the hiring
 
 Not sure which of two people leads the team? Ask the recruiter or someone on the team first.
 
-Today, pick one job you want and find its hiring manager's name. The full guide, with an example start to finish, is at getday60.com/guides.
+Today, pick one job you want and find its hiring manager's name. The full guide, with an example start to finish, is at getday60.com/guides. Link in bio.
 
 #day60 #jobsearch #jobsearchtips #careertips #networking
 ```
@@ -555,7 +555,7 @@ Day60's free resume builder reads the job, then asks you about your work. Answer
 
 You read every line, then download a Word file or copy the text. Day60 keeps none of it.
 
-Today: paste one job you want and answer three of its questions. Free: getday60.com/resume-builder
+Today: paste one job you want and answer three of its questions. Free. Link in bio, or type getday60.com/resume-builder
 
 #day60 #jobsearch #resume #resumetips #careeradvice
 ```
@@ -580,6 +580,9 @@ Share this with someone who's looking.
 
 Check your next message, free:
 https://getday60.com/message-checker?utm_source=facebook&utm_medium=social&utm_campaign=2026-w49-FB-checker
+
+Then see the four people behind a job you want:
+https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w49-FB-checker
 
 #jobsearch #day60 #careeradvice
 ```
@@ -622,6 +625,9 @@ Share this with someone who's looking.
 
 Try it on one job, free:
 https://getday60.com/resume-builder?utm_source=facebook&utm_medium=social&utm_campaign=2026-w49-FB-stronger
+
+Then see the four people behind that job:
+https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w49-FB-stronger
 
 #jobsearch #day60 #resume
 ```
