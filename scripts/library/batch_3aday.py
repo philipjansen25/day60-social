@@ -129,3 +129,40 @@ def apply(SPECS):
     by["2026-w49-LI-PH"]["notes"] += ("\nNew price (HQ, Nov 30): \"A 60-day sprint is $179, one time: under $3 a day.\" "
                                       "after \"You send every message.\" HQ said yes (Nov 30).")
     by["2026-w53-LI-nudge"]["notes"] += "\nNov 30: \"Free sprints end January 5. Start yours now.\" taken out; it's benched past Jan 5 (HQ: fine, Nov 30)."
+    swap(SPECS)
+
+
+# HQ, Nov 30: images that said "Verified work email" on every person, "Meet the 4"/"Meet your 4", or (the red pen
+# Reel) the accented spelling now point at new files; the old files stay in the repo. Approved by HQ once rendered and checked.
+SWAP = {
+    "2026-w49-IG-PH": {"product-hunt/ig_launch_day_safe.png": "product-hunt/ig_launch_day_v2_safe.png"},
+    "2026-w49-FB-PH": {"product-hunt/ig_launch_day_safe.png": "product-hunt/ig_launch_day_v2_safe.png"},
+    "2026-w51-FB-firstjob": {"2026-11/wk47/p05_first_job_3_safe.png": "2026-11/wk47/p05_first_job_3_v3_safe.png",
+                             "2026-11/wk47/p05_first_job_4_safe.png": "2026-11/wk47/p05_first_job_4_v3_safe.png"},
+    "2026-w47-IG-firstjob-r2": {"2026-11/wk47/p05_first_job_3_safe.png": "2026-11/wk47/p05_first_job_3_v3_safe.png",
+                                "2026-11/wk47/p05_first_job_4_safe.png": "2026-11/wk47/p05_first_job_4_v3_safe.png"},
+    "2026-w47-IG-redpen-r2": {"2026-11/wk47/p04_red_pen_reel_v2.mp4": "2026-11/wk47/p04_red_pen_reel_v3.mp4"},
+}
+OLD_ALT = 'Step 2: Meet your 4 people: hiring manager, boss, internal champion, recruiter. A verified work email when Day60 finds one.'
+NEW_ALT = 'Step 2: Get your 4 people: hiring manager, boss, internal champion, recruiter. A work email when Day60 can find one.'
+WHY = {
+    "2026-w49-IG-PH": "\"Message the 4 people closest to the hire.\" and \"Work email when Day60 can find one\" on each card (product-hunt/build.py ig_launch_day_v2_safe).",
+    "2026-w51-FB-firstjob": "slide 3 says \"Get your 4 people.\" and each row \"Work email when Day60 can find one\"; slide 4 the same email line (2026-11/wk47/build_first_nov30.py).",
+    "2026-w47-IG-redpen-r2": "the Reel rendered again from today's source: the example message says \"resume\", not the accented spelling v2 still showed (Philip, Nov 25).",
+}
+WHY["2026-w49-FB-PH"] = WHY["2026-w49-IG-PH"]
+WHY["2026-w47-IG-firstjob-r2"] = WHY["2026-w51-FB-firstjob"]
+
+
+def swap(SPECS):
+    by = {e["id"]: e for e in SPECS}
+    for i, m in SWAP.items():
+        e = by[i]
+        hit = 0
+        for f in e["files"]:
+            if f["path"] in m:
+                f["path"] = m[f["path"]]; hit += 1
+            if f["alt"] == OLD_ALT:
+                f["alt"] = NEW_ALT
+        assert hit == len(m), (i, hit)
+        e["notes"] += f"\nNew art (HQ, Nov 30; approved once rendered and checked): " + WHY[i] + " The old file stays in the repo."

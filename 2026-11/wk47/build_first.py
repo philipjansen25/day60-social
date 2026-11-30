@@ -188,7 +188,7 @@ def fj_slides():
         + FOOT)))
     rows = "".join(person_row(p, 0.82, True, 20) for p in PEOPLE)
     s.append(("p05_first_job_3", page(
-        slide_head("02", 3, "Meet your 4 people.")
+        slide_head("02", 3, "Get your 4 people.")  # Nov 30: was "Meet your 4 people." (HQ: "Meet" promises names)
         + sticker(EXAMPLE, PINK, 72, 360, 24)
         + f'<div style="position:absolute;left:72px;width:936px;top:440px">{rows}</div>'
         + foot(bottom=40))))

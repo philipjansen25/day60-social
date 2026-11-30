@@ -2784,11 +2784,11 @@
         "alt": "Step 1: Paste one job link, from the company's own site."
       },
       {
-        "path": "2026-11/wk47/p05_first_job_3_safe.png",
-        "alt": "Step 2: Meet your 4 people: hiring manager, boss, internal champion, recruiter. A verified work email when Day60 finds one."
+        "path": "2026-11/wk47/p05_first_job_3_v3_safe.png",
+        "alt": "Step 2: Get your 4 people: hiring manager, boss, internal champion, recruiter. A work email when Day60 can find one."
       },
       {
-        "path": "2026-11/wk47/p05_first_job_4_safe.png",
+        "path": "2026-11/wk47/p05_first_job_4_v3_safe.png",
         "alt": "Step 3: Start with the hiring manager, who feels the empty seat. Day60 drafts a short note to them in your voice."
       },
       {
@@ -2800,7 +2800,7 @@
         "alt": "That's day 0. Day60 drafts the day-2 and day-7 follow-ups when they're due; you send every one. getday60.com"
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nImages go up in the listed order, each with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDraft for HQ's one-pass approval (Social, Nov 27).\nSame 6 slides as IG-firstjob-r2 (Thu Dec 17); none says \"Link in bio\".\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.",
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nImages go up in the listed order, each with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDraft for HQ's one-pass approval (Social, Nov 27).\nSame 6 slides as IG-firstjob-r2 (Thu Dec 17); none says \"Link in bio\".\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nNew art (HQ, Nov 30; approved once rendered and checked): slide 3 says \"Get your 4 people.\" and each row \"Work email when Day60 can find one\"; slide 4 the same email line (2026-11/wk47/build_first_nov30.py). The old file stays in the repo.",
     "postedVia": ""
   },
   {
@@ -2993,11 +2993,11 @@
         "alt": "Step 1: Paste one job link, from the company's own site."
       },
       {
-        "path": "2026-11/wk47/p05_first_job_3_safe.png",
-        "alt": "Step 2: Meet your 4 people: hiring manager, boss, internal champion, recruiter. A verified work email when Day60 finds one."
+        "path": "2026-11/wk47/p05_first_job_3_v3_safe.png",
+        "alt": "Step 2: Get your 4 people: hiring manager, boss, internal champion, recruiter. A work email when Day60 can find one."
       },
       {
-        "path": "2026-11/wk47/p05_first_job_4_safe.png",
+        "path": "2026-11/wk47/p05_first_job_4_v3_safe.png",
         "alt": "Step 3: Start with the hiring manager, who feels the empty seat. Day60 drafts a short note to them in your voice."
       },
       {
@@ -3009,7 +3009,7 @@
         "alt": "That's day 0. Day60 drafts the day-2 and day-7 follow-ups when they're due; you send every one. getday60.com"
       }
     ],
-    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nSlides go up in the listed order, each with its alt text.\nNo link in the caption; the bio link stays as it is.\nRecycled from 2026-w47-IG-firstjob (HQ, Nov 22): the original was cropped to a square when it was scheduled in the Instagram app. Same images at Instagram's size; the caption is lightly refreshed.\nApproved: it keeps the original's approval (HQ, Nov 22).\n$3-a-day push (HQ, Nov 30): the dated line now reads \"Free sprints end January 5. Start yours now and keep all 60 days.\" and adds \"From January 5, a sprint is $179. Under $3 a day.\" (HQ's two lines for Dec 15 to Jan 4). The try link carries utm_campaign=3aday, the post id as utm_content. Re-approved as written by HQ (Nov 30).",
+    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nSlides go up in the listed order, each with its alt text.\nNo link in the caption; the bio link stays as it is.\nRecycled from 2026-w47-IG-firstjob (HQ, Nov 22): the original was cropped to a square when it was scheduled in the Instagram app. Same images at Instagram's size; the caption is lightly refreshed.\nApproved: it keeps the original's approval (HQ, Nov 22).\n$3-a-day push (HQ, Nov 30): the dated line now reads \"Free sprints end January 5. Start yours now and keep all 60 days.\" and adds \"From January 5, a sprint is $179. Under $3 a day.\" (HQ's two lines for Dec 15 to Jan 4). The try link carries utm_campaign=3aday, the post id as utm_content. Re-approved as written by HQ (Nov 30).\nNew art (HQ, Nov 30; approved once rendered and checked): slide 3 says \"Get your 4 people.\" and each row \"Work email when Day60 can find one\"; slide 4 the same email line (2026-11/wk47/build_first_nov30.py). The old file stays in the repo.",
     "postedVia": ""
   },
   {
@@ -4361,11 +4361,11 @@
     "link": "https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w02&utm_content=product-hunt",
     "files": [
       {
-        "path": "product-hunt/ig_launch_day_safe.png",
-        "alt": "On Product Hunt today: paste a job link and meet the 4 people closest to the hire. Search Day60 on Product Hunt."
+        "path": "product-hunt/ig_launch_day_v2_safe.png",
+        "alt": "On Product Hunt today: paste a job link and message the 4 people closest to the hire. Search Day60 on Product Hunt."
       }
     ],
-    "notes": "Not scheduled until the Product Hunt launch link exists; then it goes into Buffer for Jan 12.\nThe text needs the Product Hunt launch link, a placeholder until it exists.\nPublishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nCut Nov 19 and restored the same day (Philip: Facebook 3 a week).\nNew price (HQ, Nov 30): \"$79\" became \"$179, one time. Under $3 a day.\" The try link carries utm_campaign=3aday, the post id as utm_content.",
+    "notes": "Not scheduled until the Product Hunt launch link exists; then it goes into Buffer for Jan 12.\nThe text needs the Product Hunt launch link, a placeholder until it exists.\nPublishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nCut Nov 19 and restored the same day (Philip: Facebook 3 a week).\nNew price (HQ, Nov 30): \"$79\" became \"$179, one time. Under $3 a day.\" The try link carries utm_campaign=3aday, the post id as utm_content.\nNew art (HQ, Nov 30; approved once rendered and checked): \"Message the 4 people closest to the hire.\" and \"Work email when Day60 can find one\" on each card (product-hunt/build.py ig_launch_day_v2_safe). The old file stays in the repo.",
     "postedVia": ""
   },
   {
@@ -4383,11 +4383,11 @@
     "link": "https://getday60.com/try?utm_source=instagram&utm_medium=social&utm_campaign=bio",
     "files": [
       {
-        "path": "product-hunt/ig_launch_day_safe.png",
-        "alt": "On Product Hunt today: paste a job link and meet the 4 people closest to the hire. Search Day60 on Product Hunt."
+        "path": "product-hunt/ig_launch_day_v2_safe.png",
+        "alt": "On Product Hunt today: paste a job link and message the 4 people closest to the hire. Search Day60 on Product Hunt."
       }
     ],
-    "notes": "Not scheduled until the Product Hunt launch link exists; then it goes into Buffer for Jan 12.\nPublishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nNew price (HQ, Nov 30): \"$79\" became \"$179, one time. Under $3 a day.\"",
+    "notes": "Not scheduled until the Product Hunt launch link exists; then it goes into Buffer for Jan 12.\nPublishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nNew price (HQ, Nov 30): \"$79\" became \"$179, one time. Under $3 a day.\"\nNew art (HQ, Nov 30; approved once rendered and checked): \"Message the 4 people closest to the hire.\" and \"Work email when Day60 can find one\" on each card (product-hunt/build.py ig_launch_day_v2_safe). The old file stays in the repo.",
     "postedVia": ""
   },
   {
@@ -4499,7 +4499,7 @@
     "link": "https://getday60.com/try?utm_source=instagram&utm_medium=social&utm_campaign=bio",
     "files": [
       {
-        "path": "2026-11/wk47/p04_red_pen_reel_v2.mp4",
+        "path": "2026-11/wk47/p04_red_pen_reel_v3.mp4",
         "alt": ""
       },
       {
@@ -4507,7 +4507,7 @@
         "alt": "Your first message is too long. Cut it to 3 lines: what you noticed, one line of proof, one clear question."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, on Instagram as a Reel (1080x1920) with its cover.\nNo link in the caption; the bio link stays as it is.\nRecycled from 2026-w47-IG-redpen (HQ, Nov 22): the original was cropped to a square when it was scheduled in the Instagram app. Same images at Instagram's size; the caption is lightly refreshed.\nBefore Buffer: a Reel goes in only once HQ says yes to it, as a cover-first video (the cover held for the first second) with thumbnailOffset 500.\nApproved: it keeps the original's approval (HQ, Nov 22).",
+    "notes": "Publishes through Buffer, automatically, on Instagram as a Reel (1080x1920) with its cover.\nNo link in the caption; the bio link stays as it is.\nRecycled from 2026-w47-IG-redpen (HQ, Nov 22): the original was cropped to a square when it was scheduled in the Instagram app. Same images at Instagram's size; the caption is lightly refreshed.\nBefore Buffer: a Reel goes in only once HQ says yes to it, as a cover-first video (the cover held for the first second) with thumbnailOffset 500.\nApproved: it keeps the original's approval (HQ, Nov 22).\nNew art (HQ, Nov 30; approved once rendered and checked): the Reel rendered again from today's source: the example message says \"resume\", not the accented spelling v2 still showed (Philip, Nov 25). The old file stays in the repo.",
     "postedVia": ""
   },
   {

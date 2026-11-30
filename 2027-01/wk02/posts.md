@@ -54,8 +54,8 @@ Checks: hook is 29 characters. "Day60" appears once. One link, the launch, in th
 - Paid launch (HQ, Nov 27): rewritten for paid mode and the experienced reader, approved: $179, under $3 a day (Prices: Philip, Nov 30, via HQ; was $79), one job free to try, "a verified work email for each when it can find one".
 - Safe-area fix (Philip via HQ, Nov 16: Instagram may show a feed post as its middle square; every word, sticker, button, Tick, wordmark and slide marker now sits inside y 150 to 1200): `product-hunt/ig_launch_day_safe.png` replaces the image, a new file. FB-PH uses it too. Same words and alt text. The old file stays in the repo.
 - Status: approved in the Post Library (Philip, Nov 11). Not scheduled. Social puts it into Buffer once the Product Hunt launch link exists (HQ, Nov 18). Philip deletes the Dec 1 version he had scheduled.
-- Image: `product-hunt/ig_launch_day_safe.png` (1080×1350, the portrait version of gallery image 1; replaced `product-hunt/ig_launch_day.png` on Nov 16)
-- Alt text: On Product Hunt today: paste a job link and meet the 4 people closest to the hire. Search Day60 on Product Hunt.
+- Image: `product-hunt/ig_launch_day_v2_safe.png` (HQ, Nov 30: "Message the 4 people" and "Work email when Day60 can find one" on each card; it replaces `product-hunt/ig_launch_day_safe.png`, which stays in the repo)
+- Alt text: On Product Hunt today: paste a job link and message the 4 people closest to the hire. Search Day60 on Product Hunt.
 - Link: bio link stays /try. No link in the caption.
 
 ```
@@ -78,7 +78,7 @@ Link in bio.
 - Cut Nov 19 and restored the same day (Philip: Facebook 3 a week). It goes into Buffer once the Product Hunt launch link exists.
 - Safe-area fix (Philip via HQ, Nov 16: Instagram may show a feed post as its middle square; every word, sticker, button, Tick, wordmark and slide marker now sits inside y 150 to 1200): `product-hunt/ig_launch_day_safe.png` replaces the image, a new file. Same words and alt text. The old file stays in the repo.
 - Status: approved in the Post Library (Philip, Nov 11). Not scheduled. Social puts it into Buffer once the Product Hunt launch link exists (HQ, Nov 18). Philip deletes the Dec 1 version he had scheduled.
-- Image: `product-hunt/ig_launch_day_safe.png` (same as IG-PH; Facebook reuses the week's Instagram images)
+- Image: `product-hunt/ig_launch_day_v2_safe.png` (same as IG-PH since Nov 30; Facebook reuses the week's Instagram images)
 - Alt text: same as IG-PH.
 - Link: `https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w49-FB-PH`, the last line before the hashtags; the Product Hunt link sits in the body (placeholder until it exists).
 

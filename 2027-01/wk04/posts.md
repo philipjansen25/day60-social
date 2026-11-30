@@ -14,7 +14,7 @@
 - **Recycled (HQ, Nov 22):** a new copy of `2026-w47-IG-redpen` (Cut your first message, 2026-11/wk47), which was cropped to a square when it was scheduled in the Instagram app. Library id: `2026-w47-IG-redpen-r2`. The caption is lightly refreshed so it isn't a word-for-word repeat.
 - Status: approved. The recycled copy keeps the original's approval: the words and images were approved before (HQ, Nov 22).
 - Publishes through Buffer only, at the sizes in playbook §9b. Nothing for Philip to do.
-- Reel: `2026-11/wk47/p04_red_pen_reel_v2.mp4` (1080x1920) · Cover: `2027-01/wk04/p04_red_pen_cover_mint_grid.png` (1080x1920, key content inside the center 1080x1440; the original's cover with its footer raised into that area, source `2027-01/build_reel_covers_grid.py`)
+- Reel: `2026-11/wk47/p04_red_pen_reel_v3.mp4` (1080x1920; Nov 30: v2 still showed the accented spelling in its example message, so v3 is rendered from today's source; v2 stays in the repo) · Cover: `2027-01/wk04/p04_red_pen_cover_mint_grid.png` (1080x1920, key content inside the center 1080x1440; the original's cover with its footer raised into that area, source `2027-01/build_reel_covers_grid.py`)
 - Alt text (cover): Your first message is too long. Cut it to 3 lines: what you noticed, one line of proof, one clear question.
 - **Before Buffer:** a Reel goes in only once HQ says yes to it (playbook §5), as a cover-first video (the cover held for the first second; `2026-11/wk48/build_cover_first.py`) with `thumbnailOffset` 500, since Buffer takes the cover from a frame of the video.
 - Ground: mint. The week's other Instagram slots are still to plan; with them, any 4 in a row stay different and cream stays at most one in five.

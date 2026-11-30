@@ -52,16 +52,16 @@ def url(text="getday60.com", right=60, bottom=44, size=26):
     return f'<div class="url" style="position:absolute;right:{right}px;bottom:{bottom}px;font-size:{size}px">{text}</div>'
 
 
-def role_card(x, y, w, h, role, name, fs=1.0):
+def role_card(x, y, w, h, role, name, fs=1.0, mail="Work email when Day60 can find one"):  # HQ, Nov 30: never "Verified work email" on every card
     return (f'<div class="card" style="position:absolute;left:{x}px;top:{y}px;width:{w}px;height:{h}px;'
             f'padding:{int(20*fs)}px {int(22*fs)}px;border-width:4px;border-radius:24px;box-shadow:8px 8px 0 {INK}">'
             f'<span class="sticker" style="background:{LIME};font-size:{int(15*fs)}px;padding:{int(6*fs)}px {int(14*fs)}px;'
             f'border-width:3px;box-shadow:none;letter-spacing:.06em;white-space:nowrap">{role}</span>'
             f'<div class="d" style="font-size:{int(34*fs)}px;margin-top:{int(16*fs)}px">{name}</div>'
             f'<div style="display:flex;gap:10px;align-items:center;margin-top:{int(14*fs)}px;font-size:{int(19*fs)}px;font-weight:700">'
-            f'{check(int(28*fs))}<span>Verified work email</span></div>'
+            f'{check(int(28*fs))}<span>Short note drafted</span></div>'
             f'<div style="display:flex;gap:10px;align-items:center;margin-top:{int(8*fs)}px;font-size:{int(19*fs)}px;font-weight:700">'
-            f'{check(int(28*fs))}<span>Short note drafted</span></div></div>')
+            f'{check(int(28*fs))}<span>{mail}</span></div></div>')
 
 
 def role_grid(x, y, cw, ch, gap, fs=1.0):
@@ -147,20 +147,28 @@ out("thumbnail",
     f'<div style="position:absolute;left:47px;top:22px">{tick("waving", 146)}</div>', w=240, h=240, bg=LIME)
 
 # ---------- Instagram / Facebook launch-day portrait ----------
-out("ig_launch_day",
+def launch_day(head, v2=False):
+  # v2 (Nov 30): two-line email line on each card, so taller cards and the lower block moved down to fit
+  hs, pill, grid, ch, lab, stk, ask, tk = (78, 436, 516, 270, 1098, 1140, 1222, 1112) if v2 else (86, 470, 550, 230, 1048, 1092, 1180, 1066)
+  return (
     sticker("On Product Hunt today", PINK, 72, 84, 28)
     + spark(900, 70, 60) + spark(990, 40, 32, MINT)
-    + f'<div class="d" style="position:absolute;left:72px;top:176px;width:936px;font-size:86px">'
-      f'Paste a job link.<br><span class="fill">Meet the 4 people closest to the hire.</span></div>'
-    + job_pill(72, 470, 26)
-    + role_grid(72, 550, 455, 230, 24, fs=1.15)
-    + f'<div style="position:absolute;left:74px;top:1048px;font-size:22px;font-weight:700;color:{MUTED_TEXT}">'
+    + f'<div class="d" style="position:absolute;left:72px;top:176px;width:936px;font-size:{hs}px">'
+      f'Paste a job link.<br><span class="fill">{head}</span></div>'
+    + job_pill(72, pill, 26)
+    + role_grid(72, grid, 455, ch, 24, fs=1.15)
+    + f'<div style="position:absolute;left:74px;top:{lab}px;font-size:22px;font-weight:700;color:{MUTED_TEXT}">'
       f'Illustrative example · invented names</div>'
-    + sticker("You send every message", MINT, 72, 1092, 26)
-    + f'<div class="d" style="position:absolute;left:72px;top:1180px;width:720px;font-size:44px;line-height:1.1">'
+    + sticker("You send every message", MINT, 72, stk, 26)
+    + f'<div class="d" style="position:absolute;left:72px;top:{ask}px;width:720px;font-size:44px;line-height:1.1">'
       f'Search Day60 on Product Hunt.<br>Tell us what you think.</div>'
-    + f'<div style="position:absolute;right:70px;top:1066px">{tick("pointing", 164)}</div>',
-    w=1080, h=1350)
+    + f'<div style="position:absolute;right:70px;top:{tk}px">{tick("pointing", 164)}</div>')
+
+
+out("ig_launch_day", launch_day("Meet the 4 people closest to the hire."), w=1080, h=1350)
+# HQ, Nov 30: "Message" (decision 8: "Meet" promises names) and "Work email when Day60 can find one" on the cards.
+# A new file; ig_launch_day_safe.png stays in the repo. IG-PH and FB-PH use this one.
+out("ig_launch_day_v2_safe", launch_day("Message the 4 people closest to the hire.", v2=True), w=1080, h=1350)
 
 if __name__ == "__main__":
     only = sys.argv[1:]

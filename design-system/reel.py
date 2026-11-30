@@ -73,11 +73,11 @@ PEOPLE = [("MO", "Maya Ortiz", "Head of Customer Success", "Hiring manager", PIN
           ("PH", "Priya Hale", "Talent Partner", "Recruiter", LIME, INK)]
 
 
-def person_row(p, scale=1.0, email=True, mb=26):
+def person_row(p, scale=1.0, email=True, mb=26, mail="Work email when Day60 can find one"):  # HQ, Nov 30: not "Verified work email"
     ini, name, title, role, bg, fg = p
     s = lambda v: int(v * scale)
     mail = (f'<div style="display:flex;align-items:center;gap:10px;font-size:{s(26)}px;font-weight:700;margin-top:8px">'
-            f'{check(s(30))}Verified work email</div>') if email else ""
+            f'{check(s(30))}{mail}</div>') if email else ""
     return (f'<div class="card" style="padding:{s(22)}px {s(28)}px;display:flex;align-items:center;gap:{s(24)}px;margin-bottom:{mb}px">'
             f'<div class="d" style="flex:none;width:{s(96)}px;height:{s(96)}px;border-radius:50%;border:4px solid {INK};'
             f'background:{bg};color:{fg};display:flex;align-items:center;justify-content:center;font-size:{s(40)}px;letter-spacing:0">{ini}</div>'
