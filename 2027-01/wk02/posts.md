@@ -1,5 +1,7 @@
 # Week 2 · Sun Jan 10 – Sat Jan 16, 2027 · DRAFTS IN PROGRESS
 
+Prices: Philip, Nov 30, via HQ: a sprint is $179 (under $3 a day) and a re-sprint $59, replacing $79 and $39 in IG-PH, FB-PH and LI-PH below.
+
 **Status: IG-PH and FB-PH are approved (Philip, Nov 11, Post Library) and not scheduled. LI-PH was rewritten Nov 19 for HQ's LinkedIn rules (link in the last line, text only); HQ approved its structure that day. Its new opening (Phil's "pile" line) is approved by HQ to keep, and it stays a draft until the launch link exists.** Social puts all three into Buffer once the Product Hunt launch link exists. The rest of the week comes after HQ's brief for week 2.
 
 ## Product Hunt launch day · Tue Jan 12, 2027 (moved from Tue Dec 1 on Nov 11, on HQ's recommendation; Philip approved the kit's words on Nov 7)
@@ -49,7 +51,7 @@ Checks: hook is 29 characters. "Day60" appears once. One link, the launch, in th
 
 ### IG-PH · Tue Jan 12 · 7:53 AM · APPROVED (Philip, Nov 11, Post Library) · PRODUCT HUNT LAUNCH · MOVED FROM TUE DEC 1 (Philip, Nov 11)
 - **New price (HQ, Nov 30):** "$79" became "$179, one time. Under $3 a day" (Philip's new prices; the line "60 days. Under $3 a day.").
-- Paid launch (HQ, Nov 27): rewritten for paid mode and the experienced reader, approved: $79 (now $179), one job free to try, "a verified work email for each when it can find one".
+- Paid launch (HQ, Nov 27): rewritten for paid mode and the experienced reader, approved: $179, under $3 a day (Prices: Philip, Nov 30, via HQ; was $79), one job free to try, "a verified work email for each when it can find one".
 - Safe-area fix (Philip via HQ, Nov 16: Instagram may show a feed post as its middle square; every word, sticker, button, Tick, wordmark and slide marker now sits inside y 150 to 1200): `product-hunt/ig_launch_day_safe.png` replaces the image, a new file. FB-PH uses it too. Same words and alt text. The old file stays in the repo.
 - Status: approved in the Post Library (Philip, Nov 11). Not scheduled. Social puts it into Buffer once the Product Hunt launch link exists (HQ, Nov 18). Philip deletes the Dec 1 version he had scheduled.
 - Image: `product-hunt/ig_launch_day_safe.png` (1080×1350, the portrait version of gallery image 1; replaced `product-hunt/ig_launch_day.png` on Nov 16)
@@ -72,7 +74,7 @@ Link in bio.
 
 ### FB-PH · Tue Jan 12 · 7:28 AM · APPROVED (Philip, Nov 11, Post Library) · PRODUCT HUNT LAUNCH · MOVED FROM TUE DEC 1 (Philip, Nov 11)
 - **New price (HQ, Nov 30):** "$79" became "$179, one time. Under $3 a day"; the try link carries utm_campaign=3aday with the post id as utm_content.
-- Paid launch (HQ, Nov 27): rewritten and approved: $79 (now $179), the launch link in the body, the try link last under "Try it free on one job:" (campaign = post id).
+- Paid launch (HQ, Nov 27): rewritten and approved: $179, under $3 a day (Prices: Philip, Nov 30, via HQ; was $79), the launch link in the body, the try link last under "Try it free on one job:" (campaign = post id).
 - Cut Nov 19 and restored the same day (Philip: Facebook 3 a week). It goes into Buffer once the Product Hunt launch link exists.
 - Safe-area fix (Philip via HQ, Nov 16: Instagram may show a feed post as its middle square; every word, sticker, button, Tick, wordmark and slide marker now sits inside y 150 to 1200): `product-hunt/ig_launch_day_safe.png` replaces the image, a new file. Same words and alt text. The old file stays in the repo.
 - Status: approved in the Post Library (Philip, Nov 11). Not scheduled. Social puts it into Buffer once the Product Hunt launch link exists (HQ, Nov 18). Philip deletes the Dec 1 version he had scheduled.

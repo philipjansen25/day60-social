@@ -1,6 +1,6 @@
 # Paid launch drafts (Social, Fri Nov 27, for HQ by Sun Nov 29, 8 PM CT)
 
-**Prices changed Nov 30 (Philip, via HQ): $179 sprint, $59 re-sprint.** This file keeps the Nov 27 drafts as sent; the live text is in `launch-day-copy.txt` and the posts.md files, updated to the new prices. The LinkedIn plan in part b is replaced by the $3-a-day drafts (playbook §1) and Philip's weekday lanes.
+**Prices: Philip, Nov 30, via HQ: $179 sprint, $59 re-sprint.** This file keeps the Nov 27 drafts as sent; the live text is in `launch-day-copy.txt` and the posts.md files, updated to the new prices. The LinkedIn plan in part b is replaced by the $3-a-day drafts (playbook §1) and Philip's weekday lanes.
 
 **Status (HQ, Nov 27): all three parts approved with changes.**
 - Part a is now in `launch-day-copy.txt` and `2027-01/wk02/posts.md`. Those files are the live text; the part a text below is the draft as sent. HQ kept the approved tagline. The maker comment goes to Phil to read in the week of Dec 14.
@@ -9,14 +9,14 @@
 - HQ answered all three [VERIFY] facts: yes, yes, yes. The answers are in playbook §1.
 
 Philip's rulings (Fri Nov 27, via HQ; in playbook §1):
-- Paid mode starts Tue Jan 5, 2027: $79 for the 60-day sprint, $39 for a re-sprint.
+- Paid mode starts Tue Jan 5, 2027: $179 for the 60-day sprint, under $3 a day, and $59 for a re-sprint (Prices: Philip, Nov 30, via HQ; it was $79 and $39).
 - Product Hunt stays Tue Jan 12.
 - The launch reader is experienced professionals who apply online and hear nothing.
 - From about Dec 15 the site shows "Free sprints end January 5. Start yours now."
 
 Every word below follows the standing rules:
 - "Phil", never "Philip".
-- No price claims beyond $79 and $39, and no results promised.
+- No price claims beyond $179 and $59 (Prices: Philip, Nov 30, via HQ; it was $79 and $39), and no results promised.
 - Founder facts only from founder.ts.
 - The try link on Day60 posts on LinkedIn and Facebook, and "Link in bio" on Instagram.
 - Day60 tagged on LinkedIn.
