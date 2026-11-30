@@ -1,6 +1,6 @@
 DAY60 ON PRODUCT HUNT: COPY FOR PHIL (launch Tue Jan 12, 2027, 12:01 AM Pacific; moved from Nov 17 to Dec 1, then to Jan 12, on Nov 11)
 Words exactly as approved in the kit doc on Nov 7; the description's resume builder paragraph and "Keep your tracker." approved Nov 11 (kit doc rev 20). Copy each block between the lines.
-Paid launch revision (Philip's rulings Nov 27; HQ approved Nov 27): description, maker comment and replies 2 and 4 rewritten for paid mode ($79 sprint, $39 re-sprint, one job free to try) and the experienced reader. Tagline unchanged. The maker comment goes to Phil to read with the kit (week of Dec 14) before it is final.
+Paid launch revision (Philip's rulings Nov 27; HQ approved Nov 27): description, maker comment and replies 2 and 4 rewritten for paid mode ($79 sprint, $39 re-sprint, one job free to try). New prices (Philip, Nov 30, via HQ): $179 sprint, $59 re-sprint; the line "60 days. Under $3 a day." leads the maker comment and gallery image 1 (01_hero_3aday.png) and the experienced reader. Tagline unchanged. The maker comment goes to Phil to read with the kit (week of Dec 14) before it is final.
 Never ask for upvotes. Adapt each reply to the person; don't paste the same one twice in a row.
 
 
@@ -31,7 +31,7 @@ What it isn't: an auto-apply bot. It never applies, never sends anything for you
 
 It runs as a 60-day sprint. Start with three target jobs a week, and add up to 3 a day when you find more good ones. You work a short list properly instead of feeding a pile.
 
-The sprint is $79 for 60 days. A re-sprint is $39. Try one job free first, with no account and no card.
+60 days. Under $3 a day. The sprint is $179, one time, with no subscription. A re-sprint is $59. Try one job free first, with no account and no card.
 
 There's a free Chrome extension too. On a company's careers page, one press reads the job's title, company, location and description and sends them to Day60. It never reads LinkedIn pages.
 
@@ -42,13 +42,15 @@ Keep your tracker.
 Nobody can promise you a job. We promise the reps.
 ------------------------------------------------------------
 
-Gallery, in this order (files in product-hunt/): 01_hero.png, 02_is_isnt.png, 03_one_click.png, 04_checker.png, 05_linkedin_job.png, 06_linkedin_profile.png
+Gallery, in this order (files in product-hunt/): 01_hero_3aday.png (new Nov 30, led by the line; replaces 01_hero.png once HQ approves), 02_is_isnt.png, 03_one_click.png, 04_checker.png, 05_linkedin_job.png, 06_linkedin_profile.png
 Thumbnail: thumbnail.png
 
 
 === YOUR FIRST COMMENT AS MAKER ===
 (Set it in the launch form if Product Hunt allows; otherwise post it at your 8:35 AM check-in.)
 ------------------------------------------------------------
+60 days. Under $3 a day.
+
 Hi, I'm Phil, the maker of Day60.
 
 Day60 runs the playbook I used to land jobs at ClickUp, Deel and Google: find the few people who decide on a hire, and write each of them something worth reading.
@@ -59,7 +61,7 @@ I built Day60 for people a few years into their careers, in tech, sales, marketi
 
 So Day60 works one job at a time. Paste a job link and it finds the four people closest to the hire, drafts a short note to each in your voice, and Tick checks every draft. You send every message. It never applies and never logs in to your LinkedIn.
 
-A 60-day sprint is $79, and a re-sprint is $39. One job is free to try. Nobody can promise you a job, and I won't. What you get is the reps.
+A 60-day sprint is $179, one time, and a re-sprint is $59. One job is free to try. Nobody can promise you a job, and I won't. What you get is the reps.
 
 What would help most today: try it on one real job, then tell me where it picked the wrong people or where the note didn't sound like you. I'll be checking in through the day.
 
@@ -76,7 +78,7 @@ It works from the posting itself (company, team and title) to find the four peop
 
 2. They ask: What does it cost?
 ------------------------------------------------------------
-$79 for a 60-day sprint, and $39 if you run another one after that. You can try one job free first at getday60.com/try, no account needed. You see every person and every note before anything goes out, and nothing is sent unless you send it.
+$179 for a 60-day sprint, one time: under $3 a day. $59 if you run another one after that. You can try one job free first at getday60.com/try, no account needed. You see every person and every note before anything goes out, and nothing is sent unless you send it.
 ------------------------------------------------------------
 
 3. They ask: LinkedIn and privacy?

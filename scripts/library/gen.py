@@ -589,6 +589,7 @@ from batch_w52 import specs as _b52; SPECS += _b52(entry, _one)  # noqa: E402  (
 from batch_w49fill import specs as _b49f; SPECS += _b49f(entry, _one)  # noqa: E402  week 49 fill-ins (Social, Nov 27)
 from batch_w49lanes import specs as _b49l; SPECS += _b49l(entry, _one)  # noqa: E402  H and pipeline drafts (Social, Nov 27)
 from batch_w50lanes import specs as _b50l; SPECS += _b50l(entry, _one)  # noqa: E402  H and pipeline drafts Dec 7 to 13 (Social, Nov 29)
+from batch_3aday import specs as _b3a; SPECS += _b3a(entry, _one)  # noqa: E402  the $3-a-day push drafts (Social, Nov 30)
 from notes import NOTES  # noqa: E402
 _missing = [e["id"] for e in SPECS if e["id"] not in NOTES]
 assert not _missing, _missing
@@ -613,6 +614,10 @@ for e in SPECS:
 # Philip, Nov 27: LinkedIn by weekday (H Mon/Thu, Day60 Tue/Fri, pipeline Wed/Sun) and one post a day per platform.
 from batch_w49lanes import apply as _lanes  # noqa: E402
 _lanes(SPECS)
+
+# HQ, Nov 30: the $3-a-day push (new prices, the dated line, utm_campaign=3aday).
+from batch_3aday import apply as _3aday  # noqa: E402
+_3aday(SPECS)
 
 if __name__ == "__main__":
     out = os.path.join(ROOT, "library.json")

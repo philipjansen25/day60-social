@@ -21,9 +21,10 @@ Fixed ids you'll need:
 
 ## 0. New since the handoff (Social, Tue Nov 24)
 
-- **Paid launch (Philip, Nov 27; HQ approved Social's drafts the same day).** Paid mode starts Tue Jan 5 ($79 sprint, $39 re-sprint), and the launch reader is experienced professionals (playbook §1).
+- **Paid launch (Philip, Nov 27; HQ approved Social's drafts the same day).** Paid mode starts Tue Jan 5 ($179 sprint, $59 re-sprint since Nov 30; it was $79 and $39), and the launch reader is experienced professionals (playbook §1).
   - The Product Hunt kit and posts are updated.
-  - "Free sprints end January 5. Start yours now." is in 15 posts from Dec 15 to Jan 3.
+  - "Free sprints end January 5. Start yours now." is in 15 posts from Dec 15 to Jan 3. **Nov 30:** the 11 still live now read "...Start yours now and keep all 60 days." plus "From January 5, a sprint is $179. Under $3 a day.", with utm_campaign=3aday.
+- **The $3-a-day push (HQ, Nov 30; playbook §1).** "60 days. Under $3 a day." No price before Dec 15, no coffee lines, utm_campaign=3aday. Drafts for HQ by Fri Dec 11: 6 LinkedIn posts, 3 carousels, a Reel cut, Product Hunt gallery image 1, bio lines (`2027-01/wk01/bios-3aday.md`).
   - **Due Sun Dec 13, 8 PM CT:** the 11 LinkedIn posts for Jan 4 to 15, plus the fallbacks for the story posts (plan in `product-hunt/paid-launch-drafts.md` part b).
 - **Company tags on LinkedIn (Philip, Thu Nov 26, 3:40 PM CT, via HQ): "I want all company names tagged in my LinkedIn posts."** Tag the first "Day60" in every LinkedIn post. Other companies are tagged only from `linkedin-company-ids.md`. HQ tagged Day60 on the four LinkedIn posts in Buffer (Nov 29, Nov 30, Dec 1, Dec 3). Playbook §5 has the details.
 - **Formats from HQ's weekly brief (Thu Nov 26, from the Nov 19 to 26 Buffer numbers).**

@@ -33,3 +33,63 @@ Today: do step 1, and only step 1.
 
 #day60 #jobsearch #jobsearchtips #careertips #networking
 ```
+
+---
+
+## The $3-a-day push · drafts for HQ (Social, Mon Nov 30)
+
+HQ, Nov 30, from Philip's new prices: a sprint is $179 and a re-sprint $59 from the Jan 5 paid launch. The line is "60 days. Under $3 a day." Drafts for HQ to review by Fri Dec 11, in the library only, not Buffer. Every link carries utm_campaign=3aday, with the post id as utm_content so HQ can still count each post. Plan: https://claude.ai/artifact/3YyGHerGh9N32FYv2PYXtR ("The $3-a-day push"). Art: `2027-01/wk01/build_3aday.py`.
+
+### LI-math · Tue Jan 19 · 9:01 AM · DRAFT (Social, Nov 30) · $3-A-DAY PUSH: $2.98 A DAY
+- Status: DRAFT for HQ (Social, Nov 30). Library only, not Buffer, until HQ approves.
+- Lane: Day60 (Tue and Fri, Philip, Nov 27). Text only.
+- Tags: Day60, the first "Day60" (page 144030699).
+- Link: the try link on its own last line before the hashtags, utm_campaign=3aday (HQ, Nov 30), utm_content = the post id.
+- **After the window:** Jan 4 to 15 has only three free Day60 days on LinkedIn (Jan 5, 8 and 15; Jan 12 is Product Hunt). This one and the next two take the first Day60 days after it, and the benched posts move back three slots.
+
+```
+$179 for 60 days is $2.98 a day.
+
+So the line is "under $3 a day." Exact, not rounded.
+
+A daily price fits daily work. A Day60 sprint isn't a weekend of applications. It's a short session every day: up to 3 new jobs, the four people closest to each hire, a short note to each, and the follow-ups that are due.
+
+Under 45 minutes. Then close the laptop.
+
+When the 60 days are up, a re-sprint is $59 for 60 more. Under $1 a day.
+
+If you can find 45 minutes today, start with one job. That part is free.
+
+How much time does your search get on a normal weekday?
+
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=2027-w03-LI-math
+
+#jobsearch #careeradvice #jobsearchtips
+```
+
+### LI-onejob · Fri Jan 22 · 12:37 PM · DRAFT (Social, Nov 30) · $3-A-DAY PUSH: MAKE IT PROVE ITSELF ON ONE JOB
+- Status: DRAFT for HQ (Social, Nov 30). Library only, not Buffer, until HQ approves.
+- Lane: Day60 (Tue and Fri, Philip, Nov 27). Text only.
+- Tags: Day60, the first "Day60" (page 144030699).
+- Link: the try link on its own last line before the hashtags, utm_campaign=3aday (HQ, Nov 30), utm_content = the post id.
+- **After the window** (see LI-math).
+- [VERIFY] One job free with no card after Jan 5: decision 5 in the plan.
+
+```
+Before you pay for any job-search tool, make it prove itself on one job.
+
+That's how Day60 works now. One job is free, with no card. Paste a real job link and see what you get: the four people closest to the hire, a verified work email when Day60 finds one, and a short note to each in your voice.
+
+Then judge it.
+Did it find the right people?
+Does the note sound like you?
+Would you send it?
+
+If yes, a sprint is $179 for 60 days. Under $3 a day. If no, close the tab.
+
+Which job would you test it on first?
+
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=2027-w03-LI-onejob
+
+#jobsearch #careeradvice #hiring
+```

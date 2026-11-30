@@ -17,6 +17,7 @@ They keep the library ids they had in week 49 (`2026-w49-LI-PH`, `2026-w49-IG-PH
 **When the launch link comes:** HQ asks Social to replace `<Product Hunt launch link>` in LI-PH's last line and FB-PH's text. Product Hunt gives the link once the launch is scheduled. Nothing with the placeholder goes into Buffer.
 
 ### LI-PH · Tue Jan 12 · 8:21 AM · DRAFT (rewritten Nov 19; approved Nov 11 before that) · PRODUCT HUNT LAUNCH · MOVED FROM TUE DEC 1 (Philip, Nov 11)
+- **New price (HQ, Nov 30), proposed:** "A 60-day sprint is $179, one time: under $3 a day." added after "You send every message." From Jan 5 every channel leads with the line; this is the lightest way in. HQ's yes needed.
 - Paid launch (HQ, Nov 27): the experienced-reader paragraph approved; still a draft until the launch link exists.
 - Status: draft. Approved by Philip on Nov 11; rewritten Nov 19 for HQ's LinkedIn rules, and HQ approved the structure that day. The same day, it got a new opening from Phil's own founder.ts line ("Your resume goes into a pile..."; HQ: keep it), the Day60 line followed, and the hashtags now start with #jobsearch. It stays a draft until the launch link exists; then Social sends HQ the final line.
 - **Text only from Nov 19 (HQ: no more LinkedIn images).** It used `product-hunt/01_hero.png`, which stays in the repo.
@@ -33,7 +34,7 @@ If you're a few years into your career and applying online to silence, you've se
 
 I've spent my career building teams that reach the people who decide. At ClickUp I founded the sales development team, which grew from 0 to 32 reps. At Deel I wrote the Enterprise SDR Target Account Playbook. At Google I designed the Partner Lead Development Program.
 
-Day60 is that playbook, rebuilt for your job search. Paste a job link, and it finds the four people closest to the hire and drafts a short note to each in your voice. You send every message.
+Day60 is that playbook, rebuilt for your job search. Paste a job link, and it finds the four people closest to the hire and drafts a short note to each in your voice. You send every message. A 60-day sprint is $179, one time: under $3 a day.
 
 It's on Product Hunt today. I'd rather hear what's wrong with it than collect compliments. Try it on one real job and tell me where it picked the wrong people, or where the note didn't sound like you.
 
@@ -47,7 +48,8 @@ The launch: <Product Hunt launch link>
 Checks: hook is 29 characters. "Day60" appears once. One link, the launch, in the last line. Founder facts are Phil's two founder.ts lines (the first word for word, the second plainly paraphrased) and the ClickUp, Deel and Google roles, with no numbers but the team size; no personal results. Asks for feedback, not upvotes. No em-dashes, no banned phrases, no competitor names.
 
 ### IG-PH · Tue Jan 12 · 7:53 AM · APPROVED (Philip, Nov 11, Post Library) · PRODUCT HUNT LAUNCH · MOVED FROM TUE DEC 1 (Philip, Nov 11)
-- Paid launch (HQ, Nov 27): rewritten for paid mode and the experienced reader, approved: $79, one job free to try, "a verified work email for each when it can find one".
+- **New price (HQ, Nov 30):** "$79" became "$179, one time. Under $3 a day" (Philip's new prices; the line "60 days. Under $3 a day.").
+- Paid launch (HQ, Nov 27): rewritten for paid mode and the experienced reader, approved: $79 (now $179), one job free to try, "a verified work email for each when it can find one".
 - Safe-area fix (Philip via HQ, Nov 16: Instagram may show a feed post as its middle square; every word, sticker, button, Tick, wordmark and slide marker now sits inside y 150 to 1200): `product-hunt/ig_launch_day_safe.png` replaces the image, a new file. FB-PH uses it too. Same words and alt text. The old file stays in the repo.
 - Status: approved in the Post Library (Philip, Nov 11). Not scheduled. Social puts it into Buffer once the Product Hunt launch link exists (HQ, Nov 18). Philip deletes the Dec 1 version he had scheduled.
 - Image: `product-hunt/ig_launch_day_safe.png` (1080×1350, the portrait version of gallery image 1; replaced `product-hunt/ig_launch_day.png` on Nov 16)
@@ -59,7 +61,7 @@ We're on Product Hunt today.
 
 Applying online and hearing nothing? Day60 is the part after you find the job. Paste a job link and it finds the four people closest to the hire: the hiring manager, their boss, an internal champion and the recruiter, and a verified work email for each when it can find one. It drafts a short note to each in your voice, and Tick checks every draft. You send every message.
 
-A 60-day sprint is $79, and one job is free to try. We want the honest version: try it on one real job, then tell us where it picked the wrong people or where the note didn't sound like you. Search Day60 on Product Hunt, or tell us in the comments here.
+A 60-day sprint is $179, one time. Under $3 a day, and one job is free to try. We want the honest version: try it on one real job, then tell us where it picked the wrong people or where the note didn't sound like you. Search Day60 on Product Hunt, or tell us in the comments here.
 
 (The names on the cards are invented.)
 
@@ -69,27 +71,63 @@ Link in bio.
 ```
 
 ### FB-PH · Tue Jan 12 · 7:28 AM · APPROVED (Philip, Nov 11, Post Library) · PRODUCT HUNT LAUNCH · MOVED FROM TUE DEC 1 (Philip, Nov 11)
-- Paid launch (HQ, Nov 27): rewritten and approved: $79, the launch link in the body, the try link last under "Try it free on one job:" (campaign = post id).
+- **New price (HQ, Nov 30):** "$79" became "$179, one time. Under $3 a day"; the try link carries utm_campaign=3aday with the post id as utm_content.
+- Paid launch (HQ, Nov 27): rewritten and approved: $79 (now $179), the launch link in the body, the try link last under "Try it free on one job:" (campaign = post id).
 - Cut Nov 19 and restored the same day (Philip: Facebook 3 a week). It goes into Buffer once the Product Hunt launch link exists.
 - Safe-area fix (Philip via HQ, Nov 16: Instagram may show a feed post as its middle square; every word, sticker, button, Tick, wordmark and slide marker now sits inside y 150 to 1200): `product-hunt/ig_launch_day_safe.png` replaces the image, a new file. Same words and alt text. The old file stays in the repo.
 - Status: approved in the Post Library (Philip, Nov 11). Not scheduled. Social puts it into Buffer once the Product Hunt launch link exists (HQ, Nov 18). Philip deletes the Dec 1 version he had scheduled.
 - Image: `product-hunt/ig_launch_day_safe.png` (same as IG-PH; Facebook reuses the week's Instagram images)
 - Alt text: same as IG-PH.
-- Link: `https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w49-FB-PH`, the last line before the hashtags; the Product Hunt link sits in the body (placeholder until it exists).
+- Link: `https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w49-FB-PH`, the last line before the hashtags; the Product Hunt link sits in the body (placeholder until it exists).
 
 ```
 Day60 launched on Product Hunt today, and we'd like your honest take.
 
 If you or someone you know is a few years into a career and applying online to silence, this is for you. Paste a job link, and Day60 finds the four people closest to the hire, and a verified work email for each when it can find one. It drafts a short note to each in your voice. Tick checks every draft. You send every message. It never applies for you and never logs in to your LinkedIn.
 
-A 60-day sprint is $79. Try it on one real job, then tell us where it got the people or the note wrong. You can comment on the launch here: <Product Hunt launch link>
+A 60-day sprint is $179, one time. Under $3 a day. Try it on one real job, then tell us where it got the people or the note wrong. You can comment on the launch here: <Product Hunt launch link>
 
 (The names on the image are invented.)
 
 Share this with someone who's looking.
 
 Try it free on one job:
-https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w49-FB-PH
+https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w49-FB-PH
 
 #jobsearch #day60 #producthunt
+```
+
+---
+
+## The $3-a-day push · drafts for HQ (Social, Mon Nov 30)
+
+HQ, Nov 30, from Philip's new prices: a sprint is $179 and a re-sprint $59 from the Jan 5 paid launch. The line is "60 days. Under $3 a day." Drafts for HQ to review by Fri Dec 11, in the library only, not Buffer. Every link carries utm_campaign=3aday, with the post id as utm_content so HQ can still count each post. Plan: https://claude.ai/artifact/3YyGHerGh9N32FYv2PYXtR ("The $3-a-day push"). Art: `2027-01/wk01/build_3aday.py`.
+
+### LI-45min · Fri Jan 15 · 12:43 PM · DRAFT (Social, Nov 30) · $3-A-DAY PUSH: WHERE THE 45 MINUTES GO
+- Status: DRAFT for HQ (Social, Nov 30). Library only, not Buffer, until HQ approves.
+- Lane: Day60 (Tue and Fri, Philip, Nov 27). Text only.
+- Tags: Day60, the first "Day60" (page 144030699).
+- Link: the try link on its own last line before the hashtags, utm_campaign=3aday (HQ, Nov 30), utm_content = the post id.
+- "Under 45 minutes a day" is the site's own line (plan doc). The five steps are the method, not a promise about time.
+
+```
+Under 45 minutes a day. Under $3 a day.
+
+That's a Day60 sprint. Here's where the 45 minutes go.
+
+1. Pick a job you'd say yes to tomorrow. Paste the link.
+2. Read who's closest to the hire: the hiring manager, their boss, an internal champion and the recruiter.
+3. Read each draft out loud. Cut anything that sounds like a cover letter.
+4. Send the ones that are ready. You send every message.
+5. Check what's due: a day-2 connection note, a day-7 follow-up. Then stop.
+
+The same five steps on Day 1 and on Day 60.
+
+Try it on one job before lunch today.
+
+What part of your search takes the most time right now?
+
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=2027-w02-LI-45min
+
+#jobsearch #jobsearchtips #careertips
 ```

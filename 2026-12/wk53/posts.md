@@ -112,7 +112,6 @@ Today, pick one message that hasn't had a reply and write its two-line nudge. Sa
 
 What's the best follow-up line you've ever received?
 
-Free sprints end January 5. Start yours now.
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w53-LI-nudge
 
 #jobsearch #networking #careeradvice
@@ -278,7 +277,7 @@ Write the answer down. It's the best material you'll have for your thank-you not
 
 Today: write one question for your next interview, or the next one you hope to get.
 
-Day60 finds the 4 people closest to the hire for one job. Free sprints end January 5. Start yours now. Link in bio.
+Day60 finds the 4 people closest to the hire for one job. Free sprints end January 5. Start yours now and keep all 60 days. From January 5, a sprint is $179. Under $3 a day. Link in bio.
 
 #day60 #jobsearch #interviewtips #careertips #jobsearchtips
 ```
@@ -369,7 +368,7 @@ Five good jobs beat fifty applications you don't remember sending.
 
 Today: write the list. Just the list.
 
-Paste one job link and Day60 shows you the 4 people closest to the hire. Free sprints end January 5. Start yours now. Link in bio.
+Paste one job link and Day60 shows you the 4 people closest to the hire. Free sprints end January 5. Start yours now and keep all 60 days. From January 5, a sprint is $179. Under $3 a day. Link in bio.
 
 #day60 #jobsearch #jobsearchtips #careertips #networking
 ```
@@ -403,7 +402,7 @@ Each post reuses one of this week's Instagram cards (HQ, Nov 26: no Facebook-onl
 - Status: draft for HQ. Reuses IG-yearlist's card (Instagram posts it Wed Dec 30).
 - Image: `2026-12/wk53/p03_year_list_coral.png`.
 - Alt text: Before the year ends, write down 3 things you did this year: the problem, what you did, what changed.
-- Link: https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w53-FB-yearlist
+- Link: https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w53-FB-yearlist
 
 ```
 Before the year ends, here's a ten-minute job for anyone who's looking, or helping someone who is.
@@ -415,8 +414,9 @@ Those three notes become the strongest resume bullets and the best interview sto
 Share this with someone who's looking.
 
 Today: write the first one.
-Free sprints end January 5. Start yours now.
-https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w53-FB-yearlist
+Free sprints end January 5. Start yours now and keep all 60 days.
+From January 5, a sprint is $179. Under $3 a day.
+https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w53-FB-yearlist
 
 #jobsearch #day60 #resumetips
 ```
@@ -538,7 +538,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026
 - Status: draft for HQ. Replaces FB-keywords. Reuses IG-question's card (Instagram posts it Tue Dec 29).
 - Image: `2026-12/wk53/p02_question_mint.png`.
 - Alt text: Bring one question you really want answered. Something about the work, like what would make the first 90 days a success.
-- Link: https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w53-FB-question
+- Link: https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w53-FB-question
 
 ```
 Bring one question you really want answered.
@@ -555,8 +555,9 @@ Write the answer down. It's the best material for the thank-you note and the nex
 Share this with someone who's looking.
 
 Today: write one question for the next interview.
-Free sprints end January 5. Start yours now.
-https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w53-FB-question
+Free sprints end January 5. Start yours now and keep all 60 days.
+From January 5, a sprint is $179. Under $3 a day.
+https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w53-FB-question
 
 #jobsearch #day60 #interviewtips
 ```

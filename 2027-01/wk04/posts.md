@@ -34,3 +34,35 @@ Today: cut your next message to three lines and send it. One message today beats
 
 #day60 #jobsearch #careeradvice #networkingtips #coverletter
 ```
+
+---
+
+## The $3-a-day push · drafts for HQ (Social, Mon Nov 30)
+
+HQ, Nov 30, from Philip's new prices: a sprint is $179 and a re-sprint $59 from the Jan 5 paid launch. The line is "60 days. Under $3 a day." Drafts for HQ to review by Fri Dec 11, in the library only, not Buffer. Every link carries utm_campaign=3aday, with the post id as utm_content so HQ can still count each post. Plan: https://claude.ai/artifact/3YyGHerGh9N32FYv2PYXtR ("The $3-a-day push"). Art: `2027-01/wk01/build_3aday.py`.
+
+### LI-resprint · Tue Jan 26 · 12:43 PM · DRAFT (Social, Nov 30) · $3-A-DAY PUSH: 60 MORE DAYS, UNDER $1 A DAY
+- Status: DRAFT for HQ (Social, Nov 30). Library only, not Buffer, until HQ approves.
+- Lane: Day60 (Tue and Fri, Philip, Nov 27). Text only.
+- Tags: Day60, the first "Day60" (page 144030699).
+- Link: the try link on its own last line before the hashtags, utm_campaign=3aday (HQ, Nov 30), utm_content = the post id.
+- **After the window** (see LI-math).
+- Free sprinters can buy the $59 re-sprint (plan doc, switch step 5; #1135 lets them, live by Dec 14). [VERIFY] that #1135 is live before this posts.
+
+```
+60 more days. Under $1 a day.
+
+Job searches don't end on schedule. If your Day60 sprint ends and you're still looking, a re-sprint is $59 for another 60 days.
+
+That includes the free sprints from the fall. If yours ends this month, the re-sprint is the same $59.
+
+Same method, new jobs: the four people closest to each hire, a short note to each in your voice, and the follow-ups when they're due. You send every message.
+
+Before you start it, look back at your first sprint. Which notes got answers? Write more like those.
+
+What did your last 60 days teach you?
+
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=2027-w04-LI-resprint
+
+#jobsearch #careeradvice #jobhunting
+```

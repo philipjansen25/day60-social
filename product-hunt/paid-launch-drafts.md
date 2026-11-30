@@ -1,5 +1,7 @@
 # Paid launch drafts (Social, Fri Nov 27, for HQ by Sun Nov 29, 8 PM CT)
 
+**Prices changed Nov 30 (Philip, via HQ): $179 sprint, $59 re-sprint.** This file keeps the Nov 27 drafts as sent; the live text is in `launch-day-copy.txt` and the posts.md files, updated to the new prices. The LinkedIn plan in part b is replaced by the $3-a-day drafts (playbook §1) and Philip's weekday lanes.
+
 **Status (HQ, Nov 27): all three parts approved with changes.**
 - Part a is now in `launch-day-copy.txt` and `2027-01/wk02/posts.md`. Those files are the live text; the part a text below is the draft as sent. HQ kept the approved tagline. The maker comment goes to Phil to read in the week of Dec 14.
 - Part b: write all 11 LinkedIn posts and the fallbacks for the story posts by Sun Dec 13, 8 PM CT. Jan 4 waits for Phil's own sentences; its fallback holds the slot. Jan 13 is written on the evening of Jan 12.

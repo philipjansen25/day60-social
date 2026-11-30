@@ -323,6 +323,17 @@ for (const p of toPost) {
   }
 }
 for (const [k, ids] of perDay) if (ids.length > 1) err(ids.join(', '), `two posts on ${k}: one post a day on each platform (Philip, Nov 27)`);
+// The $3-a-day push (HQ, Nov 30): no price in any post before Dec 15; the old prices ($79, $39) are gone; no coffee
+// price lines; a post that names the new price carries utm_campaign=3aday on every getday60.com link.
+for (const p of toPost) {
+  const words = [p.text, p.firstComment, ...(p.files ?? []).map((f) => f.alt)].filter(Boolean).join('\n');
+  if (p.date < '2026-12-15' && /\$\s?\d/.test(words)) err(p.id, `names a price before Dec 15 (HQ, Nov 30): ${words.match(/[^\n]*\$\s?\d[^\n]*/)[0].slice(0, 80)}`);
+  if (/\$\s?(79|39)\b/.test(words)) err(p.id, 'old price ($79 or $39): a sprint is $179, a re-sprint $59 (HQ, Nov 30)');
+  if (/(less|cheaper|cost|price) (than|of) (a|your|one) (cup of )?coffee/i.test(words)) err(p.id, 'coffee price line (HQ, Nov 30: no "less than a coffee" lines)');
+  if (/\$179|under \$3 a day/i.test(words)) {
+    for (const u of words.match(/https:\/\/getday60\.com\/\S*/g) ?? []) if (!/[?&]utm_campaign=3aday(&|$)/.test(u)) err(p.id, `${u.slice(0, 70)} names the new price without utm_campaign=3aday (HQ, Nov 30)`);
+  }
+}
 
 // feed safe area
 const feed = new Map();

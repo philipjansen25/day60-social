@@ -46,7 +46,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026
 - Status: draft for HQ (Social, Nov 27). Text only, through Buffer.
 - Tag: Day60 (first "Day60", page 144030699, annotation from linkedin-company-ids.md). Other company names stay plain text, no "@".
 - Format: short message-craft lesson (HQ's verdict, Nov 26: the best first line is about their quarter). Both quoted lines are illustrative.
-- Link: `https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w51-LI-firstline` (last line before the hashtags)
+- Link: `https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=2026-w51-LI-firstline` (last line before the hashtags)
 
 ```
 The first line of a cold email does most of the work.
@@ -74,8 +74,9 @@ Today, rewrite the first line of one message you haven't sent yet.
 
 What's the best first line anyone ever sent you?
 
-Free sprints end January 5. Start yours now.
-https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w51-LI-firstline
+Free sprints end January 5. Start yours now and keep all 60 days.
+From January 5, a sprint is $179. Under $3 a day.
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=2026-w51-LI-firstline
 
 #jobsearch #coldemail #careeradvice
 ```
@@ -244,7 +245,7 @@ Just started a sprint? Here's the whole first step, in four moves.
 3. Start with the hiring manager.
 4. Read the draft, make it sound like you, and send it.
 
-That's day 0. Day60 drafts the day-2 connection note and the day-7 follow-up when they're due, and you send every one. Free sprints end January 5. Start yours now. Link in bio.
+That's day 0. Day60 drafts the day-2 connection note and the day-7 follow-up when they're due, and you send every one. Free sprints end January 5. Start yours now and keep all 60 days. From January 5, a sprint is $179. Under $3 a day. Link in bio.
 
 Today: pick the job you'd start with and paste its link.
 
@@ -321,7 +322,7 @@ The person you're writing to may well read it between meetings, on that same sma
 
 Today: open your next draft on your phone and cut until it fits on one screen.
 
-Day60 drafts short first notes to the 4 people closest to the hire. You make them yours. Free sprints end January 5. Start yours now. Link in bio.
+Day60 drafts short first notes to the 4 people closest to the hire. You make them yours. Free sprints end January 5. Start yours now and keep all 60 days. From January 5, a sprint is $179. Under $3 a day. Link in bio.
 
 #day60 #jobsearch #careeradvice #networkingtips #coverletter
 ```
@@ -378,7 +379,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026
 - Status: draft for HQ (Social, Nov 27). Through Buffer. No Facebook-only creative: the art is Instagram's (HQ, Nov 26).
 - Carousel (6): the same slides as IG4-r2 (Mon Dec 14): `2026-11/wk46/p06_three_touches_1_safe.png` to `p06_three_touches_6_safe.png`. No slide says "Link in bio". Facebook hasn't run this piece.
 - Alt text (per slide): 1 "3 touches. Then stop. The follow-up rhythm that's persistent, not pushy." · 2 "Day 0, the first note: their problem, one line of proof, one easy ask." · 3 Day 2, the nudge: two lines that add something new. Never "just following up." · 4 "Day 7, the last word: close the loop kindly and leave the door open." · 5 "Then stop. Three touches is persistence; ten is spam. Day60 keeps it to 3 per person." · 6 "Four people, three touches, you send every one. Try one job free at getday60.com/try"
-- Link: `https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-touches`
+- Link: `https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w51-FB-touches`
 
 ```
 Day 0, day 2, day 7. Then stop.
@@ -393,8 +394,9 @@ Three touches is persistence. Ten is spam. Day60 caps it at 3 per person and tel
 Share this with someone who's looking.
 
 Today: find one message that got no reply and send the two-line nudge.
-Free sprints end January 5. Start yours now.
-https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-touches
+Free sprints end January 5. Start yours now and keep all 60 days.
+From January 5, a sprint is $179. Under $3 a day.
+https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w51-FB-touches
 
 #jobsearch #day60 #careeradvice
 ```
@@ -493,7 +495,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026
 - Replaces an earlier week 51 draft that repeated week 50's angle (main thread, Nov 27).
 - Image: `2026-12/wk51/p04_phone_screen_mint.png` (Instagram runs it Sat Dec 19).
 - Alt text: The phone-screen test: read your message on your phone. If you have to scroll, cut it.
-- Link: `https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-phonetest`
+- Link: `https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w51-FB-phonetest`
 
 ```
 The phone-screen test.
@@ -503,8 +505,9 @@ Before you send a first message to an employer, read it on your phone. If you ha
 Share this with someone who's looking.
 
 Today: open your next draft on your phone and cut until it fits on one screen.
-Free sprints end January 5. Start yours now.
-https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-phonetest
+Free sprints end January 5. Start yours now and keep all 60 days.
+From January 5, a sprint is $179. Under $3 a day.
+https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w51-FB-phonetest
 
 #jobsearch #day60 #careeradvice
 ```

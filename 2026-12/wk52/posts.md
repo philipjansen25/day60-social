@@ -317,7 +317,7 @@ Three notes to the people who decide is a strong first week.
 
 Today: write down your three jobs.
 
-Paste a job link. Get your 4 people. Free sprints end January 5. Start yours now. Link in bio.
+Paste a job link. Get your 4 people. Free sprints end January 5. Start yours now and keep all 60 days. From January 5, a sprint is $179. Under $3 a day. Link in bio.
 
 #day60 #jobsearch #jobsearchtips #careertips #newyear
 ```
@@ -443,7 +443,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026
 - Image: `2026-12/wk52/p07_three_jobs_pink.png` (1080x1350).
 - Alt text: Plan for January: three jobs, not thirty. Pick three, find each hiring manager's name, write one note for Monday.
 - Reuses IG-threejobs's card (Instagram Sun Dec 27).
-- Link: `https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w52-FB-threejobs`
+- Link: `https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w52-FB-threejobs`
 
 ```
 Three jobs. Not thirty.
@@ -457,9 +457,10 @@ Three notes to the people who decide is a strong first week.
 
 Share this with someone who's looking.
 
-Free sprints end January 5. Start yours now.
+Free sprints end January 5. Start yours now and keep all 60 days.
+From January 5, a sprint is $179. Under $3 a day.
 Find the 4 people for one job:
-https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w52-FB-threejobs
+https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w52-FB-threejobs
 
 #jobsearch #day60 #newyear
 ```

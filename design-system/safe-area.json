@@ -737,6 +737,132 @@
    "checked": "2026-11-27",
    "grid": true
   },
+  "2027-01/wk01/p01_startfree_1.png": {
+   "sha256": "0cb5707f764b45e4ad66d17fdc2569f99a1a65b2e2d99227f630a5ddebe10cd5",
+   "scale": 0.862,
+   "checked": "2026-11-30",
+   "grid": true
+  },
+  "2027-01/wk01/p01_startfree_2.png": {
+   "sha256": "20150daff415f4050fd984cb18aa8a0d83fd6731bf728a21bd514c82ef1cedbd",
+   "scale": 0.862,
+   "checked": "2026-11-30",
+   "grid": true
+  },
+  "2027-01/wk01/p01_startfree_3.png": {
+   "sha256": "75c7e352e58c49c14fbb4b84f4de61c73c2e1dc09224879f2789724bf2c3c4ae",
+   "scale": 0.862,
+   "checked": "2026-11-30",
+   "grid": true
+  },
+  "2027-01/wk01/p01_startfree_4.png": {
+   "sha256": "0b6f807ce182aa55b8e14778d53b517a77d7da517f076ae41f9f2a6e70cd8bda",
+   "scale": 0.862,
+   "checked": "2026-11-30",
+   "grid": true
+  },
+  "2027-01/wk01/p01_startfree_5.png": {
+   "sha256": "40f9502965504acbbc7a88fa4a9d4c7c462a414982fced8b856b65feda63cd7a",
+   "scale": 0.862,
+   "checked": "2026-11-30",
+   "grid": true
+  },
+  "2027-01/wk01/p01_startfree_6.png": {
+   "sha256": "8d6dc5c291bd5c5fa662919b3eb0a43a48cc7069cad7a97d9edf7cf08bf0e2ef",
+   "scale": 0.871,
+   "checked": "2026-11-30",
+   "grid": true
+  },
+  "2027-01/wk01/p01_startfree_6_fb.png": {
+   "sha256": "8defe84dfc41bef30dc0d0389941f434d1cee70b300f79bb8ff4f350154f20c8",
+   "scale": 0.871,
+   "checked": "2026-11-30",
+   "grid": true
+  },
+  "2027-01/wk01/p02_buys_1.png": {
+   "sha256": "76b5e5ca2866259957773f7231e040dd113628813d289aae986ba1f8af554ca2",
+   "scale": 0.862,
+   "checked": "2026-11-30",
+   "grid": true
+  },
+  "2027-01/wk01/p02_buys_2.png": {
+   "sha256": "cbdc1f18cbf4d9c2582789aba186d6cfe6b897af6ab20f4985052de5f5506438",
+   "scale": 0.862,
+   "checked": "2026-11-30",
+   "grid": true
+  },
+  "2027-01/wk01/p02_buys_3.png": {
+   "sha256": "5017820a94351fd7c2317eaf06722f2eeaea2ae4af6cc49a24ab8589e8e74074",
+   "scale": 0.862,
+   "checked": "2026-11-30",
+   "grid": true
+  },
+  "2027-01/wk01/p02_buys_4.png": {
+   "sha256": "02cd27a6f69295c7fbf344fc201d6c305800e329bb12da6ffaa32d58580b6d14",
+   "scale": 0.862,
+   "checked": "2026-11-30",
+   "grid": true
+  },
+  "2027-01/wk01/p02_buys_5.png": {
+   "sha256": "418e74e87c4d0d9eb6f06d8dddc0fba115ff5b78a444c36256e4812d23f30485",
+   "scale": 0.862,
+   "checked": "2026-11-30",
+   "grid": true
+  },
+  "2027-01/wk01/p02_buys_6.png": {
+   "sha256": "822cf62471e4f3b79c0867ac1f97e216b874a618c55d0fe7a6cea18c097cc556",
+   "scale": 0.871,
+   "checked": "2026-11-30",
+   "grid": true
+  },
+  "2027-01/wk01/p02_buys_6_fb.png": {
+   "sha256": "36d287fb1b3072b8edd2157c5624b133786e2663620380a531816897bf446ca8",
+   "scale": 0.871,
+   "checked": "2026-11-30",
+   "grid": true
+  },
+  "2027-01/wk01/p04_45min_1.png": {
+   "sha256": "9ac4b481fecfd31cc92f9f42f5c794f8cc21a9f34103c217434b765f862e764a",
+   "scale": 0.862,
+   "checked": "2026-11-30",
+   "grid": true
+  },
+  "2027-01/wk01/p04_45min_2.png": {
+   "sha256": "4c6e57e931e825e233c2e8a2b8b4e5c8d5aaadabb1ac2aedc0ae044e7bf01fa5",
+   "scale": 0.862,
+   "checked": "2026-11-30",
+   "grid": true
+  },
+  "2027-01/wk01/p04_45min_3.png": {
+   "sha256": "e05ce713f8704abbdfc4dc4bf4061cf107c1a129a44abdae4cbc6dc5920eab79",
+   "scale": 0.862,
+   "checked": "2026-11-30",
+   "grid": true
+  },
+  "2027-01/wk01/p04_45min_4.png": {
+   "sha256": "ea218b10cab9b9638bf34b60ab3225513770201d06521db58675f603eb5bbcb3",
+   "scale": 0.862,
+   "checked": "2026-11-30",
+   "grid": true
+  },
+  "2027-01/wk01/p04_45min_5.png": {
+   "sha256": "7adb2886bb9499a9d5140348cd8f13638784b8aec2de669dce7278c107a6839c",
+   "scale": 0.862,
+   "checked": "2026-11-30",
+   "grid": true
+  },
+  "2027-01/wk01/p04_45min_6.png": {
+   "sha256": "7428c2fd5bf416ec984f70e9e4e5111959e69b3c09407043828e7cfbb5664b02",
+   "scale": 0.871,
+   "checked": "2026-11-30",
+   "grid": true
+  },
+  "2027-01/wk01/p04_45min_6_fb.png": {
+   "sha256": "6b6f08c1408a17a56f05d21cdb92e3f8cc60c53bba1f3bb184bb785542617779",
+   "scale": 0.871,
+   "checked": "2026-11-30",
+   "grid": true
+  },
   "product-hunt/ig_launch_day_safe.png": {
    "sha256": "312dfd267f97ccc7f60fe36a9d02d63d28bddde4351fab8e97df8b1e9348cbe6",
    "scale": 0.88,
@@ -766,6 +892,11 @@
    "sha256": "b94063a1b801f6cb87280a1d0afab8b76a8e330c3f10ea6a63db6381d3b4fc38",
    "checked": "2026-11-22",
    "note": "By eye: label, headline, Tick and the Day60 footer inside y 240 to 1680; only background art outside"
+  },
+  "2027-01/wk01/p03_buys_reel_cover.png": {
+   "sha256": "1688f1fbd807526426336a6708fa798356e74042281495deb494345c4d3c51a3",
+   "checked": "2026-11-30",
+   "note": "By eye and by construction: the 1080x1350 cover sits at y 285 to 1635 on the 1080x1920 frame (build_3aday.py vertical()); sticker, headline, button-free cover, Tick and the Day60 footer all inside y 240 to 1680"
   }
  }
 }
