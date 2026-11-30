@@ -143,6 +143,8 @@ SWAP = {
                                 "2026-11/wk47/p05_first_job_4_safe.png": "2026-11/wk47/p05_first_job_4_v3_safe.png"},
     "2026-w47-IG-redpen-r2": {"2026-11/wk47/p04_red_pen_reel_v2.mp4": "2026-11/wk47/p04_red_pen_reel_v3.mp4"},
 }
+ONEJOB_OLD = "Don't start with 50 jobs. Start with one: paste its link into Day60 and meet the 4 people closest to the hire."
+ONEJOB_NEW = "Don't start with 50 jobs. Start with one: paste its link into Day60 and get the 4 people closest to the hire."
 OLD_ALT = 'Step 2: Meet your 4 people: hiring manager, boss, internal champion, recruiter. A verified work email when Day60 finds one.'
 NEW_ALT = 'Step 2: Get your 4 people: hiring manager, boss, internal champion, recruiter. A work email when Day60 can find one.'
 WHY = {
@@ -162,7 +164,17 @@ def swap(SPECS):
         for f in e["files"]:
             if f["path"] in m:
                 f["path"] = m[f["path"]]; hit += 1
+            elif f["path"] in m.values():  # FB-firstjob copies IG-firstjob-r2's files from library.json on disk
+                hit += 1
             if f["alt"] == OLD_ALT:
                 f["alt"] = NEW_ALT
         assert hit == len(m), (i, hit)
         e["notes"] += f"\nNew art (HQ, Nov 30; approved once rendered and checked): " + WHY[i] + " The old file stays in the repo."
+    # HQ, Nov 30: "Meet" became "Get" in step 2 of both first-job captions and in the one-job Reel's cover alt; no other word.
+    for i in ("2026-w51-FB-firstjob", "2026-w47-IG-firstjob-r2"):
+        assert "2. Get the 4 people closest to the hire." in by[i]["text"], i
+        by[i]["notes"] += '\nHQ, Nov 30: step 2 of the caption says "Get the 4 people", not "Meet" (approved; no other word changed).'
+    oj = by["2026-w47-IG-onejob-r2"]
+    assert oj["files"][1]["alt"] == ONEJOB_OLD, oj["files"][1]["alt"]
+    oj["files"][1]["alt"] = ONEJOB_NEW
+    oj["notes"] += '\nHQ, Nov 30: the cover alt says "get the 4 people", not "meet" (approved; no other word changed).'

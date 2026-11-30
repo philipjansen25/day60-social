@@ -16,6 +16,7 @@
 - Publishes through Buffer only, at the sizes in playbook §9b. Nothing for Philip to do.
 - Reel: `2026-11/wk47/p03_one_job_reel_v2.mp4` (1080x1920) · Cover: `2027-01/wk03/p03_one_job_cover_coral_grid.png` (1080x1920, key content inside the center 1080x1440; the original's cover with its footer raised into that area, source `2027-01/build_reel_covers_grid.py`)
 - Alt text (cover): Don't start with 50 jobs. Start with one: paste its link into Day60 and meet the 4 people closest to the hire.
+- **HQ, Nov 30:** "meet" became "get" in this alt, no other word changed. The line above stays as the recycled original's (gen.py checks it); library.json carries: Don't start with 50 jobs. Start with one: paste its link into Day60 and get the 4 people closest to the hire.
 - **Before Buffer:** a Reel goes in only once HQ says yes to it (playbook §5), as a cover-first video (the cover held for the first second; `2026-11/wk48/build_cover_first.py`) with `thumbnailOffset` 500, since Buffer takes the cover from a frame of the video.
 - Ground: coral. The week's other Instagram slots are still to plan; with them, any 4 in a row stay different and cream stays at most one in five.
 - Link: the bio link stays /try. No link in the caption.

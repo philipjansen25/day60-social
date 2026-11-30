@@ -242,7 +242,7 @@ Today: find one message that got no reply and send the two-line nudge. Save this
 Just started a sprint? Here's the whole first step, in four moves.
 
 1. Paste one job link, from the company's own site.
-2. Meet the 4 people closest to the hire.
+2. Get the 4 people closest to the hire.
 3. Start with the hiring manager.
 4. Read the draft, make it sound like you, and send it.
 
@@ -361,7 +361,7 @@ Happy holidays from Day60. Link in bio.
 Just started looking, or helping someone who has? Here's the whole first step in Day60, in four moves.
 
 1. Paste one job link, from the company's own site.
-2. Meet the 4 people closest to the hire.
+2. Get the 4 people closest to the hire.
 3. Start with the hiring manager.
 4. Read the draft, make it sound like you, and send it.
 
