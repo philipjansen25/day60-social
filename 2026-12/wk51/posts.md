@@ -522,7 +522,8 @@ From a viral post Philip sent as an example: three short "then vs now" lists, fo
 - Takes LI-firstline's slot (the least specific hook among Day60 days Dec 8 to 18 not tied to a guide, a seasonal date or a company name), which moves to Fri Jan 29, 12:54 PM without its Dec 15 lines.
 - Lane: Day60 (Tue and Fri, Philip, Nov 27). Text only. The two-line opening works before "see more".
 - Tags: Day60, the first "Day60" (page 144030699).
-- Link: the try link on its own last line before the hashtags. No price, as written (HQ: price lines only where the draft had them).
+- Link: the try link on its own last line before the hashtags, utm_campaign=3aday, post id as utm_content.
+- **HQ, Dec 1, in Buffer:** Dec 15 opens the push window, so HQ added the window's two lines between the question and the link, as LI-firstline had for this slot. In Buffer: 6b0f2b5383a0f5cd3ee0951d, Tue Dec 15, 8:37 AM CT; Day60 tag at start 614, length 5 (Buffer confirmed [614, 619]); 944 characters.
 
 ```
 Job hunting used to end with an answer.
@@ -550,7 +551,10 @@ The 4 people are the ones closest to the hire: the hiring manager, their boss, a
 
 Which list looks most like your search this week?
 
-https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w51-LI-thennow
+Free sprints end January 5. Start yours now and keep all 60 days.
+From January 5, a sprint is $179. Under $3 a day.
+
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=2026-w51-LI-thennow
 
 #jobsearch #careeradvice #hiring
 ```

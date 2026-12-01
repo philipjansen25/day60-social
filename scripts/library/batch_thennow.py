@@ -22,7 +22,7 @@ NOTES_TN = {
                             "No first comment: Buffer's plan doesn't allow one (HQ, Nov 19).",
                             'Tag Day60: the first "Day60" in the text, page 144030699 (Philip, Nov 26; linkedin-company-ids.md).',
                             "Inside 8 AM to 12:59 PM CT (Philip, Nov 24). Day60 lane: Tue and Fri (Philip, Nov 27).",
-                            DRAFT, FORMAT, "Takes LI-firstline's slot, Tue Dec 15 (HQ, Dec 1). No price, as written."],
+                            DRAFT, FORMAT, "Takes LI-firstline's slot, Tue Dec 15 (HQ, Dec 1). HQ added the push window's two Dec 15 lines in Buffer; the link carries utm_campaign=3aday."],
 }
 
 
@@ -38,10 +38,13 @@ def specs(entry, one):
     ]
 
 
+BUFFER = {"2026-w49-FB-thennow": "6b0f2aebd8d608a754f1ee43", "2026-w50-IG-thennow": "6b0f2aefafe7d4ff7a894fb9",
+          "2026-w51-LI-thennow": "6b0f2b5383a0f5cd3ee0951d"}
+
 # HQ, Dec 1: the three bumped posts move to the first open slot on their channel.
 MOVES = {
-    "2026-w49-FB-stronger": ("2027-01-07", "21:21", "FB-thennow takes Sat Dec 5; Buffer post 6b0cb257f3fb620256777bb5 moves to Thu Jan 7 (HQ edits it)."),
-    "2026-w49-IG-stronger": ("2027-01-09", "21:04", "IG-thennow takes Sun Dec 6; Buffer post 6b0cb25e3e3c740122f68747 moves to Sat Jan 9 (HQ edits it)."),
+    "2026-w49-FB-stronger": ("2027-01-07", "21:21", "FB-thennow takes Sat Dec 5; Buffer post 6b0cb257f3fb620256777bb5 moved to Thu Jan 7, 9:21 PM CT (HQ, Dec 1)."),
+    "2026-w49-IG-stronger": ("2027-01-09", "21:04", "IG-thennow takes Sun Dec 6; Buffer post 6b0cb25e3e3c740122f68747 moved to Sat Jan 9, 9:04 PM CT (HQ, Dec 1)."),
     "2026-w51-LI-firstline": ("2027-01-29", "12:54", "LI-thennow takes Tue Dec 15. After Jan 5, so the dated line and the price line came out and "
                               "the link went back to the post id. Not in Buffer."),
 }
@@ -51,7 +54,9 @@ def apply(SPECS):
     by = {e["id"]: e for e in SPECS}
     for i in NOTES_TN:  # HQ, Dec 1 (second message): "Good drafts. One change: bring all three forward."
         by[i]["status"] = "approved"
-        by[i]["notes"] += "\nApproved by HQ (Dec 1) with the move to this slot; HQ schedules it in Buffer and sends the id."
+        by[i]["notes"] += "\nApproved by HQ (Dec 1) with the move to this slot."
+        by[i]["postedVia"] = "buffer"
+        by[i]["notes"] += f"\nIn Buffer: scheduled by HQ Dec 1, post {BUFFER[i]}."
     for i, (d, t, why) in MOVES.items():
         by[i].update(date=d, time=t)
         by[i]["notes"] += f"\nMoved Dec 1 (HQ): {why}"

@@ -645,6 +645,7 @@ What's the worst opener you've received this year?
 From a viral post Philip sent as an example: three short "then vs now" lists, four lines each, the turn in the last block. Our own lines; no years, no invented or joke numbers, never "stop applying". Format reference: playbook §3 and the Post Library (meta/format-then-now), in words only. Art: `2027-01/wk01/build_thennow.py`. HQ, Dec 1 (second message): bring all three forward; each takes the slot of the post with the least specific hook, and that post moves to the first open slot.
 
 ### IG-thennow · Sun Dec 6 · 9:04 PM · FOR HQ TO SCHEDULE (Dec 1) · THEN VS NOW
+- **In Buffer (HQ, Dec 1):** 6b0f2aefafe7d4ff7a894fb9, Sun Dec 6, 9:04 PM CT, exactly as sent.
 - Takes IG-stronger's slot (the least specific hook on Instagram Dec 3 to 9; Buffer 6b0cb25e3e3c740122f68747), which moves to Sat Jan 9, 9:04 PM.
 - Image: `2027-01/wk01/p05_thennow_cobalt.png` (1080x1350, cobalt ground, the bumped card's ground so the grid holds; safe-area check passed at render). No "Link in bio" on the card.
 - Alt text: Before: an answer. Now: a portal, then nothing back. What still works: apply, the 4 people, a short note, one follow-up.

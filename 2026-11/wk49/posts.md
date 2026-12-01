@@ -779,6 +779,7 @@ What's the last thing you say before you hang up?
 From a viral post Philip sent as an example: three short "then vs now" lists, four lines each, the turn in the last block. Our own lines; no years, no invented or joke numbers, never "stop applying". Format reference: playbook §3 and the Post Library (meta/format-then-now), in words only. Art: `2027-01/wk01/build_thennow.py`. HQ, Dec 1 (second message): bring all three forward; each takes the slot of the post with the least specific hook, and that post moves to the first open slot.
 
 ### FB-thennow · Sat Dec 5 · 9:21 PM · FOR HQ TO SCHEDULE (Dec 1) · THEN VS NOW
+- **In Buffer (HQ, Dec 1):** 6b0f2aebd8d608a754f1ee43, Sat Dec 5, 9:21 PM CT, exactly as sent.
 - Takes FB-stronger's slot ("Your best results are in your head", the least specific hook on Facebook Dec 3 to 9; Buffer 6b0cb257f3fb620256777bb5), which moves to Thu Jan 7, 9:21 PM.
 - Image: `2027-01/wk01/p05_thennow_cobalt.png` (1080x1350, cobalt ground, the bumped card's ground so the grid holds; safe-area check passed at render). No "Link in bio" on the card.
 - Alt text: Before: an answer. Now: a portal, then nothing back. What still works: apply, the 4 people, a short note, one follow-up.
