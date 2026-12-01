@@ -51,7 +51,7 @@ MOVE = {
     "2026-w53-LI-ooo": ("2026-12-29", "09:03", "Moved from Wed Dec 30 to Tue Dec 29: out-of-office week."),
 }
 # Evergreen Day60 posts with no December Tue/Fri left: benched on Tue/Fri slots after the paid launch window.
-BENCH = {  # Dec 1: one more slot later; LI-thennow takes Jan 29 (batch_thennow.py). Nov 30: the $3-a-day posts took Jan 19, 22, 26
+BENCH = {  # Dec 1: one more slot later; LI-firstline takes Jan 29 (batch_thennow.py MOVES). Nov 30: the $3-a-day posts took Jan 19, 22, 26
     "2026-w49-LI-hiringside": ("2027-02-02", "10:18"), "2026-w49-LI-3touch": ("2027-02-05", "11:09"),
     "2026-w50-LI-ats": ("2027-02-09", "11:17"), "2026-w50-LI-asks": ("2027-02-12", "10:06"),
     "2026-w51-LI-person": ("2027-02-16", "09:48"), "2026-w51-LI-resume": ("2027-02-19", "12:02"),

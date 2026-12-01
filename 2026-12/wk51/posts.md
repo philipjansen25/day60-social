@@ -42,6 +42,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026
 ```
 
 ### LI-firstline · Tue Dec 15 · 8:37 AM · APPROVED (HQ, Nov 27) · THE FIRST LINE DOES MOST OF THE WORK (method, message craft)
+- **Moved Dec 1 (HQ): Fri Jan 29, 12:54 PM.** LI-thennow takes Tue Dec 15. After Jan 5, so the two Dec 15 to Jan 4 lines (the dated line and "From January 5...") came out and the link went back to the post id.
 - Free-sprint line (HQ, Nov 27): "Free sprints end January 5. Start yours now." added, as approved in product-hunt/paid-launch-drafts.md part c.
 - Status: draft for HQ (Social, Nov 27). Text only, through Buffer.
 - Tag: Day60 (first "Day60", page 144030699, annotation from linkedin-company-ids.md). Other company names stay plain text, no "@".
@@ -74,9 +75,7 @@ Today, rewrite the first line of one message you haven't sent yet.
 
 What's the best first line anyone ever sent you?
 
-Free sprints end January 5. Start yours now and keep all 60 days.
-From January 5, a sprint is $179. Under $3 a day.
-https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=2026-w51-LI-firstline
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w51-LI-firstline
 
 #jobsearch #coldemail #careeradvice
 ```
@@ -511,4 +510,47 @@ From January 5, a sprint is $179. Under $3 a day.
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w51-FB-phonetest
 
 #jobsearch #day60 #careeradvice
+```
+
+---
+
+## Then vs now · HQ, Tue Dec 1
+
+From a viral post Philip sent as an example: three short "then vs now" lists, four lines each, the turn in the last block. Our own lines; no years, no invented or joke numbers, never "stop applying". Format reference: playbook §3 and the Post Library (meta/format-then-now), in words only. Art: `2027-01/wk01/build_thennow.py`. HQ, Dec 1 (second message): bring all three forward; each takes the slot of the post with the least specific hook, and that post moves to the first open slot.
+
+### LI-thennow · Tue Dec 15 · 8:37 AM · FOR HQ TO SCHEDULE (Dec 1) · THEN VS NOW
+- Takes LI-firstline's slot (the least specific hook among Day60 days Dec 8 to 18 not tied to a guide, a seasonal date or a company name), which moves to Fri Jan 29, 12:54 PM without its Dec 15 lines.
+- Lane: Day60 (Tue and Fri, Philip, Nov 27). Text only. The two-line opening works before "see more".
+- Tags: Day60, the first "Day60" (page 144030699).
+- Link: the try link on its own last line before the hashtags. No price, as written (HQ: price lines only where the draft had them).
+
+```
+Job hunting used to end with an answer.
+Now it often ends in silence.
+
+Job hunting, before:
+Hear about an opening.
+Know someone there.
+Have a real conversation.
+Get an answer.
+
+Job hunting, now:
+Apply through a portal.
+Fill in the same fields.
+Wait for an email.
+Hear nothing back.
+
+What still works:
+Apply.
+Find the 4 people.
+Write each a short note.
+Follow up once.
+
+The 4 people are the ones closest to the hire: the hiring manager, their boss, an internal champion and the recruiter. The portal isn't going away, so apply. Then do the part it can't do, and reach the people who decide. That's the part I built Day60 around.
+
+Which list looks most like your search this week?
+
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w51-LI-thennow
+
+#jobsearch #careeradvice #hiring
 ```

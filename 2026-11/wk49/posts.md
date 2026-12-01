@@ -771,3 +771,32 @@ What's the last thing you say before you hang up?
 
 #salesdevelopment #discovery #pipeline
 ```
+
+---
+
+## Then vs now · HQ, Tue Dec 1
+
+From a viral post Philip sent as an example: three short "then vs now" lists, four lines each, the turn in the last block. Our own lines; no years, no invented or joke numbers, never "stop applying". Format reference: playbook §3 and the Post Library (meta/format-then-now), in words only. Art: `2027-01/wk01/build_thennow.py`. HQ, Dec 1 (second message): bring all three forward; each takes the slot of the post with the least specific hook, and that post moves to the first open slot.
+
+### FB-thennow · Sat Dec 5 · 9:21 PM · FOR HQ TO SCHEDULE (Dec 1) · THEN VS NOW
+- Takes FB-stronger's slot ("Your best results are in your head", the least specific hook on Facebook Dec 3 to 9; Buffer 6b0cb257f3fb620256777bb5), which moves to Thu Jan 7, 9:21 PM.
+- Image: `2027-01/wk01/p05_thennow_cobalt.png` (1080x1350, cobalt ground, the bumped card's ground so the grid holds; safe-area check passed at render). No "Link in bio" on the card.
+- Alt text: Before: an answer. Now: a portal, then nothing back. What still works: apply, the 4 people, a short note, one follow-up.
+- Before Dec 15, so no price in the caption (HQ, Nov 30); the usual utm_campaign naming (the post id).
+- Link: `https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w49-FB-thennow`
+- The link is the last line before the hashtags.
+
+```
+A portal can take your application. It can't answer you.
+
+If you or someone you know is applying and hearing nothing: sending an application takes a few clicks now. Then it waits in a system, and nobody you can talk to has read it.
+
+So apply. Then do the part the portal can't: find the 4 people closest to the hire, write each one a short note, and follow up once.
+
+Share this with someone who's applying right now.
+
+Try one job free:
+https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w49-FB-thennow
+
+#jobsearch #day60 #careeradvice
+```

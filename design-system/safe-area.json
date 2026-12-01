@@ -881,6 +881,12 @@
    "checked": "2026-11-30",
    "grid": true
   },
+  "2027-01/wk01/p05_thennow_cobalt.png": {
+   "sha256": "a84c0b5512ab62efe29353e19329c09277e47c50e4e684b66056047491334f0c",
+   "scale": 0.89,
+   "checked": "2026-12-01",
+   "grid": true
+  },
   "2027-01/wk01/p05_thennow_pink.png": {
    "sha256": "55ec6939f2fc4a4a59c98a4eb7cd61f86f6746f6dd6793219927e50778deb826",
    "scale": 0.89,

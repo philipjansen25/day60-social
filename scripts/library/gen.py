@@ -600,7 +600,7 @@ for e in SPECS:
 # HQ, Nov 27: the Dec 7 to Jan 3 batch is approved in one pass, except three "I tried it" posts held
 # until Philip says he did them (HQ puts them to him on Monday's list).
 from batch_w50lanes import NOTES_L as _w50l  # noqa: E402
-_LATER_DRAFTS = set(_w50l)
+_LATER_DRAFTS = set(_w50l) | {"2026-w50-IG-thennow", "2026-w51-LI-thennow"}  # Dec 1 drafts: HQ approves those separately
 _HELD_NOV27 = {"2026-w50-LI-checker", "2026-w51-LI-fourpeople", "2026-w53-LI-extension"}
 for e in SPECS:
     if e["id"] in _LATER_DRAFTS:  # drafted after the Nov 27 one-pass approval; HQ approves these separately
@@ -619,6 +619,8 @@ _lanes(SPECS)
 # HQ, Nov 30: the $3-a-day push (new prices, the dated line, utm_campaign=3aday).
 from batch_3aday import apply as _3aday  # noqa: E402
 _3aday(SPECS)
+from batch_thennow import apply as _thennow  # noqa: E402  HQ, Dec 1: then vs now takes three slots
+_thennow(SPECS)
 
 if __name__ == "__main__":
     out = os.path.join(ROOT, "library.json")
