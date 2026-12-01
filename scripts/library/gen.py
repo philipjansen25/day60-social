@@ -590,6 +590,7 @@ from batch_w49fill import specs as _b49f; SPECS += _b49f(entry, _one)  # noqa: E
 from batch_w49lanes import specs as _b49l; SPECS += _b49l(entry, _one)  # noqa: E402  H and pipeline drafts (Social, Nov 27)
 from batch_w50lanes import specs as _b50l; SPECS += _b50l(entry, _one)  # noqa: E402  H and pipeline drafts Dec 7 to 13 (Social, Nov 29)
 from batch_3aday import specs as _b3a; SPECS += _b3a(entry, _one)  # noqa: E402  the $3-a-day push drafts (Social, Nov 30)
+from batch_thennow import specs as _btn; SPECS += _btn(entry, _one)  # noqa: E402  then vs now (Social, Dec 1)
 from notes import NOTES  # noqa: E402
 _missing = [e["id"] for e in SPECS if e["id"] not in NOTES]
 assert not _missing, _missing

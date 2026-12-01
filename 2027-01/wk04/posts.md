@@ -66,3 +66,46 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 
 #jobsearch #careeradvice #jobhunting
 ```
+
+---
+
+## Then vs now · drafts for HQ (Social, Tue Dec 1)
+
+HQ, Dec 1, from a viral post Philip sent as an example: three short "then vs now" lists, four lines each, the turn in the last block. Our own lines and our turn: what still works is apply, then the 4 people, a short note each, one follow-up. No years, no invented or joke numbers, never "stop applying". The format reference is in playbook §3 and the Post Library (meta/format-then-now), in words only. Art: `2027-01/wk01/build_thennow.py`.
+
+### LI-thennow · Fri Jan 29 · 12:54 PM · DRAFT (Social, Dec 1, for HQ to schedule) · THEN VS NOW
+- Status: drafted for HQ, which asked for it to be scheduled in the next open slot. Every Day60 day (Tue and Fri) is taken through Jan 26, so it takes Fri Jan 29, the first slot of the parked bench, and the bench moves back one slot (now Feb 2 to Mar 19).
+- Lane: Day60 (Tue and Fri, Philip, Nov 27). Text only. The two-line opening works before "see more".
+- Tags: Day60, the first "Day60" (page 144030699).
+- Link: the try link on its own last line before the hashtags. No price: it's after the Jan 5 to 15 push window.
+
+```
+Job hunting used to end with an answer.
+Now it often ends in silence.
+
+Job hunting, before:
+Hear about an opening.
+Know someone there.
+Have a real conversation.
+Get an answer.
+
+Job hunting, now:
+Apply through a portal.
+Fill in the same fields.
+Wait for an email.
+Hear nothing back.
+
+What still works:
+Apply.
+Find the 4 people.
+Write each a short note.
+Follow up once.
+
+The 4 people are the ones closest to the hire: the hiring manager, their boss, an internal champion and the recruiter. The portal isn't going away, so apply. Then do the part it can't do, and reach the people who decide. That's the part I built Day60 around.
+
+Which list looks most like your search this week?
+
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2027-w04-LI-thennow
+
+#jobsearch #careeradvice #hiring
+```

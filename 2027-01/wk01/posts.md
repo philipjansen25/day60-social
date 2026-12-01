@@ -313,3 +313,53 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3ada
 
 #jobsearch #day60 #careeradvice
 ```
+
+---
+
+## Then vs now · drafts for HQ (Social, Tue Dec 1)
+
+HQ, Dec 1, from a viral post Philip sent as an example: three short "then vs now" lists, four lines each, the turn in the last block. Our own lines and our turn: what still works is apply, then the 4 people, a short note each, one follow-up. No years, no invented or joke numbers, never "stop applying". The format reference is in playbook §3 and the Post Library (meta/format-then-now), in words only. Art: `2027-01/wk01/build_thennow.py`.
+
+### FB-thennow · Thu Jan 7 · 10:41 AM · DRAFT (Social, Dec 1, for HQ to schedule) · THEN VS NOW
+- Status: drafted for HQ, which asked for it to be scheduled in the next open slot (Facebook's first open day is Thu Jan 7).
+- Image: `2027-01/wk01/p05_thennow_pink.png` (1080x1350, pink ground, safe-area check passed at render). No "Link in bio" on the card.
+- Alt text: Before: an answer. Now: a portal, then nothing back. What still works: apply, the 4 people, a short note, one follow-up.
+- After Jan 5, so the caption carries the line "60 days. Under $3 a day." and the link carries utm_campaign=3aday (HQ, Nov 30).
+- Link: `https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2027-w01-FB-thennow`
+- The link is the last line before the hashtags.
+
+```
+A portal can take your application. It can't answer you.
+
+If you or someone you know is applying and hearing nothing: sending an application takes a few clicks now. Then it waits in a system, and nobody you can talk to has read it.
+
+So apply. Then do the part the portal can't: find the 4 people closest to the hire, write each one a short note, and follow up once.
+
+Share this with someone who's applying right now.
+
+60 days. Under $3 a day. Try one job free:
+https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2027-w01-FB-thennow
+
+#jobsearch #day60 #careeradvice
+```
+
+### IG-thennow · Sat Jan 9 · 10:18 PM · DRAFT (Social, Dec 1, for HQ to schedule) · THEN VS NOW
+- Status: drafted for HQ, which asked for it to be scheduled in the next open slot (Instagram's first open day is Sat Jan 9).
+- Image: `2027-01/wk01/p05_thennow_pink.png` (1080x1350, pink ground, safe-area check passed at render). No "Link in bio" on the card.
+- Alt text: Before: an answer. Now: a portal, then nothing back. What still works: apply, the 4 people, a short note, one follow-up.
+- After Jan 5, so the caption carries the line "60 days. Under $3 a day." (HQ, Nov 30).
+- Link: the bio link stays /try. "Link in bio" in the caption.
+
+```
+A portal can take your application. It can't answer you.
+
+Sending an application takes a few clicks now. Then it waits in a system, and nobody you can talk to has read it.
+
+So apply. Then do the part the portal can't: find the 4 people closest to the hire, write each one a short note, and follow up once.
+
+Send this to someone who's applying right now.
+
+60 days. Under $3 a day. Try one job free. Link in bio.
+
+#day60 #jobsearch #jobsearchtips #careertips #networking
+```
