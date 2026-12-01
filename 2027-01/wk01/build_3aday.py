@@ -4,6 +4,8 @@ Drafts for HQ to review by Dec 11. Library only, not Buffer.
 2027-01/wk01/p01_startfree_1-6.png   1080x1350  Mon Jan 4   "Free sprints end January 5. Start yours now and keep all 60 days."
 2027-01/wk01/p02_buys_1-6.png        1080x1350  Tue Jan 5   "What under $3 a day buys", Day 1 to Day 60
 2027-01/wk01/p03_buys_reel.mp4       1080x1920  Wed Jan 6   the vertical cut of p02 for Instagram and Facebook Reels (TikTok later)
+  v2 (HQ, Dec 1): p02_buys_2_v2.png and p03_buys_reel_v2.mp4 say "A verified work email when Day60 can find one."
+  (was "finds one"). The first files stay in the repo; the cover (scene 1) didn't change, so p03_buys_reel_cover.png stays.
 2027-01/wk01/p04_45min_1-6.png       1080x1350  Fri Jan 8   "What 45 minutes a day looks like", Day 1 to Day 60
 product-hunt/01_hero_3aday.png       1270x760   Tue Jan 12  first gallery image, led by the line (approved by HQ Nov 30 with two fixes:
                                                             "Message the 4 people", "Work email when Day60 can find one")
@@ -47,7 +49,11 @@ def rows(items):
                    f'{check(44)}<span>{t}</span></div>' for i, t in enumerate(items))
 
 
+V2 = {"p02_buys_2": "p02_buys_2_v2"}  # HQ, Dec 1: "when Day60 can find one"
+
+
 def save(name, html, w=1080, h=1350):
+    name = V2.get(name, name)
     p = os.path.join(TMP, name + ".html"); open(p, "w").write(html)
     out = os.path.join(ROOT, "product-hunt", name + ".png") if name.startswith("01_hero") else os.path.join(WK, name + ".png")
     jobs.append({"html": p, "png": out, "w": w, "h": h})
@@ -140,8 +146,8 @@ BUYS = [
                    sub="Day 1 to Day 60, in six slides.", pose="running", sub_top=660)),
     ("inner", dict(label="Day 1", label_bg=PINK, head="Paste a job link.",
                    card_html=(f'<div style="margin-bottom:22px">Day60 finds the 4 people closest to the hire:</div>{FOUR}'
-                              f'<div style="margin-top:24px;font-size:31px;font-weight:600;color:{MUTED_TEXT}">'
-                              f'A verified work email when Day60 finds one.</div>'),
+                              f'<div style="margin-top:24px;font-size:28px;font-weight:600;color:{MUTED_TEXT}">'
+                              f'A verified work email when Day60 can find one.</div>'),
                    pose="pointing", card_top=500)),
     ("inner", dict(label="Day 1", label_bg=MINT, head="A short note to each, in your voice.",
                    card_html=rows(["Tick checks every draft.", "You make it yours.", "You send every message."]), pose="waving",
@@ -218,15 +224,15 @@ ph = (f'<div class="d" style="position:absolute;left:60px;top:64px;width:560px;f
 save("01_hero_3aday", page(ph, 1270, 760), 1270, 760)
 
 if __name__ == "__main__":
-    only = sys.argv[1:]  # e.g. 01_hero_3aday: render just those, and skip the Reel
+    only = [a for a in sys.argv[1:] if not a.startswith("--")]  # e.g. 01_hero_3aday: render just those; add --reel for the Reel too
     if only:
         jobs = [j for j in jobs if os.path.basename(j["png"])[:-4] in only]
     jf = os.path.join(TMP, "jobs.json"); json.dump(jobs, open(jf, "w"))
     subprocess.run(["node", os.path.join(ROOT, "templates", "render_many.js"), jf], check=True)
-    if only:
+    if only and "--reel" not in sys.argv:
         sys.exit(0)
-    make_reel(REEL, os.path.join(WK, "p03_buys_reel.mp4"), os.path.join(TMP, "reel"))
+    make_reel(REEL, os.path.join(WK, "p03_buys_reel_v2.mp4"), os.path.join(TMP, "reel"))
     import shutil
-    shutil.copy(os.path.join(TMP, "reel", "reel_1.png"), os.path.join(WK, "p03_buys_reel_cover.png"))
-    for k in range(1, N + 1):  # keep the frames beside the MP4, for TikTok or a later edit
-        shutil.copy(os.path.join(TMP, "reel", f"reel_{k}.png"), os.path.join(WK, f"p03_buys_reel_{k}.png"))
+    # scene 1 (the cover) is unchanged since Nov 30, so p03_buys_reel_cover.png and its cover record stay as they are;
+    # frame 2 is the one that changed (Dec 1)
+    shutil.copy(os.path.join(TMP, "reel", "reel_2.png"), os.path.join(WK, "p03_buys_reel_2_v2.png"))

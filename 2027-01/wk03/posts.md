@@ -79,7 +79,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 ```
 Before you pay for any job-search tool, make it prove itself on one job.
 
-That's how Day60 works now. One job is free, with no card. Paste a real job link and see what you get: the four people closest to the hire, a verified work email when Day60 finds one, and a short note to each in your voice.
+That's how Day60 works now. One job is free, with no card. Paste a real job link and see what you get: the four people closest to the hire, a verified work email when Day60 can find one, and a short note to each in your voice.
 
 Then judge it.
 Did it find the right people?

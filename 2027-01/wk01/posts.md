@@ -77,7 +77,7 @@ HQ, Nov 30, from Philip's new prices: a sprint is $179 and a re-sprint $59 from 
 ```
 Free sprints end January 5. Start yours now and keep all 60 days.
 
-Today is the last day to start a Day60 sprint for free. Paste one job link, and Day60 finds the 4 people closest to the hire, with a verified work email when it finds one. It drafts a short note to each in your voice. Tick checks every draft. You send every message.
+Today is the last day to start a Day60 sprint for free. Paste one job link, and Day60 finds the 4 people closest to the hire, with a verified work email when it can find one. It drafts a short note to each in your voice. Tick checks every draft. You send every message.
 
 From January 5, a sprint is $179. Under $3 a day. A free sprint you start today keeps all 60 days.
 
@@ -98,7 +98,7 @@ Start yours today. Link in bio.
 ```
 Free sprints end January 5. Start yours now and keep all 60 days.
 
-If you or someone you know is looking for work, today is the last day to start a Day60 sprint for free. Paste one job link, and Day60 finds the 4 people closest to the hire, with a verified work email when it finds one. It drafts a short note to each in your voice. Tick checks every draft. You send every message.
+If you or someone you know is looking for work, today is the last day to start a Day60 sprint for free. Paste one job link, and Day60 finds the 4 people closest to the hire, with a verified work email when it can find one. It drafts a short note to each in your voice. Tick checks every draft. You send every message.
 
 From January 5, a sprint is $179. Under $3 a day. A free sprint you start today keeps all 60 days.
 
@@ -139,9 +139,10 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 
 ### IG-buys · Tue Jan 5 · 3:12 PM · DRAFT (Social, Nov 30) · $3-A-DAY PUSH: WHAT UNDER $3 A DAY BUYS
 - Status: DRAFT for HQ (Social, Nov 30). Library only, not Buffer, until HQ approves.
-- Carousel (6): `2027-01/wk01/p02_buys_1.png`, `2027-01/wk01/p02_buys_2.png`, `2027-01/wk01/p02_buys_3.png`, `2027-01/wk01/p02_buys_4.png`, `2027-01/wk01/p02_buys_5.png`, `2027-01/wk01/p02_buys_6.png`. Each 1080x1350, safe-area check passed at render.
+- Carousel (6): `2027-01/wk01/p02_buys_1.png`, `2027-01/wk01/p02_buys_2_v2.png`, `2027-01/wk01/p02_buys_3.png`, `2027-01/wk01/p02_buys_4.png`, `2027-01/wk01/p02_buys_5.png`, `2027-01/wk01/p02_buys_6.png`. Each 1080x1350, safe-area check passed at render.
 - Alt text (per slide): 1 "What under $3 a day buys: a Day60 sprint, Day 1 to Day 60, in six slides." · 2 "Day 1: paste a job link. Day60 finds the hiring manager, their boss, an internal champion and the recruiter." · 3 "Day 1: a short note to each, in your voice. Tick checks every draft. You send every message." · 4 "Follow-ups when due: day 2 a note to the hiring manager, day 7 one follow-up. 3 touches, never more." · 5 "Every day: up to 3 new jobs. Under 45 minutes a day, for 60 days." · 6 "60 days. Under $3 a day. $179, one time. No subscription. Try one job free. Link in bio."
 - Ground: lime cover; inner slides cream; slide 6 ink.
+- **HQ, Dec 1:** slide 2 is `p02_buys_2_v2.png`: "A verified work email when Day60 can find one." (was "finds one"). The first file stays in the repo.
 - Link: the bio link stays /try. "Link in bio" in the caption (HQ, Nov 30).
 
 ```
@@ -149,7 +150,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 
 Here's what a Day60 sprint buys, Day 1 to Day 60:
 
-Day 1: paste a job link. Day60 finds the 4 people closest to the hire, with a verified work email when it finds one.
+Day 1: paste a job link. Day60 finds the 4 people closest to the hire, with a verified work email when it can find one.
 Day 1: a short note to each, in your voice. Tick checks every draft. You send every message.
 Then: the hiring manager's day-2 connection note and the day-7 follow-up, when they're due. Then stop.
 Every day: up to 3 new jobs. Under 45 minutes a day.
@@ -163,9 +164,10 @@ Save this for the day you start.
 
 ### FB-buys · Tue Jan 5 · 8:06 AM · DRAFT (Social, Nov 30) · $3-A-DAY PUSH: WHAT UNDER $3 A DAY BUYS
 - Status: DRAFT for HQ (Social, Nov 30). Library only, not Buffer, until HQ approves.
-- Carousel (6): `2027-01/wk01/p02_buys_1.png`, `2027-01/wk01/p02_buys_2.png`, `2027-01/wk01/p02_buys_3.png`, `2027-01/wk01/p02_buys_4.png`, `2027-01/wk01/p02_buys_5.png`, `2027-01/wk01/p02_buys_6_fb.png`. Each 1080x1350, safe-area check passed at render.
+- Carousel (6): `2027-01/wk01/p02_buys_1.png`, `2027-01/wk01/p02_buys_2_v2.png`, `2027-01/wk01/p02_buys_3.png`, `2027-01/wk01/p02_buys_4.png`, `2027-01/wk01/p02_buys_5.png`, `2027-01/wk01/p02_buys_6_fb.png`. Each 1080x1350, safe-area check passed at render.
 - Alt text (per slide): 1 "What under $3 a day buys: a Day60 sprint, Day 1 to Day 60, in six slides." · 2 "Day 1: paste a job link. Day60 finds the hiring manager, their boss, an internal champion and the recruiter." · 3 "Day 1: a short note to each, in your voice. Tick checks every draft. You send every message." · 4 "Follow-ups when due: day 2 a note to the hiring manager, day 7 one follow-up. 3 touches, never more." · 5 "Every day: up to 3 new jobs. Under 45 minutes a day, for 60 days." · 6 "60 days. Under $3 a day. $179, one time. No subscription. Try one job free at getday60.com."
 - Ground: lime cover; inner slides cream; slide 6 ink.
+- **HQ, Dec 1:** slide 2 is `p02_buys_2_v2.png`: "A verified work email when Day60 can find one." (was "finds one"). The first file stays in the repo.
 - Slide 6 is the Facebook copy: it names getday60.com instead of "Link in bio".
 - Link: `https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2027-w01-FB-buys`
 - The link is the last line before the hashtags.
@@ -175,7 +177,7 @@ Save this for the day you start.
 
 Here's what a Day60 sprint buys, Day 1 to Day 60:
 
-Day 1: paste a job link. Day60 finds the 4 people closest to the hire, with a verified work email when it finds one.
+Day 1: paste a job link. Day60 finds the 4 people closest to the hire, with a verified work email when it can find one.
 Day 1: a short note to each, in your voice. Tick checks every draft. You send every message.
 Then: the hiring manager's day-2 connection note and the day-7 follow-up, when they're due. Then stop.
 Every day: up to 3 new jobs. Under 45 minutes a day.
@@ -190,7 +192,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3ada
 
 ### IG-reel · Wed Jan 6 · 3:52 PM · DRAFT (Social, Nov 30) · $3-A-DAY PUSH: WHAT UNDER $3 A DAY BUYS (REEL)
 - Status: DRAFT for HQ (Social, Nov 30). Library only, not Buffer, until HQ approves.
-- Reel: `2027-01/wk01/p03_buys_reel.mp4` (1080x1920, 18.5 s, six scenes, silent) · Cover: `2027-01/wk01/p03_buys_reel_cover.png` (scene 1; key content inside y 285 to 1635).
+- Reel: `2027-01/wk01/p03_buys_reel_v2.mp4` (1080x1920, 18.5 s, six scenes, silent; v2 Dec 1: scene 2 says "when Day60 can find one") · Cover: `2027-01/wk01/p03_buys_reel_cover.png` (scene 1; key content inside y 285 to 1635).
 - Alt text (cover): What under $3 a day buys, Day 1 to Day 60: the 4 people, a note to each, follow-ups. $179, one time.
 - The vertical cut of the "buys" carousel (HQ, Nov 30). Its cover is mint, so the grid doesn't run lime two days in a row. It is cover-first already: scene 1 holds for 3 s, so Buffer's thumbnailOffset 500 picks the cover.
 - TikTok: the same MP4 when HQ says TikTok is connected (on hold, playbook). Frames `p03_buys_reel_1-6.png` stay beside it.
@@ -210,7 +212,7 @@ Try one job free. Link in bio.
 
 ### FB-reel · Wed Jan 6 · 8:23 AM · DRAFT (Social, Nov 30) · $3-A-DAY PUSH: WHAT UNDER $3 A DAY BUYS (REEL)
 - Status: DRAFT for HQ (Social, Nov 30). Library only, not Buffer, until HQ approves.
-- Reel: `2027-01/wk01/p03_buys_reel.mp4` (1080x1920, 18.5 s, six scenes, silent) · Cover: `2027-01/wk01/p03_buys_reel_cover.png` (scene 1; key content inside y 285 to 1635).
+- Reel: `2027-01/wk01/p03_buys_reel_v2.mp4` (1080x1920, 18.5 s, six scenes, silent; v2 Dec 1: scene 2 says "when Day60 can find one") · Cover: `2027-01/wk01/p03_buys_reel_cover.png` (scene 1; key content inside y 285 to 1635).
 - Alt text (cover): What under $3 a day buys, Day 1 to Day 60: the 4 people, a note to each, follow-ups. $179, one time.
 - The vertical cut of the "buys" carousel (HQ, Nov 30). Its cover is mint, so the grid doesn't run lime two days in a row. It is cover-first already: scene 1 holds for 3 s, so Buffer's thumbnailOffset 500 picks the cover.
 - TikTok: the same MP4 when HQ says TikTok is connected (on hold, playbook). Frames `p03_buys_reel_1-6.png` stay beside it.
@@ -242,7 +244,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3ada
 
 Here's what that buys in a Day60 sprint, from Day 1 to Day 60.
 
-Day 1: you paste a job link. Day60 finds the four people closest to the hire, with a verified work email when it finds one.
+Day 1: you paste a job link. Day60 finds the four people closest to the hire, with a verified work email when it can find one.
 
 Same day: a short note to each, drafted in your voice. Tick checks every draft. You make it yours and send it.
 

@@ -77,12 +77,13 @@ def _car(pid, stem):
     alts = _alts(pid)
     assert len(alts) == 6, pid
     fb = pid.split("-")[2] == "FB"
-    return [{"path": f"{F}/{stem}_{k}{'_fb' if fb and k == 6 else ''}.png", "alt": alts[k - 1]} for k in range(1, 7)]
+    v2 = lambda k: "_v2" if (stem, k) == ("p02_buys", 2) else ""  # HQ, Dec 1: "when Day60 can find one"
+    return [{"path": f"{F}/{stem}_{k}{'_fb' if fb and k == 6 else ''}{v2(k)}.png", "alt": alts[k - 1]} for k in range(1, 7)]
 
 
 def _reel(pid):
     alt = _bullet(_section(F, pid), "Alt text (cover):")
-    files = [{"path": f"{F}/p03_buys_reel.mp4", "alt": ""}]
+    files = [{"path": f"{F}/p03_buys_reel_v2.mp4", "alt": ""}]  # v2 (HQ, Dec 1): "when Day60 can find one" in scene 2
     return files + ([{"path": f"{F}/p03_buys_reel_cover.png", "alt": alt}] if "-IG-" in pid else [])
 
 
@@ -130,6 +131,10 @@ def apply(SPECS):
                                       "after \"You send every message.\" HQ said yes (Nov 30).")
     by["2026-w53-LI-nudge"]["notes"] += "\nNov 30: \"Free sprints end January 5. Start yours now.\" taken out; it's benched past Jan 5 (HQ: fine, Nov 30)."
     swap(SPECS)
+    for i in ("2027-w01-IG-buys", "2027-w01-FB-buys"):
+        by[i]["notes"] += '\nHQ, Dec 1: slide 2 is now p02_buys_2_v2.png: "A verified work email when Day60 can find one." (was "finds one"). The first file stays in the repo.'
+    for i in ("2027-w01-IG-reel", "2027-w01-FB-reel"):
+        by[i]["notes"] += '\nHQ, Dec 1: the video is now p03_buys_reel_v2.mp4: scene 2 says "when Day60 can find one" (was "finds one"). The cover didn\'t change. The first file stays in the repo.'
 
 
 # HQ, Nov 30: images that said "Verified work email" on every person, "Meet the 4"/"Meet your 4", or (the red pen
