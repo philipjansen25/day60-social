@@ -1800,17 +1800,7 @@
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nH day. Entirely professional, H's own words and facts only, from H's newsroom. The article link is the body's last line.\nNo tags: no verified LinkedIn ID for H Company (its page returned 403 on Nov 27).\nApproved by HQ (Nov 27), for Philip's weekday rule; HQ moved the H posts' hashtags above the link so the link ends the post.\nSource: hcompany.ai newsroom, Nov 25 article, read Nov 27.\nIn Buffer: scheduled by HQ Nov 27, 20:02Z, post 6b09e1f32ea34800c28e4cc1.",
     "postedVia": "buffer",
-    "annotations": [
-      {
-        "id": "103833400",
-        "entity": "urn:li:organization:103833400",
-        "vanityName": "h-company-ai",
-        "localizedName": "H Company",
-        "link": "https://www.linkedin.com/company/103833400",
-        "start": 386,
-        "length": 9
-      }
-    ]
+    "annotations": []
   },
   {
     "id": "2026-w49-FB-ats",
@@ -1903,15 +1893,6 @@
         "link": "https://www.linkedin.com/company/12949663",
         "start": 1073,
         "length": 7
-      },
-      {
-        "id": "18922914",
-        "entity": "urn:li:organization:18922914",
-        "vanityName": "deel",
-        "localizedName": "Deel",
-        "link": "https://www.linkedin.com/company/18922914",
-        "start": 1082,
-        "length": 4
       },
       {
         "id": "144030699",
@@ -2166,35 +2147,7 @@
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nH day. Entirely professional, H's own words and facts only, from H's newsroom. The article link is the body's last line.\nNo tags: no verified LinkedIn ID for H Company (its page returned 403 on Nov 27).\nApproved by HQ (Nov 27), for Philip's weekday rule; HQ moved the H posts' hashtags above the link so the link ends the post.\nSource: hcompany.ai newsroom, Nov 16 release, read Nov 27.\nIn Buffer: scheduled by HQ Nov 27, 20:02Z, post 6b09e1fa277f27038a350874.",
     "postedVia": "buffer",
-    "annotations": [
-      {
-        "id": "103833400",
-        "entity": "urn:li:organization:103833400",
-        "vanityName": "h-company-ai",
-        "localizedName": "H Company",
-        "link": "https://www.linkedin.com/company/103833400",
-        "start": 133,
-        "length": 9
-      },
-      {
-        "id": "2382910",
-        "entity": "urn:li:organization:2382910",
-        "vanityName": "amazon-web-services",
-        "localizedName": "Amazon Web Services (AWS)",
-        "link": "https://www.linkedin.com/company/2382910",
-        "start": 165,
-        "length": 3
-      },
-      {
-        "id": "3608",
-        "entity": "urn:li:organization:3608",
-        "vanityName": "nvidia",
-        "localizedName": "NVIDIA",
-        "link": "https://www.linkedin.com/company/3608",
-        "start": 261,
-        "length": 6
-      }
-    ]
+    "annotations": []
   },
   {
     "id": "2026-w49-FB-attach",
@@ -2407,17 +2360,7 @@
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nH day. Entirely professional, H's own words and facts, from H's newsroom. Hashtags above the link; the article link ends the post (HQ, Nov 27).\nNo tags: no verified LinkedIn ID for H Company.\nApproved by HQ (Nov 29) as written; HQ checked every H quote against the newsroom pages. Load at Wednesday Dec 2 top-up.\nSource: hcompany.ai newsroom, Nov 10 article, read Nov 29.",
     "postedVia": "",
-    "annotations": [
-      {
-        "id": "103833400",
-        "entity": "urn:li:organization:103833400",
-        "vanityName": "h-company-ai",
-        "localizedName": "H Company",
-        "link": "https://www.linkedin.com/company/103833400",
-        "start": 129,
-        "length": 9
-      }
-    ]
+    "annotations": []
   },
   {
     "id": "2026-w47-IG-four-r2",
@@ -2746,17 +2689,7 @@
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nH day. Entirely professional, H's own words and facts, from H's newsroom. Hashtags above the link; the article link ends the post (HQ, Nov 27).\nNo tags: no verified LinkedIn ID for H Company.\nApproved by HQ (Nov 29) as written; HQ checked every H quote against the newsroom pages. Load at Wednesday Dec 2 top-up.\nSource: hcompany.ai newsroom, Nov 10 article, read Nov 29.",
     "postedVia": "",
-    "annotations": [
-      {
-        "id": "103833400",
-        "entity": "urn:li:organization:103833400",
-        "vanityName": "h-company-ai",
-        "localizedName": "H Company",
-        "link": "https://www.linkedin.com/company/103833400",
-        "start": 59,
-        "length": 9
-      }
-    ]
+    "annotations": []
   },
   {
     "id": "2026-w50-FB-firstline",
@@ -4742,15 +4675,6 @@
         "length": 7
       },
       {
-        "id": "18922914",
-        "entity": "urn:li:organization:18922914",
-        "vanityName": "deel",
-        "localizedName": "Deel",
-        "link": "https://www.linkedin.com/company/18922914",
-        "start": 431,
-        "length": 4
-      },
-      {
         "id": "144030699",
         "entity": "urn:li:organization:144030699",
         "vanityName": "day60",
@@ -4758,15 +4682,6 @@
         "link": "https://www.linkedin.com/company/144030699",
         "start": 548,
         "length": 5
-      },
-      {
-        "id": "9107952",
-        "entity": "urn:li:organization:9107952",
-        "vanityName": "producthunt",
-        "localizedName": "Product Hunt",
-        "link": "https://www.linkedin.com/company/9107952",
-        "start": 799,
-        "length": 12
       }
     ]
   },
@@ -5277,15 +5192,6 @@
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nDay60 stays untagged until Buffer has the Day60 page's LinkedIn details.\nNo link: the post's point is the method, not a page (HQ, Nov 19).\nFounder lane (Fri). One founder.ts fact (the Target Account Playbook at Deel) and the approved Huntr stat, word for word.\nWaits for HQ's approval.\nPhilip's weekday rule (Nov 27): LinkedIn is H on Mon and Thu, Day60 on Tue and Fri, pipeline on Wed and Sun. BENCHED: was 2026-12-04 09:07; no December Tue/Fri left. Parked on a Tue/Fri after the paid-launch window. Before it loads, check the wording for paid mode (no \"free sprint\"; the dated \"Free sprints end\" line comes out). HQ may swap it in earlier.",
     "postedVia": "",
     "annotations": [
-      {
-        "id": "18922914",
-        "entity": "urn:li:organization:18922914",
-        "vanityName": "deel",
-        "localizedName": "Deel",
-        "link": "https://www.linkedin.com/company/18922914",
-        "start": 3,
-        "length": 4
-      },
       {
         "id": "144030699",
         "entity": "urn:li:organization:144030699",
