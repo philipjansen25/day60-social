@@ -611,7 +611,18 @@
       }
     ],
     "notes": "Upload the PDF as a document and title it \"Day60 for Chrome on LinkedIn\".\nTag the Day60 page: where the text says \"Day60\", type @Day60 and pick the company page (linkedin.com/company/144030699).\nPost the first comment yourself right after the post goes live.\nNo link in the body.\nDocument pages have no alt text; the 5 page images are the same slides, for reference only.",
-    "postedVia": ""
+    "postedVia": "",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 172,
+        "length": 5
+      }
+    ]
   },
   {
     "id": "2026-w46-FB4",
@@ -871,7 +882,18 @@
       }
     ],
     "notes": "Tag the Day60 page: where the text says \"Day60\", type @Day60 and pick the company page (linkedin.com/company/144030699).\nPost the first comment yourself right after the post goes live.\nNo link in the body.\nAdd the image's alt text when you upload it.\nAfter it posts, add it to the Featured section of your profile.\nMoved from Mon Nov 16: Day60's LinkedIn days are Tue and Thu.",
-    "postedVia": ""
+    "postedVia": "",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 687,
+        "length": 5
+      }
+    ]
   },
   {
     "id": "2026-w47-LI-founder",
@@ -1015,7 +1037,18 @@
     "link": "",
     "files": [],
     "notes": "Tag the Day60 page: where the text says \"Day60\", type @Day60 and pick the company page (linkedin.com/company/144030699).\nPost the first comment yourself right after the post goes live.\nNo link in the body.\nText only, no image.",
-    "postedVia": ""
+    "postedVia": "",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 745,
+        "length": 5
+      }
+    ]
   },
   {
     "id": "2026-w47-IG-redpen",
@@ -1318,7 +1351,18 @@
     "link": "",
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nDay60 stays untagged until Buffer has the Day60 page's LinkedIn details.\nText only, no image.\nBack through Buffer (HQ, Nov 23): Philip deleted his native copy. Ends with the try link; no first comment.\nIn Buffer: scheduled Nov 23 by Social (Buffer post 6b04dc07f0d7b1e0de9b78d8), Tue Nov 24, 3:07 PM CT. Nothing for Philip to do.\nHQ fix Nov 23: #967 email step. The Buffer post was edited to match.",
-    "postedVia": "buffer"
+    "postedVia": "buffer",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 778,
+        "length": 5
+      }
+    ]
   },
   {
     "id": "2026-w48-IG-rb-reel-r2",
@@ -1461,7 +1505,18 @@
     "link": "",
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nDay60 stays untagged until Buffer has the Day60 page's LinkedIn details.\nNo link (HQ, Nov 22: a thank-you post shouldn't sell). It ends on one next step for today, then a question.\nApproved by HQ (Nov 22), link-free; Philip approved it in the Post Library on Nov 19.\nIn Buffer: scheduled Nov 23 by Social (Buffer post 6b0430bb6b6de502825b7bee), Thu Nov 26, 2:39 PM CT. Nothing for Philip to do.",
-    "postedVia": "buffer"
+    "postedVia": "buffer",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 64,
+        "length": 5
+      }
+    ]
   },
   {
     "id": "2026-w48-FB-thanks",
@@ -1649,7 +1704,8 @@
     "link": "",
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nPipeline best practices day. No link and no Day60 (playbook §4).\nApproved by HQ (Nov 27), for Philip's weekday rule; HQ moved the H posts' hashtags above the link so the link ends the post.\nIn Buffer: scheduled by HQ Nov 27, 20:02Z, post 6b09e1de71e8cc12a6c76f18.",
-    "postedVia": "buffer"
+    "postedVia": "buffer",
+    "annotations": []
   },
   {
     "id": "2026-w49-FB-shortlist",
@@ -1743,7 +1799,18 @@
     "link": "",
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nH day. Entirely professional, H's own words and facts only, from H's newsroom. The article link is the body's last line.\nNo tags: no verified LinkedIn ID for H Company (its page returned 403 on Nov 27).\nApproved by HQ (Nov 27), for Philip's weekday rule; HQ moved the H posts' hashtags above the link so the link ends the post.\nSource: hcompany.ai newsroom, Nov 25 article, read Nov 27.\nIn Buffer: scheduled by HQ Nov 27, 20:02Z, post 6b09e1f32ea34800c28e4cc1.",
-    "postedVia": "buffer"
+    "postedVia": "buffer",
+    "annotations": [
+      {
+        "id": "103833400",
+        "entity": "urn:li:organization:103833400",
+        "vanityName": "h-company-ai",
+        "localizedName": "H Company",
+        "link": "https://www.linkedin.com/company/103833400",
+        "start": 386,
+        "length": 9
+      }
+    ]
   },
   {
     "id": "2026-w49-FB-ats",
@@ -1826,7 +1893,36 @@
     "link": "",
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nDay60 stays untagged until Buffer has the Day60 page's LinkedIn details.\nNo link: the post's point is the method, not a page (HQ, Nov 19).\nApproved by HQ on Nov 19, with the new ending (one next step for today, then a question).",
-    "postedVia": "buffer"
+    "postedVia": "buffer",
+    "annotations": [
+      {
+        "id": "12949663",
+        "entity": "urn:li:organization:12949663",
+        "vanityName": "clickup-app",
+        "localizedName": "ClickUp",
+        "link": "https://www.linkedin.com/company/12949663",
+        "start": 1073,
+        "length": 7
+      },
+      {
+        "id": "18922914",
+        "entity": "urn:li:organization:18922914",
+        "vanityName": "deel",
+        "localizedName": "Deel",
+        "link": "https://www.linkedin.com/company/18922914",
+        "start": 1082,
+        "length": 4
+      },
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 1122,
+        "length": 5
+      }
+    ]
   },
   {
     "id": "2026-w46-IG6-r2",
@@ -1935,7 +2031,8 @@
     "link": "",
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nPipeline best practices day. No link and no Day60 (playbook §4).\nApproved by HQ (Nov 27), for Philip's weekday rule; HQ moved the H posts' hashtags above the link so the link ends the post.\nIn Buffer: scheduled by HQ Nov 27, 20:02Z, post 6b09e1f62ea34800c28e4ef4.",
-    "postedVia": "buffer"
+    "postedVia": "buffer",
+    "annotations": []
   },
   {
     "id": "2026-w49-IG-findhm",
@@ -2068,7 +2165,36 @@
     "link": "",
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nH day. Entirely professional, H's own words and facts only, from H's newsroom. The article link is the body's last line.\nNo tags: no verified LinkedIn ID for H Company (its page returned 403 on Nov 27).\nApproved by HQ (Nov 27), for Philip's weekday rule; HQ moved the H posts' hashtags above the link so the link ends the post.\nSource: hcompany.ai newsroom, Nov 16 release, read Nov 27.\nIn Buffer: scheduled by HQ Nov 27, 20:02Z, post 6b09e1fa277f27038a350874.",
-    "postedVia": "buffer"
+    "postedVia": "buffer",
+    "annotations": [
+      {
+        "id": "103833400",
+        "entity": "urn:li:organization:103833400",
+        "vanityName": "h-company-ai",
+        "localizedName": "H Company",
+        "link": "https://www.linkedin.com/company/103833400",
+        "start": 133,
+        "length": 9
+      },
+      {
+        "id": "2382910",
+        "entity": "urn:li:organization:2382910",
+        "vanityName": "amazon-web-services",
+        "localizedName": "Amazon Web Services (AWS)",
+        "link": "https://www.linkedin.com/company/2382910",
+        "start": 165,
+        "length": 3
+      },
+      {
+        "id": "3608",
+        "entity": "urn:li:organization:3608",
+        "vanityName": "nvidia",
+        "localizedName": "NVIDIA",
+        "link": "https://www.linkedin.com/company/3608",
+        "start": 261,
+        "length": 6
+      }
+    ]
   },
   {
     "id": "2026-w49-FB-attach",
@@ -2107,7 +2233,18 @@
     "link": "",
     "files": [],
     "notes": "humor\nPublishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nDay60 stays untagged until Buffer has the Day60 page's LinkedIn details.\nFounder lane (Mon).\nApproved by HQ (Nov 23).\nIn Buffer: scheduled Nov 23 by Social (Buffer post 6b0437e2e94d538757bcf4f5), Mon Nov 30, 5:26 PM CT. Nothing for Philip to do.\nPhilip's weekday rule (Nov 27): LinkedIn is H on Mon and Thu, Day60 on Tue and Fri, pipeline on Wed and Sun. Moved from Mon Nov 30 to Fri Dec 4 (Buffer post moved Nov 27).",
-    "postedVia": "buffer"
+    "postedVia": "buffer",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 661,
+        "length": 5
+      }
+    ]
   },
   {
     "id": "2026-w49-IG-review",
@@ -2229,7 +2366,8 @@
     "link": "",
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nPipeline best practices day. No link and no Day60 (playbook §4).\nApproved by HQ (Nov 27), for Philip's weekday rule; HQ moved the H posts' hashtags above the link so the link ends the post.\nIn Buffer: scheduled by HQ Nov 27, 20:02Z, post 6b09e1fd585cafb820d9d733.",
-    "postedVia": "buffer"
+    "postedVia": "buffer",
+    "annotations": []
   },
   {
     "id": "2026-w50-IG-thennow",
@@ -2268,7 +2406,18 @@
     "link": "",
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nH day. Entirely professional, H's own words and facts, from H's newsroom. Hashtags above the link; the article link ends the post (HQ, Nov 27).\nNo tags: no verified LinkedIn ID for H Company.\nApproved by HQ (Nov 29) as written; HQ checked every H quote against the newsroom pages. Load at Wednesday Dec 2 top-up.\nSource: hcompany.ai newsroom, Nov 10 article, read Nov 29.",
-    "postedVia": ""
+    "postedVia": "",
+    "annotations": [
+      {
+        "id": "103833400",
+        "entity": "urn:li:organization:103833400",
+        "vanityName": "h-company-ai",
+        "localizedName": "H Company",
+        "link": "https://www.linkedin.com/company/103833400",
+        "start": 129,
+        "length": 9
+      }
+    ]
   },
   {
     "id": "2026-w47-IG-four-r2",
@@ -2411,7 +2560,27 @@
     "link": "https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w48-LI-story",
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag Day60: annotation on the first \"Day60\" (page 144030699, linkedin-company-ids.md; Philip, Nov 26).\nPhil's founder story from founder.ts lines only; no year, no result numbers.\n[VERIFY] Philip reads the story before approval: it's his own history.\nDraft for HQ (Social, Nov 27): week 50 batch, HQ approves in one pass. Nothing in Buffer yet.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.",
-    "postedVia": ""
+    "postedVia": "",
+    "annotations": [
+      {
+        "id": "12949663",
+        "entity": "urn:li:organization:12949663",
+        "vanityName": "clickup-app",
+        "localizedName": "ClickUp",
+        "link": "https://www.linkedin.com/company/12949663",
+        "start": 0,
+        "length": 7
+      },
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 372,
+        "length": 5
+      }
+    ]
   },
   {
     "id": "2026-w50-IG-tailor",
@@ -2472,7 +2641,8 @@
     "link": "",
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nPipeline best practices day. No link and no Day60 (playbook §4).\nApproved by HQ (Nov 29) as written; HQ checked every H quote against the newsroom pages. Load at Wednesday Dec 2 top-up.",
-    "postedVia": ""
+    "postedVia": "",
+    "annotations": []
   },
   {
     "id": "2026-w50-IG-rounds",
@@ -2575,7 +2745,18 @@
     "link": "",
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nH day. Entirely professional, H's own words and facts, from H's newsroom. Hashtags above the link; the article link ends the post (HQ, Nov 27).\nNo tags: no verified LinkedIn ID for H Company.\nApproved by HQ (Nov 29) as written; HQ checked every H quote against the newsroom pages. Load at Wednesday Dec 2 top-up.\nSource: hcompany.ai newsroom, Nov 10 article, read Nov 29.",
-    "postedVia": ""
+    "postedVia": "",
+    "annotations": [
+      {
+        "id": "103833400",
+        "entity": "urn:li:organization:103833400",
+        "vanityName": "h-company-ai",
+        "localizedName": "H Company",
+        "link": "https://www.linkedin.com/company/103833400",
+        "start": 59,
+        "length": 9
+      }
+    ]
   },
   {
     "id": "2026-w50-FB-firstline",
@@ -2615,7 +2796,18 @@
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag Day60: annotation on the first \"Day60\" (page 144030699, linkedin-company-ids.md; Philip, Nov 26).\nGuide of the week (LinkedIn): how-to-find-the-hiring-manager.\nDraft for HQ (Social, Nov 27): week 50 batch, HQ approves in one pass. Nothing in Buffer yet.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nPhilip's weekday rule (Nov 27): LinkedIn is H on Mon and Thu, Day60 on Tue and Fri, pipeline on Wed and Sun. Moved from Thu Dec 10 to Fri Dec 11; keeps week 50's guide on LinkedIn.",
     "postedVia": "",
-    "guide": "how-to-find-the-hiring-manager"
+    "guide": "how-to-find-the-hiring-manager",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 690,
+        "length": 5
+      }
+    ]
   },
   {
     "id": "2026-w50-IG-keywords",
@@ -2737,7 +2929,8 @@
     "link": "",
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nPipeline best practices day. No link and no Day60 (playbook §4).\nApproved by HQ (Nov 29) as written; HQ checked every H quote against the newsroom pages. Load at Wednesday Dec 2 top-up.\nhumor",
-    "postedVia": ""
+    "postedVia": "",
+    "annotations": []
   },
   {
     "id": "2026-w50-IG-sticky",
@@ -2902,7 +3095,18 @@
     "link": "",
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag Day60: the first \"Day60\" in the text, page 144030699 (Philip, Nov 26; linkedin-company-ids.md).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24). Day60 lane: Tue and Fri (Philip, Nov 27).\nDrafted for HQ (Social, Dec 1), which asked for it in the next open slot. It goes to HQ in a SCHEDULE message: Social never writes to Buffer (HQ, Nov 27).\nFormat: three short \"then vs now\" lists, the turn in the last block (playbook §3, Dec 1). Our own lines; no years, no invented or joke numbers, never \"stop applying\".\nTakes LI-firstline's slot, Tue Dec 15 (HQ, Dec 1). HQ added the push window's two Dec 15 lines in Buffer; the link carries utm_campaign=3aday.\nApproved by HQ (Dec 1) with the move to this slot.\nIn Buffer: scheduled by HQ Dec 1, post 6b0f2b5383a0f5cd3ee0951d.",
-    "postedVia": "buffer"
+    "postedVia": "buffer",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 614,
+        "length": 5
+      }
+    ]
   },
   {
     "id": "2026-w51-IG-bullet",
@@ -3071,7 +3275,18 @@
     "link": "",
     "files": [],
     "notes": "humor\nDraft for HQ (Social, Nov 27): HQ approves the December batch in one pass.\nHoliday season (Dec 21 to Jan 1): lighter and kind, never about being laid off.\nPublishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment.\nTag the first \"Day60\" (page 144030699) with the annotation in linkedin-company-ids.md.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nPhilip's weekday rule (Nov 27): LinkedIn is H on Mon and Thu, Day60 on Tue and Fri, pipeline on Wed and Sun. Moved from Wed Dec 23 to Fri Dec 18: holiday-party season, so it runs while it fits.",
-    "postedVia": ""
+    "postedVia": "",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 465,
+        "length": 5
+      }
+    ]
   },
   {
     "id": "2026-w51-IG-dearteam",
@@ -3321,7 +3536,18 @@
     "link": "",
     "files": [],
     "notes": "Draft for HQ (Social, Nov 27): HQ approves the December batch in one pass.\nHoliday season (Dec 21 to Jan 1): lighter and kind, never about being laid off.\nPublishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment.\nTag the first \"Day60\" (page 144030699) with the annotation in linkedin-company-ids.md.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.",
-    "postedVia": ""
+    "postedVia": "",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 642,
+        "length": 5
+      }
+    ]
   },
   {
     "id": "2026-w52-IG-postingwords",
@@ -3482,7 +3708,18 @@
     "link": "",
     "files": [],
     "notes": "Draft for HQ (Social, Nov 27): HQ approves the December batch in one pass.\nHoliday season (Dec 21 to Jan 1): lighter and kind, never about being laid off.\nPublishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment.\nTag the first \"Day60\" (page 144030699) with the annotation in linkedin-company-ids.md.\nPersonal greeting: no link, on purpose.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.",
-    "postedVia": ""
+    "postedVia": "",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 130,
+        "length": 5
+      }
+    ]
   },
   {
     "id": "2026-w52-IG-christmas",
@@ -3692,7 +3929,18 @@
     "link": "",
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag the first \"Day60\" with the page annotation in linkedin-company-ids.md (page 144030699; Philip, Nov 26).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nDraft for HQ (Nov 27 batch).\nEnds with the try link on its own last line before the hashtags (HQ, Nov 22).\nhumor (deadpan list; the joke is on holiday auto-replies).\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nPhilip's weekday rule (Nov 27): LinkedIn is H on Mon and Thu, Day60 on Tue and Fri, pipeline on Wed and Sun. Moved from Wed Dec 30 to Tue Dec 29: out-of-office week.",
-    "postedVia": ""
+    "postedVia": "",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 609,
+        "length": 5
+      }
+    ]
   },
   {
     "id": "2026-w53-IG-question",
@@ -3841,7 +4089,18 @@
     "link": "",
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag the first \"Day60\" with the page annotation in linkedin-company-ids.md (page 144030699; Philip, Nov 26).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nDraft for HQ (Nov 27 batch).\nPersonal New Year's Day post: no link (HQ, Nov 26).\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.",
-    "postedVia": ""
+    "postedVia": "",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 69,
+        "length": 5
+      }
+    ]
   },
   {
     "id": "2026-w53-IG-newyear",
@@ -4239,7 +4498,18 @@
     "link": "",
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag Day60: the first \"Day60\" in the text, page 144030699 (Philip, Nov 26; linkedin-company-ids.md).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24). Day60 lane: Tue and Fri (Philip, Nov 27).\nDraft for HQ (Social, Nov 30): the $3-a-day push. HQ reviews by Fri Dec 11. Library only, not Buffer, until HQ approves.\nThe line: \"60 days. Under $3 a day.\" Every getday60.com link carries utm_campaign=3aday, with the post id as utm_content (HQ, Nov 30). No price comparisons and no coffee lines.\nLinkedIn's launch post, Tue Jan 12. The paid launch is Mon Jan 11 (Philip via HQ, Dec 2; it was Tue Jan 12, and Tue Jan 5 before that), but Monday is an H day on LinkedIn (Philip, Nov 27), so the text says \"As of January 11\", not \"from today\" (HQ, Dec 2).\nGoes out only after Phil tells HQ \"paid is live\". Phil's two or three sentences on why Day60 starts charging go after \"One time, no subscription.\"; without them this text is the fallback.\n[VERIFY] One job free with no card after Jan 11 is decision 5 in the paid launch plan (HQ's pick, on at 1 job).",
-    "postedVia": ""
+    "postedVia": "",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 20,
+        "length": 5
+      }
+    ]
   },
   {
     "id": "2027-w01-FB-reel",
@@ -4346,7 +4616,18 @@
     "link": "",
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag Day60: the first \"Day60\" in the text, page 144030699 (Philip, Nov 26; linkedin-company-ids.md).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24). Day60 lane: Tue and Fri (Philip, Nov 27).\nDraft for HQ (Social, Nov 30): the $3-a-day push. HQ reviews by Fri Dec 11. Library only, not Buffer, until HQ approves.\nThe line: \"60 days. Under $3 a day.\" Every getday60.com link carries utm_campaign=3aday, with the post id as utm_content (HQ, Nov 30). No price comparisons and no coffee lines.\nThe text version of the \"What under $3 a day buys\" carousel. Follow-ups in playbook §1's words.",
-    "postedVia": ""
+    "postedVia": "",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 53,
+        "length": 5
+      }
+    ]
   },
   {
     "id": "2027-w01-IG-45min",
@@ -4449,7 +4730,45 @@
     "link": "",
     "files": [],
     "notes": "Not scheduled until the Product Hunt launch link exists; then it goes into Buffer for Tue Jan 19 (Product Hunt moved from Jan 12, Philip via HQ, Dec 1).\nThe last line's link is a placeholder until the Product Hunt launch link exists.\nPublishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nDay60 stays untagged until Buffer has the Day60 page's LinkedIn details.\nThe launch link is the body's last line before the hashtags (HQ, Nov 19: the post's point is the launch page).\nHQ approved the structure on Nov 19, and the new opening from Phil's \"pile\" line the same day. It stays a draft until the launch link exists; then Social sends HQ the final line. The hero image stays in the repo.\nNew price (HQ, Nov 30): \"A 60-day sprint is $179, one time: under $3 a day.\" after \"You send every message.\" HQ said yes (Nov 30).",
-    "postedVia": ""
+    "postedVia": "",
+    "annotations": [
+      {
+        "id": "12949663",
+        "entity": "urn:li:organization:12949663",
+        "vanityName": "clickup-app",
+        "localizedName": "ClickUp",
+        "link": "https://www.linkedin.com/company/12949663",
+        "start": 352,
+        "length": 7
+      },
+      {
+        "id": "18922914",
+        "entity": "urn:li:organization:18922914",
+        "vanityName": "deel",
+        "localizedName": "Deel",
+        "link": "https://www.linkedin.com/company/18922914",
+        "start": 431,
+        "length": 4
+      },
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 548,
+        "length": 5
+      },
+      {
+        "id": "9107952",
+        "entity": "urn:li:organization:9107952",
+        "vanityName": "producthunt",
+        "localizedName": "Product Hunt",
+        "link": "https://www.linkedin.com/company/9107952",
+        "start": 799,
+        "length": 12
+      }
+    ]
   },
   {
     "id": "2026-w47-IG-onejob-r2",
@@ -4492,7 +4811,18 @@
     "link": "",
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag Day60: the first \"Day60\" in the text, page 144030699 (Philip, Nov 26; linkedin-company-ids.md).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24). Day60 lane: Tue and Fri (Philip, Nov 27).\nDraft for HQ (Social, Nov 30): the $3-a-day push. HQ reviews by Fri Dec 11. Library only, not Buffer, until HQ approves.\nThe line: \"60 days. Under $3 a day.\" Every getday60.com link carries utm_campaign=3aday, with the post id as utm_content (HQ, Nov 30). No price comparisons and no coffee lines.\n\"Under 45 minutes a day\" is the site's own line (paid launch plan).",
-    "postedVia": ""
+    "postedVia": "",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 50,
+        "length": 5
+      }
+    ]
   },
   {
     "id": "2026-w47-IG-redpen-r2",
@@ -4535,7 +4865,18 @@
     "link": "",
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag Day60: the first \"Day60\" in the text, page 144030699 (Philip, Nov 26; linkedin-company-ids.md).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24). Day60 lane: Tue and Fri (Philip, Nov 27).\nDraft for HQ (Social, Nov 30): the $3-a-day push. HQ reviews by Fri Dec 11. Library only, not Buffer, until HQ approves.\nThe line: \"60 days. Under $3 a day.\" Every getday60.com link carries utm_campaign=3aday, with the post id as utm_content (HQ, Nov 30). No price comparisons and no coffee lines.\nLaunch lanes (HQ, Dec 2): Jan 12, 15, 22, 26, 29 and Feb 2 on LinkedIn; Jan 19 is Product Hunt. The benched posts sit after them (batch_w49lanes.py).",
-    "postedVia": ""
+    "postedVia": "",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 121,
+        "length": 5
+      }
+    ]
   },
   {
     "id": "2027-w03-LI-onejob",
@@ -4552,7 +4893,18 @@
     "link": "",
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag Day60: the first \"Day60\" in the text, page 144030699 (Philip, Nov 26; linkedin-company-ids.md).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24). Day60 lane: Tue and Fri (Philip, Nov 27).\nDraft for HQ (Social, Nov 30): the $3-a-day push. HQ reviews by Fri Dec 11. Library only, not Buffer, until HQ approves.\nThe line: \"60 days. Under $3 a day.\" Every getday60.com link carries utm_campaign=3aday, with the post id as utm_content (HQ, Nov 30). No price comparisons and no coffee lines.\nLaunch lanes (HQ, Dec 2): Jan 12, 15, 22, 26, 29 and Feb 2 on LinkedIn; Jan 19 is Product Hunt. The benched posts sit after them (batch_w49lanes.py).\n[VERIFY] One job free with no card after Jan 11 is decision 5 in the paid launch plan (HQ's pick, on at 1 job).",
-    "postedVia": ""
+    "postedVia": "",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 85,
+        "length": 5
+      }
+    ]
   },
   {
     "id": "2027-w04-LI-resprint",
@@ -4569,7 +4921,18 @@
     "link": "",
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag Day60: the first \"Day60\" in the text, page 144030699 (Philip, Nov 26; linkedin-company-ids.md).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24). Day60 lane: Tue and Fri (Philip, Nov 27).\nDraft for HQ (Social, Nov 30): the $3-a-day push. HQ reviews by Fri Dec 11. Library only, not Buffer, until HQ approves.\nThe line: \"60 days. Under $3 a day.\" Every getday60.com link carries utm_campaign=3aday, with the post id as utm_content (HQ, Nov 30). No price comparisons and no coffee lines.\nLaunch lanes (HQ, Dec 2): Jan 12, 15, 22, 26, 29 and Feb 2 on LinkedIn; Jan 19 is Product Hunt. The benched posts sit after them (batch_w49lanes.py).\n[VERIFY] Free sprinters can buy the $59 re-sprint once #1135 is live (plan: by Dec 14).",
-    "postedVia": ""
+    "postedVia": "",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 75,
+        "length": 5
+      }
+    ]
   },
   {
     "id": "2026-w51-LI-firstline",
@@ -4586,7 +4949,18 @@
     "link": "",
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag Day60: the first \"Day60\" in the text, page 144030699 (Philip, Nov 26; linkedin-company-ids.md).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nDraft for HQ's one-pass approval (Social, Nov 27).\nBoth quoted lines are illustrative.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\n$3-a-day push (HQ, Nov 30): the dated line now reads \"Free sprints end January 11. Start yours now and keep all 60 days.\" and adds \"From January 11, a sprint is $179. Under $3 a day.\" (HQ's two lines for Dec 15 to Jan 10; the date moved from January 5 to 12 on Dec 2, then to 11 the same day). The try link carries utm_campaign=3aday, the post id as utm_content. Re-approved as written by HQ (Nov 30).\nMoved Dec 1 (HQ): LI-thennow takes Tue Dec 15; LI-firstline took Fri Jan 29, then Fri Feb 5 once the launch lanes moved a week (HQ, Dec 2). After the launch, so the dated line and the price line came out and the link went back to the post id. Not in Buffer.",
-    "postedVia": ""
+    "postedVia": "",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 695,
+        "length": 5
+      }
+    ]
   },
   {
     "id": "2026-w49-LI-hiringside",
@@ -4603,7 +4977,27 @@
     "link": "",
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nDay60 stays untagged until Buffer has the Day60 page's LinkedIn details.\nNo link: the post's point is the advice, not a page (HQ, Nov 19).\nFounder lane (Wed). The words are Philip's own edit (his change request, Nov 19), applied with two light tweaks on Nov 22; \"in 18 months\" is his.\nApproved by HQ on Nov 22, with Philip's edit.\nPhilip's weekday rule (Nov 27): LinkedIn is H on Mon and Thu, Day60 on Tue and Fri, pipeline on Wed and Sun. BENCHED: was 2026-12-02 11:36; no December Tue/Fri left. Parked on a Tue/Fri after the paid-launch window. Before it loads, check the wording for paid mode (no \"free sprint\"; the dated \"Free sprints end\" line comes out). HQ may swap it in earlier.",
-    "postedVia": ""
+    "postedVia": "",
+    "annotations": [
+      {
+        "id": "12949663",
+        "entity": "urn:li:organization:12949663",
+        "vanityName": "clickup-app",
+        "localizedName": "ClickUp",
+        "link": "https://www.linkedin.com/company/12949663",
+        "start": 10,
+        "length": 7
+      },
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 519,
+        "length": 5
+      }
+    ]
   },
   {
     "id": "2026-w49-LI-3touch",
@@ -4620,7 +5014,18 @@
     "link": "",
     "files": [],
     "notes": "Approved by HQ on Nov 19 as written (a text post rewritten from the week 46 LI3 draft).\nPublishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nDay60 stays untagged until Buffer has the Day60 page's LinkedIn details.\nNo link: the post's point is the method, not a page (HQ, Nov 19).\nThe v2 PDF is no longer posted (HQ, Nov 19: no LinkedIn PDFs); it stays in the repo.\nPhilip's weekday rule (Nov 27): LinkedIn is H on Mon and Thu, Day60 on Tue and Fri, pipeline on Wed and Sun. BENCHED: was 2026-12-03 12:54; no December Tue/Fri left. Parked on a Tue/Fri after the paid-launch window. Before it loads, check the wording for paid mode (no \"free sprint\"; the dated \"Free sprints end\" line comes out). HQ may swap it in earlier.\nPulled from Buffer Nov 27 (kept there as a draft, 6b075f60b8e2338b8569eaf3).",
-    "postedVia": ""
+    "postedVia": "",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 392,
+        "length": 5
+      }
+    ]
   },
   {
     "id": "2026-w50-LI-ats",
@@ -4637,7 +5042,18 @@
     "link": "",
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nDay60 stays untagged until Buffer has the Day60 page's LinkedIn details.\nhumor (light)\nHQ idea (Nov 24); HQ's three facts only, no named source, no percentage.\nApproved by HQ (Nov 24) as written.\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nPhilip's weekday rule (Nov 27): LinkedIn is H on Mon and Thu, Day60 on Tue and Fri, pipeline on Wed and Sun. BENCHED: was 2026-12-07 11:17; no December Tue/Fri left. Parked on a Tue/Fri after the paid-launch window. Before it loads, check the wording for paid mode (no \"free sprint\"; the dated \"Free sprints end\" line comes out). HQ may swap it in earlier.",
-    "postedVia": ""
+    "postedVia": "",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 886,
+        "length": 5
+      }
+    ]
   },
   {
     "id": "2026-w50-LI-asks",
@@ -4654,7 +5070,18 @@
     "link": "https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w50-LI-asks",
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag Day60: annotation on the first \"Day60\" (page 144030699, linkedin-company-ids.md; Philip, Nov 26).\nhumor (deadpan)\nMessage-craft lesson (HQ verdict, Nov 26).\nDraft for HQ (Social, Nov 27): week 50 batch, HQ approves in one pass. Nothing in Buffer yet.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nPhilip's weekday rule (Nov 27): LinkedIn is H on Mon and Thu, Day60 on Tue and Fri, pipeline on Wed and Sun. BENCHED: was 2026-12-11 10:06; no December Tue/Fri left. Parked on a Tue/Fri after the paid-launch window. Before it loads, check the wording for paid mode (no \"free sprint\"; the dated \"Free sprints end\" line comes out). HQ may swap it in earlier.",
-    "postedVia": ""
+    "postedVia": "",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 589,
+        "length": 5
+      }
+    ]
   },
   {
     "id": "2026-w51-LI-person",
@@ -4671,7 +5098,27 @@
     "link": "",
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag Day60: the first \"Day60\" in the text, page 144030699 (Philip, Nov 26; linkedin-company-ids.md).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nDraft for HQ's one-pass approval (Social, Nov 27).\nNo link: Phil's own view (HQ, Nov 26: his personal posts stay linkless).\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nPhilip's weekday rule (Nov 27): LinkedIn is H on Mon and Thu, Day60 on Tue and Fri, pipeline on Wed and Sun. BENCHED: was 2026-12-16 09:48; no December Tue/Fri left. Parked on a Tue/Fri after the paid-launch window. Before it loads, check the wording for paid mode (no \"free sprint\"; the dated \"Free sprints end\" line comes out). HQ may swap it in earlier.",
-    "postedVia": ""
+    "postedVia": "",
+    "annotations": [
+      {
+        "id": "12949663",
+        "entity": "urn:li:organization:12949663",
+        "vanityName": "clickup-app",
+        "localizedName": "ClickUp",
+        "link": "https://www.linkedin.com/company/12949663",
+        "start": 116,
+        "length": 7
+      },
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 647,
+        "length": 5
+      }
+    ]
   },
   {
     "id": "2026-w51-LI-resume",
@@ -4688,7 +5135,18 @@
     "link": "",
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag Day60: the first \"Day60\" in the text, page 144030699 (Philip, Nov 26; linkedin-company-ids.md).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nDraft for HQ's one-pass approval (Social, Nov 27).\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nPhilip's weekday rule (Nov 27): LinkedIn is H on Mon and Thu, Day60 on Tue and Fri, pipeline on Wed and Sun. BENCHED: was 2026-12-17 12:02; no December Tue/Fri left. Parked on a Tue/Fri after the paid-launch window. Before it loads, check the wording for paid mode (no \"free sprint\"; the dated \"Free sprints end\" line comes out). HQ may swap it in earlier.",
-    "postedVia": ""
+    "postedVia": "",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 786,
+        "length": 5
+      }
+    ]
   },
   {
     "id": "2026-w51-LI-stages",
@@ -4705,7 +5163,18 @@
     "link": "",
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag Day60: the first \"Day60\" in the text, page 144030699 (Philip, Nov 26; linkedin-company-ids.md).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nDraft for HQ's one-pass approval (Social, Nov 27).\nhumor\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nPhilip's weekday rule (Nov 27): LinkedIn is H on Mon and Thu, Day60 on Tue and Fri, pipeline on Wed and Sun. BENCHED: was 2026-12-18 09:39; no December Tue/Fri left. Parked on a Tue/Fri after the paid-launch window. Before it loads, check the wording for paid mode (no \"free sprint\"; the dated \"Free sprints end\" line comes out). HQ may swap it in earlier.",
-    "postedVia": ""
+    "postedVia": "",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 497,
+        "length": 5
+      }
+    ]
   },
   {
     "id": "2026-w52-LI-plainnote",
@@ -4722,7 +5191,18 @@
     "link": "",
     "files": [],
     "notes": "Draft for HQ (Social, Nov 27): HQ approves the December batch in one pass.\nHoliday season (Dec 21 to Jan 1): lighter and kind, never about being laid off.\nPublishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment.\nTag the first \"Day60\" (page 144030699) with the annotation in linkedin-company-ids.md.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nPhilip's weekday rule (Nov 27): LinkedIn is H on Mon and Thu, Day60 on Tue and Fri, pipeline on Wed and Sun. BENCHED: was 2026-12-21 11:49; no December Tue/Fri left. Parked on a Tue/Fri after the paid-launch window. Before it loads, check the wording for paid mode (no \"free sprint\"; the dated \"Free sprints end\" line comes out). HQ may swap it in earlier.",
-    "postedVia": ""
+    "postedVia": "",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 485,
+        "length": 5
+      }
+    ]
   },
   {
     "id": "2026-w53-LI-nudge",
@@ -4739,7 +5219,18 @@
     "link": "",
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag the first \"Day60\" with the page annotation in linkedin-company-ids.md (page 144030699; Philip, Nov 26).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nDraft for HQ (Nov 27 batch).\nEnds with the try link on its own last line before the hashtags (HQ, Nov 22).\nMessage-craft lesson. Day60's follow-up line is the approved wording (HQ, Nov 5).\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nPhilip's weekday rule (Nov 27): LinkedIn is H on Mon and Thu, Day60 on Tue and Fri, pipeline on Wed and Sun. BENCHED: was 2026-12-29 10:28; no December Tue/Fri left. Parked on a Tue/Fri after the paid-launch window. Before it loads, check the wording for paid mode (no \"free sprint\"; the dated \"Free sprints end\" line comes out). HQ may swap it in earlier.\nNov 30: \"Free sprints end January 5. Start yours now.\" taken out; it's benched past Jan 5 (HQ: fine, Nov 30).",
-    "postedVia": ""
+    "postedVia": "",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 539,
+        "length": 5
+      }
+    ]
   },
   {
     "id": "2026-w53-LI-subject",
@@ -4756,7 +5247,18 @@
     "link": "",
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag the first \"Day60\" with the page annotation in linkedin-company-ids.md (page 144030699; Philip, Nov 26).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nDraft for HQ (Nov 27 batch).\nEnds with the try link on its own last line before the hashtags (HQ, Nov 22).\nMessage-craft lesson. The example subject lines are invented.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nPhilip's weekday rule (Nov 27): LinkedIn is H on Mon and Thu, Day60 on Tue and Fri, pipeline on Wed and Sun. BENCHED: was 2026-12-31 10:13; no December Tue/Fri left. Parked on a Tue/Fri after the paid-launch window. Before it loads, check the wording for paid mode (no \"free sprint\"; the dated \"Free sprints end\" line comes out). HQ may swap it in earlier.",
-    "postedVia": ""
+    "postedVia": "",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 533,
+        "length": 5
+      }
+    ]
   },
   {
     "id": "2026-w49-LI-target",
@@ -4773,7 +5275,27 @@
     "link": "",
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nDay60 stays untagged until Buffer has the Day60 page's LinkedIn details.\nNo link: the post's point is the method, not a page (HQ, Nov 19).\nFounder lane (Fri). One founder.ts fact (the Target Account Playbook at Deel) and the approved Huntr stat, word for word.\nWaits for HQ's approval.\nPhilip's weekday rule (Nov 27): LinkedIn is H on Mon and Thu, Day60 on Tue and Fri, pipeline on Wed and Sun. BENCHED: was 2026-12-04 09:07; no December Tue/Fri left. Parked on a Tue/Fri after the paid-launch window. Before it loads, check the wording for paid mode (no \"free sprint\"; the dated \"Free sprints end\" line comes out). HQ may swap it in earlier.",
-    "postedVia": ""
+    "postedVia": "",
+    "annotations": [
+      {
+        "id": "18922914",
+        "entity": "urn:li:organization:18922914",
+        "vanityName": "deel",
+        "localizedName": "Deel",
+        "link": "https://www.linkedin.com/company/18922914",
+        "start": 3,
+        "length": 4
+      },
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 504,
+        "length": 5
+      }
+    ]
   },
   {
     "id": "2026-w50-LI-checker",
@@ -4790,7 +5312,18 @@
     "link": "https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w50-LI-checker",
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag Day60: annotation on the first \"Day60\" (page 144030699, linkedin-company-ids.md; Philip, Nov 26).\n\"I tried it\" post (HQ verdict, Nov 26).\n[VERIFY] Phil confirms he did this before approval.\nDraft for HQ (Social, Nov 27): week 50 batch, HQ approves in one pass. Nothing in Buffer yet.\nHELD by HQ (Nov 27): stays a draft until Philip confirms he did this; HQ asks him on Monday's list.\nPhilip's weekday rule (Nov 27): LinkedIn is H on Mon and Thu, Day60 on Tue and Fri, pipeline on Wed and Sun. BENCHED: was 2026-12-09 08:01; no December Tue/Fri left. Parked on a Tue/Fri after the paid-launch window. Before it loads, check the wording for paid mode (no \"free sprint\"; the dated \"Free sprints end\" line comes out). HQ may swap it in earlier.",
-    "postedVia": ""
+    "postedVia": "",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 551,
+        "length": 5
+      }
+    ]
   },
   {
     "id": "2026-w51-LI-fourpeople",
@@ -4807,7 +5340,18 @@
     "link": "",
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag Day60: the first \"Day60\" in the text, page 144030699 (Philip, Nov 26; linkedin-company-ids.md).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nDraft for HQ's one-pass approval (Social, Nov 27).\n[VERIFY] Phil confirms he did this before approval (an \"I tried it\" post; no outcome is claimed).\nThe job is invented (illustrative).\nHELD by HQ (Nov 27): stays a draft until Philip confirms he did this; HQ asks him on Monday's list.\nPhilip's weekday rule (Nov 27): LinkedIn is H on Mon and Thu, Day60 on Tue and Fri, pipeline on Wed and Sun. BENCHED: was 2026-12-14 09:12; no December Tue/Fri left. Parked on a Tue/Fri after the paid-launch window. Before it loads, check the wording for paid mode (no \"free sprint\"; the dated \"Free sprints end\" line comes out). HQ may swap it in earlier.",
-    "postedVia": ""
+    "postedVia": "",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 27,
+        "length": 5
+      }
+    ]
   },
   {
     "id": "2026-w53-LI-extension",
@@ -4824,6 +5368,17 @@
     "link": "",
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag the first \"Day60\" with the page annotation in linkedin-company-ids.md (page 144030699; Philip, Nov 26).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nDraft for HQ (Nov 27 batch).\nEnds with the try link on its own last line before the hashtags (HQ, Nov 22).\n\"I tried it\" post: every claim is the extension's approved 1.1.0 behavior (playbook §1).\n[VERIFY] Phil confirms he did this before approval.\nHELD by HQ (Nov 27): stays a draft until Philip confirms he did this; HQ asks him on Monday's list.\nPhilip's weekday rule (Nov 27): LinkedIn is H on Mon and Thu, Day60 on Tue and Fri, pipeline on Wed and Sun. BENCHED: was 2026-12-28 10:29; no December Tue/Fri left. Parked on a Tue/Fri after the paid-launch window. Before it loads, check the wording for paid mode (no \"free sprint\"; the dated \"Free sprints end\" line comes out). HQ may swap it in earlier.",
-    "postedVia": ""
+    "postedVia": "",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 63,
+        "length": 5
+      }
+    ]
   }
 ]

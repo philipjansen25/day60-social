@@ -33,7 +33,7 @@ const ENUMS = {
 };
 const KEYS = ['id', 'week', 'channel', 'topic', 'date', 'time', 'status', 'title', 'format',
   'text', 'firstComment', 'link', 'files', 'notes', 'postedVia'];
-const OPTIONAL = ['guide'];
+const OPTIONAL = ['guide', 'annotations'];
 // Guide of the week (HQ, Nov 19; playbook §5 and §7b): the guides in getday60.com/guides reading order, no comparison guides
 const GUIDES = ['how-to-find-the-hiring-manager', 'how-to-message-a-hiring-manager', 'follow-up-after-no-reply',
   '500-applications-no-interviews', 'how-to-message-a-recruiter', 'linkedin-connection-note-examples',
@@ -368,6 +368,55 @@ const safeLine = `safe area: ${feed.size} feed PNG(s) still to post, ${safeOk.le
 if (waived.length) {
   console.warn(`${safeLine}. Waived (they cross y 150 to 1200; see design-system/safe-area.json):`);
   for (const x of waived) console.warn(`  ${x}`);
+}
+
+// Company tags on LinkedIn (Philip via HQ, Wed Dec 2, 2026: "I want linkedin posts tagging all companies mentioned in
+// the post"). Every LinkedIn post still to post tags each company in linkedin-company-ids.md that it names, once, on the
+// first match of one of the company's Match texts; each annotation sits exactly on its text. A "pending" row warns.
+const tagRows = [];
+{
+  let on = false;
+  for (const line of fs.readFileSync(path.join(ROOT, 'linkedin-company-ids.md'), 'utf8').split('\n')) {
+    if (line.startsWith('| Company | Match |')) { on = true; continue; }
+    if (!on) continue;
+    if (!line.startsWith('|')) { if (tagRows.length) break; continue; }
+    const c = line.trim().replace(/^\||\|$/g, '').split('|').map((x) => x.trim());
+    if (/^-+$/.test(c[0])) continue;
+    tagRows.push({ company: c[0], match: c[1].split(' / ').map((m) => m.trim()), id: c[2], vanityName: c[3], localizedName: c[4] });
+  }
+}
+const esc = (m) => m.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const firstHit = (text, row) => {
+  let best = null;
+  for (const m of row.match) {
+    const re = new RegExp(`(?<![A-Za-z0-9@#/._-])${esc(m)}(?![A-Za-z0-9])`);
+    const mo = re.exec(text);
+    if (mo && (!best || mo.index < best.start)) best = { start: mo.index, text: mo[0] };
+  }
+  return best;
+};
+const tagWarnings = [];
+for (const p of toPost.filter((x) => x.channel === 'linkedin')) {
+  const anns = Array.isArray(p.annotations) ? p.annotations : [];
+  if (!Array.isArray(p.annotations)) err(p.id, 'LinkedIn post without an annotations list (run gen.py)');
+  for (const row of tagRows) {
+    const hit = firstHit(p.text, row);
+    if (!hit) continue;
+    if (row.id === 'pending') { tagWarnings.push(`${p.id}: names ${row.company}, whose LinkedIn ID is pending (linkedin-company-ids.md)`); continue; }
+    const a = anns.find((x) => x.id === row.id);
+    if (!a) err(p.id, `names ${row.company} ("${hit.text}" at ${hit.start}) without its LinkedIn tag (Philip, Dec 2)`);
+    else if (a.start !== hit.start || a.length !== hit.text.length) err(p.id, `${row.company} tag at ${a.start}+${a.length}, but its first mention is at ${hit.start}+${hit.text.length}`);
+    else if (a.entity !== `urn:li:organization:${row.id}` || a.vanityName !== row.vanityName || a.localizedName !== row.localizedName) err(p.id, `${row.company} tag doesn't match linkedin-company-ids.md`);
+  }
+  for (const a of anns) {
+    const row = tagRows.find((r) => r.id === a.id);
+    if (!row) { err(p.id, `tag ${a.id} isn't in linkedin-company-ids.md`); continue; }
+    if (!row.match.includes(p.text.slice(a.start, a.start + a.length))) err(p.id, `${row.company} tag doesn't sit on its name: "${p.text.slice(a.start, a.start + a.length)}"`);
+  }
+}
+if (tagWarnings.length) {
+  console.warn(`LinkedIn tags: ${tagWarnings.length} mention(s) of a company whose ID is pending:`);
+  for (const w of tagWarnings) console.warn(`  ${w}`);
 }
 
 if (errors.length) {

@@ -628,6 +628,10 @@ _3aday(SPECS)
 from batch_thennow import apply as _thennow  # noqa: E402  HQ, Dec 1: then vs now takes three slots
 _thennow(SPECS)
 
+# Philip via HQ, Dec 2: every LinkedIn post tags every company it names (linkedin-company-ids.md).
+from tags import annotate as _annotate  # noqa: E402
+_annotate(SPECS)
+
 if __name__ == "__main__":
     out = os.path.join(ROOT, "library.json")
     old = json.load(open(out)) if os.path.exists(out) else []
