@@ -91,6 +91,22 @@ Working hypotheses to test (not facts yet):
 - "Messaging the hiring manager feels pushy" is the biggest objection. Posts that answer it should earn comments.
 - Saves come from copyable lines (scripts, one-liners). Shares come from relatable pain.
 
+### Research seeds (HQ, Wed Dec 2, 2026, from cold-email research Philip sent; checked against each source by Social the same day)
+Topic seeds, not posts. Rules (HQ): confirm the figure on the source page before writing it, and if it isn't on the page, don't use it. Name the source and year in words ("Smartlead, 2026"). Pipeline posts still carry no link. These are vendor datasets showing correlation: write "in Smartlead's data" or "Hunter found", never "proven" and never a promise. No Reddit threads or screenshots in this repo. §10's writing checks apply. At most one stat post per channel a week. Notes say "research".
+
+Pipeline lane (Wed and Sun, sellers, Phil's voice):
+1. **The ask (Gong Labs with 30 Minutes to President's Club, Jan 29, 2026).** NOT CONFIRMED: the four figures (meeting ask -44%, problem ask -29%, interest ask +7%, offer +28%) are only in chart images, not in the page text. Don't use them until HQ sends the figures as text or a readable source. The page text does say C-level executives are "30.2% less likely to reply to cold emails than non-executives".
+2. **Length (Smartlead, 2026, 850M+ emails, first emails).** CONFIRMED: under 50 words 1.47% replies, 50 to 99 words 1.35%, 100 to 149 words 1.03%.
+3. **List size (Hunter, State of Email Outreach 2026, 31M emails sent in 2025).** CONFIRMED: sequences to 21 to 50 recipients 6.2% replies, 500 or more 2.4%. Say the data is from 2025. (The same page has a different 6.2% for marketing campaigns; don't mix them up.)
+4. **Follow-ups fade but don't stop (Smartlead, 2026).** CONFIRMED: reply rate by step 1 to 7: 1.18%, 0.73%, 0.56%, 0.49%, 0.37%, 0.35%, 0.33%.
+5. **Morning, not weekday.** CONFIRMED: Smartlead, 2026, recipient's local time: 1.17% to 1.34% from 6 to 10 AM, 0.78% to 0.86% from 1 to 8 PM. Woodpecker, last 90 days of 2025, median reply rates: Monday to Friday 1.17% to 1.19% (weekends 0.71% to 0.75%).
+6. **A small sample is noise.** No figure: Phil's own view from sales development that a reply rate on fifty sends tells you nothing.
+
+Day60 lane (Tue and Fri, job seekers):
+7. **Follow up (Robert Half/Accountemps, Sept 2017, more than 300 US HR managers).** CONFIRMED with the page's own buckets for "How long should a job seeker wait to follow up with the hiring manager after submitting a resume?": less than one week 29%, one to less than two weeks 36%, two to less than three weeks 25%, three weeks or more 10%, "They shouldn't follow up" 0%. Don't write "later 35%": the page gives 25% and 10%.
+8. **Someone inside (New York Fed Staff Report 568, Brown, Setren and Topa, 2012, revised 2013).** CONFIRMED: 62,127 applications for 315 positions at one firm; referred applicants were 6 percent of applicants and 29 percent of hires. Say it's one firm.
+9. **A short ask to a stranger (Milkman, Akinola and Chugh, Psychological Science, 2012, 6,548 professors).** DON'T USE as a reply-rate stat. The 64% and 74% are the paper's discrimination finding: for a meeting a week out, professors replied to 74% of emails from Caucasian male names and 64% from women and minority names. Quoting the range as "short asks get answered" drops the study's point.
+
 ## 3. Content pillars
 
 Every post belongs to one pillar. Aim for a mix each week; no pillar more than 40%.
