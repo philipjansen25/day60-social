@@ -755,6 +755,12 @@
    "checked": "2026-11-30",
    "grid": true
   },
+  "2027-01/wk01/p01_startfree_1_v2.png": {
+   "sha256": "7345fbe2db78166d3d87ac7b82416b371992273a966a1468422975804f40867b",
+   "scale": 0.862,
+   "checked": "2026-12-02",
+   "grid": true
+  },
   "2027-01/wk01/p01_startfree_2.png": {
    "sha256": "20150daff415f4050fd984cb18aa8a0d83fd6731bf728a21bd514c82ef1cedbd",
    "scale": 0.862,
@@ -779,6 +785,12 @@
    "checked": "2026-11-30",
    "grid": true
   },
+  "2027-01/wk01/p01_startfree_5_v2.png": {
+   "sha256": "e7188c4cc6c40bdd67c93fc3b7684e20d0917f87f45ccbae2a05e0c8ca76a9d9",
+   "scale": 0.862,
+   "checked": "2026-12-02",
+   "grid": true
+  },
   "2027-01/wk01/p01_startfree_6.png": {
    "sha256": "8d6dc5c291bd5c5fa662919b3eb0a43a48cc7069cad7a97d9edf7cf08bf0e2ef",
    "scale": 0.871,
@@ -789,6 +801,18 @@
    "sha256": "8defe84dfc41bef30dc0d0389941f434d1cee70b300f79bb8ff4f350154f20c8",
    "scale": 0.871,
    "checked": "2026-11-30",
+   "grid": true
+  },
+  "2027-01/wk01/p01_startfree_6_fb_v2.png": {
+   "sha256": "91abd2449c1c93e92b2446618a8f8a1f343d7380f7799b178f44a4917e85ace4",
+   "scale": 0.871,
+   "checked": "2026-12-02",
+   "grid": true
+  },
+  "2027-01/wk01/p01_startfree_6_v2.png": {
+   "sha256": "e5abd9eb4c13b3473cc92ef240463ee279b3ae7553e5857b50726edd770882a5",
+   "scale": 0.871,
+   "checked": "2026-12-02",
    "grid": true
   },
   "2027-01/wk01/p02_buys_1.png": {

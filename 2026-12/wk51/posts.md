@@ -42,7 +42,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026
 ```
 
 ### LI-firstline · Tue Dec 15 · 8:37 AM · APPROVED (HQ, Nov 27) · THE FIRST LINE DOES MOST OF THE WORK (method, message craft)
-- **Moved Dec 1 (HQ): Fri Jan 29, 12:54 PM.** LI-thennow takes Tue Dec 15. After Jan 5, so the two Dec 15 to Jan 4 lines (the dated line and "From January 5...") came out and the link went back to the post id.
+- **Moved Dec 1 (HQ): Fri Jan 29, 12:54 PM; then Fri Feb 5 (HQ, Dec 2: the launch lanes moved a week).** LI-thennow takes Tue Dec 15. After the launch, so the two Dec 15 to Jan 4 lines (the dated line and "From January 5...") came out and the link went back to the post id.
 - Free-sprint line (HQ, Nov 27): "Free sprints end January 5. Start yours now." added, as approved in product-hunt/paid-launch-drafts.md part c.
 - Status: draft for HQ (Social, Nov 27). Text only, through Buffer.
 - Tag: Day60 (first "Day60", page 144030699, annotation from linkedin-company-ids.md). Other company names stay plain text, no "@".
@@ -197,7 +197,7 @@ Day60 does steps 1 to 3 with you for one job, free.
 
 Which job are you starting with?
 
-Free sprints end January 5. Start yours now.
+Free sprints end January 12. Start yours now.
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w51-LI-shortweek
 
 #jobsearch #careeradvice #networking
@@ -245,7 +245,7 @@ Just started a sprint? Here's the whole first step, in four moves.
 3. Start with the hiring manager.
 4. Read the draft, make it sound like you, and send it.
 
-That's day 0. Day60 drafts the day-2 connection note and the day-7 follow-up when they're due, and you send every one. Free sprints end January 5. Start yours now and keep all 60 days. From January 5, a sprint is $179. Under $3 a day. Link in bio.
+That's day 0. Day60 drafts the day-2 connection note and the day-7 follow-up when they're due, and you send every one. Free sprints end January 12. Start yours now and keep all 60 days. From January 12, a sprint is $179. Under $3 a day. Link in bio.
 
 Today: pick the job you'd start with and paste its link.
 
@@ -322,7 +322,7 @@ The person you're writing to may well read it between meetings, on that same sma
 
 Today: open your next draft on your phone and cut until it fits on one screen.
 
-Day60 drafts short first notes to the 4 people closest to the hire. You make them yours. Free sprints end January 5. Start yours now and keep all 60 days. From January 5, a sprint is $179. Under $3 a day. Link in bio.
+Day60 drafts short first notes to the 4 people closest to the hire. You make them yours. Free sprints end January 12. Start yours now and keep all 60 days. From January 12, a sprint is $179. Under $3 a day. Link in bio.
 
 #day60 #jobsearch #careeradvice #networkingtips #coverletter
 ```
@@ -394,8 +394,8 @@ Three touches is persistence. Ten is spam. Day60 caps it at 3 per person and tel
 Share this with someone who's looking.
 
 Today: find one message that got no reply and send the two-line nudge.
-Free sprints end January 5. Start yours now and keep all 60 days.
-From January 5, a sprint is $179. Under $3 a day.
+Free sprints end January 12. Start yours now and keep all 60 days.
+From January 12, a sprint is $179. Under $3 a day.
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w51-FB-touches
 
 #jobsearch #day60 #careeradvice
@@ -505,8 +505,8 @@ Before you send a first message to an employer, read it on your phone. If you ha
 Share this with someone who's looking.
 
 Today: open your next draft on your phone and cut until it fits on one screen.
-Free sprints end January 5. Start yours now and keep all 60 days.
-From January 5, a sprint is $179. Under $3 a day.
+Free sprints end January 12. Start yours now and keep all 60 days.
+From January 12, a sprint is $179. Under $3 a day.
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w51-FB-phonetest
 
 #jobsearch #day60 #careeradvice
@@ -551,8 +551,8 @@ The 4 people are the ones closest to the hire: the hiring manager, their boss, a
 
 Which list looks most like your search this week?
 
-Free sprints end January 5. Start yours now and keep all 60 days.
-From January 5, a sprint is $179. Under $3 a day.
+Free sprints end January 12. Start yours now and keep all 60 days.
+From January 12, a sprint is $179. Under $3 a day.
 
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=2026-w51-LI-thennow
 

@@ -185,7 +185,7 @@ Finding the people who decide is what I built Day60 to make easy.
 
 How many names are on your list so far?
 
-Free sprints end January 5. Start yours now.
+Free sprints end January 12. Start yours now.
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w52-LI-onename
 
 #jobsearch #careeradvice #newyear
@@ -317,7 +317,7 @@ Three notes to the people who decide is a strong first week.
 
 Today: write down your three jobs.
 
-Paste a job link. Get your 4 people. Free sprints end January 5. Start yours now and keep all 60 days. From January 5, a sprint is $179. Under $3 a day. Link in bio.
+Paste a job link. Get your 4 people. Free sprints end January 12. Start yours now and keep all 60 days. From January 12, a sprint is $179. Under $3 a day. Link in bio.
 
 #day60 #jobsearch #jobsearchtips #careertips #newyear
 ```
@@ -457,8 +457,8 @@ Three notes to the people who decide is a strong first week.
 
 Share this with someone who's looking.
 
-Free sprints end January 5. Start yours now and keep all 60 days.
-From January 5, a sprint is $179. Under $3 a day.
+Free sprints end January 12. Start yours now and keep all 60 days.
+From January 12, a sprint is $179. Under $3 a day.
 Find the 4 people for one job:
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w52-FB-threejobs
 

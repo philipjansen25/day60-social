@@ -45,7 +45,8 @@ BUFFER = {"2026-w49-FB-thennow": "6b0f2aebd8d608a754f1ee43", "2026-w50-IG-thenno
 MOVES = {
     "2026-w49-FB-stronger": ("2027-01-07", "21:21", "FB-thennow takes Sat Dec 5; Buffer post 6b0cb257f3fb620256777bb5 moved to Thu Jan 7, 9:21 PM CT (HQ, Dec 1)."),
     "2026-w49-IG-stronger": ("2027-01-09", "21:04", "IG-thennow takes Sun Dec 6; Buffer post 6b0cb25e3e3c740122f68747 moved to Sat Jan 9, 9:04 PM CT (HQ, Dec 1)."),
-    "2026-w51-LI-firstline": ("2027-01-29", "12:54", "LI-thennow takes Tue Dec 15. After Jan 5, so the dated line and the price line came out and "
+    "2026-w51-LI-firstline": ("2027-02-05", "12:54", "LI-thennow takes Tue Dec 15; LI-firstline took Fri Jan 29, then Fri Feb 5 once the launch "
+                              "lanes moved a week (HQ, Dec 2). After the launch, so the dated line and the price line came out and "
                               "the link went back to the post id. Not in Buffer."),
 }
 

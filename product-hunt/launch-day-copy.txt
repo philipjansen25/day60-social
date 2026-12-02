@@ -1,4 +1,4 @@
-DAY60 ON PRODUCT HUNT: COPY FOR PHIL (launch Tue Jan 12, 2027, 12:01 AM Pacific; moved from Nov 17 to Dec 1, then to Jan 12, on Nov 11)
+DAY60 ON PRODUCT HUNT: COPY FOR PHIL (launch Tue Jan 19, 2027, 12:01 AM Pacific; moved from Nov 17 to Dec 1, then to Jan 12 on Nov 11, then to Jan 19 on Dec 1, Philip via HQ)
 Words exactly as approved in the kit doc on Nov 7; the description's resume builder paragraph and "Keep your tracker." approved Nov 11 (kit doc rev 20). Copy each block between the lines.
 Paid launch revision (Philip's rulings Nov 27; HQ approved Nov 27): description, maker comment and replies 2 and 4 rewritten for paid mode ($179 sprint, under $3 a day; $59 re-sprint; one job free to try) and the experienced reader. Tagline unchanged. Prices: Philip, Nov 30, via HQ: $179 and $59 replace $79 and $39; the line "60 days. Under $3 a day." now opens the maker comment, and gallery image 1 is 01_hero_3aday.png (approved by HQ Nov 30). 01_hero.png is out of the gallery: its "Verified work email" on all four cards breaks the email rule (HQ, Nov 30). The maker comment goes to Phil to read with the kit (week of Dec 14) before it is final.
 Never ask for upvotes. Adapt each reply to the person; don't paste the same one twice in a row.
@@ -13,7 +13,7 @@ Tagline (56 characters):
 Paste a job link. Meet the 4 people closest to the hire.
 
 Website:
-https://getday60.com/try?utm_source=producthunt&utm_medium=referral&utm_campaign=2027-w02&utm_content=listing
+https://getday60.com/try?utm_source=producthunt&utm_medium=referral&utm_campaign=2027-w03&utm_content=listing
 
 Topics: Productivity, Career, Chrome Extensions
 

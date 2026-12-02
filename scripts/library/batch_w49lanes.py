@@ -51,14 +51,15 @@ MOVE = {
     "2026-w53-LI-ooo": ("2026-12-29", "09:03", "Moved from Wed Dec 30 to Tue Dec 29: out-of-office week."),
 }
 # Evergreen Day60 posts with no December Tue/Fri left: benched on Tue/Fri slots after the paid launch window.
-BENCH = {  # Dec 1: one more slot later; LI-firstline takes Jan 29 (batch_thennow.py MOVES). Nov 30: the $3-a-day posts took Jan 19, 22, 26
-    "2026-w49-LI-hiringside": ("2027-02-02", "10:18"), "2026-w49-LI-3touch": ("2027-02-05", "11:09"),
-    "2026-w50-LI-ats": ("2027-02-09", "11:17"), "2026-w50-LI-asks": ("2027-02-12", "10:06"),
-    "2026-w51-LI-person": ("2027-02-16", "09:48"), "2026-w51-LI-resume": ("2027-02-19", "12:02"),
-    "2026-w51-LI-stages": ("2027-02-23", "09:39"), "2026-w52-LI-plainnote": ("2027-02-26", "09:46"),
-    "2026-w53-LI-nudge": ("2027-03-02", "10:28"), "2026-w53-LI-subject": ("2027-03-05", "10:13"),
-    "2026-w49-LI-target": ("2027-03-09", "09:33"), "2026-w50-LI-checker": ("2027-03-12", "08:01"),
-    "2026-w51-LI-fourpeople": ("2027-03-16", "09:28"), "2026-w53-LI-extension": ("2027-03-19", "10:53"),
+BENCH = {  # Dec 2: the launch lanes moved a week (LinkedIn Jan 12 to Feb 2) and LI-firstline takes Feb 5, so the bench starts Feb 9.
+    # Dec 1: one more slot later; LI-firstline took Jan 29 (batch_thennow.py MOVES). Nov 30: the $3-a-day posts took Jan 19, 22, 26
+    "2026-w49-LI-hiringside": ("2027-02-09", "10:18"), "2026-w49-LI-3touch": ("2027-02-12", "11:09"),
+    "2026-w50-LI-ats": ("2027-02-16", "11:17"), "2026-w50-LI-asks": ("2027-02-19", "10:06"),
+    "2026-w51-LI-person": ("2027-02-23", "09:48"), "2026-w51-LI-resume": ("2027-02-26", "12:02"),
+    "2026-w51-LI-stages": ("2027-03-02", "09:39"), "2026-w52-LI-plainnote": ("2027-03-05", "09:46"),
+    "2026-w53-LI-nudge": ("2027-03-09", "10:28"), "2026-w53-LI-subject": ("2027-03-12", "10:13"),
+    "2026-w49-LI-target": ("2027-03-16", "09:33"), "2026-w50-LI-checker": ("2027-03-19", "08:01"),
+    "2026-w51-LI-fourpeople": ("2027-03-23", "09:28"), "2026-w53-LI-extension": ("2027-03-26", "10:53"),
 }
 # Text written for one day that no longer has a Day60 slot: retired.
 RETIRE = {
@@ -82,7 +83,7 @@ def apply(SPECS):
         by[i].update(date=d, time=t)
         by[i]["notes"] += (f"\n{RULE} BENCHED: was {was}; no December Tue/Fri left. Parked on a Tue/Fri after the "
                            "paid-launch window. Before it loads, check the wording for paid mode (no \"free sprint\"; "
-                           "\"Free sprints end January 5\" comes out). HQ may swap it in earlier.")
+                           "the dated \"Free sprints end\" line comes out). HQ may swap it in earlier.")
     for i, why in RETIRE.items():
         by[i]["status"] = "replaced"
         by[i]["notes"] += f"\n{RULE} RETIRED (Nov 27): {why}"

@@ -1,4 +1,5 @@
-"""The $3-a-day push (HQ, Mon Nov 30, from Philip's new prices: $179 sprint, $59 re-sprint from Jan 5).
+"""The $3-a-day push (HQ, Mon Nov 30, from Philip's new prices: $179 sprint, $59 re-sprint from the paid launch).
+Dates moved one week (Philip via HQ, Dec 1): paid launch Tue Jan 12, Product Hunt Tue Jan 19.
 
 Drafts for HQ to review by Fri Dec 11, in the library only, not Buffer. Text comes from the "$3-a-day push" sections of
 2027-01/wk01 to wk04 posts.md byte for byte (entry() reads it); the art from 2027-01/wk01/build_3aday.py.
@@ -12,7 +13,7 @@ F = "2027-01/wk01"
 DRAFT = "Draft for HQ (Social, Nov 30): the $3-a-day push. HQ reviews by Fri Dec 11. Library only, not Buffer, until HQ approves."
 RULES = ('The line: "60 days. Under $3 a day." Every getday60.com link carries utm_campaign=3aday, with the post id as '
          'utm_content (HQ, Nov 30). No price comparisons and no coffee lines.')
-FREE1 = "[VERIFY] One job free with no card after Jan 5 is decision 5 in the paid launch plan (HQ's pick, on at 1 job)."
+FREE1 = "[VERIFY] One job free with no card after Jan 12 is decision 5 in the paid launch plan (HQ's pick, on at 1 job)."
 LI_N = ["Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.",
         "No first comment: Buffer's plan doesn't allow one (HQ, Nov 19).",
         'Tag Day60: the first "Day60" in the text, page 144030699 (Philip, Nov 26; linkedin-company-ids.md).',
@@ -28,11 +29,11 @@ IG_REEL = ["Publishes through Buffer, automatically, on Instagram as a Reel (108
            "Before Buffer: a Reel goes in only once HQ says yes to it (playbook §5)."]
 FB_REEL = ["Publishes through Buffer, automatically, as the Day60 Facebook Page, as a Reel (1080x1920).",
            "The link stays in the text, as written.", "Before Buffer: a Reel goes in only once HQ says yes to it (playbook §5)."]
-AFTER = ("After the window: Jan 4 to 15 has three free Day60 days on LinkedIn (Jan 5, 8, 15; Jan 12 is Product Hunt). "
-         "This post takes a Day60 day after it, and the benched posts move back three slots (batch_w49lanes.py).")
+AFTER = ("Launch lanes (HQ, Dec 2): Jan 12, 15, 22, 26, 29 and Feb 2 on LinkedIn; Jan 19 is Product Hunt. "
+         "The benched posts sit after them (batch_w49lanes.py).")
 
 NOTES_3A = {
-    "2027-w01-LI-charging": LI_N + [DRAFT, RULES, "Moved from Mon Jan 4 (the plan) to Tue Jan 5: Monday is an H day (Philip, Nov 27).",
+    "2027-w01-LI-charging": LI_N + [DRAFT, RULES, "Launch day, Tue Jan 12 (Philip via HQ, Dec 1; was Tue Jan 5). Monday is an H day (Philip, Nov 27).",
                                     "Goes out only after Phil tells HQ \"paid is live\". Phil's two or three sentences on why Day60 "
                                     "starts charging go after \"One time, no subscription.\"; without them this text is the fallback.", FREE1],
     "2027-w01-LI-buys": LI_N + [DRAFT, RULES, "The text version of the \"What under $3 a day buys\" carousel. Follow-ups in playbook §1's words."],
@@ -77,7 +78,8 @@ def _car(pid, stem):
     alts = _alts(pid)
     assert len(alts) == 6, pid
     fb = pid.split("-")[2] == "FB"
-    v2 = lambda k: "_v2" if (stem, k) == ("p02_buys", 2) else ""  # HQ, Dec 1: "when Day60 can find one"
+    v2 = lambda k: "_v2" if (stem, k) in (("p02_buys", 2),  # HQ, Dec 1: "when Day60 can find one"
+                                          ("p01_startfree", 1), ("p01_startfree", 5), ("p01_startfree", 6)) else ""  # Dec 2: January 12
     return [{"path": f"{F}/{stem}_{k}{'_fb' if fb and k == 6 else ''}{v2(k)}.png", "alt": alts[k - 1]} for k in range(1, 7)]
 
 
@@ -93,23 +95,23 @@ def specs(entry, one):
     li = lambda w, pid, date, time, title: entry(w, pid, channel="linkedin", date=date, time=time, title=title, format="text", **d)
     car = lambda ch, pid, date, time, title, stem: entry("2027-w01", pid, channel=ch, date=date, time=time, title=title,
                                                          format="carousel", files=_car(f"2027-w01-{pid}", stem), **d)
-    reel = lambda ch, pid, time: entry("2027-w01", pid, channel=ch, date="2027-01-06", time=time, title="Under $3 a day, Reel cut",
+    reel = lambda ch, pid, time: entry("2027-w01", pid, channel=ch, date="2027-01-13", time=time, title="Under $3 a day, Reel cut",
                                        format="video", files=_reel(f"2027-w01-{pid}"), **d)
     return [
-        li("2027-w01", "LI-charging", "2027-01-05", "11:32", "From today, a sprint is $179"),
-        li("2027-w01", "LI-buys", "2027-01-08", "12:22", "What under $3 a day buys"),
-        li("2027-w02", "LI-45min", "2027-01-15", "12:43", "Where the 45 minutes go"),
-        li("2027-w03", "LI-math", "2027-01-19", "09:01", "$2.98 a day"),
-        li("2027-w03", "LI-onejob", "2027-01-22", "12:37", "Prove it on one job"),
-        li("2027-w04", "LI-resprint", "2027-01-26", "12:43", "Re-sprint: under $1 a day"),
-        car("instagram", "IG-startfree", "2027-01-04", "19:41", "Free sprints end January 5", "p01_startfree"),
-        car("facebook", "FB-startfree", "2027-01-04", "22:22", "Free sprints end January 5", "p01_startfree"),
-        car("instagram", "IG-buys", "2027-01-05", "15:12", "What under $3 a day buys", "p02_buys"),
-        car("facebook", "FB-buys", "2027-01-05", "08:06", "What under $3 a day buys", "p02_buys"),
+        li("2027-w01", "LI-charging", "2027-01-12", "11:32", "From today, a sprint is $179"),
+        li("2027-w01", "LI-buys", "2027-01-15", "12:22", "What under $3 a day buys"),
+        li("2027-w02", "LI-45min", "2027-01-22", "12:43", "Where the 45 minutes go"),
+        li("2027-w03", "LI-math", "2027-01-26", "09:01", "$2.98 a day"),
+        li("2027-w03", "LI-onejob", "2027-01-29", "12:37", "Prove it on one job"),
+        li("2027-w04", "LI-resprint", "2027-02-02", "12:43", "Re-sprint: under $1 a day"),
+        car("instagram", "IG-startfree", "2027-01-11", "19:41", "Free sprints end January 12", "p01_startfree"),
+        car("facebook", "FB-startfree", "2027-01-11", "22:22", "Free sprints end January 12", "p01_startfree"),
+        car("instagram", "IG-buys", "2027-01-12", "15:12", "What under $3 a day buys", "p02_buys"),
+        car("facebook", "FB-buys", "2027-01-12", "08:06", "What under $3 a day buys", "p02_buys"),
         reel("instagram", "IG-reel", "15:52"),
         reel("facebook", "FB-reel", "08:23"),
-        car("instagram", "IG-45min", "2027-01-08", "22:56", "45 minutes a day", "p04_45min"),
-        car("facebook", "FB-45min", "2027-01-08", "08:54", "45 minutes a day", "p04_45min"),
+        car("instagram", "IG-45min", "2027-01-15", "22:56", "45 minutes a day", "p04_45min"),
+        car("facebook", "FB-45min", "2027-01-15", "08:54", "45 minutes a day", "p04_45min"),
     ]
 
 
@@ -121,9 +123,9 @@ DATED = ["2026-w51-LI-firstline", "2026-w47-IG-firstjob-r2", "2026-w51-IG-phonet
 def apply(SPECS):
     by = {e["id"]: e for e in SPECS}
     for i in DATED:
-        by[i]["notes"] += ("\n$3-a-day push (HQ, Nov 30): the dated line now reads \"Free sprints end January 5. Start yours now and "
-                           "keep all 60 days.\" and adds \"From January 5, a sprint is $179. Under $3 a day.\" (HQ's two lines for "
-                           "Dec 15 to Jan 4). The try link carries utm_campaign=3aday, the post id as utm_content. Re-approved as written by HQ (Nov 30).")
+        by[i]["notes"] += ("\n$3-a-day push (HQ, Nov 30): the dated line now reads \"Free sprints end January 12. Start yours now and "
+                           "keep all 60 days.\" and adds \"From January 12, a sprint is $179. Under $3 a day.\" (HQ's two lines for "
+                           "Dec 15 to Jan 11; the date moved from January 5 on Dec 2). The try link carries utm_campaign=3aday, the post id as utm_content. Re-approved as written by HQ (Nov 30).")
     for i in ("2026-w49-IG-PH", "2026-w49-FB-PH"):
         by[i]["notes"] += "\nNew price (HQ, Nov 30): \"$79\" became \"$179, one time. Under $3 a day.\""
     by["2026-w49-FB-PH"]["notes"] += " The try link carries utm_campaign=3aday, the post id as utm_content."

@@ -286,14 +286,14 @@ BACKFILL = [
                 + LI_TAG),
     # week 49
     # Rewritten Nov 19 (HQ): text only, the launch link in the last line, so it waits for HQ's approval again.
-    entry(W02, "LI-PH", id="2026-w49-LI-PH", channel="linkedin", date="2027-01-12", time="08:21", status="draft",
+    entry(W02, "LI-PH", id="2026-w49-LI-PH", channel="linkedin", date="2027-01-19", time="08:21", status="draft",
           title="Product Hunt launch day", format="text",
           notes=LI_TAG + " Add the image's alt text when you upload it. The first comment is a placeholder until the Product Hunt launch link exists. Draft."),
-    entry(W02, "IG-PH", id="2026-w49-IG-PH", channel="instagram", date="2027-01-12", time="07:53", status="approved",
+    entry(W02, "IG-PH", id="2026-w49-IG-PH", channel="instagram", date="2027-01-19", time="07:53", status="approved",
           title="Product Hunt launch day", format="image",
           files=[{"path": "product-hunt/ig_launch_day.png", "alt": ph_alt}],
           notes="Add the image's alt text (in the Instagram app: Advanced settings, then Accessibility). Captions can't hold clickable links; the bio link stays as it is. Draft."),
-    entry(W02, "FB-PH", id="2026-w49-FB-PH", channel="facebook", date="2027-01-12", time="07:28", status="approved",  # cut Nov 19, restored the same day (Philip: Facebook 3 a week)
+    entry(W02, "FB-PH", id="2026-w49-FB-PH", channel="facebook", date="2027-01-19", time="07:28", status="approved",  # cut Nov 19, restored the same day (Philip: Facebook 3 a week)
           title="Product Hunt launch day", format="image",
           link="https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w02&utm_content=product-hunt",
           files=[{"path": "product-hunt/ig_launch_day.png", "alt": ph_alt}],

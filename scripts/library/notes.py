@@ -146,7 +146,7 @@ BUF_FB = ["Publishes through Buffer, automatically, as the Day60 Facebook Page."
 BUF_FB_ONE = ["Publishes through Buffer, automatically, as the Day60 Facebook Page.",
               "The image goes up with its alt text.",
               "The link stays in the text, as written."]
-NOT_SCHED_BUF = "Not scheduled until the Product Hunt launch link exists; then it goes into Buffer for Jan 12."
+NOT_SCHED_BUF = "Not scheduled until the Product Hunt launch link exists; then it goes into Buffer for Tue Jan 19 (Product Hunt moved from Jan 12, Philip via HQ, Dec 1)."
 NOTES["2026-w49-LI-email"] = BUF_LI + ["Text only, no image."]
 NOTES["2026-w49-IG-email"] = BUF_IG + ["FB-email uses slides 1 to 5 on Tue Dec 1, with its own slide 6."]
 NOTES["2026-w49-FB-email"] = BUF_FB + [

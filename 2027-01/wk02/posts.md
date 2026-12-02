@@ -4,7 +4,7 @@ Prices: Philip, Nov 30, via HQ: a sprint is $179 (under $3 a day) and a re-sprin
 
 **Status: IG-PH and FB-PH are approved (Philip, Nov 11, Post Library) and not scheduled. LI-PH was rewritten Nov 19 for HQ's LinkedIn rules (link in the last line, text only); HQ approved its structure that day. Its new opening (Phil's "pile" line) is approved by HQ to keep, and it stays a draft until the launch link exists.** Social puts all three into Buffer once the Product Hunt launch link exists. The rest of the week comes after HQ's brief for week 2.
 
-## Product Hunt launch day · Tue Jan 12, 2027 (moved from Tue Dec 1 on Nov 11, on HQ's recommendation; Philip approved the kit's words on Nov 7)
+## Product Hunt launch day · Tue Jan 19, 2027 (moved from Tue Jan 12 by Philip via HQ, Dec 1; from Tue Dec 1 on Nov 11, on HQ's recommendation; Philip approved the kit's words on Nov 7)
 
 Philip launches on Product Hunt himself at 12:01 AM Pacific (2:01 AM Central). These three posts use one week-2 slot on each platform and ask for honest feedback, never upvotes. Gallery, thumbnail and Philip's copy file: `product-hunt/` (see its README).
 
@@ -12,13 +12,13 @@ They keep the library ids they had in week 49 (`2026-w49-LI-PH`, `2026-w49-IG-PH
 
 | Platform | Weekly cap | Week 2 so far |
 | --- | --- | --- |
-| LinkedIn | 5 (Mon to Fri, 8:30 AM CT; Philip, Nov 19). Mon, Wed, Fri: Phil's founder lane, or an HQ post from the Post Library. Tue, Thu: the Day60 method and product (HQ, Nov 19) | LI-PH (Tue Jan 12); Mon, Wed, Thu and Fri to plan |
-| Instagram | 5 | IG-PH (Tue Jan 12); 4 to plan |
-| Facebook | 3 (Philip, Nov 19) | FB-PH (Tue Jan 12, reuses IG-PH's image); 2 to plan |
+| LinkedIn | 5 (Mon to Fri, 8:30 AM CT; Philip, Nov 19). Mon, Wed, Fri: Phil's founder lane, or an HQ post from the Post Library. Tue, Thu: the Day60 method and product (HQ, Nov 19) | LI-PH (Tue Jan 19); Mon, Wed, Thu and Fri to plan |
+| Instagram | 5 | IG-PH (Tue Jan 19); 4 to plan |
+| Facebook | 3 (Philip, Nov 19) | FB-PH (Tue Jan 19, reuses IG-PH's image); 2 to plan |
 
 **When the launch link comes:** HQ asks Social to replace `<Product Hunt launch link>` in LI-PH's last line and FB-PH's text. Product Hunt gives the link once the launch is scheduled. Nothing with the placeholder goes into Buffer.
 
-### LI-PH · Tue Jan 12 · 8:21 AM · DRAFT (rewritten Nov 19; approved Nov 11 before that) · PRODUCT HUNT LAUNCH · MOVED FROM TUE DEC 1 (Philip, Nov 11)
+### LI-PH · Tue Jan 19 · 8:21 AM · DRAFT (rewritten Nov 19; approved Nov 11 before that) · PRODUCT HUNT LAUNCH · MOVED FROM TUE DEC 1 (Philip, Nov 11)
 - **New price (HQ, Nov 30):** "A 60-day sprint is $179, one time: under $3 a day." added after "You send every message." HQ said yes (Nov 30).
 - Paid launch (HQ, Nov 27): the experienced-reader paragraph approved; still a draft until the launch link exists.
 - Status: draft. Approved by Philip on Nov 11; rewritten Nov 19 for HQ's LinkedIn rules, and HQ approved the structure that day. The same day, it got a new opening from Phil's own founder.ts line ("Your resume goes into a pile..."; HQ: keep it), the Day60 line followed, and the hashtags now start with #jobsearch. It stays a draft until the launch link exists; then Social sends HQ the final line.
@@ -49,7 +49,7 @@ The launch: <Product Hunt launch link>
 
 Checks: hook is 29 characters. "Day60" appears once. One link, the launch, in the last line. Founder facts are Phil's two founder.ts lines (the first word for word, the second plainly paraphrased) and the ClickUp, Deel and Google roles, with no numbers but the team size; no personal results. Asks for feedback, not upvotes. No em-dashes, no banned phrases, no competitor names.
 
-### IG-PH · Tue Jan 12 · 7:53 AM · APPROVED (Philip, Nov 11, Post Library) · PRODUCT HUNT LAUNCH · MOVED FROM TUE DEC 1 (Philip, Nov 11)
+### IG-PH · Tue Jan 19 · 7:53 AM · APPROVED (Philip, Nov 11, Post Library) · PRODUCT HUNT LAUNCH · MOVED FROM TUE DEC 1 (Philip, Nov 11)
 - **New price (HQ, Nov 30):** "$79" became "$179, one time. Under $3 a day" (Philip's new prices; the line "60 days. Under $3 a day.").
 - Paid launch (HQ, Nov 27): rewritten for paid mode and the experienced reader, approved: $179, under $3 a day (Prices: Philip, Nov 30, via HQ; was $79), one job free to try, "a verified work email for each when it can find one".
 - Safe-area fix (Philip via HQ, Nov 16: Instagram may show a feed post as its middle square; every word, sticker, button, Tick, wordmark and slide marker now sits inside y 150 to 1200): `product-hunt/ig_launch_day_safe.png` replaces the image, a new file. FB-PH uses it too. Same words and alt text. The old file stays in the repo.
@@ -72,7 +72,7 @@ Link in bio.
 #day60 #producthunt #jobsearch #jobsearchtips #careertips
 ```
 
-### FB-PH · Tue Jan 12 · 7:28 AM · APPROVED (Philip, Nov 11, Post Library) · PRODUCT HUNT LAUNCH · MOVED FROM TUE DEC 1 (Philip, Nov 11)
+### FB-PH · Tue Jan 19 · 7:28 AM · APPROVED (Philip, Nov 11, Post Library) · PRODUCT HUNT LAUNCH · MOVED FROM TUE DEC 1 (Philip, Nov 11)
 - **New price (HQ, Nov 30):** "$79" became "$179, one time. Under $3 a day"; the try link carries utm_campaign=3aday with the post id as utm_content.
 - Paid launch (HQ, Nov 27): rewritten and approved: $179, under $3 a day (Prices: Philip, Nov 30, via HQ; was $79), the launch link in the body, the try link last under "Try it free on one job:" (campaign = post id).
 - Cut Nov 19 and restored the same day (Philip: Facebook 3 a week). It goes into Buffer once the Product Hunt launch link exists.
@@ -103,9 +103,9 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3ada
 
 ## The $3-a-day push · drafts for HQ (Social, Mon Nov 30)
 
-HQ, Nov 30, from Philip's new prices: a sprint is $179 and a re-sprint $59 from the Jan 5 paid launch. The line is "60 days. Under $3 a day." Drafts for HQ to review by Fri Dec 11, in the library only, not Buffer. Every link carries utm_campaign=3aday, with the post id as utm_content so HQ can still count each post. Plan: https://claude.ai/artifact/3YyGHerGh9N32FYv2PYXtR ("The $3-a-day push"). Art: `2027-01/wk01/build_3aday.py`.
+HQ, Nov 30, from Philip's new prices: a sprint is $179 and a re-sprint $59 from the paid launch, now Tue Jan 12 (Product Hunt Tue Jan 19; Philip via HQ, Dec 1; they were Jan 5 and Jan 12). The line is "60 days. Under $3 a day." Drafts for HQ to review by Fri Dec 11, in the library only, not Buffer. Every link carries utm_campaign=3aday, with the post id as utm_content so HQ can still count each post. Plan: https://claude.ai/artifact/3YyGHerGh9N32FYv2PYXtR ("The $3-a-day push"). Art: `2027-01/wk01/build_3aday.py`.
 
-### LI-45min · Fri Jan 15 · 12:43 PM · DRAFT (Social, Nov 30) · $3-A-DAY PUSH: WHERE THE 45 MINUTES GO
+### LI-45min · Fri Jan 22 · 12:43 PM · DRAFT (Social, Nov 30) · $3-A-DAY PUSH: WHERE THE 45 MINUTES GO
 - Status: DRAFT for HQ (Social, Nov 30). Library only, not Buffer, until HQ approves.
 - Lane: Day60 (Tue and Fri, Philip, Nov 27). Text only.
 - Tags: Day60, the first "Day60" (page 144030699).

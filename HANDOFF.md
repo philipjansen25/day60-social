@@ -21,9 +21,10 @@ Fixed ids you'll need:
 
 ## 0. New since the handoff (Social, Tue Nov 24)
 
-- **Paid launch (Philip, Nov 27; HQ approved Social's drafts the same day).** Paid mode starts Tue Jan 5 ($179 sprint, $59 re-sprint since Nov 30; it was $79 and $39), and the launch reader is experienced professionals (playbook §1).
+- **Paid launch (Philip, Nov 27; HQ approved Social's drafts the same day).** Paid mode starts Tue Jan 12 (moved from Jan 5, Philip via HQ, Dec 1; Product Hunt Tue Jan 19) ($179 sprint, $59 re-sprint since Nov 30; it was $79 and $39), and the launch reader is experienced professionals (playbook §1).
   - The Product Hunt kit and posts are updated.
-  - "Free sprints end January 5. Start yours now." is in 15 posts from Dec 15 to Jan 3. **Nov 30:** the 11 still live now read "...Start yours now and keep all 60 days." plus "From January 5, a sprint is $179. Under $3 a day.", with utm_campaign=3aday.
+  - "Free sprints end January 5. Start yours now." is in 15 posts from Dec 15 to Jan 3. **Nov 30:** the 11 still live now read "...Start yours now and keep all 60 days." plus "From January 5, a sprint is $179. Under $3 a day.", with utm_campaign=3aday. **Dec 2:** January 5 became January 12 in both lines.
+- **Launch dates moved a week (Philip via HQ, Dec 1):** paid launch Tue Jan 12, Product Hunt Tue Jan 19. Scott Barker (Wake Up Call) is a paid launch partner from Jan 12; plan nothing with him until HQ sends details.
 - **The $3-a-day push (HQ, Nov 30; playbook §1).** "60 days. Under $3 a day." No price before Dec 15, no coffee lines, utm_campaign=3aday. Drafts for HQ by Fri Dec 11: 6 LinkedIn posts, 3 carousels, a Reel cut, Product Hunt gallery image 1, bio lines (`2027-01/wk01/bios-3aday.md`).
   - **Due Sun Dec 13, 8 PM CT:** the 11 LinkedIn posts for Jan 4 to 15, plus the fallbacks for the story posts (plan in `product-hunt/paid-launch-drafts.md` part b).
 - **Company tags on LinkedIn (Philip, Thu Nov 26, 3:40 PM CT, via HQ): "I want all company names tagged in my LinkedIn posts."** Tag the first "Day60" in every LinkedIn post. Other companies are tagged only from `linkedin-company-ids.md`. HQ tagged Day60 on the four LinkedIn posts in Buffer (Nov 29, Nov 30, Dec 1, Dec 3). Playbook §5 has the details.
@@ -139,7 +140,7 @@ Philip's natively scheduled posts were cropped to a square, so each comes back a
 
 ### 1f. Waiting on HQ
 
-- **Drafts:** LI-target (Fri Dec 4), LI-story (Tue Dec 8), LI-PH (Tue Jan 12, 2027) and IG-thanks-r2.
+- **Drafts:** LI-target (Fri Dec 4), LI-story (Tue Dec 8), LI-PH (Tue Jan 19, 2027) and IG-thanks-r2.
 - **IG4-r2:** the /try check in 1e.
 - **Reddit volume note for HQ (due Mon Nov 23, not sent):**
   - F5Bot pauses a keyword at its daily limit. "Keyword hiring manager has hit its daily limit" appeared again at 09:13Z Nov 23.
