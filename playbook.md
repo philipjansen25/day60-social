@@ -151,6 +151,22 @@ LinkedIn posts go out from Philip's personal profile, posted by him.
 - **Send-this-to-someone post:** warm, plain tip written for the friend or parent of someone looking, ending with "Share this with someone who's looking."
 - Rules: links are clickable, so use the full UTM link in the post. Every Day60 post ends with the try link on its own last line before the hashtags (`utm_source=facebook`, `utm_campaign=<post id>`; HQ, Nov 22). Warmer and more personal than LinkedIn.
 
+### Instead of / Write (HQ, Wed Dec 2, 2026, from a short video Philip sent; the format only, no screenshot or handle in this public repo)
+The source is a sales creator's short video: two columns of very short phrases, weak lines on the left and stronger ones on the right, added one row at a time while she talks. People save it as a reference. Ours takes the format, never her lines.
+- **Column heads:** "Instead of" and "Write". Never "amateur" and "pro": the joke is never on the job seeker.
+- **Rows:** 5 to 7, each 2 to 6 words a side. Every row comes from the Day60 method (prompts/method.md in the product repo) or one of Tick's checks. Rows HQ gave (Dec 2):
+  - "I hope this finds you well" → a dated fact about them.
+  - "Let me know if you have time" → "Would Tuesday or Wednesday afternoon work for 15 minutes?"
+  - "Just following up" → one new reason to write.
+  - "I'm passionate about…" → one result with a number, labeled illustrative.
+  - "To whom it may concern" → their first name.
+  - "Sorry to bother you" → cut it. Say Tick flags it only once that check ships (product issue #1608).
+- **No promise:** the right column is what to write. Never say it "gets replies".
+- **Design:** our brand and original art. Lime is a fill with ink text, never the text color. The red pen can strike the left column.
+- **Channels:** Instagram, a save-this carousel or one card (a text-on-screen Reel with the rows arriving one at a time is fine if it renders cleanly). Facebook, a card. LinkedIn, a text post on a Day60 day (Tue or Fri) with the try link.
+- **Pipeline version:** one for sellers on a Wed or Sun LinkedIn lane, in Phil's sales voice, with weak and strong prospecting lines of our own, no link and no Day60.
+- **First use:** one job-seeker version and one pipeline version in the next top-up, in the next open slots. Their Post Library notes say "instead-of", so HQ can compare saves and shares in the weekly review. Drafts go to HQ for approval as usual.
+
 ### Humor (Philip, Nov 22, via HQ: "Feel free to weave in humorous, yet professional and politically correct, posts about Day60 and pipeline on all platforms")
 - **Share:** about 1 post in 4 on each of LinkedIn, Instagram and Facebook, so about 5 of the 20 a week. The rest stay as they are. Each humor post is marked "humor" in its Post Library notes and goes to HQ for approval like any new post. The first 5 go in the batch before Wednesday Nov 25's top-up, one of them a Thanksgiving joke for Wed or Thu.
 - **Topics:** Day60 and pipeline: sales development, prospecting and the "stop applying, start prospecting" method. **HQ's own posts are entirely professional:** no jokes, no humor formats, no playful tone, and they sit outside the 1-in-4 share.
@@ -366,6 +382,21 @@ Philip published the guides on Nov 3. Besides /try, LinkedIn and Facebook posts 
 - Product words: "the sprint", "the Day60 Sprint", "job" or "target job". Day60 "finds" the four people and their verified work emails, "drafts" notes, and Tick "checks" them. The user "sends".
 - Honesty lines: we never promise replies, interviews or offers. Philip's result is "my results, yours will vary". Invented examples are labeled "Illustrative example". Stats carry their source.
 
+### Writing checks (HQ, Wed Dec 2, 2026, from a copywriting checklist Philip sent)
+Words only: the screenshot and its author stay out of this repo. One reader, numbers with sources and the bans on "it's not X, it's Y" and "here's the thing" were already here (this section and §11). These eight are new. Check every new post against them before it goes to HQ.
+1. **Open cold.** The first line is the hook. No warm-up sentence, and no summary of the post.
+2. **Show the moment, not the feeling.** Write what happened and when, for example: applied on Monday, and by Friday the only email is the auto-reply. Don't write that job searching is frustrating.
+3. **The any-coach test.** If any career coach could have posted the line, rewrite it with something only Day60 or Phil would say: the four people, a named day, a number from the product, a rule from the method.
+4. **Don't group in threes by habit.** Use the number the facts give: two, four, five.
+5. **No bow.** Cut a closing line that only restates the post. The post still ends on the next step, the question and the link, as §4 says.
+6. **Write for the person taking action.** The reader is doing something about their search this week. Never write them as a victim of the market, and never write the market as hopeless. §4's humor limits stay as they are.
+7. **One line worth saving.** Each post has one short line that stands by itself, a rule or a contrast. On a carousel it gets its own slide.
+8. **Build, then land.** A longer sentence can carry the setup. Land the point in a short one.
+
+Rejected from the same checklist (HQ, Dec 2), so nobody adds them later:
+- "Tell them what, never how." Our posts end on a step the reader can take today, so we give the how.
+- "Ask what would make this shocking." No hype. Ask instead what the most specific true detail is.
+
 ## 10b. Competitors (Philip's decision, Nov 2)
 - **Never name competitor tools in social posts or Reddit replies.** That includes Teal, Huntr, Jobscan and Careerflow. No logos, screenshots or tags either. Named, factual comparisons live only on the draft guide pages (issue #62), which Philip approves one by one.
 - Contrast only with the general habit: "applying to hundreds of jobs", "spray and pray", "auto-apply bots", "mass-apply tools". Keep it calm and never mock anyone.
@@ -427,6 +458,8 @@ Cut on sight in final copy (fine only inside a quoted "bad message" example bein
 - [ ] Every Instagram image or carousel passes the feed safe area (§9b). No expand step: Buffer publishes the full 4:5 (§5).
 - [ ] `library.json` matches posts.md: `node scripts/check-library.mjs` passes before the push.
 - [ ] Re-read for banned phrases and em-dashes.
+- [ ] The eight writing checks in §10 (HQ, Dec 2): cold open, the moment not the feeling, the any-coach test, no habit threes, no bow, the reader taking action, one line worth saving, build then land.
+- [ ] "Instead of / Write" posts (§4) say "instead-of" in their notes, use the heads "Instead of" and "Write", and never promise replies.
 
 ## 13. What worked (filled from HQ's numbers)
 
