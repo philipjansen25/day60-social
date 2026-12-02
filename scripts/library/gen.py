@@ -72,6 +72,12 @@ FB_BASE = ("Post on the Day60 Facebook Page in Meta Business Suite. The link sta
            "Add each image's alt text.")
 
 
+def bare_url(v):
+    """The link field holds the URL alone, as it appears in the post text (HQ, Dec 2): no backticks, no prose."""
+    m = re.search(r"`(https?://[^`\s]+)`", v or "")
+    return m.group(1) if m else (v or "")
+
+
 def entry(week, pid, **kw):
     sec = section(week, pid)
     e = {"id": kw.get("id", f"{week}-{pid}"), "week": week, "channel": kw["channel"], "topic": "day60",
@@ -82,9 +88,9 @@ def entry(week, pid, **kw):
         fc = bullet(sec, "First comment:") or ""
         e["firstComment"] = kw.get("firstComment", fc)
     if "link" in kw:
-        e["link"] = kw["link"]
+        e["link"] = bare_url(kw["link"])
     elif kw["channel"] == "facebook":
-        e["link"] = bullet(sec, "Link:") or ""
+        e["link"] = bare_url(bullet(sec, "Link:") or "")
     elif kw["channel"] == "instagram":
         e["link"] = BIO
     if kw.get("guide"):  # guide of the week (HQ, Nov 19): the slug HQ counts guide readers against
@@ -295,7 +301,7 @@ BACKFILL = [
           notes="Add the image's alt text (in the Instagram app: Advanced settings, then Accessibility). Captions can't hold clickable links; the bio link stays as it is. Draft."),
     entry(W02, "FB-PH", id="2026-w49-FB-PH", channel="facebook", date="2027-01-19", time="07:28", status="approved",  # cut Nov 19, restored the same day (Philip: Facebook 3 a week)
           title="Product Hunt launch day", format="image",
-          link="https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w02&utm_content=product-hunt",
+          link="https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w49-FB-PH",  # the URL in its text (3aday since Nov 30)
           files=[{"path": "product-hunt/ig_launch_day.png", "alt": ph_alt}],
           notes=FB_BASE + " The text also needs the Product Hunt launch link, a placeholder until it exists. Draft."),
     # A text post from Nov 19 (HQ: no more LinkedIn PDFs, no link). The v2 PDF stays in the repo.

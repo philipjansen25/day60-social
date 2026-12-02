@@ -8,7 +8,7 @@ Prices: Philip, Nov 30, via HQ: a sprint is $179 (under $3 a day) and a re-sprin
 
 Philip launches on Product Hunt himself at 12:01 AM Pacific (2:01 AM Central). These three posts use one week-2 slot on each platform and ask for honest feedback, never upvotes. Gallery, thumbnail and Philip's copy file: `product-hunt/` (see its README).
 
-They keep the library ids they had in week 49 (`2026-w49-LI-PH`, `2026-w49-IG-PH`, `2026-w49-FB-PH`), because `library.json` keys on the id. Their UTM links now say `utm_campaign=2027-w02`; no other words changed.
+They keep the library ids they had in week 49 (`2026-w49-LI-PH`, `2026-w49-IG-PH`, `2026-w49-FB-PH`), because `library.json` keys on the id. FB-PH's link carries `utm_campaign=3aday` (the $3-a-day push, HQ, Nov 30). They stay filed here, in week 2, after the move to Tue Jan 19 (week 3), as do LI-45min (Fri Jan 22) below and the other launch posts one file early in weeks 1, 3 and 4: the ids and files don't move.
 
 | Platform | Weekly cap | Week 2 so far |
 | --- | --- | --- |

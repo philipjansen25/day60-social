@@ -322,6 +322,12 @@ for (const p of toPost) {
     if (!new RegExp(`^https://getday60\\.com/try\\?utm_source=${p.channel}&utm_medium=social&utm_campaign=`).test(last)) err(p.id, `Day60 ${p.channel} post does not end with the utm-tagged /try link (HQ, Nov 30)`);
   }
 }
+// The link field holds one bare URL, the one in a Facebook or LinkedIn post's text (HQ, Dec 2): no backticks, no prose.
+for (const p of toPost) {
+  if (!p.link) continue;
+  if (!/^https?:\/\/\S+$/.test(p.link)) err(p.id, `link field is not a bare URL: ${p.link.slice(0, 60)}`);
+  else if (p.channel !== 'instagram' && !p.text.includes(p.link)) err(p.id, `link field is not the URL in the text: ${p.link.slice(0, 70)}`);
+}
 for (const [k, ids] of perDay) if (ids.length > 1) err(ids.join(', '), `two posts on ${k}: one post a day on each platform (Philip, Nov 27)`);
 // The $3-a-day push (HQ, Nov 30): no price in any post before Dec 15; the old prices ($79, $39) are gone; no coffee
 // price lines; a post that names the new price carries utm_campaign=3aday on every getday60.com link.
