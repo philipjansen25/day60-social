@@ -1,5 +1,6 @@
 """The $3-a-day push (HQ, Mon Nov 30, from Philip's new prices: $179 sprint, $59 re-sprint from the paid launch).
 Dates moved one week (Philip via HQ, Dec 1): paid launch Tue Jan 12, Product Hunt Tue Jan 19.
+Then (Philip via HQ, Dec 2): paid launch Mon Jan 11; LinkedIn's launch post stays Tue Jan 12 (Monday is an H day).
 
 Drafts for HQ to review by Fri Dec 11, in the library only, not Buffer. Text comes from the "$3-a-day push" sections of
 2027-01/wk01 to wk04 posts.md byte for byte (entry() reads it); the art from 2027-01/wk01/build_3aday.py.
@@ -13,7 +14,7 @@ F = "2027-01/wk01"
 DRAFT = "Draft for HQ (Social, Nov 30): the $3-a-day push. HQ reviews by Fri Dec 11. Library only, not Buffer, until HQ approves."
 RULES = ('The line: "60 days. Under $3 a day." Every getday60.com link carries utm_campaign=3aday, with the post id as '
          'utm_content (HQ, Nov 30). No price comparisons and no coffee lines.')
-FREE1 = "[VERIFY] One job free with no card after Jan 12 is decision 5 in the paid launch plan (HQ's pick, on at 1 job)."
+FREE1 = "[VERIFY] One job free with no card after Jan 11 is decision 5 in the paid launch plan (HQ's pick, on at 1 job)."
 LI_N = ["Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.",
         "No first comment: Buffer's plan doesn't allow one (HQ, Nov 19).",
         'Tag Day60: the first "Day60" in the text, page 144030699 (Philip, Nov 26; linkedin-company-ids.md).',
@@ -33,7 +34,7 @@ AFTER = ("Launch lanes (HQ, Dec 2): Jan 12, 15, 22, 26, 29 and Feb 2 on LinkedIn
          "The benched posts sit after them (batch_w49lanes.py).")
 
 NOTES_3A = {
-    "2027-w01-LI-charging": LI_N + [DRAFT, RULES, "Launch day, Tue Jan 12 (Philip via HQ, Dec 1; was Tue Jan 5). Monday is an H day (Philip, Nov 27).",
+    "2027-w01-LI-charging": LI_N + [DRAFT, RULES, "LinkedIn's launch post, Tue Jan 12. The paid launch is Mon Jan 11 (Philip via HQ, Dec 2; it was Tue Jan 12, and Tue Jan 5 before that), but Monday is an H day on LinkedIn (Philip, Nov 27), so the text says \"As of January 11\", not \"from today\" (HQ, Dec 2).",
                                     "Goes out only after Phil tells HQ \"paid is live\". Phil's two or three sentences on why Day60 "
                                     "starts charging go after \"One time, no subscription.\"; without them this text is the fallback.", FREE1],
     "2027-w01-LI-buys": LI_N + [DRAFT, RULES, "The text version of the \"What under $3 a day buys\" carousel. Follow-ups in playbook §1's words."],
@@ -41,10 +42,10 @@ NOTES_3A = {
     "2027-w03-LI-math": LI_N + [DRAFT, RULES, AFTER],
     "2027-w03-LI-onejob": LI_N + [DRAFT, RULES, AFTER, FREE1],
     "2027-w04-LI-resprint": LI_N + [DRAFT, RULES, AFTER, "[VERIFY] Free sprinters can buy the $59 re-sprint once #1135 is live (plan: by Dec 14)."],
-    "2027-w01-IG-startfree": IG_CAR + [DRAFT, RULES, "Last free day: uses only HQ's two Dec 15 to Jan 4 lines. If the switch moves, this post moves or comes out."],
-    "2027-w01-FB-startfree": FB_CAR + [DRAFT, RULES, "Same slides as IG-startfree. If the switch moves, this post moves or comes out."],
-    "2027-w01-IG-buys": IG_CAR + [DRAFT, RULES, FREE1],
-    "2027-w01-FB-buys": FB_CAR + [DRAFT, RULES, "Same slides as IG-buys.", FREE1],
+    "2027-w01-IG-startfree": IG_CAR + [DRAFT, RULES, "Last call, Sun Jan 10, the day before the paid launch (HQ, Dec 2). Uses only HQ's two Dec 15 to Jan 10 lines. If the switch moves, this post moves or comes out."],
+    "2027-w01-FB-startfree": FB_CAR + [DRAFT, RULES, "Same slides as IG-startfree. Last call, Sun Jan 10 (HQ, Dec 2). If the switch moves, this post moves or comes out."],
+    "2027-w01-IG-buys": IG_CAR + [DRAFT, RULES, "Launch day, Mon Jan 11 (Philip via HQ, Dec 2).", FREE1],
+    "2027-w01-FB-buys": FB_CAR + [DRAFT, RULES, "Same slides as IG-buys. Launch day, Mon Jan 11 (Philip via HQ, Dec 2).", FREE1],
     "2027-w01-IG-reel": IG_REEL + [DRAFT, RULES, "The vertical cut of IG-buys (HQ, Nov 30). Mint cover, so the grid doesn't run lime two days in a row. "
                                    "TikTok gets the same MP4 when HQ says TikTok is connected.", FREE1],
     "2027-w01-FB-reel": FB_REEL + [DRAFT, RULES, "Same video as IG-reel.", FREE1],
@@ -78,8 +79,9 @@ def _car(pid, stem):
     alts = _alts(pid)
     assert len(alts) == 6, pid
     fb = pid.split("-")[2] == "FB"
-    v2 = lambda k: "_v2" if (stem, k) in (("p02_buys", 2),  # HQ, Dec 1: "when Day60 can find one"
-                                          ("p01_startfree", 1), ("p01_startfree", 5), ("p01_startfree", 6)) else ""  # Dec 2: January 12
+    v2 = lambda k: ("_v2" if (stem, k) == ("p02_buys", 2)  # HQ, Dec 1: "when Day60 can find one"
+                   else "_v3" if (stem, k) in (("p01_startfree", 1), ("p01_startfree", 5), ("p01_startfree", 6))  # Dec 2: January 11
+                   else "")
     return [{"path": f"{F}/{stem}_{k}{'_fb' if fb and k == 6 else ''}{v2(k)}.png", "alt": alts[k - 1]} for k in range(1, 7)]
 
 
@@ -98,16 +100,16 @@ def specs(entry, one):
     reel = lambda ch, pid, time: entry("2027-w01", pid, channel=ch, date="2027-01-13", time=time, title="Under $3 a day, Reel cut",
                                        format="video", files=_reel(f"2027-w01-{pid}"), **d)
     return [
-        li("2027-w01", "LI-charging", "2027-01-12", "11:32", "From today, a sprint is $179"),
+        li("2027-w01", "LI-charging", "2027-01-12", "11:32", "A sprint is now $179"),
         li("2027-w01", "LI-buys", "2027-01-15", "12:22", "What under $3 a day buys"),
         li("2027-w02", "LI-45min", "2027-01-22", "12:43", "Where the 45 minutes go"),
         li("2027-w03", "LI-math", "2027-01-26", "09:01", "$2.98 a day"),
         li("2027-w03", "LI-onejob", "2027-01-29", "12:37", "Prove it on one job"),
         li("2027-w04", "LI-resprint", "2027-02-02", "12:43", "Re-sprint: under $1 a day"),
-        car("instagram", "IG-startfree", "2027-01-11", "19:41", "Free sprints end January 12", "p01_startfree"),
-        car("facebook", "FB-startfree", "2027-01-11", "22:22", "Free sprints end January 12", "p01_startfree"),
-        car("instagram", "IG-buys", "2027-01-12", "15:12", "What under $3 a day buys", "p02_buys"),
-        car("facebook", "FB-buys", "2027-01-12", "08:06", "What under $3 a day buys", "p02_buys"),
+        car("instagram", "IG-startfree", "2027-01-10", "19:41", "Free sprints end January 11", "p01_startfree"),
+        car("facebook", "FB-startfree", "2027-01-10", "22:22", "Free sprints end January 11", "p01_startfree"),
+        car("instagram", "IG-buys", "2027-01-11", "15:12", "What under $3 a day buys", "p02_buys"),
+        car("facebook", "FB-buys", "2027-01-11", "08:06", "What under $3 a day buys", "p02_buys"),
         reel("instagram", "IG-reel", "15:52"),
         reel("facebook", "FB-reel", "08:23"),
         car("instagram", "IG-45min", "2027-01-15", "22:56", "45 minutes a day", "p04_45min"),
@@ -123,9 +125,9 @@ DATED = ["2026-w51-LI-firstline", "2026-w47-IG-firstjob-r2", "2026-w51-IG-phonet
 def apply(SPECS):
     by = {e["id"]: e for e in SPECS}
     for i in DATED:
-        by[i]["notes"] += ("\n$3-a-day push (HQ, Nov 30): the dated line now reads \"Free sprints end January 12. Start yours now and "
-                           "keep all 60 days.\" and adds \"From January 12, a sprint is $179. Under $3 a day.\" (HQ's two lines for "
-                           "Dec 15 to Jan 11; the date moved from January 5 on Dec 2). The try link carries utm_campaign=3aday, the post id as utm_content. Re-approved as written by HQ (Nov 30).")
+        by[i]["notes"] += ("\n$3-a-day push (HQ, Nov 30): the dated line now reads \"Free sprints end January 11. Start yours now and "
+                           "keep all 60 days.\" and adds \"From January 11, a sprint is $179. Under $3 a day.\" (HQ's two lines for "
+                           "Dec 15 to Jan 10; the date moved from January 5 to 12 on Dec 2, then to 11 the same day). The try link carries utm_campaign=3aday, the post id as utm_content. Re-approved as written by HQ (Nov 30).")
     for i in ("2026-w49-IG-PH", "2026-w49-FB-PH"):
         by[i]["notes"] += "\nNew price (HQ, Nov 30): \"$79\" became \"$179, one time. Under $3 a day.\""
     by["2026-w49-FB-PH"]["notes"] += " The try link carries utm_campaign=3aday, the post id as utm_content."

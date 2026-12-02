@@ -1,10 +1,10 @@
 """The $3-a-day push (HQ, Mon Nov 30, from Philip's new prices: $179 sprint, $59 re-sprint from the paid launch;
-the launch moved from Jan 5 to Tue Jan 12 and Product Hunt to Tue Jan 19, Philip via HQ, Dec 1).
+the launch moved from Jan 5 to Tue Jan 12 and Product Hunt to Tue Jan 19, Philip via HQ, Dec 1; then to Mon Jan 11, Philip via HQ, Dec 2).
 Drafts for HQ to review by Dec 11. Library only, not Buffer.
 
-2027-01/wk01/p01_startfree_1-6.png   1080x1350  Mon Jan 11  "Free sprints end January 12. Start yours now and keep all 60 days."
-  (slides 1, 5 and 6 name the date: their _v2 files say January 12; the first files said January 5)
-2027-01/wk01/p02_buys_1-6.png        1080x1350  Tue Jan 12  "What under $3 a day buys", Day 1 to Day 60
+2027-01/wk01/p01_startfree_1-6.png   1080x1350  Sun Jan 10  "Free sprints end January 11. Start yours now and keep all 60 days."
+  (slides 1, 5 and 6 name the date: their _v3 files say January 11, the _v2 files January 12, the first files January 5)
+2027-01/wk01/p02_buys_1-6.png        1080x1350  Mon Jan 11  "What under $3 a day buys", Day 1 to Day 60
 2027-01/wk01/p03_buys_reel.mp4       1080x1920  Wed Jan 13  the vertical cut of p02 for Instagram and Facebook Reels (TikTok later)
   v2 (HQ, Dec 1): p02_buys_2_v2.png and p03_buys_reel_v2.mp4 say "A verified work email when Day60 can find one."
   (was "finds one"). The first files stay in the repo; the cover (scene 1) didn't change, so p03_buys_reel_cover.png stays.
@@ -52,9 +52,9 @@ def rows(items):
 
 
 V2 = {"p02_buys_2": "p02_buys_2_v2",  # HQ, Dec 1: "when Day60 can find one"
-      # HQ, Dec 2: the launch moved to January 12
-      "p01_startfree_1": "p01_startfree_1_v2", "p01_startfree_5": "p01_startfree_5_v2",
-      "p01_startfree_6": "p01_startfree_6_v2", "p01_startfree_6_fb": "p01_startfree_6_fb_v2"}
+      # HQ, Dec 2: the launch moved to January 12 (_v2), then to Monday, January 11 (_v3, Philip via HQ, Dec 2)
+      "p01_startfree_1": "p01_startfree_1_v3", "p01_startfree_5": "p01_startfree_5_v3",
+      "p01_startfree_6": "p01_startfree_6_v3", "p01_startfree_6_fb": "p01_startfree_6_fb_v3"}
 
 
 def save(name, html, w=1080, h=1350):
@@ -126,10 +126,10 @@ def carousel(stem, slides, fb_cta):
 FOUR = rows(["The hiring manager", "Their boss", "An internal champion", "The recruiter"])
 FB_CTA = "Try one job free: getday60.com"
 
-# ---------- C3 · Mon Jan 11 · Start free, keep all 60 days (coral) ----------
+# ---------- C3 · Sun Jan 10 · Start free, keep all 60 days (coral) ----------
 carousel("p01_startfree", [
-    ("cover", dict(g="coral", sticker_html=stk("Before January 12", WHITE, 72, 72),
-                   title_html='Free sprints end <span class="fill" style="white-space:nowrap">January 12.</span>',
+    ("cover", dict(g="coral", sticker_html=stk("Before January 11", WHITE, 72, 72),
+                   title_html='Free sprints end <span class="fill" style="white-space:nowrap">January 11.</span>',
                    sub="Start yours now and keep all 60 days.", pose="running", swipe_bg=WHITE)),
     ("inner", dict(label="Today", label_bg=PINK, head="Start a free sprint.",
                    card_html="Paste one job link. Day60 finds the 4 people closest to the hire.", pose="pointing")),
@@ -138,13 +138,13 @@ carousel("p01_startfree", [
     ("inner", dict(label="When they're due", label_bg=PINK, head="Follow-ups. Then stop.",
                    card_html=rows(["Day 2: a connection note", "Day 7: one follow-up", "3 touches per person"]),
                    pose="thinking", small="Counted from your first note.")),
-    ("inner", dict(label="From January 12", label_bg=MINT, head="A sprint is $179. Under $3 a day.",
+    ("inner", dict(label="From January 11", label_bg=MINT, head="A sprint is $179. Under $3 a day.",
                    card_html="A free sprint you start before then keeps all 60 days.", pose="waiting")),
-    ("end", dict(top_html="Free sprints end January 12.", card_title="Start yours now", card_sub="and keep all 60 days.",
+    ("end", dict(top_html="Free sprints end January 11.", card_title="Start yours now", card_sub="and keep all 60 days.",
                  cta="Link in bio.")),
 ], "Start free: getday60.com")
 
-# ---------- C1 · Tue Jan 12 · What under $3 a day buys (lime) ----------
+# ---------- C1 · Mon Jan 11 · What under $3 a day buys (lime) ----------
 BUYS = [
     ("cover", dict(g="lime", sticker_html=stk("60-day sprint", WHITE, 72, 72),
                    title_html='What <span class="fill" style="white-space:nowrap">under $3 a day</span> buys.',

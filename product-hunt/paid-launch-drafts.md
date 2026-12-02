@@ -2,6 +2,8 @@
 
 **Prices: Philip, Nov 30, via HQ: $179 sprint, $59 re-sprint.** This file keeps the Nov 27 drafts as sent; the live text is in `launch-day-copy.txt` and the posts.md files, updated to the new prices. The LinkedIn plan in part b is replaced by the $3-a-day drafts (playbook §1) and Philip's weekday lanes.
 
+**Dates now (Philip via HQ, Dec 2):** the paid launch is Mon Jan 11, 2027 (it was Tue Jan 5, then Tue Jan 12). LinkedIn's launch post stays Tue Jan 12 because Monday is an H day; Facebook and Instagram launch on Mon Jan 11, with their last call on Sun Jan 10 and LinkedIn's on Fri Jan 8. Product Hunt is Tue Jan 19. The dated lines read "Free sprints end January 11. Start yours now and keep all 60 days." and "From January 11, a sprint is $179. Under $3 a day." The dates below are the drafts as sent.
+
 **Status (HQ, Nov 27): all three parts approved with changes.**
 - Part a is now in `launch-day-copy.txt` and `2027-01/wk02/posts.md`. Those files are the live text; the part a text below is the draft as sent. HQ kept the approved tagline. The maker comment goes to Phil to read in the week of Dec 14.
 - Part b: write all 11 LinkedIn posts and the fallbacks for the story posts by Sun Dec 13, 8 PM CT. Jan 4 waits for Phil's own sentences; its fallback holds the slot. Jan 13 is written on the evening of Jan 12.

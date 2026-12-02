@@ -223,7 +223,7 @@ Day60 finds the 4 people closest to the hire for one job and drafts a first note
 
 Which job will you start with tomorrow?
 
-Free sprints end January 12. Start yours now.
+Free sprints end January 11. Start yours now.
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w53-LI-plan
 
 #jobsearch #careeradvice #networking
@@ -277,7 +277,7 @@ Write the answer down. It's the best material you'll have for your thank-you not
 
 Today: write one question for your next interview, or the next one you hope to get.
 
-Day60 finds the 4 people closest to the hire for one job. Free sprints end January 12. Start yours now and keep all 60 days. From January 12, a sprint is $179. Under $3 a day. Link in bio.
+Day60 finds the 4 people closest to the hire for one job. Free sprints end January 11. Start yours now and keep all 60 days. From January 11, a sprint is $179. Under $3 a day. Link in bio.
 
 #day60 #jobsearch #interviewtips #careertips #jobsearchtips
 ```
@@ -368,7 +368,7 @@ Five good jobs beat fifty applications you don't remember sending.
 
 Today: write the list. Just the list.
 
-Paste one job link and Day60 shows you the 4 people closest to the hire. Free sprints end January 12. Start yours now and keep all 60 days. From January 12, a sprint is $179. Under $3 a day. Link in bio.
+Paste one job link and Day60 shows you the 4 people closest to the hire. Free sprints end January 11. Start yours now and keep all 60 days. From January 11, a sprint is $179. Under $3 a day. Link in bio.
 
 #day60 #jobsearch #jobsearchtips #careertips #networking
 ```
@@ -414,8 +414,8 @@ Those three notes become the strongest resume bullets and the best interview sto
 Share this with someone who's looking.
 
 Today: write the first one.
-Free sprints end January 12. Start yours now and keep all 60 days.
-From January 12, a sprint is $179. Under $3 a day.
+Free sprints end January 11. Start yours now and keep all 60 days.
+From January 11, a sprint is $179. Under $3 a day.
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w53-FB-yearlist
 
 #jobsearch #day60 #resumetips
@@ -555,8 +555,8 @@ Write the answer down. It's the best material for the thank-you note and the nex
 Share this with someone who's looking.
 
 Today: write one question for the next interview.
-Free sprints end January 12. Start yours now and keep all 60 days.
-From January 12, a sprint is $179. Under $3 a day.
+Free sprints end January 11. Start yours now and keep all 60 days.
+From January 11, a sprint is $179. Under $3 a day.
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w53-FB-question
 
 #jobsearch #day60 #interviewtips

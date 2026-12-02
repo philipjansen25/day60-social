@@ -65,42 +65,42 @@ Today: pick the one job you want most and tailor your resume to it.
 
 ## The $3-a-day push · drafts for HQ (Social, Mon Nov 30)
 
-HQ, Nov 30, from Philip's new prices: a sprint is $179 and a re-sprint $59 from the paid launch, now Tue Jan 12 (Product Hunt Tue Jan 19; Philip via HQ, Dec 1; they were Jan 5 and Jan 12). The line is "60 days. Under $3 a day." Drafts for HQ to review by Fri Dec 11, in the library only, not Buffer. Every link carries utm_campaign=3aday, with the post id as utm_content so HQ can still count each post. Plan: https://claude.ai/artifact/3YyGHerGh9N32FYv2PYXtR ("The $3-a-day push"). Art: `2027-01/wk01/build_3aday.py`.
+HQ, Nov 30, from Philip's new prices: a sprint is $179 and a re-sprint $59 from the paid launch, now Mon Jan 11 (Philip via HQ, Dec 2; it was Tue Jan 12, and Jan 5 before that. Product Hunt Tue Jan 19). LinkedIn's launch post stays Tue Jan 12: Monday is an H day. The line is "60 days. Under $3 a day." Drafts for HQ to review by Fri Dec 11, in the library only, not Buffer. Every link carries utm_campaign=3aday, with the post id as utm_content so HQ can still count each post. Plan: https://claude.ai/artifact/3YyGHerGh9N32FYv2PYXtR ("The $3-a-day push"). Art: `2027-01/wk01/build_3aday.py`.
 
-### IG-startfree · Mon Jan 11 · 7:41 PM · DRAFT (Social, Nov 30) · $3-A-DAY PUSH: FREE SPRINTS END JANUARY 5
+### IG-startfree · Sun Jan 10 · 7:41 PM · DRAFT (Social, Nov 30) · $3-A-DAY PUSH: FREE SPRINTS END JANUARY 11
 - Status: DRAFT for HQ (Social, Nov 30). Library only, not Buffer, until HQ approves.
-- Carousel (6): `2027-01/wk01/p01_startfree_1_v2.png`, `2027-01/wk01/p01_startfree_2.png`, `2027-01/wk01/p01_startfree_3.png`, `2027-01/wk01/p01_startfree_4.png`, `2027-01/wk01/p01_startfree_5_v2.png`, `2027-01/wk01/p01_startfree_6_v2.png`. Each 1080x1350, safe-area check passed at render.
-- Alt text (per slide): 1 "Free sprints end January 12. Start yours now and keep all 60 days." · 2 "Step 1, today: start a free sprint. Paste one job link and Day60 finds the 4 people closest to the hire." · 3 "Step 2: a short note to each, in your voice. Tick checks every draft. You send every message." · 4 "Step 3: follow-ups when due. Day 2 a connection note, day 7 one follow-up. 3 touches per person." · 5 "Step 4: from January 12, a sprint is $179. Under $3 a day. A free sprint started before then keeps all 60 days." · 6 "Free sprints end January 12. Start yours now and keep all 60 days. Link in bio."
+- Carousel (6): `2027-01/wk01/p01_startfree_1_v3.png`, `2027-01/wk01/p01_startfree_2.png`, `2027-01/wk01/p01_startfree_3.png`, `2027-01/wk01/p01_startfree_4.png`, `2027-01/wk01/p01_startfree_5_v3.png`, `2027-01/wk01/p01_startfree_6_v3.png`. Each 1080x1350, safe-area check passed at render.
+- Alt text (per slide): 1 "Free sprints end January 11. Start yours now and keep all 60 days." · 2 "Step 1, today: start a free sprint. Paste one job link and Day60 finds the 4 people closest to the hire." · 3 "Step 2: a short note to each, in your voice. Tick checks every draft. You send every message." · 4 "Step 3: follow-ups when due. Day 2 a connection note, day 7 one follow-up. 3 touches per person." · 5 "Step 4: from January 12, a sprint is $179. Under $3 a day. A free sprint started before then keeps all 60 days." · 6 "Free sprints end January 11. Start yours now and keep all 60 days. Link in bio."
 - Ground: coral cover; inner slides cream; slide 6 ink.
 - Link: the bio link stays /try. "Link in bio" in the caption (HQ, Nov 30).
 
 ```
-Free sprints end January 12. Start yours now and keep all 60 days.
+Free sprints end January 11. Start yours now and keep all 60 days.
 
 Today is the last day to start a Day60 sprint for free. Paste one job link, and Day60 finds the 4 people closest to the hire, with a verified work email when it can find one. It drafts a short note to each in your voice. Tick checks every draft. You send every message.
 
-From January 12, a sprint is $179. Under $3 a day. A free sprint you start today keeps all 60 days.
+From January 11, a sprint is $179. Under $3 a day. A free sprint you start today keeps all 60 days.
 
 Start yours today. Link in bio.
 
 #day60 #jobsearch #jobsearchtips #careertips #networking
 ```
 
-### FB-startfree · Mon Jan 11 · 10:22 PM · DRAFT (Social, Nov 30) · $3-A-DAY PUSH: FREE SPRINTS END JANUARY 5
+### FB-startfree · Sun Jan 10 · 10:22 PM · DRAFT (Social, Nov 30) · $3-A-DAY PUSH: FREE SPRINTS END JANUARY 11
 - Status: DRAFT for HQ (Social, Nov 30). Library only, not Buffer, until HQ approves.
-- Carousel (6): `2027-01/wk01/p01_startfree_1_v2.png`, `2027-01/wk01/p01_startfree_2.png`, `2027-01/wk01/p01_startfree_3.png`, `2027-01/wk01/p01_startfree_4.png`, `2027-01/wk01/p01_startfree_5_v2.png`, `2027-01/wk01/p01_startfree_6_fb_v2.png`. Each 1080x1350, safe-area check passed at render.
-- Alt text (per slide): 1 "Free sprints end January 12. Start yours now and keep all 60 days." · 2 "Step 1, today: start a free sprint. Paste one job link and Day60 finds the 4 people closest to the hire." · 3 "Step 2: a short note to each, in your voice. Tick checks every draft. You send every message." · 4 "Step 3: follow-ups when due. Day 2 a connection note, day 7 one follow-up. 3 touches per person." · 5 "Step 4: from January 12, a sprint is $179. Under $3 a day. A free sprint started before then keeps all 60 days." · 6 "Free sprints end January 12. Start yours now and keep all 60 days. Start free at getday60.com."
+- Carousel (6): `2027-01/wk01/p01_startfree_1_v3.png`, `2027-01/wk01/p01_startfree_2.png`, `2027-01/wk01/p01_startfree_3.png`, `2027-01/wk01/p01_startfree_4.png`, `2027-01/wk01/p01_startfree_5_v3.png`, `2027-01/wk01/p01_startfree_6_fb_v3.png`. Each 1080x1350, safe-area check passed at render.
+- Alt text (per slide): 1 "Free sprints end January 11. Start yours now and keep all 60 days." · 2 "Step 1, today: start a free sprint. Paste one job link and Day60 finds the 4 people closest to the hire." · 3 "Step 2: a short note to each, in your voice. Tick checks every draft. You send every message." · 4 "Step 3: follow-ups when due. Day 2 a connection note, day 7 one follow-up. 3 touches per person." · 5 "Step 4: from January 12, a sprint is $179. Under $3 a day. A free sprint started before then keeps all 60 days." · 6 "Free sprints end January 11. Start yours now and keep all 60 days. Start free at getday60.com."
 - Ground: coral cover; inner slides cream; slide 6 ink.
 - Slide 6 is the Facebook copy: it names getday60.com instead of "Link in bio".
 - Link: `https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2027-w01-FB-startfree`
 - The link is the last line before the hashtags.
 
 ```
-Free sprints end January 12. Start yours now and keep all 60 days.
+Free sprints end January 11. Start yours now and keep all 60 days.
 
 If you or someone you know is looking for work, today is the last day to start a Day60 sprint for free. Paste one job link, and Day60 finds the 4 people closest to the hire, with a verified work email when it can find one. It drafts a short note to each in your voice. Tick checks every draft. You send every message.
 
-From January 12, a sprint is $179. Under $3 a day. A free sprint you start today keeps all 60 days.
+From January 11, a sprint is $179. Under $3 a day. A free sprint you start today keeps all 60 days.
 
 Start yours today:
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2027-w01-FB-startfree
@@ -108,17 +108,17 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3ada
 #jobsearch #day60 #careeradvice
 ```
 
-### LI-charging · Tue Jan 12 · 11:32 AM · DRAFT (Social, Nov 30) · $3-A-DAY PUSH: FROM TODAY, A SPRINT IS $179
+### LI-charging · Tue Jan 12 · 11:32 AM · DRAFT (Social, Nov 30) · $3-A-DAY PUSH: AS OF JANUARY 11, A SPRINT IS $179
 - Status: DRAFT for HQ (Social, Nov 30). Library only, not Buffer, until HQ approves.
 - Lane: Day60 (Tue and Fri, Philip, Nov 27). Text only.
 - Tags: Day60, the first "Day60" (page 144030699).
 - Link: the try link on its own last line before the hashtags, utm_campaign=3aday (HQ, Nov 30), utm_content = the post id.
 - **Phil's sentences:** the plan has Phil write two or three sentences on why Day60 starts charging (week of Dec 14). They go after "One time, no subscription." Without them, the post stands as written: it's the fallback.
-- **Launch day, Tue Jan 12** (Philip via HQ, Dec 1; it was Tue Jan 5, and Mon Jan 4 before that). Monday is an H day on LinkedIn (Philip, Nov 27). It goes out only after Phil tells HQ "paid is live"; if the switch slips, this post slips with it.
-- [VERIFY] One job free with no card after Jan 12: decision 5 in the plan (HQ's pick, on at 1 job).
+- **LinkedIn's launch post, Tue Jan 12.** The paid launch is Mon Jan 11 (Philip via HQ, Dec 2; it was Tue Jan 12, Tue Jan 5 and Mon Jan 4 before that), but Monday is an H day on LinkedIn (Philip, Nov 27). So the text says "As of January 11" where it said "From today", and "before January 11" where it said "before today" (HQ, Dec 2: it can't say "from today" on the 12th). It goes out only after Phil tells HQ "paid is live"; if the switch slips, this post slips with it.
+- [VERIFY] One job free with no card after Jan 11: decision 5 in the plan (HQ's pick, on at 1 job).
 
 ```
-From today, a Day60 sprint is $179.
+As of January 11, a Day60 sprint is $179.
 
 60 days. Under $3 a day. One time, no subscription.
 
@@ -126,7 +126,7 @@ Here's what it buys. Paste a job link, and Day60 finds the four people closest t
 
 Up to 3 new jobs a day, in under 45 minutes a day.
 
-If you started a free sprint before today, you keep all 60 days.
+If you started a free sprint before January 11, you keep all 60 days.
 
 Not sure yet? Try it on one real job first. That part stays free.
 
@@ -137,7 +137,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 #jobsearch #careeradvice #hiring
 ```
 
-### IG-buys · Tue Jan 12 · 3:12 PM · DRAFT (Social, Nov 30) · $3-A-DAY PUSH: WHAT UNDER $3 A DAY BUYS
+### IG-buys · Mon Jan 11 · 3:12 PM · DRAFT (Social, Nov 30) · $3-A-DAY PUSH: WHAT UNDER $3 A DAY BUYS
 - Status: DRAFT for HQ (Social, Nov 30). Library only, not Buffer, until HQ approves.
 - Carousel (6): `2027-01/wk01/p02_buys_1.png`, `2027-01/wk01/p02_buys_2_v2.png`, `2027-01/wk01/p02_buys_3.png`, `2027-01/wk01/p02_buys_4.png`, `2027-01/wk01/p02_buys_5.png`, `2027-01/wk01/p02_buys_6.png`. Each 1080x1350, safe-area check passed at render.
 - Alt text (per slide): 1 "What under $3 a day buys: a Day60 sprint, Day 1 to Day 60, in six slides." · 2 "Day 1: paste a job link. Day60 finds the hiring manager, their boss, an internal champion and the recruiter." · 3 "Day 1: a short note to each, in your voice. Tick checks every draft. You send every message." · 4 "Follow-ups when due: day 2 a note to the hiring manager, day 7 one follow-up. 3 touches, never more." · 5 "Every day: up to 3 new jobs. Under 45 minutes a day, for 60 days." · 6 "60 days. Under $3 a day. $179, one time. No subscription. Try one job free. Link in bio."
@@ -162,7 +162,7 @@ Save this for the day you start.
 #day60 #jobsearch #jobsearchtips #careertips #networking
 ```
 
-### FB-buys · Tue Jan 12 · 8:06 AM · DRAFT (Social, Nov 30) · $3-A-DAY PUSH: WHAT UNDER $3 A DAY BUYS
+### FB-buys · Mon Jan 11 · 8:06 AM · DRAFT (Social, Nov 30) · $3-A-DAY PUSH: WHAT UNDER $3 A DAY BUYS
 - Status: DRAFT for HQ (Social, Nov 30). Library only, not Buffer, until HQ approves.
 - Carousel (6): `2027-01/wk01/p02_buys_1.png`, `2027-01/wk01/p02_buys_2_v2.png`, `2027-01/wk01/p02_buys_3.png`, `2027-01/wk01/p02_buys_4.png`, `2027-01/wk01/p02_buys_5.png`, `2027-01/wk01/p02_buys_6_fb.png`. Each 1080x1350, safe-area check passed at render.
 - Alt text (per slide): 1 "What under $3 a day buys: a Day60 sprint, Day 1 to Day 60, in six slides." · 2 "Day 1: paste a job link. Day60 finds the hiring manager, their boss, an internal champion and the recruiter." · 3 "Day 1: a short note to each, in your voice. Tick checks every draft. You send every message." · 4 "Follow-ups when due: day 2 a note to the hiring manager, day 7 one follow-up. 3 touches, never more." · 5 "Every day: up to 3 new jobs. Under 45 minutes a day, for 60 days." · 6 "60 days. Under $3 a day. $179, one time. No subscription. Try one job free at getday60.com."
