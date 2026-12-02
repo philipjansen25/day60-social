@@ -11,8 +11,8 @@ IG_N = ["Publishes through Buffer, automatically, on Instagram at 1080x1350 (no 
         "The image goes up with its alt text.", "No link in the caption; the bio link stays as it is."]
 FB_N = ["Publishes through Buffer, automatically, as the Day60 Facebook Page.",
         "The image goes up with its alt text.", "The link stays in the text, as written."]
-DRAFT = "Draft for HQ (Social, Wed Dec 2 top-up). Library only, not Buffer, until HQ approves."
-DATED = ("Names the launch date (Mon Jan 11): nothing goes to HQ for Buffer until HQ confirms the date (HQ, Dec 2). "
+DRAFT = "Drafted by Social (Wed Dec 2 top-up). Approved by HQ (Dec 2); LI-H-samescreen with HQ's quote fix (single quotes inside)."
+DATED = ("Names the launch date, Mon Jan 11, which HQ confirmed (Dec 2, Philip's pick): it goes into Buffer in a normal top-up as the cap allows. "
          "The two dated lines are HQ's, word for word; utm_campaign=3aday, utm_content = the post id.")
 H_N = ["H day. Entirely professional, H's own words and facts, from H's newsroom. Hashtags above the link; the article link ends the post (HQ, Nov 27)."]
 P_N = ["Pipeline best practices day. No link and no Day60 (playbook §4)."]
@@ -42,13 +42,13 @@ def specs(entry, one):
         ("2027-w01", "LI-moltsets", "2027-01-05", "10:38", "A job search isn't a sequence", "day60"),
         ("2027-w01", "LI-lastcall", "2027-01-08", "11:27", "Free sprints end January 11", "day60"),
     ]:
-        e = entry(w, pid, channel="linkedin", date=date, time=time, title=title, format="text", status="draft")
+        e = entry(w, pid, channel="linkedin", date=date, time=time, title=title, format="text", status="approved")
         e["topic"] = topic
         out.append(e)
     out += [
-        entry("2027-w01", "IG-instead", channel="instagram", date="2027-01-04", time="18:47", status="draft",
+        entry("2027-w01", "IG-instead", channel="instagram", date="2027-01-04", time="18:47", status="approved",
               title="Six lines to swap", format="image", files=one("2027-w01", "IG-instead", CARD)),
-        entry("2027-w01", "FB-instead", channel="facebook", date="2027-01-05", time="07:52", status="draft",
+        entry("2027-w01", "FB-instead", channel="facebook", date="2027-01-05", time="07:52", status="approved",
               title="Six lines to swap", format="image", files=one("2027-w01", "FB-instead", CARD)),
     ]
     return out

@@ -318,9 +318,9 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3ada
 
 ## Drafts for HQ, Wed Dec 2 top-up (Social): MoltSets, LinkedIn's last call, "Instead of / Write"
 
-All four name the launch date: nothing here goes to HQ for Buffer until HQ confirms the date (HQ, Dec 2).
+All four name the launch date. HQ confirmed Mon Jan 11 (Dec 2, Philip's pick), so they go into Buffer in the normal top-ups as the cap allows.
 
-### IG-instead · Mon Jan 4 · 6:47 PM · DRAFT (Social, Dec 2) · INSTEAD OF / WRITE
+### IG-instead · Mon Jan 4 · 6:47 PM · APPROVED (HQ, Dec 2) · INSTEAD OF / WRITE
 - Status: DRAFT for HQ (Social, Dec 2). Notes say "instead-of" (HQ compares its saves and shares).
 - Image: `2027-01/wk01/p06_insteadof_cobalt.png` (1080x1350, safe-area check passed at render). Grid: Jan 1 pink, Jan 2 lime, Jan 3 mint, Jan 4 cobalt.
 - Alt text: Instead of / Write: six weak lines struck out, each with what to write instead. Save this for your next note.
@@ -344,7 +344,7 @@ From January 11, a sprint is $179. Under $3 a day.
 #day60 #jobsearch #jobsearchtips #careertips #networking
 ```
 
-### FB-instead · Tue Jan 5 · 7:52 AM · DRAFT (Social, Dec 2) · INSTEAD OF / WRITE
+### FB-instead · Tue Jan 5 · 7:52 AM · APPROVED (HQ, Dec 2) · INSTEAD OF / WRITE
 - Status: DRAFT for HQ (Social, Dec 2). Notes say "instead-of".
 - Image: `2027-01/wk01/p06_insteadof_cobalt.png` (the card names no link, so Facebook uses it as it is).
 - Alt text: Instead of / Write: six weak lines struck out, each with what to write instead. Save this for your next note.
@@ -369,7 +369,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3ada
 #jobsearch #day60 #careeradvice
 ```
 
-### LI-moltsets · Tue Jan 5 · 10:38 AM · DRAFT (Social, Dec 2) · THE OPPOSITE OF A SALES SEQUENCE (MoltSets)
+### LI-moltsets · Tue Jan 5 · 10:38 AM · APPROVED (HQ, Dec 2) · THE OPPOSITE OF A SALES SEQUENCE (MoltSets)
 - Status: DRAFT for HQ (Social, Dec 2), as HQ asked (Philip's yes, Dec 2). The first open Day60 slot from Dec 15. Text only.
 - Angle (HQ): the opposite of a long cold email list. Day60 finds the four people closest to one hire and, with MoltSets, a verified work email when it can find one; the person writes a few real notes and sends them. No promise of an email for every person. No numbers about MoltSets.
 - Tags: MoltSets (113232052) and Day60 (144030699), first mentions, exact names. "Day60" appears once.
@@ -396,7 +396,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 #jobsearch #careeradvice #networking
 ```
 
-### LI-lastcall · Fri Jan 8 · 11:27 AM · DRAFT (Social, Dec 2) · LINKEDIN'S LAST CALL BEFORE THE PAID LAUNCH
+### LI-lastcall · Fri Jan 8 · 11:27 AM · APPROVED (HQ, Dec 2) · LINKEDIN'S LAST CALL BEFORE THE PAID LAUNCH
 - Status: DRAFT for HQ (Social, Dec 2). LinkedIn's last call is Fri Jan 8, since Sunday is a pipeline day (HQ, Dec 2). Text only.
 - "Before Monday" means Jan 11: if the launch date moves, this line moves with it.
 - Tags: Day60 (144030699), its first mention. "Day60" appears once.

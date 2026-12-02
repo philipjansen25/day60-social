@@ -563,7 +563,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 
 ## Drafts for HQ, Wed Dec 2 top-up (Social): H, pipeline and "Instead of / Write"
 
-### LI-H-showcase · Mon Dec 14 · 11:43 AM · DRAFT (Social, Dec 2) · THE H SHOWCASE (H)
+### LI-H-showcase · Mon Dec 14 · 11:43 AM · APPROVED (HQ, Dec 2) · THE H SHOWCASE (H)
 - Status: DRAFT for HQ (Social, Dec 2). H day (Monday). Entirely professional, H's own words and facts only.
 - Source: H's newsroom, "Introducing the H Showcase: what's being built with H agents" (Dec 1), read Dec 2. The newest article not yet posted. Quotes are word for word.
 - Tags: H Company (103833400), its first mention, exact name. GitHub, named in the article, isn't in the post. Link: the article, the body's last line, hashtags above it.
@@ -587,7 +587,7 @@ If you've built an agent that works on a screen, which project would you add?
 The full announcement: https://hcompany.ai/newsroom/h-showcase-computer-use-agents
 ```
 
-### LI-instead · Wed Dec 16 · 10:46 AM · DRAFT (Social, Dec 2) · INSTEAD OF / WRITE (pipeline)
+### LI-instead · Wed Dec 16 · 10:46 AM · APPROVED (HQ, Dec 2) · INSTEAD OF / WRITE (pipeline)
 - Status: DRAFT for HQ (Social, Dec 2). Pipeline lane (Wednesday), for sellers, in Phil's sales voice. No link, no Day60.
 - Format: "Instead of / Write" (playbook §4, HQ Dec 2), the pipeline version: weak and strong prospecting lines of our own. Notes say "instead-of".
 
@@ -619,9 +619,9 @@ Which line on the left did you send this week?
 #salesdevelopment #prospecting #coldemail
 ```
 
-### LI-H-samescreen · Thu Dec 17 · 11:58 AM · DRAFT (Social, Dec 2) · SAME SCREEN, TWO APPROACHES (H)
+### LI-H-samescreen · Thu Dec 17 · 11:58 AM · APPROVED (HQ, Dec 2, with the quote fix) · SAME SCREEN, TWO APPROACHES (H)
 - Status: DRAFT for HQ (Social, Dec 2). H day (Thursday). Entirely professional, H's own words and facts only.
-- Source: H's newsroom, "Same screen, two approaches: watching a script and an agent hit the same change" (Nov 10), read Dec 2. The next newest article not yet posted. Quotes are word for word; the two "What changed" lines are H's own sentences.
+- Source: H's newsroom, "Same screen, two approaches: watching a script and an agent hit the same change" (Nov 10), read Dec 2. The next newest article not yet posted. Quotes are word for word; the two "What changed" lines are H's own sentences. HQ's fix (Dec 2): the nested quote uses single quotes, 'Financials'.
 - Tags: H Company (103833400), its first mention, exact name. No other company is named. Link: the article, the body's last line, hashtags above it.
 
 ```
@@ -634,7 +634,7 @@ What changed:
 - The "Claimed amount" field moves from the right column to a new "Financials" tab.
 - The Approve button is renamed "Submit decision".
 
-The script looks for the field where it used to be, finds nothing, and the item goes to the exception queue. The agent "sees a "Financials" tab, opens it, and finds the amount."
+The script looks for the field where it used to be, finds nothing, and the item goes to the exception queue. The agent "sees a 'Financials' tab, opens it, and finds the amount."
 
 The piece also says: "It doesn't mean every bot should be replaced." And the agent "starts read-only, in a sandbox."
 

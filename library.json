@@ -2952,14 +2952,14 @@
     "topic": "h",
     "date": "2026-12-14",
     "time": "11:43",
-    "status": "draft",
+    "status": "approved",
     "title": "The H Showcase",
     "format": "text",
     "text": "\"Each project shows one piece of what computer-use agents can do today, and there's a lot more left to build.\"\n\nThat's H Company introducing the H Showcase, \"a public gallery of computer-use agents built with H.\"\n\nFrom the announcement:\n\n- \"It brings together projects from our hackathons, from people building on their own and from the H team.\"\n- For builders, it gives a project \"a place where others can find it and try it.\"\n- For companies, \"it shows the kind of work they already take on.\"\n- \"We review every submission before it goes live.\"\n\nIf you've built an agent that works on a screen, which project would you add?\n\n#AIagents #computeruse #developers\n\nThe full announcement: https://hcompany.ai/newsroom/h-showcase-computer-use-agents",
     "firstComment": "",
     "link": "",
     "files": [],
-    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nH day. Entirely professional, H's own words and facts, from H's newsroom. Hashtags above the link; the article link ends the post (HQ, Nov 27).\nDraft for HQ (Social, Wed Dec 2 top-up). Library only, not Buffer, until HQ approves.\nSource: hcompany.ai newsroom, \"Introducing the H Showcase\" (Dec 1), read Dec 2; the newest article not yet posted.",
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nH day. Entirely professional, H's own words and facts, from H's newsroom. Hashtags above the link; the article link ends the post (HQ, Nov 27).\nDrafted by Social (Wed Dec 2 top-up). Approved by HQ (Dec 2); LI-H-samescreen with HQ's quote fix (single quotes inside).\nSource: hcompany.ai newsroom, \"Introducing the H Showcase\" (Dec 1), read Dec 2; the newest article not yet posted.",
     "postedVia": "",
     "annotations": [
       {
@@ -3178,14 +3178,14 @@
     "topic": "pipeline",
     "date": "2026-12-16",
     "time": "10:46",
-    "status": "draft",
+    "status": "approved",
     "title": "Six cold email lines to swap",
     "format": "text",
     "text": "Six cold email lines to swap before your next sequence.\n\nInstead of: \"I hope this finds you well.\"\nWrite: one fact from their week.\n\nInstead of: \"Just following up.\"\nWrite: one new reason to write.\n\nInstead of: \"We help companies like yours.\"\nWrite: one customer like them.\n\nInstead of: \"Do you have 15 minutes?\"\nWrite: \"Tuesday or Wednesday afternoon?\"\n\nInstead of: \"I'd love to pick your brain.\"\nWrite: one question they can answer in a line.\n\nInstead of: \"Sorry to bother you.\"\nWrite: nothing. Cut it.\n\nEvery line on the left is about you. Every line on the right is about them.\n\nWhich line on the left did you send this week?\n\n#salesdevelopment #prospecting #coldemail",
     "firstComment": "",
     "link": "",
     "files": [],
-    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nPipeline best practices day. No link and no Day60 (playbook §4).\nDraft for HQ (Social, Wed Dec 2 top-up). Library only, not Buffer, until HQ approves.\ninstead-of (HQ, Dec 2: the \"Instead of / Write\" format; HQ compares its saves and shares in the weekly review).\nThe pipeline version: weak and strong prospecting lines of our own, in Phil's sales voice.",
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nPipeline best practices day. No link and no Day60 (playbook §4).\nDrafted by Social (Wed Dec 2 top-up). Approved by HQ (Dec 2); LI-H-samescreen with HQ's quote fix (single quotes inside).\ninstead-of (HQ, Dec 2: the \"Instead of / Write\" format; HQ compares its saves and shares in the weekly review).\nThe pipeline version: weak and strong prospecting lines of our own, in Phil's sales voice.",
     "postedVia": "",
     "annotations": []
   },
@@ -3282,14 +3282,14 @@
     "topic": "h",
     "date": "2026-12-17",
     "time": "11:58",
-    "status": "draft",
+    "status": "approved",
     "title": "Same screen, two approaches",
     "format": "text",
-    "text": "\"Nothing went wrong with the script. It did exactly what it was written to do.\"\n\nThat's H Company on a test it runs \"in the first week of most deployments\": a scripted bot and a computer-use agent, one claims portal, and a redesign shipped overnight.\n\nWhat changed:\n\n- The \"Claimed amount\" field moves from the right column to a new \"Financials\" tab.\n- The Approve button is renamed \"Submit decision\".\n\nThe script looks for the field where it used to be, finds nothing, and the item goes to the exception queue. The agent \"sees a \"Financials\" tab, opens it, and finds the amount.\"\n\nThe piece also says: \"It doesn't mean every bot should be replaced.\" And the agent \"starts read-only, in a sandbox.\"\n\nWhich screen in your stack changes most often?\n\n#automation #RPA #AIagents\n\nThe full piece: https://hcompany.ai/newsroom/same-screen-two-approaches",
+    "text": "\"Nothing went wrong with the script. It did exactly what it was written to do.\"\n\nThat's H Company on a test it runs \"in the first week of most deployments\": a scripted bot and a computer-use agent, one claims portal, and a redesign shipped overnight.\n\nWhat changed:\n\n- The \"Claimed amount\" field moves from the right column to a new \"Financials\" tab.\n- The Approve button is renamed \"Submit decision\".\n\nThe script looks for the field where it used to be, finds nothing, and the item goes to the exception queue. The agent \"sees a 'Financials' tab, opens it, and finds the amount.\"\n\nThe piece also says: \"It doesn't mean every bot should be replaced.\" And the agent \"starts read-only, in a sandbox.\"\n\nWhich screen in your stack changes most often?\n\n#automation #RPA #AIagents\n\nThe full piece: https://hcompany.ai/newsroom/same-screen-two-approaches",
     "firstComment": "",
     "link": "",
     "files": [],
-    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nH day. Entirely professional, H's own words and facts, from H's newsroom. Hashtags above the link; the article link ends the post (HQ, Nov 27).\nDraft for HQ (Social, Wed Dec 2 top-up). Library only, not Buffer, until HQ approves.\nSource: hcompany.ai newsroom, \"Same screen, two approaches\" (Nov 10), read Dec 2; the next newest article not yet posted.",
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nH day. Entirely professional, H's own words and facts, from H's newsroom. Hashtags above the link; the article link ends the post (HQ, Nov 27).\nDrafted by Social (Wed Dec 2 top-up). Approved by HQ (Dec 2); LI-H-samescreen with HQ's quote fix (single quotes inside).\nSource: hcompany.ai newsroom, \"Same screen, two approaches\" (Nov 10), read Dec 2; the next newest article not yet posted.",
     "postedVia": "",
     "annotations": [
       {
@@ -3426,14 +3426,14 @@
     "topic": "pipeline",
     "date": "2026-12-20",
     "time": "09:13",
-    "status": "draft",
+    "status": "approved",
     "title": "Shorter first emails",
     "format": "text",
     "text": "First emails under 50 words got the most replies in Smartlead's 2026 benchmark.\n\nSmartlead looked at more than 850 million emails sent on its platform. Reply rates by the length of the first email:\n\nUnder 50 words: 1.47%\n50 to 99 words: 1.35%\n100 to 149 words: 1.03%\n\nThat's a correlation, not a law. People who write short emails may also pick better lists.\n\nThe habit is still worth stealing. If you can't make the ask in 50 words, you don't know the ask yet.\n\nBefore your next send, cut the first email to one problem, one line of proof and one question. Then count the words.\n\nHow long was the last first email you sent?\n\n#salesdevelopment #coldemail #prospecting",
     "firstComment": "",
     "link": "",
     "files": [],
-    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nPipeline best practices day. No link and no Day60 (playbook §4).\nDraft for HQ (Social, Wed Dec 2 top-up). Library only, not Buffer, until HQ approves.\nresearch (HQ, Dec 2): seed #2, Smartlead 2026, 850M+ emails; figures checked on the page Dec 2. At most one stat post a week per channel.",
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nPipeline best practices day. No link and no Day60 (playbook §4).\nDrafted by Social (Wed Dec 2 top-up). Approved by HQ (Dec 2); LI-H-samescreen with HQ's quote fix (single quotes inside).\nresearch (HQ, Dec 2): seed #2, Smartlead 2026, 850M+ emails; figures checked on the page Dec 2. At most one stat post a week per channel.",
     "postedVia": "",
     "annotations": [
       {
@@ -4329,7 +4329,7 @@
     "topic": "day60",
     "date": "2027-01-04",
     "time": "18:47",
-    "status": "draft",
+    "status": "approved",
     "title": "Six lines to swap",
     "format": "image",
     "text": "Six lines to swap before your next note.\n\nInstead of \"I hope this finds you well,\" write a dated fact about them. Instead of \"Just following up,\" give one new reason to write. And \"Sorry to bother you\" can go.\n\nEvery line on the left is about you. Every line on the right is about them.\n\nSave this, then rewrite one note today.\n\nDay60 finds the 4 people closest to the hire and drafts a short note to each in your voice. Tick checks every draft. You send every message. Link in bio.\n\nFree sprints end January 11. Start yours now and keep all 60 days.\nFrom January 11, a sprint is $179. Under $3 a day.\n\n#day60 #jobsearch #jobsearchtips #careertips #networking",
@@ -4341,7 +4341,7 @@
         "alt": "Instead of / Write: six weak lines struck out, each with what to write instead. Save this for your next note."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nDraft for HQ (Social, Wed Dec 2 top-up). Library only, not Buffer, until HQ approves.\ninstead-of (HQ, Dec 2: the \"Instead of / Write\" format; HQ compares its saves and shares in the weekly review).\nNames the launch date (Mon Jan 11): nothing goes to HQ for Buffer until HQ confirms the date (HQ, Dec 2). The two dated lines are HQ's, word for word; utm_campaign=3aday, utm_content = the post id.\nGrid: Jan 1 pink, Jan 2 lime, Jan 3 mint, Jan 4 cobalt.",
+    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nDrafted by Social (Wed Dec 2 top-up). Approved by HQ (Dec 2); LI-H-samescreen with HQ's quote fix (single quotes inside).\ninstead-of (HQ, Dec 2: the \"Instead of / Write\" format; HQ compares its saves and shares in the weekly review).\nNames the launch date, Mon Jan 11, which HQ confirmed (Dec 2, Philip's pick): it goes into Buffer in a normal top-up as the cap allows. The two dated lines are HQ's, word for word; utm_campaign=3aday, utm_content = the post id.\nGrid: Jan 1 pink, Jan 2 lime, Jan 3 mint, Jan 4 cobalt.",
     "postedVia": ""
   },
   {
@@ -4351,7 +4351,7 @@
     "topic": "day60",
     "date": "2027-01-05",
     "time": "07:52",
-    "status": "draft",
+    "status": "approved",
     "title": "Six lines to swap",
     "format": "image",
     "text": "Six lines to swap before the next note.\n\nIf you or someone you know is writing to hiring managers, start here. Instead of \"I hope this finds you well,\" write a dated fact about them. Instead of \"Just following up,\" give one new reason to write. And \"Sorry to bother you\" can go.\n\nEvery line on the left is about you. Every line on the right is about them.\n\nShare this with someone who's looking.\n\nFree sprints end January 11. Start yours now and keep all 60 days.\nFrom January 11, a sprint is $179. Under $3 a day.\n\nFind the 4 people for one job:\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2027-w01-FB-instead\n\n#jobsearch #day60 #careeradvice",
@@ -4363,7 +4363,7 @@
         "alt": "Instead of / Write: six weak lines struck out, each with what to write instead. Save this for your next note."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nDraft for HQ (Social, Wed Dec 2 top-up). Library only, not Buffer, until HQ approves.\ninstead-of (HQ, Dec 2: the \"Instead of / Write\" format; HQ compares its saves and shares in the weekly review).\nNames the launch date (Mon Jan 11): nothing goes to HQ for Buffer until HQ confirms the date (HQ, Dec 2). The two dated lines are HQ's, word for word; utm_campaign=3aday, utm_content = the post id.",
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nDrafted by Social (Wed Dec 2 top-up). Approved by HQ (Dec 2); LI-H-samescreen with HQ's quote fix (single quotes inside).\ninstead-of (HQ, Dec 2: the \"Instead of / Write\" format; HQ compares its saves and shares in the weekly review).\nNames the launch date, Mon Jan 11, which HQ confirmed (Dec 2, Philip's pick): it goes into Buffer in a normal top-up as the cap allows. The two dated lines are HQ's, word for word; utm_campaign=3aday, utm_content = the post id.",
     "postedVia": ""
   },
   {
@@ -4373,14 +4373,14 @@
     "topic": "day60",
     "date": "2027-01-05",
     "time": "10:38",
-    "status": "draft",
+    "status": "approved",
     "title": "A job search isn't a sequence",
     "format": "text",
     "text": "A job search isn't a sales sequence.\n\nA sales team can email a long list and live with a low reply rate. One job doesn't work that way. You need a few notes, to the right people, and each one has to sound like you.\n\nSo Day60 starts small. Paste one job link and it finds the four people closest to the hire: the hiring manager, their boss, an internal champion and the recruiter. With MoltSets, it adds a verified work email for each when it can find one.\n\nThen you write the notes and send them yourself.\n\nYou don't need more emails. You need four, to the right people.\n\nToday, pick one job and write the first note to its hiring manager. Who would you write to first?\n\nFree sprints end January 11. Start yours now and keep all 60 days.\nFrom January 11, a sprint is $179. Under $3 a day.\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=2027-w01-LI-moltsets\n\n#jobsearch #careeradvice #networking",
     "firstComment": "",
     "link": "",
     "files": [],
-    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nDraft for HQ (Social, Wed Dec 2 top-up). Library only, not Buffer, until HQ approves.\nMoltSets post (HQ, Dec 2: Philip's yes): the first open Day60 slot from Dec 15. No promise of an email for every person; no numbers about MoltSets.\nNames the launch date (Mon Jan 11): nothing goes to HQ for Buffer until HQ confirms the date (HQ, Dec 2). The two dated lines are HQ's, word for word; utm_campaign=3aday, utm_content = the post id.",
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nDrafted by Social (Wed Dec 2 top-up). Approved by HQ (Dec 2); LI-H-samescreen with HQ's quote fix (single quotes inside).\nMoltSets post (HQ, Dec 2: Philip's yes): the first open Day60 slot from Dec 15. No promise of an email for every person; no numbers about MoltSets.\nNames the launch date, Mon Jan 11, which HQ confirmed (Dec 2, Philip's pick): it goes into Buffer in a normal top-up as the cap allows. The two dated lines are HQ's, word for word; utm_campaign=3aday, utm_content = the post id.",
     "postedVia": "",
     "annotations": [
       {
@@ -4474,14 +4474,14 @@
     "topic": "day60",
     "date": "2027-01-08",
     "time": "11:27",
-    "status": "draft",
+    "status": "approved",
     "title": "Free sprints end January 11",
     "format": "text",
     "text": "Free sprints end January 11. Start yours now and keep all 60 days.\n\nIf you've been meaning to try Day60, this weekend is the window. Start a sprint before Monday and you keep all 60 days of it.\n\nHere's what those days look like. Paste a job link and it finds the four people closest to the hire, with a verified work email for each when it can find one. It drafts a short note to each in your voice. Tick checks every draft. You send every message.\n\nFrom January 11, a sprint is $179. Under $3 a day.\n\nToday, paste one job you'd actually take and see who's behind it. Which job would you start with?\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=2027-w01-LI-lastcall\n\n#jobsearch #careeradvice #hiring",
     "firstComment": "",
     "link": "",
     "files": [],
-    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nDraft for HQ (Social, Wed Dec 2 top-up). Library only, not Buffer, until HQ approves.\nLinkedIn's last call before the paid launch (HQ, Dec 2: Sunday is a pipeline day, so LinkedIn's is Fri Jan 8). \"Before Monday\" means Jan 11.\nNames the launch date (Mon Jan 11): nothing goes to HQ for Buffer until HQ confirms the date (HQ, Dec 2). The two dated lines are HQ's, word for word; utm_campaign=3aday, utm_content = the post id.",
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nDrafted by Social (Wed Dec 2 top-up). Approved by HQ (Dec 2); LI-H-samescreen with HQ's quote fix (single quotes inside).\nLinkedIn's last call before the paid launch (HQ, Dec 2: Sunday is a pipeline day, so LinkedIn's is Fri Jan 8). \"Before Monday\" means Jan 11.\nNames the launch date, Mon Jan 11, which HQ confirmed (Dec 2, Philip's pick): it goes into Buffer in a normal top-up as the cap allows. The two dated lines are HQ's, word for word; utm_campaign=3aday, utm_content = the post id.",
     "postedVia": "",
     "annotations": [
       {

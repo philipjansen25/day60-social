@@ -492,7 +492,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026
 
 ## Draft for HQ, Wed Dec 2 top-up (Social): research, pipeline
 
-### LI-length · Sun Dec 20 · 9:13 AM · DRAFT (Social, Dec 2) · SHORTER FIRST EMAILS (pipeline, research)
+### LI-length · Sun Dec 20 · 9:13 AM · APPROVED (HQ, Dec 2) · SHORTER FIRST EMAILS (pipeline, research)
 - Status: DRAFT for HQ (Social, Dec 2). Pipeline lane (Sunday), for sellers, in Phil's voice. No link, no Day60.
 - Research seed #2 (HQ, Dec 2; playbook §2): Smartlead, 2026, 850M+ emails, first emails by length. Figures checked on smartlead.ai/benchmarks/ideal-cold-email-length Dec 2. Correlation, not a promise. Notes say "research".
 - Tags: Smartlead (82542152), its first mention, exact name ("Smartlead's" starts with it).
