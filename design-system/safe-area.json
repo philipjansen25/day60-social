@@ -941,6 +941,12 @@
    "checked": "2026-12-01",
    "grid": true
   },
+  "2027-01/wk01/p06_insteadof_cobalt.png": {
+   "sha256": "77a77a1b107303aa2c4fd74d16bb58884ca568e28f8265d42be100863e8aed90",
+   "scale": 0.929,
+   "checked": "2026-12-02",
+   "grid": true
+  },
   "product-hunt/ig_launch_day_safe.png": {
    "sha256": "312dfd267f97ccc7f60fe36a9d02d63d28bddde4351fab8e97df8b1e9348cbe6",
    "scale": 0.88,

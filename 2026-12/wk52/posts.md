@@ -487,3 +487,32 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026
 
 #jobsearch #day60 #jobhunting
 ```
+
+---
+
+## Draft for HQ, Wed Dec 2 top-up (Social): research, pipeline
+
+### LI-length · Sun Dec 20 · 9:13 AM · DRAFT (Social, Dec 2) · SHORTER FIRST EMAILS (pipeline, research)
+- Status: DRAFT for HQ (Social, Dec 2). Pipeline lane (Sunday), for sellers, in Phil's voice. No link, no Day60.
+- Research seed #2 (HQ, Dec 2; playbook §2): Smartlead, 2026, 850M+ emails, first emails by length. Figures checked on smartlead.ai/benchmarks/ideal-cold-email-length Dec 2. Correlation, not a promise. Notes say "research".
+- Tags: Smartlead (82542152), its first mention, exact name ("Smartlead's" starts with it).
+
+```
+First emails under 50 words got the most replies in Smartlead's 2026 benchmark.
+
+Smartlead looked at more than 850 million emails sent on its platform. Reply rates by the length of the first email:
+
+Under 50 words: 1.47%
+50 to 99 words: 1.35%
+100 to 149 words: 1.03%
+
+That's a correlation, not a law. People who write short emails may also pick better lists.
+
+The habit is still worth stealing. If you can't make the ask in 50 words, you don't know the ask yet.
+
+Before your next send, cut the first email to one problem, one line of proof and one question. Then count the words.
+
+How long was the last first email you sent?
+
+#salesdevelopment #coldemail #prospecting
+```

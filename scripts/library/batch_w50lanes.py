@@ -7,7 +7,7 @@ LI_N = ["Publishes through Buffer, automatically, on Philip's LinkedIn profile, 
         "No first comment: Buffer's plan doesn't allow one (HQ, Nov 19).", "Inside 8 AM to 12:59 PM CT (Philip, Nov 24)."]
 DRAFT = "Approved by HQ (Nov 29) as written; HQ checked every H quote against the newsroom pages. Load at Wednesday Dec 2 top-up."
 H_N = ["H day. Entirely professional, H's own words and facts, from H's newsroom. Hashtags above the link; the article link ends the post (HQ, Nov 27).",
-       "No tags: no verified LinkedIn ID for H Company."]
+       "Tags: H Company (103833400) on its first mention, its exact name (Philip and HQ, Dec 2; linkedin-company-ids.md)."]
 P_N = ["Pipeline best practices day. No link and no Day60 (playbook §4)."]
 NOTES_L = {
     f"{W}-LI-H-renew": LI_N + H_N + [DRAFT, "Source: hcompany.ai newsroom, Nov 10 article, read Nov 29."],

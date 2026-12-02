@@ -313,3 +313,107 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3ada
 
 #jobsearch #day60 #careeradvice
 ```
+
+---
+
+## Drafts for HQ, Wed Dec 2 top-up (Social): MoltSets, LinkedIn's last call, "Instead of / Write"
+
+All four name the launch date: nothing here goes to HQ for Buffer until HQ confirms the date (HQ, Dec 2).
+
+### IG-instead · Mon Jan 4 · 6:47 PM · DRAFT (Social, Dec 2) · INSTEAD OF / WRITE
+- Status: DRAFT for HQ (Social, Dec 2). Notes say "instead-of" (HQ compares its saves and shares).
+- Image: `2027-01/wk01/p06_insteadof_cobalt.png` (1080x1350, safe-area check passed at render). Grid: Jan 1 pink, Jan 2 lime, Jan 3 mint, Jan 4 cobalt.
+- Alt text: Instead of / Write: six weak lines struck out, each with what to write instead. Save this for your next note.
+- Rows from HQ's Dec 2 examples. The right column is what to write; it never promises replies. "Sorry to bother you" is just cut: the card doesn't say Tick flags it.
+- Link: the bio link stays /try. "Link in bio" in the caption.
+
+```
+Six lines to swap before your next note.
+
+Instead of "I hope this finds you well," write a dated fact about them. Instead of "Just following up," give one new reason to write. And "Sorry to bother you" can go.
+
+Every line on the left is about you. Every line on the right is about them.
+
+Save this, then rewrite one note today.
+
+Day60 finds the 4 people closest to the hire and drafts a short note to each in your voice. Tick checks every draft. You send every message. Link in bio.
+
+Free sprints end January 11. Start yours now and keep all 60 days.
+From January 11, a sprint is $179. Under $3 a day.
+
+#day60 #jobsearch #jobsearchtips #careertips #networking
+```
+
+### FB-instead · Tue Jan 5 · 7:52 AM · DRAFT (Social, Dec 2) · INSTEAD OF / WRITE
+- Status: DRAFT for HQ (Social, Dec 2). Notes say "instead-of".
+- Image: `2027-01/wk01/p06_insteadof_cobalt.png` (the card names no link, so Facebook uses it as it is).
+- Alt text: Instead of / Write: six weak lines struck out, each with what to write instead. Save this for your next note.
+- Link: `https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2027-w01-FB-instead`
+- The link is the last line before the hashtags.
+
+```
+Six lines to swap before the next note.
+
+If you or someone you know is writing to hiring managers, start here. Instead of "I hope this finds you well," write a dated fact about them. Instead of "Just following up," give one new reason to write. And "Sorry to bother you" can go.
+
+Every line on the left is about you. Every line on the right is about them.
+
+Share this with someone who's looking.
+
+Free sprints end January 11. Start yours now and keep all 60 days.
+From January 11, a sprint is $179. Under $3 a day.
+
+Find the 4 people for one job:
+https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2027-w01-FB-instead
+
+#jobsearch #day60 #careeradvice
+```
+
+### LI-moltsets · Tue Jan 5 · 10:38 AM · DRAFT (Social, Dec 2) · THE OPPOSITE OF A SALES SEQUENCE (MoltSets)
+- Status: DRAFT for HQ (Social, Dec 2), as HQ asked (Philip's yes, Dec 2). The first open Day60 slot from Dec 15. Text only.
+- Angle (HQ): the opposite of a long cold email list. Day60 finds the four people closest to one hire and, with MoltSets, a verified work email when it can find one; the person writes a few real notes and sends them. No promise of an email for every person. No numbers about MoltSets.
+- Tags: MoltSets (113232052) and Day60 (144030699), first mentions, exact names. "Day60" appears once.
+- Link: the try link on its own last line before the hashtags, utm_campaign=3aday (the price line), utm_content = the post id.
+
+```
+A job search isn't a sales sequence.
+
+A sales team can email a long list and live with a low reply rate. One job doesn't work that way. You need a few notes, to the right people, and each one has to sound like you.
+
+So Day60 starts small. Paste one job link and it finds the four people closest to the hire: the hiring manager, their boss, an internal champion and the recruiter. With MoltSets, it adds a verified work email for each when it can find one.
+
+Then you write the notes and send them yourself.
+
+You don't need more emails. You need four, to the right people.
+
+Today, pick one job and write the first note to its hiring manager. Who would you write to first?
+
+Free sprints end January 11. Start yours now and keep all 60 days.
+From January 11, a sprint is $179. Under $3 a day.
+
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=2027-w01-LI-moltsets
+
+#jobsearch #careeradvice #networking
+```
+
+### LI-lastcall · Fri Jan 8 · 11:27 AM · DRAFT (Social, Dec 2) · LINKEDIN'S LAST CALL BEFORE THE PAID LAUNCH
+- Status: DRAFT for HQ (Social, Dec 2). LinkedIn's last call is Fri Jan 8, since Sunday is a pipeline day (HQ, Dec 2). Text only.
+- "Before Monday" means Jan 11: if the launch date moves, this line moves with it.
+- Tags: Day60 (144030699), its first mention. "Day60" appears once.
+- Link: the try link on its own last line before the hashtags, utm_campaign=3aday, utm_content = the post id.
+
+```
+Free sprints end January 11. Start yours now and keep all 60 days.
+
+If you've been meaning to try Day60, this weekend is the window. Start a sprint before Monday and you keep all 60 days of it.
+
+Here's what those days look like. Paste a job link and it finds the four people closest to the hire, with a verified work email for each when it can find one. It drafts a short note to each in your voice. Tick checks every draft. You send every message.
+
+From January 11, a sprint is $179. Under $3 a day.
+
+Today, paste one job you'd actually take and see who's behind it. Which job would you start with?
+
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=2027-w01-LI-lastcall
+
+#jobsearch #careeradvice #hiring
+```

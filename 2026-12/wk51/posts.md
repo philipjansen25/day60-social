@@ -558,3 +558,89 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 
 #jobsearch #careeradvice #hiring
 ```
+
+---
+
+## Drafts for HQ, Wed Dec 2 top-up (Social): H, pipeline and "Instead of / Write"
+
+### LI-H-showcase · Mon Dec 14 · 11:43 AM · DRAFT (Social, Dec 2) · THE H SHOWCASE (H)
+- Status: DRAFT for HQ (Social, Dec 2). H day (Monday). Entirely professional, H's own words and facts only.
+- Source: H's newsroom, "Introducing the H Showcase: what's being built with H agents" (Dec 1), read Dec 2. The newest article not yet posted. Quotes are word for word.
+- Tags: H Company (103833400), its first mention, exact name. GitHub, named in the article, isn't in the post. Link: the article, the body's last line, hashtags above it.
+
+```
+"Each project shows one piece of what computer-use agents can do today, and there's a lot more left to build."
+
+That's H Company introducing the H Showcase, "a public gallery of computer-use agents built with H."
+
+From the announcement:
+
+- "It brings together projects from our hackathons, from people building on their own and from the H team."
+- For builders, it gives a project "a place where others can find it and try it."
+- For companies, "it shows the kind of work they already take on."
+- "We review every submission before it goes live."
+
+If you've built an agent that works on a screen, which project would you add?
+
+#AIagents #computeruse #developers
+
+The full announcement: https://hcompany.ai/newsroom/h-showcase-computer-use-agents
+```
+
+### LI-instead · Wed Dec 16 · 10:46 AM · DRAFT (Social, Dec 2) · INSTEAD OF / WRITE (pipeline)
+- Status: DRAFT for HQ (Social, Dec 2). Pipeline lane (Wednesday), for sellers, in Phil's sales voice. No link, no Day60.
+- Format: "Instead of / Write" (playbook §4, HQ Dec 2), the pipeline version: weak and strong prospecting lines of our own. Notes say "instead-of".
+
+```
+Six cold email lines to swap before your next sequence.
+
+Instead of: "I hope this finds you well."
+Write: one fact from their week.
+
+Instead of: "Just following up."
+Write: one new reason to write.
+
+Instead of: "We help companies like yours."
+Write: one customer like them.
+
+Instead of: "Do you have 15 minutes?"
+Write: "Tuesday or Wednesday afternoon?"
+
+Instead of: "I'd love to pick your brain."
+Write: one question they can answer in a line.
+
+Instead of: "Sorry to bother you."
+Write: nothing. Cut it.
+
+Every line on the left is about you. Every line on the right is about them.
+
+Which line on the left did you send this week?
+
+#salesdevelopment #prospecting #coldemail
+```
+
+### LI-H-samescreen · Thu Dec 17 · 11:58 AM · DRAFT (Social, Dec 2) · SAME SCREEN, TWO APPROACHES (H)
+- Status: DRAFT for HQ (Social, Dec 2). H day (Thursday). Entirely professional, H's own words and facts only.
+- Source: H's newsroom, "Same screen, two approaches: watching a script and an agent hit the same change" (Nov 10), read Dec 2. The next newest article not yet posted. Quotes are word for word; the two "What changed" lines are H's own sentences.
+- Tags: H Company (103833400), its first mention, exact name. No other company is named. Link: the article, the body's last line, hashtags above it.
+
+```
+"Nothing went wrong with the script. It did exactly what it was written to do."
+
+That's H Company on a test it runs "in the first week of most deployments": a scripted bot and a computer-use agent, one claims portal, and a redesign shipped overnight.
+
+What changed:
+
+- The "Claimed amount" field moves from the right column to a new "Financials" tab.
+- The Approve button is renamed "Submit decision".
+
+The script looks for the field where it used to be, finds nothing, and the item goes to the exception queue. The agent "sees a "Financials" tab, opens it, and finds the amount."
+
+The piece also says: "It doesn't mean every bot should be replaced." And the agent "starts read-only, in a sandbox."
+
+Which screen in your stack changes most often?
+
+#automation #RPA #AIagents
+
+The full piece: https://hcompany.ai/newsroom/same-screen-two-approaches
+```
