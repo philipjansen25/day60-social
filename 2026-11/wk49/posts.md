@@ -128,7 +128,7 @@ Checks: "Day60" appears once. Ends with the try link (HQ approved, Nov 25, for t
 - Lane: Phil's founder lane (Mon, Wed, Fri; HQ, Nov 19). First person, from his sales development work.
 - Format: text only.
 - Founder facts: the third founder.ts line (the Enterprise SDR Target Account Playbook at Deel), nothing else. The post describes target account selling in general, not what his Deel playbook says.
-- Stat: the approved Huntr line, word for word, with its source. "Job seekers mostly get told the opposite: apply to more" follows LI-PH's approved line.
+- Stat: none. The Huntr line came out (HQ, Dec 2: Huntr is a competitor and is never named). "Job seekers mostly get told the opposite: apply to more" follows LI-PH's approved line.
 - Tags: none. Day60 stays untagged until Buffer has the page's LinkedIn details.
 - Link: none (the post's point is the method, not a page).
 
@@ -138,8 +138,6 @@ At Deel I wrote the Enterprise SDR Target Account Playbook.
 The idea behind any target account plan is simple. You don't chase every company. You pick a short list, learn each one well, and reach the few people there who decide.
 
 Job seekers mostly get told the opposite: apply to more.
-
-About 3 in 100 LinkedIn applications lead to an interview (Huntr, 2025).
 
 So run your search like a target account list. Fewer jobs. More homework on each. A real note to the people who decide.
 
@@ -152,7 +150,7 @@ How many jobs are on your list right now?
 #jobsearch #sales #careeradvice
 ```
 
-Checks: hook is 59 characters. "Day60" appears once. No link. One founder fact, as written in founder.ts; the stat in its approved wording. Ends on one next step for today, then a question. No em-dashes, no banned phrases, no competitor names.
+Checks: hook is 59 characters. "Day60" appears once. No link. One founder fact, as written in founder.ts; no stat (the Huntr line came out, HQ, Dec 2). Ends on one next step for today, then a question. No em-dashes, no banned phrases, no competitor names.
 
 ## Instagram and Facebook: which person to email (HQ brief, Wed Nov 18)
 
@@ -731,12 +729,12 @@ How many people do you know at your biggest open deal?
 - Status: draft for HQ (Social, Nov 27). H day (Thursday). Entirely professional, H's own words and facts only.
 - Source: H's newsroom, "H Company launches its NVIDIA-powered agentic AI on the AWS European Sovereign Cloud" (Nov 16), read Nov 27. Next newest article not yet posted.
 - Facts used, from the release: the CEO quote is word for word; "H Company runs its EU customer inference on NVIDIA-powered instances within the AWS European Sovereign Cloud"; "A highly regulated European company in financial services will be the first to use H Company's AI agents"; "The latest model version, Holo4, leads computer use benchmarks, with much lower costs than general-purpose models."
-- Tags: none (no verified IDs for H Company or AWS). Link: the release, the body's last line.
+- Tags (HQ applied them in Buffer, Dec 2): H Company 133+9, Amazon Web Services (AWS) 195+25, NVIDIA 288+6. Buffer accepts a tag only when the tagged text is the page's exact name, so HQ changed line 2 from "on H's launch on the AWS European Sovereign Cloud." to "on H's launch on the European Sovereign Cloud from Amazon Web Services (AWS)." (811 characters). The bullet keeps "the AWS European Sovereign Cloud", untagged. Link: the release, the body's last line.
 
 ```
 "European enterprises shouldn't have to choose between advanced AI and their resilience requirements."
 
-That's Gautier Cloix, CEO of H Company, on H's launch on the AWS European Sovereign Cloud.
+That's Gautier Cloix, CEO of H Company, on H's launch on the European Sovereign Cloud from Amazon Web Services (AWS).
 
 From the release:
 

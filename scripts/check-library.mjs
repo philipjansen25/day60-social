@@ -403,15 +403,19 @@ for (const p of toPost.filter((x) => x.channel === 'linkedin')) {
     const hit = firstHit(p.text, row);
     if (!hit) continue;
     if (row.id === 'pending') { tagWarnings.push(`${p.id}: names ${row.company}, whose LinkedIn ID is pending (linkedin-company-ids.md)`); continue; }
+    // HQ, Dec 2: the first mention is written as the page's exact name (Buffer refuses any other tagged text)
+    const full = firstHit(p.text, { match: [row.localizedName] });
+    if (!full) { err(p.id, `names ${row.company} ("${hit.text}" at ${hit.start}) but never as its exact LinkedIn name "${row.localizedName}" (HQ, Dec 2)`); continue; }
+    if (hit.start < full.start) err(p.id, `first mention of ${row.company} is "${hit.text}" at ${hit.start}; write it as "${row.localizedName}" (HQ, Dec 2)`);
     const a = anns.find((x) => x.id === row.id);
-    if (!a) err(p.id, `names ${row.company} ("${hit.text}" at ${hit.start}) without its LinkedIn tag (Philip, Dec 2)`);
-    else if (a.start !== hit.start || a.length !== hit.text.length) err(p.id, `${row.company} tag at ${a.start}+${a.length}, but its first mention is at ${hit.start}+${hit.text.length}`);
+    if (!a) err(p.id, `names ${row.company} without its LinkedIn tag (Philip, Dec 2)`);
+    else if (a.start !== full.start || a.length !== row.localizedName.length) err(p.id, `${row.company} tag at ${a.start}+${a.length}, but "${row.localizedName}" first appears at ${full.start}`);
     else if (a.entity !== `urn:li:organization:${row.id}` || a.vanityName !== row.vanityName || a.localizedName !== row.localizedName) err(p.id, `${row.company} tag doesn't match linkedin-company-ids.md`);
   }
   for (const a of anns) {
     const row = tagRows.find((r) => r.id === a.id);
     if (!row) { err(p.id, `tag ${a.id} isn't in linkedin-company-ids.md`); continue; }
-    if (!row.match.includes(p.text.slice(a.start, a.start + a.length))) err(p.id, `${row.company} tag doesn't sit on its name: "${p.text.slice(a.start, a.start + a.length)}"`);
+    if (p.text.slice(a.start, a.start + a.length) !== row.localizedName) err(p.id, `${row.company} tag text isn't its exact LinkedIn name "${row.localizedName}": "${p.text.slice(a.start, a.start + a.length)}"`);
   }
 }
 if (tagWarnings.length) {

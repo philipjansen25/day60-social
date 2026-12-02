@@ -214,7 +214,7 @@ NOTES["2026-w49-LI-hiringside"] = BUF_LI2 + [
     "Waits for HQ's approval."]
 NOTES["2026-w49-LI-target"] = BUF_LI2 + [
     NO_LINK,
-    "Founder lane (Fri). One founder.ts fact (the Target Account Playbook at Deel) and the approved Huntr stat, word for word.",
+    "Founder lane (Fri). One founder.ts fact (the Target Account Playbook at Deel). The Huntr stat came out (HQ, Dec 2: Huntr is a competitor and is never named).",
     "Waits for HQ's approval."]
 
 # HQ, Nov 19: new founder.ts lines; "land jobs at ClickUp, Deel and Google" is retired.

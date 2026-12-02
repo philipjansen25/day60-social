@@ -39,17 +39,18 @@ def first_mention(text, row):
 
 
 def annotate(entries):
+    """HQ, Dec 2: Buffer accepts a tag only when the tagged text is the page's exact name (localizedName), so the tag
+    goes on the first occurrence of the localizedName; check-library.mjs makes sure that's also the first mention."""
     rows = [r for r in companies() if r["id"] != "pending"]
     for e in entries:
         if e["channel"] != "linkedin" or e["status"] in ("posted", "replaced"):
             continue
         anns = []
         for r in rows:
-            hit = first_mention(e["text"], r)
-            if hit:
-                start, txt = hit
+            mo = pattern(r["localizedName"]).search(e["text"])
+            if mo:
                 anns.append({"id": r["id"], "entity": f"urn:li:organization:{r['id']}", "vanityName": r["vanityName"],
                              "localizedName": r["localizedName"], "link": f"https://www.linkedin.com/company/{r['id']}",
-                             "start": start, "length": len(txt)})
+                             "start": mo.start(), "length": len(r["localizedName"])})
         anns.sort(key=lambda a: a["start"])
         e["annotations"] = anns

@@ -1800,7 +1800,17 @@
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nH day. Entirely professional, H's own words and facts only, from H's newsroom. The article link is the body's last line.\nNo tags: no verified LinkedIn ID for H Company (its page returned 403 on Nov 27).\nApproved by HQ (Nov 27), for Philip's weekday rule; HQ moved the H posts' hashtags above the link so the link ends the post.\nSource: hcompany.ai newsroom, Nov 25 article, read Nov 27.\nIn Buffer: scheduled by HQ Nov 27, 20:02Z, post 6b09e1f32ea34800c28e4cc1.",
     "postedVia": "buffer",
-    "annotations": []
+    "annotations": [
+      {
+        "id": "103833400",
+        "entity": "urn:li:organization:103833400",
+        "vanityName": "h-company-ai",
+        "localizedName": "H Company",
+        "link": "https://www.linkedin.com/company/103833400",
+        "start": 386,
+        "length": 9
+      }
+    ]
   },
   {
     "id": "2026-w49-FB-ats",
@@ -2141,13 +2151,41 @@
     "status": "approved",
     "title": "H on AWS European Sovereign Cloud",
     "format": "text",
-    "text": "\"European enterprises shouldn't have to choose between advanced AI and their resilience requirements.\"\n\nThat's Gautier Cloix, CEO of H Company, on H's launch on the AWS European Sovereign Cloud.\n\nFrom the release:\n\n- H Company runs its EU customer inference on NVIDIA-powered instances within the AWS European Sovereign Cloud.\n- A highly regulated European company in financial services will be the first to use H Company's AI agents there.\n- Holo4, H's latest model, leads computer use benchmarks, with much lower costs than general-purpose models.\n\nIf you run operations in a regulated industry, which workflow would you hand to an agent first?\n\n#AIagents #computeruse #sovereignAI\n\nThe full release: https://hcompany.ai/newsroom/h-company-aws-european-sovereign-cloud-press-release",
+    "text": "\"European enterprises shouldn't have to choose between advanced AI and their resilience requirements.\"\n\nThat's Gautier Cloix, CEO of H Company, on H's launch on the European Sovereign Cloud from Amazon Web Services (AWS).\n\nFrom the release:\n\n- H Company runs its EU customer inference on NVIDIA-powered instances within the AWS European Sovereign Cloud.\n- A highly regulated European company in financial services will be the first to use H Company's AI agents there.\n- Holo4, H's latest model, leads computer use benchmarks, with much lower costs than general-purpose models.\n\nIf you run operations in a regulated industry, which workflow would you hand to an agent first?\n\n#AIagents #computeruse #sovereignAI\n\nThe full release: https://hcompany.ai/newsroom/h-company-aws-european-sovereign-cloud-press-release",
     "firstComment": "",
     "link": "",
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nH day. Entirely professional, H's own words and facts only, from H's newsroom. The article link is the body's last line.\nNo tags: no verified LinkedIn ID for H Company (its page returned 403 on Nov 27).\nApproved by HQ (Nov 27), for Philip's weekday rule; HQ moved the H posts' hashtags above the link so the link ends the post.\nSource: hcompany.ai newsroom, Nov 16 release, read Nov 27.\nIn Buffer: scheduled by HQ Nov 27, 20:02Z, post 6b09e1fa277f27038a350874.",
     "postedVia": "buffer",
-    "annotations": []
+    "annotations": [
+      {
+        "id": "103833400",
+        "entity": "urn:li:organization:103833400",
+        "vanityName": "h-company-ai",
+        "localizedName": "H Company",
+        "link": "https://www.linkedin.com/company/103833400",
+        "start": 133,
+        "length": 9
+      },
+      {
+        "id": "2382910",
+        "entity": "urn:li:organization:2382910",
+        "vanityName": "amazon-web-services",
+        "localizedName": "Amazon Web Services (AWS)",
+        "link": "https://www.linkedin.com/company/2382910",
+        "start": 195,
+        "length": 25
+      },
+      {
+        "id": "3608",
+        "entity": "urn:li:organization:3608",
+        "vanityName": "nvidia",
+        "localizedName": "NVIDIA",
+        "link": "https://www.linkedin.com/company/3608",
+        "start": 288,
+        "length": 6
+      }
+    ]
   },
   {
     "id": "2026-w49-FB-attach",
@@ -2360,7 +2398,17 @@
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nH day. Entirely professional, H's own words and facts, from H's newsroom. Hashtags above the link; the article link ends the post (HQ, Nov 27).\nNo tags: no verified LinkedIn ID for H Company.\nApproved by HQ (Nov 29) as written; HQ checked every H quote against the newsroom pages. Load at Wednesday Dec 2 top-up.\nSource: hcompany.ai newsroom, Nov 10 article, read Nov 29.",
     "postedVia": "",
-    "annotations": []
+    "annotations": [
+      {
+        "id": "103833400",
+        "entity": "urn:li:organization:103833400",
+        "vanityName": "h-company-ai",
+        "localizedName": "H Company",
+        "link": "https://www.linkedin.com/company/103833400",
+        "start": 129,
+        "length": 9
+      }
+    ]
   },
   {
     "id": "2026-w47-IG-four-r2",
@@ -2689,7 +2737,17 @@
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nH day. Entirely professional, H's own words and facts, from H's newsroom. Hashtags above the link; the article link ends the post (HQ, Nov 27).\nNo tags: no verified LinkedIn ID for H Company.\nApproved by HQ (Nov 29) as written; HQ checked every H quote against the newsroom pages. Load at Wednesday Dec 2 top-up.\nSource: hcompany.ai newsroom, Nov 10 article, read Nov 29.",
     "postedVia": "",
-    "annotations": []
+    "annotations": [
+      {
+        "id": "103833400",
+        "entity": "urn:li:organization:103833400",
+        "vanityName": "h-company-ai",
+        "localizedName": "H Company",
+        "link": "https://www.linkedin.com/company/103833400",
+        "start": 59,
+        "length": 9
+      }
+    ]
   },
   {
     "id": "2026-w50-FB-firstline",
@@ -4682,6 +4740,15 @@
         "link": "https://www.linkedin.com/company/144030699",
         "start": 548,
         "length": 5
+      },
+      {
+        "id": "9107952",
+        "entity": "urn:li:organization:9107952",
+        "vanityName": "producthunt",
+        "localizedName": "Product Hunt",
+        "link": "https://www.linkedin.com/company/9107952",
+        "start": 799,
+        "length": 12
       }
     ]
   },
@@ -5185,11 +5252,11 @@
     "status": "draft",
     "title": "Run your search like target accounts",
     "format": "text",
-    "text": "At Deel I wrote the Enterprise SDR Target Account Playbook.\n\nThe idea behind any target account plan is simple. You don't chase every company. You pick a short list, learn each one well, and reach the few people there who decide.\n\nJob seekers mostly get told the opposite: apply to more.\n\nAbout 3 in 100 LinkedIn applications lead to an interview (Huntr, 2025).\n\nSo run your search like a target account list. Fewer jobs. More homework on each. A real note to the people who decide.\n\nThat's the playbook Day60 runs, one job at a time.\n\nToday, cut your list to five jobs you'd actually take, and find the hiring manager's name for one of them.\n\nHow many jobs are on your list right now?\n\n#jobsearch #sales #careeradvice",
+    "text": "At Deel I wrote the Enterprise SDR Target Account Playbook.\n\nThe idea behind any target account plan is simple. You don't chase every company. You pick a short list, learn each one well, and reach the few people there who decide.\n\nJob seekers mostly get told the opposite: apply to more.\n\nSo run your search like a target account list. Fewer jobs. More homework on each. A real note to the people who decide.\n\nThat's the playbook Day60 runs, one job at a time.\n\nToday, cut your list to five jobs you'd actually take, and find the hiring manager's name for one of them.\n\nHow many jobs are on your list right now?\n\n#jobsearch #sales #careeradvice",
     "firstComment": "",
     "link": "",
     "files": [],
-    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nDay60 stays untagged until Buffer has the Day60 page's LinkedIn details.\nNo link: the post's point is the method, not a page (HQ, Nov 19).\nFounder lane (Fri). One founder.ts fact (the Target Account Playbook at Deel) and the approved Huntr stat, word for word.\nWaits for HQ's approval.\nPhilip's weekday rule (Nov 27): LinkedIn is H on Mon and Thu, Day60 on Tue and Fri, pipeline on Wed and Sun. BENCHED: was 2026-12-04 09:07; no December Tue/Fri left. Parked on a Tue/Fri after the paid-launch window. Before it loads, check the wording for paid mode (no \"free sprint\"; the dated \"Free sprints end\" line comes out). HQ may swap it in earlier.",
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nDay60 stays untagged until Buffer has the Day60 page's LinkedIn details.\nNo link: the post's point is the method, not a page (HQ, Nov 19).\nFounder lane (Fri). One founder.ts fact (the Target Account Playbook at Deel). The Huntr stat came out (HQ, Dec 2: Huntr is a competitor and is never named).\nWaits for HQ's approval.\nPhilip's weekday rule (Nov 27): LinkedIn is H on Mon and Thu, Day60 on Tue and Fri, pipeline on Wed and Sun. BENCHED: was 2026-12-04 09:07; no December Tue/Fri left. Parked on a Tue/Fri after the paid-launch window. Before it loads, check the wording for paid mode (no \"free sprint\"; the dated \"Free sprints end\" line comes out). HQ may swap it in earlier.",
     "postedVia": "",
     "annotations": [
       {
@@ -5198,7 +5265,7 @@
         "vanityName": "day60",
         "localizedName": "Day60",
         "link": "https://www.linkedin.com/company/144030699",
-        "start": 504,
+        "start": 430,
         "length": 5
       }
     ]
