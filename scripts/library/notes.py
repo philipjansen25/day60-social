@@ -390,7 +390,8 @@ _W53_LI = ["Publishes through Buffer, automatically, on Philip's LinkedIn profil
            "Inside 8 AM to 12:59 PM CT (Philip, Nov 24).", "Draft for HQ (Nov 27 batch)."]
 _W53_TRY = "Ends with the try link on its own last line before the hashtags (HQ, Nov 22)."
 NOTES["2026-w53-LI-extension"] = _W53_LI + [_W53_TRY, "\"I tried it\" post: every claim is the extension's approved 1.1.0 behavior (playbook §1).",
-                                         "[VERIFY] Phil confirms he did this before approval."]
+                                         "[VERIFY] Phil confirms he did this before approval.",
+                                         "Philip confirmed he tried it, Dec 3 (HQ). The [VERIFY] line is met and HQ's Nov 27 hold is lifted. Next: check every claim against the extension's current published version (1.2.0), then propose it for Fri Dec 11 in Sunday's top-up (HQ, Dec 3). Dec 11 is free mode, so \"the free Day60 extension\" stands; a rerun after Jan 11 needs the paid-mode wording."]
 NOTES["2026-w53-LI-nudge"] = _W53_LI + [_W53_TRY, "Message-craft lesson. Day60's follow-up line is the approved wording (HQ, Nov 5)."]
 NOTES["2026-w53-LI-ooo"] = _W53_LI + [_W53_TRY, "humor (deadpan list; the joke is on holiday auto-replies)."]
 NOTES["2026-w53-LI-subject"] = _W53_LI + [_W53_TRY, "Message-craft lesson. The example subject lines are invented."]
