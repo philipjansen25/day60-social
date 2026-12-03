@@ -483,5 +483,23 @@ Cut on sight in final copy (fine only inside a quoted "bad message" example bein
 | Week | Post | Platform | Format | Result | Lesson |
 | --- | --- | --- | --- | --- | --- |
 | w45 | (awaiting first brief, Thu Nov 5) | | | | |
+| w48-49 | "They're right about the email." (Tue Dec 1) | LinkedIn | text, Day60 lane | 688 reach, 1,011 impressions, 2 comments (HQ, Dec 3) | Keep: the long answer to a post going around, once a week on a Tue or Fri |
+| w48 | "I ran my own resume through our resume builder" (Tue Nov 24) | LinkedIn | text, Day60 lane | 1,191 reach, 4 comments: the best of 14 days (Buffer, read by Social Dec 3) | Phil trying the product like a user works too |
+| w48 | "The best first line is about their quarter" (Wed Nov 25) | LinkedIn | text | 438 reach, 11 reactions, 2 comments, 1.95% (Social, Dec 3) | A pipeline-style post can land when it opens on one sharp contrast |
+| w49 | "More than 80 builders…" (Mon Nov 30) | LinkedIn | text, H lane | 298 reach, 10 reactions, 2.22% (HQ, Dec 3) | Keep: H posts with a specific event and a number |
+| w49 | "Protect Monday's first hour" (Sun Nov 29) | LinkedIn | text, pipeline lane | 248 reach, 0 reactions (HQ, Dec 3) | Rebuild: claim plus three steps plus question is the weak shape |
+| w48-49 | Instagram carousels vs single cards | Instagram | 5-7 slides vs 1 | carousels 23, 11, 5, 3 reach; singles 21, 23, 16 (HQ, Dec 3) | Cut long carousels as the default |
+| w48 | Reel (Tue Nov 24) | Instagram | Reel | 55 reach, the best Instagram post in 14 days, but 2.08 s average watch (HQ, Social) | One Reel a week, the line on screen in the first frame |
+| w48-49 | Every Facebook post | Facebook | all | 0 to 6 reach | Stop Facebook-only creative |
+
+**HQ's weekly brief, Thu Dec 3, 2026 (applies from the next top-up; nothing already scheduled changes).** LinkedIn had 2,632 of the week's 2,745 reach and both comments; Facebook reached 11 in 8 posts; Instagram 102, no saves, no follows. Writing effort goes to LinkedIn; Facebook and Instagram get cheaper to make.
+- **Cut, long carousels as the default (Instagram and Facebook):** in new drafts at most two carousels a week per platform, 5 slides or fewer, and only where the slides are a reference someone would save. The "Instead of / Write" test counts as one of the two. Every other day is a single card.
+- **Cut, Facebook-only creative:** Facebook keeps 7 a week by reusing that week's Instagram card and caption, with the Facebook UTM link. No Facebook-only carousels, Reels or cards until reach moves. So a new Instagram card keeps "Link in bio" in the caption, never on the image, so that Facebook can use the same file.
+- **Rebuild, LinkedIn pipeline lane (Wed, Sun):** open on a moment from a real deal or a real Monday (writing check 2), use the number the facts give, not three steps by habit (check 4); the "Instead of / Write" pipeline version runs as planned.
+- **Rebuild, Instagram Reels:** one Reel a week inside the 7, the line on screen in the first frame, no intro.
+- **Watch, no change yet:** the two Instagram captions that spelled out a getday60.com address were the two lowest posts (5 and 3 reach). Report next week whether it holds.
+- **Keep:** the LinkedIn Day60 "long answer to a post going around" once a week on a Tue or Fri (start from a real claim people are sharing, agree with what's right, add the four people; it fits the weekly news hook); LinkedIn H posts with a specific event and a number; Instagram single cards with one line and one question; the cadence (LinkedIn 6, Sun to Fri, morning; Facebook 7; Instagram 7).
+- **Before each top-up:** read the per-post metrics for the last 14 days (Buffer list_posts with includeMetrics, by script, in parts) and plan from HQ's verdict plus anything they show.
+- **UTM check (Dec 3):** LinkedIn shortens the try link to lnkd.in, and the short link keeps all three UTM parameters (lnkd.in/ePtwPzPF lands on /try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w49-LI-email), so a sign-up without a tag lost it on the site, not in the link.
 
 Hooks to retest (39/27 retired Nov 4): "About 3 in 100." (LI, if Philip approves the swap), "Every job has 4 people who decide if you get it." (all), "Same job. Two messages." (all).
