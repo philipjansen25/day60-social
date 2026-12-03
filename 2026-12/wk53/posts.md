@@ -52,28 +52,29 @@ Times: `scripts/pick_time.py`, all Central Time. LinkedIn falls inside 8:00 AM t
 
 ## LinkedIn (Philip's profile, through Buffer)
 
-### LI-extension · Fri Mar 5 · 10:53 AM · DRAFT (HELD by HQ Nov 27 until Philip confirms) · BENCHED Nov 27 (weekday rule; check paid-mode wording before it loads) · I TRIED OUR CHROME EXTENSION LIKE A JOB SEEKER (founder lane, "I tried it")
+### LI-extension · Fri Mar 26 · 10:53 AM · DRAFT (HQ's Nov 27 hold lifted Dec 3: Philip confirmed he tried it) · PROPOSED for Fri Dec 11 in Sunday's top-up (HQ, Dec 3) · I TRIED OUR CHROME EXTENSION LIKE A JOB SEEKER (founder lane, "I tried it")
 - Status: draft for HQ. Replaces LI-checker (week 51 already has a message-checker post on Mon Dec 14).
-- Lane: Phil's founder lane (Mon), first person, a Day60 tool he uses. Every claim is the extension's approved behavior (playbook §1: 1.1.0 LinkedIn steps, live Nov 6). The buttons are described, not named, so "Day60" appears once.
-- [VERIFY] Phil confirms he did this before approval.
+- Lane: Phil's founder lane, first person, a Day60 tool he uses. Every claim is checked against the extension's published 1.2.0 pages (Chrome Web Store, updated Nov 6, and getday60.com/chrome-extension; Social, Dec 3). The buttons are described, not named, so "Day60" appears once.
+- 1.2.0 check (Social, Dec 3): "two small things" is now scoped to LinkedIn, where the pages describe two actions (the job lookup and adding a profile to a job); careers pages and job boards are a third action, left out. "Uses only the tab's address and title" is LinkedIn-only on the pages, so it now says "Both use". "Never sends anything" became "never sends messages", the pages' words (job details from other job pages do go to Day60). Cut: the paste fallback and the role list, which the pages don't describe; "free", which the store page doesn't say; "one of hundreds" and "Most searches start on LinkedIn", unsourced.
+- [VERIFY] met: Philip confirmed he tried it, Dec 3 (HQ).
 - Format: text only.
-- Tag: Day60 (first "Day60", page 144030699, annotation from linkedin-company-ids.md)
+- Tag: Day60 (first "Day60", page 144030699, annotation from linkedin-company-ids.md). "LinkedIn" is named untagged (ID pending, on HQ's list).
 - Link: the try link, the body's last line before the hashtags.
 
 ```
 I tried our Chrome extension like a job seeker.
 
-It's the free Day60 extension in the Chrome Web Store, and I wanted to see it the way someone looking for work would.
+It's the Day60 extension in the Chrome Web Store, and I wanted to see it the way someone looking for work would.
 
-Most searches start on LinkedIn. That's where the job shows up. The hard part comes after: the posting is one of hundreds, and the people who decide aren't in it.
+Say the job shows up on LinkedIn. The hard part comes after: the people who decide aren't in the posting.
 
-So the extension does two small things, and only when you press its buttons.
+On LinkedIn, the extension does two things, and only when you press its buttons.
 
-On a LinkedIn job, one button looks for the same job on the company's own careers page. If the company doesn't post it there, you paste the description.
+On a job, one button looks for the same job on the company's own careers page.
 
-On a LinkedIn profile, the other button adds that person to one of your jobs: as the hiring manager, their boss, an internal champion or the recruiter.
+On a profile, the other button adds that person to one of your jobs.
 
-It uses only the tab's address and title. It never reads LinkedIn pages, never fills in forms, never applies and never sends anything. You send every message.
+Both use only the tab's address and title. It never reads the LinkedIn page, never fills in forms, never applies and never sends messages. You send every message.
 
 Today, open one job you saved on LinkedIn and find it on the company's own careers page.
 

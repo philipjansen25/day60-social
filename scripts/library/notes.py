@@ -389,9 +389,10 @@ _W53_LI = ["Publishes through Buffer, automatically, on Philip's LinkedIn profil
            "Tag the first \"Day60\" with the page annotation in linkedin-company-ids.md (page 144030699; Philip, Nov 26).",
            "Inside 8 AM to 12:59 PM CT (Philip, Nov 24).", "Draft for HQ (Nov 27 batch)."]
 _W53_TRY = "Ends with the try link on its own last line before the hashtags (HQ, Nov 22)."
-NOTES["2026-w53-LI-extension"] = _W53_LI + [_W53_TRY, "\"I tried it\" post: every claim is the extension's approved 1.1.0 behavior (playbook §1).",
-                                         "[VERIFY] Phil confirms he did this before approval.",
-                                         "Philip confirmed he tried it, Dec 3 (HQ). The [VERIFY] line is met and HQ's Nov 27 hold is lifted. Next: check every claim against the extension's current published version (1.2.0), then propose it for Fri Dec 11 in Sunday's top-up (HQ, Dec 3). Dec 11 is free mode, so \"the free Day60 extension\" stands; a rerun after Jan 11 needs the paid-mode wording."]
+NOTES["2026-w53-LI-extension"] = _W53_LI + [_W53_TRY, "\"I tried it\" post: every claim is checked against the extension's published 1.2.0 pages (Chrome Web Store and getday60.com/chrome-extension; Social, Dec 3).",
+                                         "Philip confirmed he tried it, Dec 3 (HQ). The [VERIFY] line is met and HQ's Nov 27 hold is lifted. Next: check every claim against the extension's current published version (1.2.0), then propose it for Fri Dec 11 in Sunday's top-up (HQ, Dec 3).",
+                                         "1.2.0 check done (Social, Dec 3): \"two things\" is scoped to LinkedIn; the address-and-title line is LinkedIn-only (\"Both use\"); \"never sends anything\" became \"never sends messages\"; the paste fallback, the role list, \"free\" and two unsourced lines are cut. No price or free wording left, so it reads the same after Jan 11.",
+                                         "\"LinkedIn\" is named untagged until its ID is verified (pending list for HQ)."]
 NOTES["2026-w53-LI-nudge"] = _W53_LI + [_W53_TRY, "Message-craft lesson. Day60's follow-up line is the approved wording (HQ, Nov 5)."]
 NOTES["2026-w53-LI-ooo"] = _W53_LI + [_W53_TRY, "humor (deadpan list; the joke is on holiday auto-replies)."]
 NOTES["2026-w53-LI-subject"] = _W53_LI + [_W53_TRY, "Message-craft lesson. The example subject lines are invented."]
