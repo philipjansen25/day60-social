@@ -102,6 +102,18 @@ def apply(SPECS):
         if i in by:
             by[i]["postedVia"] = "buffer"
             by[i]["notes"] += f"\nIn Buffer: scheduled by HQ Nov 29 (Sunday top-up), post {bid}."
+    # Wednesday top-up Dec 2: scheduled in Buffer by HQ at 15:54-15:57Z Dec 3 from Social's SCHEDULE message (6111e29).
+    for i, bid in {"2026-w50-LI-H-renew": "6b1190c9a755999dbefcfd63", "2026-w50-FB-resume": "6b119101a755999dbefd26ff",
+                   "2026-w47-IG-four-r2": "6b1191050b6844dfee22f188", "2026-w48-LI-story": "6b119108a755999dbefd2a47",
+                   "2026-w50-FB-extsteps": "6b11910b1f076fa3d5d37ba3", "2026-w50-IG-tailor": "6b11910e5e5ebff5ecfca8a4",
+                   "2026-w50-LI-research": "6b119117aab5fe0e62142c6b", "2026-w50-FB-tailor": "6b11911a1f076fa3d5d3813a",
+                   "2026-w50-IG-rounds": "6b11911e0b6844dfee22fc25", "2026-w50-LI-H-ciso": "6b119122aab5fe0e621437e2",
+                   "2026-w50-FB-rounds": "6b119125aab5fe0e6214395b", "2026-w46-IG5-r2": "6b1191340b6844dfee231460",
+                   "2026-w50-FB-firstline": "6b1191381f076fa3d5d391aa", "2026-w50-IG-keywords": "6b11913c0b6844dfee231639",
+                   "2026-w50-LI-reasons": "6b11913eaab5fe0e621441a0"}.items():
+        if i in by:
+            by[i]["postedVia"] = "buffer"
+            by[i]["notes"] += f"\nIn Buffer: scheduled by HQ Dec 3 (Wednesday Dec 2 top-up), post {bid}."
     if "2026-w48-FB-onelink" in by:
         by["2026-w48-FB-onelink"]["notes"] += ("\nEmail promise fixed (HQ, Nov 27): \"Each comes with a short note in your voice, and a verified "
                                                "work email when Day60 finds one. Tick checks every draft.\" HQ saved it to Buffer post 6b0430c3433e6368c8a53c50.")
