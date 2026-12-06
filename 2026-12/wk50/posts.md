@@ -491,7 +491,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026
 - Same card as IG-sticky (Instagram Sun Dec 13).
 - Image: `2026-12/wk50/p05_sticky_pink.png`
 - Alt text: Monday's whole plan on a sticky note: pick one job, find the hiring manager, send three lines.
-- Link: `https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w50-FB-sticky`, the body's last line before the hashtags.
+- Link: `https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w50-FB-sticky&utm_content=fb-1212-sticky`, the body's last line before the hashtags.
 
 ```
 Next week's whole plan fits on a sticky note.
@@ -507,7 +507,7 @@ If someone you love is looking for work, this is a kind thing to send them this 
 Share this with someone who's looking.
 
 Today: write the note and stick it somewhere you'll see Monday morning.
-https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w50-FB-sticky
+https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w50-FB-sticky&utm_content=fb-1212-sticky
 
 #jobsearch #day60 #jobhunting
 ```
@@ -517,7 +517,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026
 - Same card as IG-keywords (Instagram Fri Dec 11).
 - Image: `2026-12/wk50/p03_keywords_coral.png`
 - Alt text: Some keywords belong off your resume. The free resume builder lists the ones you can't claim yet. Learn it, then add it.
-- Link: `https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w50-FB-keywords`, the body's last line before the hashtags.
+- Link: `https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w50-FB-keywords&utm_content=fb-1213-keywords`, the body's last line before the hashtags.
 
 ```
 Some keywords belong off a resume.
@@ -531,7 +531,7 @@ Share this with someone who's looking.
 The resume builder: https://getday60.com/resume-builder?utm_source=facebook&utm_medium=social&utm_campaign=2026-w50&utm_content=keywords
 
 Today: find one skill a job you want asks for, and plan how to show it or learn it.
-https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w50-FB-keywords
+https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w50-FB-keywords&utm_content=fb-1213-keywords
 
 #jobsearch #day60 #resumetips
 ```

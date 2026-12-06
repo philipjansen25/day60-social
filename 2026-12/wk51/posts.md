@@ -379,7 +379,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026
 - Status: draft for HQ (Social, Nov 27). Through Buffer. No Facebook-only creative: the art is Instagram's (HQ, Nov 26).
 - Carousel (6): the same slides as IG4-r2 (Mon Dec 14): `2026-11/wk46/p06_three_touches_1_safe.png` to `p06_three_touches_6_safe.png`. No slide says "Link in bio". Facebook hasn't run this piece.
 - Alt text (per slide): 1 "3 touches. Then stop. The follow-up rhythm that's persistent, not pushy." · 2 "Day 0, the first note: their problem, one line of proof, one easy ask." · 3 Day 2, the nudge: two lines that add something new. Never "just following up." · 4 "Day 7, the last word: close the loop kindly and leave the door open." · 5 "Then stop. Three touches is persistence; ten is spam. Day60 keeps it to 3 per person." · 6 "Four people, three touches, you send every one. Try one job free at getday60.com/try"
-- Link: `https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w51-FB-touches`
+- Link: `https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=fb-1215-touches`
 
 ```
 Day 0, day 2, day 7. Then stop.
@@ -396,7 +396,7 @@ Share this with someone who's looking.
 Today: find one message that got no reply and send the two-line nudge.
 Free sprints end January 11. Start yours now and keep all 60 days.
 From January 11, a sprint is $179. Under $3 a day.
-https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w51-FB-touches
+https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=fb-1215-touches
 
 #jobsearch #day60 #careeradvice
 ```
@@ -643,4 +643,170 @@ Which screen in your stack changes most often?
 #automation #RPA #AIagents
 
 The full piece: https://hcompany.ai/newsroom/same-screen-two-approaches
+```
+
+
+## Drafts for HQ, Sun Dec 6 top-up (Social): the news hook, the image test and a variant of last week's best post
+
+HQ, Dec 4: one tag per post (`utm_content`), two variants of last week's best Day60 post, and the image test: (a) a screenshot that reads like news, (b) a product screenshot with one detail circled, (c) one of Phil's approved photos (waits until the site serves the JPEG copies, day60 #1680). The benefit goes in the first line, not on the picture. Each post below says its image kind. They take Day60 days Dec 14 to 19; the posts they displace go to the bench (Feb 3 to 5).
+
+### FB-hook · Mon Dec 14 · 7:02 PM · DRAFT (Social, Dec 6) · NEWS HOOK: GONG'S CISO ON SHADOW AI (text)
+- Status: draft for HQ. The first weekly hiring-company news hook on Facebook (HQ, Dec 2: it takes Mon Dec 14; FB-firstjob moves to Mon Jan 4).
+- Image kind: none. Text only, so it isn't Facebook-only creative (Dec 3 brief).
+- Source: Gong's own blog, "The hidden security cost of shadow AI for revenue teams", published December 3, read Dec 6. The quote is word for word. Gong is hiring: its own careers page links open roles (Greenhouse), checked Dec 6. Nothing about Gong beyond its own words.
+- Link: `https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-hook&utm_content=fb-1214-gong`
+
+```
+If you or someone you know wants a job at Gong, start with what Gong just wrote.
+
+On December 3, Gong’s CISO published a post on shadow AI in revenue teams. One line from it: “The problem is not that employees are using AI. The problem is that the fastest way to do their work is outside the organization’s control.”
+
+That's a first line about them. Add one line on what you've done that fits, and one question.
+
+Any company's newest blog post works the same way.
+
+Share this with someone who's looking.
+
+Today: pick one company you want to work for and read the newest post on its own blog.
+https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-hook&utm_content=fb-1214-gong
+
+#jobsearch #day60 #networking
+```
+
+### IG-guide · Tue Dec 15 · 6:37 PM · DRAFT (Social, Dec 6) · IMAGE TEST (a): THE HIRING MANAGER GUIDE, AS IT APPEARS
+- Status: draft for HQ. Displaces IG-bullet (to the bench, Wed Feb 3).
+- Image kind: (a), a screenshot that reads like news: the guide's headline and first lines as they appear on getday60.com at phone width (taken Dec 6), on the page's own cream. Nothing added.
+- Image: `2026-12/wk51/t01_guide_headline.png`
+- Alt text: A free guide: how to find the hiring manager for a job, from the posting, company pages and a LinkedIn search.
+- Link: the bio link stays /try. "Link in bio" in the caption.
+
+```
+Find the hiring manager before you write a word.
+
+Our free guide starts like this: “Find the hiring manager for a job from the posting, the company’s own pages and a LinkedIn search you run yourself. Then write one short, checked message.”
+
+Today: open one job you want and find who would be your boss. The guide is free, no account.
+
+Day60 finds the 4 people closest to the hire for one job. Link in bio.
+
+#day60 #jobsearch #jobsearchtips #careertips #networking
+```
+
+### FB-guide · Wed Dec 16 · 8:34 AM · DRAFT (Social, Dec 6) · IMAGE TEST (a): THE HIRING MANAGER GUIDE (reuses IG-guide)
+- Status: draft for HQ. Displaces FB-bullet (to the bench, Wed Feb 3).
+- Image kind: (a). Same picture as IG-guide.
+- Image: `2026-12/wk51/t01_guide_headline.png`
+- Alt text: A free guide: how to find the hiring manager for a job, from the posting, company pages and a LinkedIn search.
+- Link: `https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-guide&utm_content=fb-1216-guide`
+
+```
+Find the hiring manager before you write a word.
+
+If you or someone you know is applying this week, this free guide shows how: “Find the hiring manager for a job from the posting, the company’s own pages and a LinkedIn search you run yourself. Then write one short, checked message.”
+
+Share this with someone who's looking.
+
+The guide: https://getday60.com/guides/how-to-find-the-hiring-manager?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51&utm_content=fb-1216-guide
+
+Today: open one job you want and find its hiring manager.
+https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-guide&utm_content=fb-1216-guide
+
+#jobsearch #day60 #careeradvice
+```
+
+### IG-varemail · Wed Dec 16 · 12:14 PM · DRAFT (Social, Dec 6) · VARIANT OF THE BEST POST: THEY'RE RIGHT ABOUT THE EMAIL (new picture)
+- Status: draft for HQ. Displaces IG-wordfile (to the bench, Thu Feb 4).
+- Variant 1 of 2 (HQ, Dec 4). Last week's best Day60 post: LinkedIn Tue Dec 1, "They're right about the email." (706 reach, 1,037 impressions, 2 comments, Buffer). Same idea, new picture.
+- Image kind: none (a designed card, outside the test).
+- Image: `2026-12/wk51/t03_variant_email_ink.png`
+- Alt text: They're right about the email. Now send four: the hiring manager, their boss, someone on the team, the recruiter.
+- Link: the bio link stays /try. "Link in bio" in the caption.
+
+```
+They're right about the email. Now send four.
+
+The advice going around is good: skip the pile and email the person who posted the job. What it skips is who else to write to, and what to say to each.
+
+The hiring manager: one problem their team has.
+
+Their boss: why their goal is yours too.
+
+Someone on the team: one real question.
+
+The recruiter: the role, and when you're free.
+
+Save this for your next application.
+
+Day60 finds the 4 people for one job and drafts a note to each. You send every message. Link in bio.
+
+#day60 #jobsearch #jobsearchtips #careertips #networking
+```
+
+### FB-varemail · Thu Dec 17 · 8:32 AM · DRAFT (Social, Dec 6) · VARIANT OF THE BEST POST (reuses IG-varemail)
+- Status: draft for HQ. Displaces FB-wordfile (to the bench, Thu Feb 4).
+- Image kind: none. Same card as IG-varemail.
+- Image: `2026-12/wk51/t03_variant_email_ink.png`
+- Alt text: They're right about the email. Now send four: the hiring manager, their boss, someone on the team, the recruiter.
+- Link: `https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-varemail&utm_content=fb-1217-email`
+
+```
+They're right about the email. Now send four.
+
+If you or someone you know is job hunting, the advice going around is good: email the person who posted the job. What it skips is who else to write to.
+
+The hiring manager: one problem their team has.
+
+Their boss: why their goal is yours too.
+
+Someone on the team: one real question.
+
+The recruiter: the role, and when you're free.
+
+Share this with someone who's looking.
+
+Today: pick one job and write the first of the four notes.
+https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-varemail&utm_content=fb-1217-email
+
+#jobsearch #day60 #networking
+```
+
+### IG-demo · Thu Dec 17 · 7:23 AM · DRAFT (Social, Dec 6) · IMAGE TEST (b): THE FOUR PEOPLE, ONE CIRCLED
+- Status: draft for HQ. Displaces IG-firstjob-r2 (to the bench, Fri Feb 5).
+- Image kind: (b), a product screenshot with one detail circled: the finished frame of the homepage's product demo ("Illustrative Day60 sequence") at phone width, taken Dec 6, with the hiring manager row circled. No real names. "Illustrative example" is in the caption, not on the picture (HQ, Dec 4).
+- Image: `2026-12/wk51/t02_demo_hiring_manager_circled.png`
+- Alt text: Day60's plan for one job: the hiring manager, their boss, an internal champion and the recruiter.
+- Link: the bio link stays /try. "Link in bio" in the caption.
+
+```
+Know who to write to before you write.
+
+For one job, Day60 lays out the 4 people closest to the hire. Circled: the hiring manager, the person who feels the empty seat. Illustrative example, from the demo on our homepage.
+
+Each of the four gets a short note in your voice. You send every message.
+
+Today: pick one job and find its hiring manager. Link in bio.
+
+#day60 #jobsearch #jobsearchtips #careertips #networking
+```
+
+### FB-demo · Sat Dec 19 · 9:26 PM · DRAFT (Social, Dec 6) · IMAGE TEST (b): THE FOUR PEOPLE, ONE CIRCLED (reuses IG-demo)
+- Status: draft for HQ. Displaces FB-dearteam (to the bench, Fri Feb 5).
+- Image kind: (b). Same picture as IG-demo.
+- Image: `2026-12/wk51/t02_demo_hiring_manager_circled.png`
+- Alt text: Day60's plan for one job: the hiring manager, their boss, an internal champion and the recruiter.
+- Link: `https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-demo&utm_content=fb-1219-demo`
+
+```
+Know who to write to before you write.
+
+If you or someone you know is applying this week: for one job, Day60 lays out the 4 people closest to the hire. Circled is the hiring manager, the person who feels the empty seat. Illustrative example, from the demo on our homepage.
+
+Each of the four gets a short note in your voice. You send every message.
+
+Share this with someone who's looking.
+
+Today: pick one job and find its hiring manager.
+https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-demo&utm_content=fb-1219-demo
+
+#jobsearch #day60 #networking
 ```

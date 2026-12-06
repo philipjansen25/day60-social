@@ -425,3 +425,41 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 
 #jobsearch #careeradvice #hiring
 ```
+
+
+## Draft for HQ, Sun Dec 6 top-up (Social): variant 2 of last week's best post
+
+### LI-varemail · Tue Jan 5 · 10:38 AM · DRAFT (Social, Dec 6) · VARIANT OF THE BEST POST: EMAIL THE PERSON WHO POSTED THE JOB (new first line)
+- Status: draft for HQ. Variant 2 of 2 (HQ, Dec 4): "They're right about the email." (Tue Dec 1, 706 reach, the best Day60 post Nov 29 to Dec 5) with a new first line and the "going around" framing taken out, so it holds in January.
+- Slot: LinkedIn has no open Day60 day before the launch lanes, so it takes Tue Jan 5 and LI-moltsets moves to Tue Mar 30 (Social's pick; HQ may reverse it).
+- Tags: Day60 and ClickUp (verified). Deel and Google are named untagged (IDs pending, on HQ's list).
+- Link: the try link on its own last line before the hashtags, utm_campaign=3aday, utm_content=li-0105-email. The two dated lines are HQ's, word for word.
+
+```
+Email the person who posted the job. Good advice. It's also a quarter of the work.
+
+Every job has four people who decide whether you get it. Each one needs a different note.
+
+The hiring manager feels the empty seat. Name one problem their team has (the posting usually tells you), add one line of proof you can help, and ask one easy question.
+
+Their boss approved the role. Say why their team's goal is the one you want to work on, and keep it shorter.
+
+Someone on the team knows what the job really needs. Ask one real question about the work. Not for a referral, not yet.
+
+The recruiter runs the process. Say you applied and why: the role, one line on fit, and when you're free to talk.
+
+Four people, four short notes, each in your own words.
+
+That's the method I used to land jobs at ClickUp, Deel and Google, and it's what we built Day60 to run: it finds the four people for one job and drafts a first note to each. You rewrite it until it sounds like you, then you send it.
+
+Being good at the work still matters most. This just gets the right people to see it.
+
+Who will you write to first?
+
+Free sprints end January 11. Start yours now and keep all 60 days.
+From January 11, a sprint is $179. Under $3 a day.
+
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0105-email
+
+#jobsearch #networking #hiring
+```

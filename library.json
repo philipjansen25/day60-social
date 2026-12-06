@@ -2772,22 +2772,22 @@
     "postedVia": "buffer"
   },
   {
-    "id": "2026-w50-LI-findhm",
-    "week": "2026-w50",
+    "id": "2026-w53-LI-extension",
+    "week": "2026-w53",
     "channel": "linkedin",
     "topic": "day60",
     "date": "2026-12-11",
     "time": "09:44",
-    "status": "approved",
-    "title": "How to find the hiring manager",
+    "status": "draft",
+    "title": "I tried our Chrome extension",
     "format": "text",
-    "text": "Most people know they should write to the hiring manager.\n\nThe hard part is finding out who that is.\n\nThe posting holds more clues than people use. Read it twice: once for the job, once for the people. Look for the team name, a \"reports to\" line, any names, and the level of the role.\n\nThen check the company's own pages: the team page, announcements, the blog. Search LinkedIn yourself with a short title keyword. Before you write, confirm the person still works there and that their title fits the team.\n\nNot sure which of two people leads the team? Ask the recruiter or someone on the team first. A short question costs less than a message to the wrong person.\n\nRather skip the digging? Day60 finds the 4 people closest to the hire for you.\n\nToday, pick one job and find its hiring manager's name.\n\nWho's the hardest person to find for the roles you want?\n\nThe full guide, with an example start to finish:\nhttps://getday60.com/guides/how-to-find-the-hiring-manager?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w50&utm_content=find-hiring-manager\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w50-LI-findhm\n\n#jobsearch #hiring #careeradvice",
+    "text": "I tried our Chrome extension like a job seeker.\n\nIt's the Day60 extension in the Chrome Web Store, and I wanted to see it the way someone looking for work would.\n\nSay the job shows up on LinkedIn. The hard part comes after: the people who decide aren't in the posting.\n\nOn LinkedIn, the extension does two things, and only when you press its buttons.\n\nOn a job, one button looks for the same job on the company's own careers page.\n\nOn a profile, the other button adds that person to one of your jobs.\n\nBoth use only the tab's address and title. It never reads the LinkedIn page, never fills in forms, never applies and never sends messages. You send every message.\n\nToday, open one job you saved on LinkedIn and find it on the company's own careers page.\n\nWhich job are you starting with this week?\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w53-LI-extension&utm_content=li-1211-extension\n\n#jobsearch #networking #careeradvice",
     "firstComment": "",
-    "link": "https://getday60.com/guides/how-to-find-the-hiring-manager?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w50&utm_content=find-hiring-manager",
+    "link": "",
     "files": [],
-    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag Day60: annotation on the first \"Day60\" (page 144030699, linkedin-company-ids.md; Philip, Nov 26).\nGuide of the week (LinkedIn): how-to-find-the-hiring-manager.\nDraft for HQ (Social, Nov 27): week 50 batch, HQ approves in one pass. Nothing in Buffer yet.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nPhilip's weekday rule (Nov 27): LinkedIn is H on Mon and Thu, Day60 on Tue and Fri, pipeline on Wed and Sun. Moved from Thu Dec 10 to Fri Dec 11; keeps week 50's guide on LinkedIn.",
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag the first \"Day60\" with the page annotation in linkedin-company-ids.md (page 144030699; Philip, Nov 26).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nDraft for HQ (Nov 27 batch).\nEnds with the try link on its own last line before the hashtags (HQ, Nov 22).\n\"I tried it\" post: every claim is checked against the extension's published 1.2.0 pages (Chrome Web Store and getday60.com/chrome-extension; Social, Dec 3).\nPhilip confirmed he tried it, Dec 3 (HQ). The [VERIFY] line is met and HQ's Nov 27 hold is lifted. Next: check every claim against the extension's current published version (1.2.0), then propose it for Fri Dec 11 in Sunday's top-up (HQ, Dec 3).\n1.2.0 check done (Social, Dec 3): \"two things\" is scoped to LinkedIn; the address-and-title line is LinkedIn-only (\"Both use\"); \"never sends anything\" became \"never sends messages\"; the paste fallback, the role list, \"free\" and two unsourced lines are cut. No price or free wording left, so it reads the same after Jan 11.\n\"LinkedIn\" is named untagged until its ID is verified (pending list for HQ).\nHELD by HQ (Nov 27): stays a draft until Philip confirms he did this; HQ asks him on Monday's list.\nPhilip's weekday rule (Nov 27): LinkedIn is H on Mon and Thu, Day60 on Tue and Fri, pipeline on Wed and Sun. BENCHED: was 2026-12-28 10:29; no December Tue/Fri left. Parked on a Tue/Fri after the paid-launch window. Before it loads, check the wording for paid mode (no \"free sprint\"; the dated \"Free sprints end\" line comes out). HQ may swap it in earlier.\nPROPOSED for Fri Dec 11 (HQ, Dec 3), pending HQ's approval of the 1.2.0 text.\nutm_content slug (HQ, Dec 4): li-1211-extension.",
     "postedVia": "",
-    "guide": "how-to-find-the-hiring-manager",
+    "utm_content": "li-1211-extension",
     "annotations": [
       {
         "id": "144030699",
@@ -2795,7 +2795,7 @@
         "vanityName": "day60",
         "localizedName": "Day60",
         "link": "https://www.linkedin.com/company/144030699",
-        "start": 690,
+        "start": 58,
         "length": 5
       }
     ]
@@ -2854,7 +2854,7 @@
     "status": "approved",
     "title": "Plan fits on a sticky note",
     "format": "image",
-    "text": "Next week's whole plan fits on a sticky note.\n\n1. Pick one job.\n2. Find the hiring manager.\n3. Send three lines.\n\nBad handwriting still counts.\n\nIf someone you love is looking for work, this is a kind thing to send them this weekend.\n\nShare this with someone who's looking.\n\nToday: write the note and stick it somewhere you'll see Monday morning.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w50-FB-sticky\n\n#jobsearch #day60 #jobhunting",
+    "text": "Next week's whole plan fits on a sticky note.\n\n1. Pick one job.\n2. Find the hiring manager.\n3. Send three lines.\n\nBad handwriting still counts.\n\nIf someone you love is looking for work, this is a kind thing to send them this weekend.\n\nShare this with someone who's looking.\n\nToday: write the note and stick it somewhere you'll see Monday morning.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w50-FB-sticky&utm_content=fb-1212-sticky\n\n#jobsearch #day60 #jobhunting",
     "firstComment": "",
     "link": "https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w50-FB-sticky",
     "files": [
@@ -2863,8 +2863,9 @@
         "alt": "Monday's whole plan on a sticky note: pick one job, find the hiring manager, send three lines."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe links stay in the text, as written.\nhumor (light)\nDraft for HQ (Social, Nov 27): week 50 batch, HQ approves in one pass. Nothing in Buffer yet.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.",
-    "postedVia": ""
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe links stay in the text, as written.\nhumor (light)\nDraft for HQ (Social, Nov 27): week 50 batch, HQ approves in one pass. Nothing in Buffer yet.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nutm_content slug (HQ, Dec 4): fb-1212-sticky.",
+    "postedVia": "",
+    "utm_content": "fb-1212-sticky"
   },
   {
     "id": "2026-w50-FB-keywords",
@@ -2876,7 +2877,7 @@
     "status": "approved",
     "title": "Keywords you can't claim yet",
     "format": "image",
-    "text": "Some keywords belong off a resume.\n\nIf a posting asks for a skill someone doesn't have yet, adding it anyway can lead straight to a hard interview question.\n\nThe free resume builder lists those as keywords you can't claim yet, and keeps them off. Learn the skill first, then add it.\n\nShare this with someone who's looking.\n\nThe resume builder: https://getday60.com/resume-builder?utm_source=facebook&utm_medium=social&utm_campaign=2026-w50&utm_content=keywords\n\nToday: find one skill a job you want asks for, and plan how to show it or learn it.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w50-FB-keywords\n\n#jobsearch #day60 #resumetips",
+    "text": "Some keywords belong off a resume.\n\nIf a posting asks for a skill someone doesn't have yet, adding it anyway can lead straight to a hard interview question.\n\nThe free resume builder lists those as keywords you can't claim yet, and keeps them off. Learn the skill first, then add it.\n\nShare this with someone who's looking.\n\nThe resume builder: https://getday60.com/resume-builder?utm_source=facebook&utm_medium=social&utm_campaign=2026-w50&utm_content=keywords\n\nToday: find one skill a job you want asks for, and plan how to show it or learn it.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w50-FB-keywords&utm_content=fb-1213-keywords\n\n#jobsearch #day60 #resumetips",
     "firstComment": "",
     "link": "https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w50-FB-keywords",
     "files": [
@@ -2885,8 +2886,9 @@
         "alt": "Some keywords belong off your resume. The free resume builder lists the ones you can't claim yet. Learn it, then add it."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe links stay in the text, as written.\nDraft for HQ (Social, Nov 27): week 50 batch, HQ approves in one pass. Nothing in Buffer yet.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.",
-    "postedVia": ""
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe links stay in the text, as written.\nDraft for HQ (Social, Nov 27): week 50 batch, HQ approves in one pass. Nothing in Buffer yet.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nutm_content slug (HQ, Dec 4): fb-1213-keywords.",
+    "postedVia": "",
+    "utm_content": "fb-1213-keywords"
   },
   {
     "id": "2026-w50-LI-week",
@@ -2974,46 +2976,22 @@
     ]
   },
   {
-    "id": "2026-w51-FB-firstjob",
+    "id": "2026-w51-FB-hook",
     "week": "2026-w51",
     "channel": "facebook",
     "topic": "day60",
     "date": "2026-12-14",
     "time": "19:02",
-    "status": "approved",
-    "title": "Your first job, step by step",
-    "format": "carousel",
-    "text": "Just started looking, or helping someone who has? Here's the whole first step in Day60, in four moves.\n\n1. Paste one job link, from the company's own site.\n2. Get the 4 people closest to the hire.\n3. Start with the hiring manager.\n4. Read the draft, make it sound like you, and send it.\n\nThat's day 0. Day60 drafts the day-2 connection note and the day-7 follow-up when they're due, and you send every one.\n\nShare this with someone who's looking.\n\nToday: pick the job you'd start with and paste its link.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-firstjob\n\n#jobsearch #day60 #jobsearchtips",
+    "status": "draft",
+    "title": "Gong's CISO on shadow AI",
+    "format": "text",
+    "text": "If you or someone you know wants a job at Gong, start with what Gong just wrote.\n\nOn December 3, Gong’s CISO published a post on shadow AI in revenue teams. One line from it: “The problem is not that employees are using AI. The problem is that the fastest way to do their work is outside the organization’s control.”\n\nThat's a first line about them. Add one line on what you've done that fits, and one question.\n\nAny company's newest blog post works the same way.\n\nShare this with someone who's looking.\n\nToday: pick one company you want to work for and read the newest post on its own blog.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-hook&utm_content=fb-1214-gong\n\n#jobsearch #day60 #networking",
     "firstComment": "",
-    "link": "https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-firstjob",
-    "files": [
-      {
-        "path": "2026-11/wk47/p05_first_job_1_lime_safe.png",
-        "alt": "One job. Four people. One message. Your first job in Day60, step by step."
-      },
-      {
-        "path": "2026-11/wk47/p05_first_job_2_safe.png",
-        "alt": "Step 1: Paste one job link, from the company's own site."
-      },
-      {
-        "path": "2026-11/wk47/p05_first_job_3_v3_safe.png",
-        "alt": "Step 2: Get your 4 people: hiring manager, boss, internal champion, recruiter. A work email when Day60 can find one."
-      },
-      {
-        "path": "2026-11/wk47/p05_first_job_4_v3_safe.png",
-        "alt": "Step 3: Start with the hiring manager, who feels the empty seat. Day60 drafts a short note to them in your voice."
-      },
-      {
-        "path": "2026-11/wk47/p05_first_job_5_safe.png",
-        "alt": "Step 4: Make it yours, then send it. Every draft is checked, and Day60 never sends anything."
-      },
-      {
-        "path": "2026-11/wk47/p05_first_job_6_v2_safe.png",
-        "alt": "That's day 0. Day60 drafts the day-2 and day-7 follow-ups when they're due; you send every one. getday60.com"
-      }
-    ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nImages go up in the listed order, each with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDraft for HQ's one-pass approval (Social, Nov 27).\nSame 6 slides as IG-firstjob-r2 (Thu Dec 17); none says \"Link in bio\".\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nNew art (HQ, Nov 30; approved once rendered and checked): slide 3 says \"Get your 4 people.\" and each row \"Work email when Day60 can find one\"; slide 4 the same email line (2026-11/wk47/build_first_nov30.py). The old file stays in the repo.\nHQ, Nov 30: step 2 of the caption says \"Get the 4 people\", not \"Meet\" (approved; no other word changed).",
-    "postedVia": ""
+    "link": "https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-hook&utm_content=fb-1214-gong",
+    "files": [],
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe link stays in the text, as written.\nnews hook (HQ, Nov 27 and Dec 2): Gong's own blog, Dec 3, quote word for word; Gong's careers page links open roles (Dec 6). Text only, so no Facebook-only creative.\nDrafted by Social (Sun Dec 6 top-up), for HQ's approval.\nutm_content slug (HQ, Dec 4): fb-1214-gong.",
+    "postedVia": "",
+    "utm_content": "fb-1214-gong"
   },
   {
     "id": "2026-w46-IG4-r2",
@@ -3067,9 +3045,9 @@
     "status": "approved",
     "title": "Three touches, then stop",
     "format": "carousel",
-    "text": "Day 0, day 2, day 7. Then stop.\n\nIf you or someone you love is following up on job applications, this is the rhythm that's persistent without being pushy:\n1. Day 0: the first note. Their problem, one line of proof, one easy ask.\n2. Day 2: a two-line nudge with something new. Never \"just following up.\"\n3. Day 7: a kind last word that leaves the door open.\n\nThree touches is persistence. Ten is spam. Day60 caps it at 3 per person and tells you when each follow-up is due. You send every one.\n\nShare this with someone who's looking.\n\nToday: find one message that got no reply and send the two-line nudge.\nFree sprints end January 11. Start yours now and keep all 60 days.\nFrom January 11, a sprint is $179. Under $3 a day.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w51-FB-touches\n\n#jobsearch #day60 #careeradvice",
+    "text": "Day 0, day 2, day 7. Then stop.\n\nIf you or someone you love is following up on job applications, this is the rhythm that's persistent without being pushy:\n1. Day 0: the first note. Their problem, one line of proof, one easy ask.\n2. Day 2: a two-line nudge with something new. Never \"just following up.\"\n3. Day 7: a kind last word that leaves the door open.\n\nThree touches is persistence. Ten is spam. Day60 caps it at 3 per person and tells you when each follow-up is due. You send every one.\n\nShare this with someone who's looking.\n\nToday: find one message that got no reply and send the two-line nudge.\nFree sprints end January 11. Start yours now and keep all 60 days.\nFrom January 11, a sprint is $179. Under $3 a day.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=fb-1215-touches\n\n#jobsearch #day60 #careeradvice",
     "firstComment": "",
-    "link": "https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w51-FB-touches",
+    "link": "https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=fb-1215-touches",
     "files": [
       {
         "path": "2026-11/wk46/p06_three_touches_1_safe.png",
@@ -3096,8 +3074,9 @@
         "alt": "Four people, three touches, you send every one. Try one job free at getday60.com/try"
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nImages go up in the listed order, each with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDraft for HQ's one-pass approval (Social, Nov 27).\nSame 6 slides as IG4-r2 (Mon Dec 14); none says \"Link in bio\".\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\n$3-a-day push (HQ, Nov 30): the dated line now reads \"Free sprints end January 11. Start yours now and keep all 60 days.\" and adds \"From January 11, a sprint is $179. Under $3 a day.\" (HQ's two lines for Dec 15 to Jan 10; the date moved from January 5 to 12 on Dec 2, then to 11 the same day). The try link carries utm_campaign=3aday, the post id as utm_content. Re-approved as written by HQ (Nov 30).",
-    "postedVia": ""
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nImages go up in the listed order, each with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDraft for HQ's one-pass approval (Social, Nov 27).\nSame 6 slides as IG4-r2 (Mon Dec 14); none says \"Link in bio\".\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\n$3-a-day push (HQ, Nov 30): the dated line now reads \"Free sprints end January 11. Start yours now and keep all 60 days.\" and adds \"From January 11, a sprint is $179. Under $3 a day.\" (HQ's two lines for Dec 15 to Jan 10; the date moved from January 5 to 12 on Dec 2, then to 11 the same day). The try link carries utm_campaign=3aday, the post id as utm_content. Re-approved as written by HQ (Nov 30).\nutm_content slug (HQ, Dec 4): fb-1215-touches.",
+    "postedVia": "",
+    "utm_content": "fb-1215-touches"
   },
   {
     "id": "2026-w51-LI-thennow",
@@ -3128,48 +3107,49 @@
     ]
   },
   {
-    "id": "2026-w51-IG-bullet",
+    "id": "2026-w51-IG-guide",
     "week": "2026-w51",
     "channel": "instagram",
     "topic": "day60",
     "date": "2026-12-15",
     "time": "18:37",
-    "status": "approved",
-    "title": "One bullet, one result",
+    "status": "draft",
+    "title": "Find the hiring manager first",
     "format": "image",
-    "text": "One bullet, one result.\n\nPick the top bullet on your resume and ask: what changed because of my work? Rewrite it to say that, in words a hiring manager can picture.\n\nOur free resume builder rewrites your bullets for one job, using only what your resume and your notes show. No new skill, number or title. If it isn't true, it isn't there. (The example on the card is illustrative.)\n\nToday: rewrite your top bullet as a result. Link in bio, or getday60.com/resume-builder.\n\n#day60 #jobsearch #resume #resumetips #careertips",
+    "text": "Find the hiring manager before you write a word.\n\nOur free guide starts like this: “Find the hiring manager for a job from the posting, the company’s own pages and a LinkedIn search you run yourself. Then write one short, checked message.”\n\nToday: open one job you want and find who would be your boss. The guide is free, no account.\n\nDay60 finds the 4 people closest to the hire for one job. Link in bio.\n\n#day60 #jobsearch #jobsearchtips #careertips #networking",
     "firstComment": "",
     "link": "https://getday60.com/try?utm_source=instagram&utm_medium=social&utm_campaign=bio",
     "files": [
       {
-        "path": "2026-12/wk51/p01_one_bullet_coral.png",
-        "alt": "One bullet, one result: a resume line rewritten for one job, using only what's true. Illustrative example."
+        "path": "2026-12/wk51/t01_guide_headline.png",
+        "alt": "A free guide: how to find the hiring manager for a job, from the posting, company pages and a LinkedIn search."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nDraft for HQ's one-pass approval (Social, Nov 27).\nThe bullets on the card are illustrative.\nFacebook reuses this card Wed Dec 16.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.",
+    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nimage test (a) (HQ, Dec 4).\nDrafted by Social (Sun Dec 6 top-up), for HQ's approval.",
     "postedVia": ""
   },
   {
-    "id": "2026-w51-FB-bullet",
+    "id": "2026-w51-FB-guide",
     "week": "2026-w51",
     "channel": "facebook",
     "topic": "day60",
     "date": "2026-12-16",
     "time": "08:34",
-    "status": "approved",
-    "title": "One bullet, one result",
+    "status": "draft",
+    "title": "Find the hiring manager first",
     "format": "image",
-    "text": "One bullet, one result.\n\nIf you're helping someone with a resume this season, start with the top bullet. Ask what changed because of their work, and rewrite the line to say that.\n\nDay60's free resume builder rewrites bullets for one job, using only what the resume and the notes show. No new skill, number or title. It's at getday60.com/resume-builder. (The example on the card is illustrative.)\n\nShare this with someone who's looking.\n\nToday: rewrite your top bullet as a result. Then find the 4 people closest to the hire for the job you want:\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-bullet\n\n#jobsearch #day60 #resume",
+    "text": "Find the hiring manager before you write a word.\n\nIf you or someone you know is applying this week, this free guide shows how: “Find the hiring manager for a job from the posting, the company’s own pages and a LinkedIn search you run yourself. Then write one short, checked message.”\n\nShare this with someone who's looking.\n\nThe guide: https://getday60.com/guides/how-to-find-the-hiring-manager?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51&utm_content=fb-1216-guide\n\nToday: open one job you want and find its hiring manager.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-guide&utm_content=fb-1216-guide\n\n#jobsearch #day60 #careeradvice",
     "firstComment": "",
-    "link": "https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-bullet",
+    "link": "https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-guide&utm_content=fb-1216-guide",
     "files": [
       {
-        "path": "2026-12/wk51/p01_one_bullet_coral.png",
-        "alt": "One bullet, one result: a resume line rewritten for one job, using only what's true. Illustrative example."
+        "path": "2026-12/wk51/t01_guide_headline.png",
+        "alt": "A free guide: how to find the hiring manager for a job, from the posting, company pages and a LinkedIn search."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDraft for HQ's one-pass approval (Social, Nov 27).\nThe bullets on the card are illustrative.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.",
-    "postedVia": ""
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nimage test (a) (HQ, Dec 4).\nDrafted by Social (Sun Dec 6 top-up), for HQ's approval.\nutm_content slug (HQ, Dec 4): fb-1216-guide.",
+    "postedVia": "",
+    "utm_content": "fb-1216-guide"
   },
   {
     "id": "2026-w51-LI-instead",
@@ -3190,90 +3170,71 @@
     "annotations": []
   },
   {
-    "id": "2026-w51-IG-wordfile",
+    "id": "2026-w51-IG-varemail",
     "week": "2026-w51",
     "channel": "instagram",
     "topic": "day60",
     "date": "2026-12-16",
     "time": "12:14",
-    "status": "approved",
-    "title": "Email in, Word file out",
+    "status": "draft",
+    "title": "They're right about the email",
     "format": "image",
-    "text": "Add your email. Get a Word file.\n\nThat's the last step in our free resume builder: your resume, tailored to one job, as a Word file you can edit and send. It's free, there's no account, and your resume isn't stored.\n\nToday: pick one job you want and make its version of your resume. Link in bio.\n\n#day60 #jobsearch #resume #resumetips #careertips",
+    "text": "They're right about the email. Now send four.\n\nThe advice going around is good: skip the pile and email the person who posted the job. What it skips is who else to write to, and what to say to each.\n\nThe hiring manager: one problem their team has.\n\nTheir boss: why their goal is yours too.\n\nSomeone on the team: one real question.\n\nThe recruiter: the role, and when you're free.\n\nSave this for your next application.\n\nDay60 finds the 4 people for one job and drafts a note to each. You send every message. Link in bio.\n\n#day60 #jobsearch #jobsearchtips #careertips #networking",
     "firstComment": "",
     "link": "https://getday60.com/try?utm_source=instagram&utm_medium=social&utm_campaign=bio",
     "files": [
       {
-        "path": "2026-12/wk51/p02_word_file_cobalt.png",
-        "alt": "Free resume builder: add your email, get a Word file. Free, no account, and your resume isn't stored."
+        "path": "2026-12/wk51/t03_variant_email_ink.png",
+        "alt": "They're right about the email. Now send four: the hiring manager, their boss, someone on the team, the recruiter."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nDraft for HQ's one-pass approval (Social, Nov 27).\nFacebook reuses this card Thu Dec 17.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.",
+    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nVariant 1 of 2 of last week's best Day60 post (HQ, Dec 4): LinkedIn Tue Dec 1, \"They're right about the email.\" (706 reach, 1,037 impressions, 2 comments; Buffer, read Dec 6).\nDrafted by Social (Sun Dec 6 top-up), for HQ's approval.",
     "postedVia": ""
   },
   {
-    "id": "2026-w47-IG-firstjob-r2",
+    "id": "2026-w51-IG-demo",
     "week": "2026-w51",
     "channel": "instagram",
     "topic": "day60",
     "date": "2026-12-17",
     "time": "07:23",
-    "status": "approved",
-    "title": "Your first job, step by step",
-    "format": "carousel",
-    "text": "Just started a sprint? Here's the whole first step, in four moves.\n\n1. Paste one job link, from the company's own site.\n2. Get the 4 people closest to the hire.\n3. Start with the hiring manager.\n4. Read the draft, make it sound like you, and send it.\n\nThat's day 0. Day60 drafts the day-2 connection note and the day-7 follow-up when they're due, and you send every one. Free sprints end January 11. Start yours now and keep all 60 days. From January 11, a sprint is $179. Under $3 a day. Link in bio.\n\nToday: pick the job you'd start with and paste its link.\n\n#day60 #jobsearch #jobsearchtips #careertips #networking",
+    "status": "draft",
+    "title": "Know who to write to",
+    "format": "image",
+    "text": "Know who to write to before you write.\n\nFor one job, Day60 lays out the 4 people closest to the hire. Circled: the hiring manager, the person who feels the empty seat. Illustrative example, from the demo on our homepage.\n\nEach of the four gets a short note in your voice. You send every message.\n\nToday: pick one job and find its hiring manager. Link in bio.\n\n#day60 #jobsearch #jobsearchtips #careertips #networking",
     "firstComment": "",
     "link": "https://getday60.com/try?utm_source=instagram&utm_medium=social&utm_campaign=bio",
     "files": [
       {
-        "path": "2026-11/wk47/p05_first_job_1_lime_safe.png",
-        "alt": "One job. Four people. One message. Your first job in Day60, step by step."
-      },
-      {
-        "path": "2026-11/wk47/p05_first_job_2_safe.png",
-        "alt": "Step 1: Paste one job link, from the company's own site."
-      },
-      {
-        "path": "2026-11/wk47/p05_first_job_3_v3_safe.png",
-        "alt": "Step 2: Get your 4 people: hiring manager, boss, internal champion, recruiter. A work email when Day60 can find one."
-      },
-      {
-        "path": "2026-11/wk47/p05_first_job_4_v3_safe.png",
-        "alt": "Step 3: Start with the hiring manager, who feels the empty seat. Day60 drafts a short note to them in your voice."
-      },
-      {
-        "path": "2026-11/wk47/p05_first_job_5_safe.png",
-        "alt": "Step 4: Make it yours, then send it. Every draft is checked, and Day60 never sends anything."
-      },
-      {
-        "path": "2026-11/wk47/p05_first_job_6_v2_safe.png",
-        "alt": "That's day 0. Day60 drafts the day-2 and day-7 follow-ups when they're due; you send every one. getday60.com"
+        "path": "2026-12/wk51/t02_demo_hiring_manager_circled.png",
+        "alt": "Day60's plan for one job: the hiring manager, their boss, an internal champion and the recruiter."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nSlides go up in the listed order, each with its alt text.\nNo link in the caption; the bio link stays as it is.\nRecycled from 2026-w47-IG-firstjob (HQ, Nov 22): the original was cropped to a square when it was scheduled in the Instagram app. Same images at Instagram's size; the caption is lightly refreshed.\nApproved: it keeps the original's approval (HQ, Nov 22).\n$3-a-day push (HQ, Nov 30): the dated line now reads \"Free sprints end January 11. Start yours now and keep all 60 days.\" and adds \"From January 11, a sprint is $179. Under $3 a day.\" (HQ's two lines for Dec 15 to Jan 10; the date moved from January 5 to 12 on Dec 2, then to 11 the same day). The try link carries utm_campaign=3aday, the post id as utm_content. Re-approved as written by HQ (Nov 30).\nNew art (HQ, Nov 30; approved once rendered and checked): slide 3 says \"Get your 4 people.\" and each row \"Work email when Day60 can find one\"; slide 4 the same email line (2026-11/wk47/build_first_nov30.py). The old file stays in the repo.\nHQ, Nov 30: step 2 of the caption says \"Get the 4 people\", not \"Meet\" (approved; no other word changed).",
+    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nimage test (b) (HQ, Dec 4).\n\"Illustrative example\" is in the caption, not on the picture (HQ, Dec 4).\nDrafted by Social (Sun Dec 6 top-up), for HQ's approval.",
     "postedVia": ""
   },
   {
-    "id": "2026-w51-FB-wordfile",
+    "id": "2026-w51-FB-varemail",
     "week": "2026-w51",
     "channel": "facebook",
     "topic": "day60",
     "date": "2026-12-17",
     "time": "08:32",
-    "status": "approved",
-    "title": "Email in, Word file out",
+    "status": "draft",
+    "title": "They're right about the email",
     "format": "image",
-    "text": "Add your email. Get a Word file.\n\nThat's the last step in Day60's free resume builder: a resume tailored to one job, as a Word file you can edit and send. It's free, there's no account, and the resume isn't stored. It's at getday60.com/resume-builder.\n\nShare this with someone who's looking.\n\nToday: make the version of your resume for one job you want. Then find the 4 people closest to that hire:\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-wordfile\n\n#jobsearch #day60 #resume",
+    "text": "They're right about the email. Now send four.\n\nIf you or someone you know is job hunting, the advice going around is good: email the person who posted the job. What it skips is who else to write to.\n\nThe hiring manager: one problem their team has.\n\nTheir boss: why their goal is yours too.\n\nSomeone on the team: one real question.\n\nThe recruiter: the role, and when you're free.\n\nShare this with someone who's looking.\n\nToday: pick one job and write the first of the four notes.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-varemail&utm_content=fb-1217-email\n\n#jobsearch #day60 #networking",
     "firstComment": "",
-    "link": "https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-wordfile",
+    "link": "https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-varemail&utm_content=fb-1217-email",
     "files": [
       {
-        "path": "2026-12/wk51/p02_word_file_cobalt.png",
-        "alt": "Free resume builder: add your email, get a Word file. Free, no account, and your resume isn't stored."
+        "path": "2026-12/wk51/t03_variant_email_ink.png",
+        "alt": "They're right about the email. Now send four: the hiring manager, their boss, someone on the team, the recruiter."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDraft for HQ's one-pass approval (Social, Nov 27).\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.",
-    "postedVia": ""
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nVariant 1 of 2 of last week's best Day60 post (HQ, Dec 4): LinkedIn Tue Dec 1, \"They're right about the email.\" (706 reach, 1,037 impressions, 2 comments; Buffer, read Dec 6).\nDrafted by Social (Sun Dec 6 top-up), for HQ's approval.\nutm_content slug (HQ, Dec 4): fb-1217-email.",
+    "postedVia": "",
+    "utm_content": "fb-1217-email"
   },
   {
     "id": "2026-w51-LI-H-samescreen",
@@ -3398,26 +3359,27 @@
     "postedVia": ""
   },
   {
-    "id": "2026-w51-FB-dearteam",
+    "id": "2026-w51-FB-demo",
     "week": "2026-w51",
     "channel": "facebook",
     "topic": "day60",
     "date": "2026-12-19",
     "time": "21:26",
-    "status": "approved",
-    "title": "Dear Hiring Team",
+    "status": "draft",
+    "title": "Know who to write to",
     "format": "image",
-    "text": "\"Dear Hiring Team,\"\n\nPeople on the Hiring Team who think it's for them: zero.\n\nIf you or someone you know is writing to employers, a message to everyone lands with no one. Find the hiring manager's name and write to that one person, with a short note and one easy question.\n\nShare this with someone who's looking.\n\nToday: take one message that starts \"Dear Hiring Team\" and put a name on it.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-dearteam\n\n#jobsearch #day60 #careeradvice",
+    "text": "Know who to write to before you write.\n\nIf you or someone you know is applying this week: for one job, Day60 lays out the 4 people closest to the hire. Circled is the hiring manager, the person who feels the empty seat. Illustrative example, from the demo on our homepage.\n\nEach of the four gets a short note in your voice. You send every message.\n\nShare this with someone who's looking.\n\nToday: pick one job and find its hiring manager.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-demo&utm_content=fb-1219-demo\n\n#jobsearch #day60 #networking",
     "firstComment": "",
-    "link": "https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-dearteam",
+    "link": "https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-demo&utm_content=fb-1219-demo",
     "files": [
       {
-        "path": "2026-12/wk51/p03_dear_team_ink.png",
-        "alt": "Dear Hiring Team: people who think it's for them, zero. Write to one person, by name."
+        "path": "2026-12/wk51/t02_demo_hiring_manager_circled.png",
+        "alt": "Day60's plan for one job: the hiring manager, their boss, an internal champion and the recruiter."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDraft for HQ's one-pass approval (Social, Nov 27).\nhumor\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.",
-    "postedVia": ""
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nimage test (b) (HQ, Dec 4).\n\"Illustrative example\" is in the text, not on the picture (HQ, Dec 4).\nDrafted by Social (Sun Dec 6 top-up), for HQ's approval.\nutm_content slug (HQ, Dec 4): fb-1219-demo.",
+    "postedVia": "",
+    "utm_content": "fb-1219-demo"
   },
   {
     "id": "2026-w52-LI-length",
@@ -4345,6 +4307,48 @@
     "postedVia": ""
   },
   {
+    "id": "2026-w51-FB-firstjob",
+    "week": "2026-w51",
+    "channel": "facebook",
+    "topic": "day60",
+    "date": "2027-01-04",
+    "time": "19:02",
+    "status": "approved",
+    "title": "Your first job, step by step",
+    "format": "carousel",
+    "text": "Just started looking, or helping someone who has? Here's the whole first step in Day60, in four moves.\n\n1. Paste one job link, from the company's own site.\n2. Get the 4 people closest to the hire.\n3. Start with the hiring manager.\n4. Read the draft, make it sound like you, and send it.\n\nThat's day 0. Day60 drafts the day-2 connection note and the day-7 follow-up when they're due, and you send every one.\n\nShare this with someone who's looking.\n\nToday: pick the job you'd start with and paste its link.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-firstjob\n\n#jobsearch #day60 #jobsearchtips",
+    "firstComment": "",
+    "link": "https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-firstjob",
+    "files": [
+      {
+        "path": "2026-11/wk47/p05_first_job_1_lime_safe.png",
+        "alt": "One job. Four people. One message. Your first job in Day60, step by step."
+      },
+      {
+        "path": "2026-11/wk47/p05_first_job_2_safe.png",
+        "alt": "Step 1: Paste one job link, from the company's own site."
+      },
+      {
+        "path": "2026-11/wk47/p05_first_job_3_v3_safe.png",
+        "alt": "Step 2: Get your 4 people: hiring manager, boss, internal champion, recruiter. A work email when Day60 can find one."
+      },
+      {
+        "path": "2026-11/wk47/p05_first_job_4_v3_safe.png",
+        "alt": "Step 3: Start with the hiring manager, who feels the empty seat. Day60 drafts a short note to them in your voice."
+      },
+      {
+        "path": "2026-11/wk47/p05_first_job_5_safe.png",
+        "alt": "Step 4: Make it yours, then send it. Every draft is checked, and Day60 never sends anything."
+      },
+      {
+        "path": "2026-11/wk47/p05_first_job_6_v2_safe.png",
+        "alt": "That's day 0. Day60 drafts the day-2 and day-7 follow-ups when they're due; you send every one. getday60.com"
+      }
+    ],
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nImages go up in the listed order, each with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDraft for HQ's one-pass approval (Social, Nov 27).\nSame 6 slides as IG-firstjob-r2 (Thu Dec 17); none says \"Link in bio\".\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nNew art (HQ, Nov 30; approved once rendered and checked): slide 3 says \"Get your 4 people.\" and each row \"Work email when Day60 can find one\"; slide 4 the same email line (2026-11/wk47/build_first_nov30.py). The old file stays in the repo.\nHQ, Nov 30: step 2 of the caption says \"Get the 4 people\", not \"Meet\" (approved; no other word changed).\nMOVED Dec 6: the news hook takes Mon Dec 14 (HQ, Dec 2).",
+    "postedVia": ""
+  },
+  {
     "id": "2027-w01-FB-instead",
     "week": "2027-w01",
     "channel": "facebook",
@@ -4367,39 +4371,40 @@
     "postedVia": ""
   },
   {
-    "id": "2027-w01-LI-moltsets",
+    "id": "2027-w01-LI-varemail",
     "week": "2027-w01",
     "channel": "linkedin",
     "topic": "day60",
     "date": "2027-01-05",
     "time": "10:38",
-    "status": "approved",
-    "title": "A job search isn't a sequence",
+    "status": "draft",
+    "title": "Email who posted the job",
     "format": "text",
-    "text": "A job search isn't a sales sequence.\n\nA sales team can email a long list and live with a low reply rate. One job doesn't work that way. You need a few notes, to the right people, and each one has to sound like you.\n\nSo Day60 starts small. Paste one job link and it finds the four people closest to the hire: the hiring manager, their boss, an internal champion and the recruiter. With MoltSets, it adds a verified work email for each when it can find one.\n\nThen you write the notes and send them yourself.\n\nYou don't need more emails. You need four, to the right people.\n\nToday, pick one job and write the first note to its hiring manager. Who would you write to first?\n\nFree sprints end January 11. Start yours now and keep all 60 days.\nFrom January 11, a sprint is $179. Under $3 a day.\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=2027-w01-LI-moltsets\n\n#jobsearch #careeradvice #networking",
+    "text": "Email the person who posted the job. Good advice. It's also a quarter of the work.\n\nEvery job has four people who decide whether you get it. Each one needs a different note.\n\nThe hiring manager feels the empty seat. Name one problem their team has (the posting usually tells you), add one line of proof you can help, and ask one easy question.\n\nTheir boss approved the role. Say why their team's goal is the one you want to work on, and keep it shorter.\n\nSomeone on the team knows what the job really needs. Ask one real question about the work. Not for a referral, not yet.\n\nThe recruiter runs the process. Say you applied and why: the role, one line on fit, and when you're free to talk.\n\nFour people, four short notes, each in your own words.\n\nThat's the method I used to land jobs at ClickUp, Deel and Google, and it's what we built Day60 to run: it finds the four people for one job and drafts a first note to each. You rewrite it until it sounds like you, then you send it.\n\nBeing good at the work still matters most. This just gets the right people to see it.\n\nWho will you write to first?\n\nFree sprints end January 11. Start yours now and keep all 60 days.\nFrom January 11, a sprint is $179. Under $3 a day.\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0105-email\n\n#jobsearch #networking #hiring",
     "firstComment": "",
     "link": "",
     "files": [],
-    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nDrafted by Social (Wed Dec 2 top-up). Approved by HQ (Dec 2); LI-H-samescreen with HQ's quote fix (single quotes inside).\nMoltSets post (HQ, Dec 2: Philip's yes): the first open Day60 slot from Dec 15. No promise of an email for every person; no numbers about MoltSets.\nNames the launch date, Mon Jan 11, which HQ confirmed (Dec 2, Philip's pick): it goes into Buffer in a normal top-up as the cap allows. The two dated lines are HQ's, word for word; utm_campaign=3aday, utm_content = the post id.",
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nVariant 2 of 2 of last week's best Day60 post (HQ, Dec 4): LinkedIn Tue Dec 1, \"They're right about the email.\" (706 reach, 1,037 impressions, 2 comments; Buffer, read Dec 6).\nTakes Tue Jan 5; LI-moltsets moves to Tue Mar 30 (Social's pick, Dec 6). Deel and Google named untagged (IDs pending).\nNames the launch date, Mon Jan 11; the two dated lines are HQ's, word for word; utm_campaign=3aday.\nDrafted by Social (Sun Dec 6 top-up), for HQ's approval.\nutm_content slug (HQ, Dec 4): li-0105-email.",
     "postedVia": "",
+    "utm_content": "li-0105-email",
     "annotations": [
+      {
+        "id": "12949663",
+        "entity": "urn:li:organization:12949663",
+        "vanityName": "clickup-app",
+        "localizedName": "ClickUp",
+        "link": "https://www.linkedin.com/company/12949663",
+        "start": 788,
+        "length": 7
+      },
       {
         "id": "144030699",
         "entity": "urn:li:organization:144030699",
         "vanityName": "day60",
         "localizedName": "Day60",
         "link": "https://www.linkedin.com/company/144030699",
-        "start": 219,
+        "start": 837,
         "length": 5
-      },
-      {
-        "id": "113232052",
-        "entity": "urn:li:organization:113232052",
-        "vanityName": "moltsets-contact-data",
-        "localizedName": "MoltSets",
-        "link": "https://www.linkedin.com/company/113232052",
-        "start": 385,
-        "length": 8
       }
     ]
   },
@@ -5128,6 +5133,136 @@
     ]
   },
   {
+    "id": "2026-w51-FB-bullet",
+    "week": "2026-w51",
+    "channel": "facebook",
+    "topic": "day60",
+    "date": "2027-02-03",
+    "time": "08:34",
+    "status": "approved",
+    "title": "One bullet, one result",
+    "format": "image",
+    "text": "One bullet, one result.\n\nIf you're helping someone with a resume this season, start with the top bullet. Ask what changed because of their work, and rewrite the line to say that.\n\nDay60's free resume builder rewrites bullets for one job, using only what the resume and the notes show. No new skill, number or title. It's at getday60.com/resume-builder. (The example on the card is illustrative.)\n\nShare this with someone who's looking.\n\nToday: rewrite your top bullet as a result. Then find the 4 people closest to the hire for the job you want:\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-bullet\n\n#jobsearch #day60 #resume",
+    "firstComment": "",
+    "link": "https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-bullet",
+    "files": [
+      {
+        "path": "2026-12/wk51/p01_one_bullet_coral.png",
+        "alt": "One bullet, one result: a resume line rewritten for one job, using only what's true. Illustrative example."
+      }
+    ],
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDraft for HQ's one-pass approval (Social, Nov 27).\nThe bullets on the card are illustrative.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nBENCHED Dec 6: FB-guide (image test a) takes Wed Dec 16.",
+    "postedVia": ""
+  },
+  {
+    "id": "2026-w51-IG-bullet",
+    "week": "2026-w51",
+    "channel": "instagram",
+    "topic": "day60",
+    "date": "2027-02-03",
+    "time": "18:37",
+    "status": "approved",
+    "title": "One bullet, one result",
+    "format": "image",
+    "text": "One bullet, one result.\n\nPick the top bullet on your resume and ask: what changed because of my work? Rewrite it to say that, in words a hiring manager can picture.\n\nOur free resume builder rewrites your bullets for one job, using only what your resume and your notes show. No new skill, number or title. If it isn't true, it isn't there. (The example on the card is illustrative.)\n\nToday: rewrite your top bullet as a result. Link in bio, or getday60.com/resume-builder.\n\n#day60 #jobsearch #resume #resumetips #careertips",
+    "firstComment": "",
+    "link": "https://getday60.com/try?utm_source=instagram&utm_medium=social&utm_campaign=bio",
+    "files": [
+      {
+        "path": "2026-12/wk51/p01_one_bullet_coral.png",
+        "alt": "One bullet, one result: a resume line rewritten for one job, using only what's true. Illustrative example."
+      }
+    ],
+    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nDraft for HQ's one-pass approval (Social, Nov 27).\nThe bullets on the card are illustrative.\nFacebook reuses this card Wed Dec 16.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nBENCHED Dec 6: IG-guide (image test a) takes Tue Dec 15.",
+    "postedVia": ""
+  },
+  {
+    "id": "2026-w51-FB-wordfile",
+    "week": "2026-w51",
+    "channel": "facebook",
+    "topic": "day60",
+    "date": "2027-02-04",
+    "time": "08:32",
+    "status": "approved",
+    "title": "Email in, Word file out",
+    "format": "image",
+    "text": "Add your email. Get a Word file.\n\nThat's the last step in Day60's free resume builder: a resume tailored to one job, as a Word file you can edit and send. It's free, there's no account, and the resume isn't stored. It's at getday60.com/resume-builder.\n\nShare this with someone who's looking.\n\nToday: make the version of your resume for one job you want. Then find the 4 people closest to that hire:\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-wordfile\n\n#jobsearch #day60 #resume",
+    "firstComment": "",
+    "link": "https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-wordfile",
+    "files": [
+      {
+        "path": "2026-12/wk51/p02_word_file_cobalt.png",
+        "alt": "Free resume builder: add your email, get a Word file. Free, no account, and your resume isn't stored."
+      }
+    ],
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDraft for HQ's one-pass approval (Social, Nov 27).\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nBENCHED Dec 6: FB-varemail takes Thu Dec 17.",
+    "postedVia": ""
+  },
+  {
+    "id": "2026-w51-IG-wordfile",
+    "week": "2026-w51",
+    "channel": "instagram",
+    "topic": "day60",
+    "date": "2027-02-04",
+    "time": "12:14",
+    "status": "approved",
+    "title": "Email in, Word file out",
+    "format": "image",
+    "text": "Add your email. Get a Word file.\n\nThat's the last step in our free resume builder: your resume, tailored to one job, as a Word file you can edit and send. It's free, there's no account, and your resume isn't stored.\n\nToday: pick one job you want and make its version of your resume. Link in bio.\n\n#day60 #jobsearch #resume #resumetips #careertips",
+    "firstComment": "",
+    "link": "https://getday60.com/try?utm_source=instagram&utm_medium=social&utm_campaign=bio",
+    "files": [
+      {
+        "path": "2026-12/wk51/p02_word_file_cobalt.png",
+        "alt": "Free resume builder: add your email, get a Word file. Free, no account, and your resume isn't stored."
+      }
+    ],
+    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nDraft for HQ's one-pass approval (Social, Nov 27).\nFacebook reuses this card Thu Dec 17.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nBENCHED Dec 6: IG-varemail (variant of the best post) takes Wed Dec 16.",
+    "postedVia": ""
+  },
+  {
+    "id": "2026-w47-IG-firstjob-r2",
+    "week": "2026-w51",
+    "channel": "instagram",
+    "topic": "day60",
+    "date": "2027-02-05",
+    "time": "07:23",
+    "status": "approved",
+    "title": "Your first job, step by step",
+    "format": "carousel",
+    "text": "Just started a sprint? Here's the whole first step, in four moves.\n\n1. Paste one job link, from the company's own site.\n2. Get the 4 people closest to the hire.\n3. Start with the hiring manager.\n4. Read the draft, make it sound like you, and send it.\n\nThat's day 0. Day60 drafts the day-2 connection note and the day-7 follow-up when they're due, and you send every one. Free sprints end January 11. Start yours now and keep all 60 days. From January 11, a sprint is $179. Under $3 a day. Link in bio.\n\nToday: pick the job you'd start with and paste its link.\n\n#day60 #jobsearch #jobsearchtips #careertips #networking",
+    "firstComment": "",
+    "link": "https://getday60.com/try?utm_source=instagram&utm_medium=social&utm_campaign=bio",
+    "files": [
+      {
+        "path": "2026-11/wk47/p05_first_job_1_lime_safe.png",
+        "alt": "One job. Four people. One message. Your first job in Day60, step by step."
+      },
+      {
+        "path": "2026-11/wk47/p05_first_job_2_safe.png",
+        "alt": "Step 1: Paste one job link, from the company's own site."
+      },
+      {
+        "path": "2026-11/wk47/p05_first_job_3_v3_safe.png",
+        "alt": "Step 2: Get your 4 people: hiring manager, boss, internal champion, recruiter. A work email when Day60 can find one."
+      },
+      {
+        "path": "2026-11/wk47/p05_first_job_4_v3_safe.png",
+        "alt": "Step 3: Start with the hiring manager, who feels the empty seat. Day60 drafts a short note to them in your voice."
+      },
+      {
+        "path": "2026-11/wk47/p05_first_job_5_safe.png",
+        "alt": "Step 4: Make it yours, then send it. Every draft is checked, and Day60 never sends anything."
+      },
+      {
+        "path": "2026-11/wk47/p05_first_job_6_v2_safe.png",
+        "alt": "That's day 0. Day60 drafts the day-2 and day-7 follow-ups when they're due; you send every one. getday60.com"
+      }
+    ],
+    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nSlides go up in the listed order, each with its alt text.\nNo link in the caption; the bio link stays as it is.\nRecycled from 2026-w47-IG-firstjob (HQ, Nov 22): the original was cropped to a square when it was scheduled in the Instagram app. Same images at Instagram's size; the caption is lightly refreshed.\nApproved: it keeps the original's approval (HQ, Nov 22).\n$3-a-day push (HQ, Nov 30): the dated line now reads \"Free sprints end January 11. Start yours now and keep all 60 days.\" and adds \"From January 11, a sprint is $179. Under $3 a day.\" (HQ's two lines for Dec 15 to Jan 10; the date moved from January 5 to 12 on Dec 2, then to 11 the same day). The try link carries utm_campaign=3aday, the post id as utm_content. Re-approved as written by HQ (Nov 30).\nNew art (HQ, Nov 30; approved once rendered and checked): slide 3 says \"Get your 4 people.\" and each row \"Work email when Day60 can find one\"; slide 4 the same email line (2026-11/wk47/build_first_nov30.py). The old file stays in the repo.\nHQ, Nov 30: step 2 of the caption says \"Get the 4 people\", not \"Meet\" (approved; no other word changed).\nBENCHED Dec 6: IG-demo (image test b) takes Thu Dec 17.",
+    "postedVia": ""
+  },
+  {
     "id": "2026-w51-LI-firstline",
     "week": "2026-w51",
     "channel": "linkedin",
@@ -5154,6 +5289,28 @@
         "length": 5
       }
     ]
+  },
+  {
+    "id": "2026-w51-FB-dearteam",
+    "week": "2026-w51",
+    "channel": "facebook",
+    "topic": "day60",
+    "date": "2027-02-05",
+    "time": "21:26",
+    "status": "approved",
+    "title": "Dear Hiring Team",
+    "format": "image",
+    "text": "\"Dear Hiring Team,\"\n\nPeople on the Hiring Team who think it's for them: zero.\n\nIf you or someone you know is writing to employers, a message to everyone lands with no one. Find the hiring manager's name and write to that one person, with a short note and one easy question.\n\nShare this with someone who's looking.\n\nToday: take one message that starts \"Dear Hiring Team\" and put a name on it.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-dearteam\n\n#jobsearch #day60 #careeradvice",
+    "firstComment": "",
+    "link": "https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-dearteam",
+    "files": [
+      {
+        "path": "2026-12/wk51/p03_dear_team_ink.png",
+        "alt": "Dear Hiring Team: people who think it's for them, zero. Write to one person, by name."
+      }
+    ],
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDraft for HQ's one-pass approval (Social, Nov 27).\nhumor\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nBENCHED Dec 6: FB-demo (image test b) takes Sat Dec 19.",
+    "postedVia": ""
   },
   {
     "id": "2026-w49-LI-hiringside",
@@ -5538,20 +5695,49 @@
     ]
   },
   {
-    "id": "2026-w53-LI-extension",
-    "week": "2026-w53",
+    "id": "2026-w50-LI-findhm",
+    "week": "2026-w50",
     "channel": "linkedin",
     "topic": "day60",
     "date": "2027-03-26",
     "time": "10:53",
-    "status": "draft",
-    "title": "I tried our Chrome extension",
+    "status": "approved",
+    "title": "How to find the hiring manager",
     "format": "text",
-    "text": "I tried our Chrome extension like a job seeker.\n\nIt's the Day60 extension in the Chrome Web Store, and I wanted to see it the way someone looking for work would.\n\nSay the job shows up on LinkedIn. The hard part comes after: the people who decide aren't in the posting.\n\nOn LinkedIn, the extension does two things, and only when you press its buttons.\n\nOn a job, one button looks for the same job on the company's own careers page.\n\nOn a profile, the other button adds that person to one of your jobs.\n\nBoth use only the tab's address and title. It never reads the LinkedIn page, never fills in forms, never applies and never sends messages. You send every message.\n\nToday, open one job you saved on LinkedIn and find it on the company's own careers page.\n\nWhich job are you starting with this week?\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w53-LI-extension\n\n#jobsearch #networking #careeradvice",
+    "text": "Most people know they should write to the hiring manager.\n\nThe hard part is finding out who that is.\n\nThe posting holds more clues than people use. Read it twice: once for the job, once for the people. Look for the team name, a \"reports to\" line, any names, and the level of the role.\n\nThen check the company's own pages: the team page, announcements, the blog. Search LinkedIn yourself with a short title keyword. Before you write, confirm the person still works there and that their title fits the team.\n\nNot sure which of two people leads the team? Ask the recruiter or someone on the team first. A short question costs less than a message to the wrong person.\n\nRather skip the digging? Day60 finds the 4 people closest to the hire for you.\n\nToday, pick one job and find its hiring manager's name.\n\nWho's the hardest person to find for the roles you want?\n\nThe full guide, with an example start to finish:\nhttps://getday60.com/guides/how-to-find-the-hiring-manager?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w50&utm_content=find-hiring-manager\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w50-LI-findhm\n\n#jobsearch #hiring #careeradvice",
+    "firstComment": "",
+    "link": "https://getday60.com/guides/how-to-find-the-hiring-manager?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w50&utm_content=find-hiring-manager",
+    "files": [],
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag Day60: annotation on the first \"Day60\" (page 144030699, linkedin-company-ids.md; Philip, Nov 26).\nGuide of the week (LinkedIn): how-to-find-the-hiring-manager.\nDraft for HQ (Social, Nov 27): week 50 batch, HQ approves in one pass. Nothing in Buffer yet.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nPhilip's weekday rule (Nov 27): LinkedIn is H on Mon and Thu, Day60 on Tue and Fri, pipeline on Wed and Sun. Moved from Thu Dec 10 to Fri Dec 11; keeps week 50's guide on LinkedIn.\nMOVED Dec 6: LI-extension takes Fri Dec 11 (HQ, Dec 3); the first open LinkedIn Day60 day is Fri Mar 26.",
+    "postedVia": "",
+    "guide": "how-to-find-the-hiring-manager",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 690,
+        "length": 5
+      }
+    ]
+  },
+  {
+    "id": "2027-w01-LI-moltsets",
+    "week": "2027-w01",
+    "channel": "linkedin",
+    "topic": "day60",
+    "date": "2027-03-30",
+    "time": "10:38",
+    "status": "approved",
+    "title": "A job search isn't a sequence",
+    "format": "text",
+    "text": "A job search isn't a sales sequence.\n\nA sales team can email a long list and live with a low reply rate. One job doesn't work that way. You need a few notes, to the right people, and each one has to sound like you.\n\nSo Day60 starts small. Paste one job link and it finds the four people closest to the hire: the hiring manager, their boss, an internal champion and the recruiter. With MoltSets, it adds a verified work email for each when it can find one.\n\nThen you write the notes and send them yourself.\n\nYou don't need more emails. You need four, to the right people.\n\nToday, pick one job and write the first note to its hiring manager. Who would you write to first?\n\nFree sprints end January 11. Start yours now and keep all 60 days.\nFrom January 11, a sprint is $179. Under $3 a day.\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=2027-w01-LI-moltsets\n\n#jobsearch #careeradvice #networking",
     "firstComment": "",
     "link": "",
     "files": [],
-    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag the first \"Day60\" with the page annotation in linkedin-company-ids.md (page 144030699; Philip, Nov 26).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nDraft for HQ (Nov 27 batch).\nEnds with the try link on its own last line before the hashtags (HQ, Nov 22).\n\"I tried it\" post: every claim is checked against the extension's published 1.2.0 pages (Chrome Web Store and getday60.com/chrome-extension; Social, Dec 3).\nPhilip confirmed he tried it, Dec 3 (HQ). The [VERIFY] line is met and HQ's Nov 27 hold is lifted. Next: check every claim against the extension's current published version (1.2.0), then propose it for Fri Dec 11 in Sunday's top-up (HQ, Dec 3).\n1.2.0 check done (Social, Dec 3): \"two things\" is scoped to LinkedIn; the address-and-title line is LinkedIn-only (\"Both use\"); \"never sends anything\" became \"never sends messages\"; the paste fallback, the role list, \"free\" and two unsourced lines are cut. No price or free wording left, so it reads the same after Jan 11.\n\"LinkedIn\" is named untagged until its ID is verified (pending list for HQ).\nHELD by HQ (Nov 27): stays a draft until Philip confirms he did this; HQ asks him on Monday's list.\nPhilip's weekday rule (Nov 27): LinkedIn is H on Mon and Thu, Day60 on Tue and Fri, pipeline on Wed and Sun. BENCHED: was 2026-12-28 10:29; no December Tue/Fri left. Parked on a Tue/Fri after the paid-launch window. Before it loads, check the wording for paid mode (no \"free sprint\"; the dated \"Free sprints end\" line comes out). HQ may swap it in earlier.",
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nDrafted by Social (Wed Dec 2 top-up). Approved by HQ (Dec 2); LI-H-samescreen with HQ's quote fix (single quotes inside).\nMoltSets post (HQ, Dec 2: Philip's yes): the first open Day60 slot from Dec 15. No promise of an email for every person; no numbers about MoltSets.\nNames the launch date, Mon Jan 11, which HQ confirmed (Dec 2, Philip's pick): it goes into Buffer in a normal top-up as the cap allows. The two dated lines are HQ's, word for word; utm_campaign=3aday, utm_content = the post id.\nMOVED Dec 6: LI-varemail takes Tue Jan 5 (Social's pick; HQ may reverse it). Before it loads, the dated lines come out (paid mode).",
     "postedVia": "",
     "annotations": [
       {
@@ -5560,8 +5746,17 @@
         "vanityName": "day60",
         "localizedName": "Day60",
         "link": "https://www.linkedin.com/company/144030699",
-        "start": 58,
+        "start": 219,
         "length": 5
+      },
+      {
+        "id": "113232052",
+        "entity": "urn:li:organization:113232052",
+        "vanityName": "moltsets-contact-data",
+        "localizedName": "MoltSets",
+        "link": "https://www.linkedin.com/company/113232052",
+        "start": 385,
+        "length": 8
       }
     ]
   }

@@ -33,7 +33,7 @@ const ENUMS = {
 };
 const KEYS = ['id', 'week', 'channel', 'topic', 'date', 'time', 'status', 'title', 'format',
   'text', 'firstComment', 'link', 'files', 'notes', 'postedVia'];
-const OPTIONAL = ['guide', 'annotations'];
+const OPTIONAL = ['guide', 'annotations', 'utm_content'];  // utm_content: HQ, Dec 4 (one slug per post)
 // Guide of the week (HQ, Nov 19; playbook §5 and §7b): the guides in getday60.com/guides reading order, no comparison guides
 const GUIDES = ['how-to-find-the-hiring-manager', 'how-to-message-a-hiring-manager', 'follow-up-after-no-reply',
   '500-applications-no-interviews', 'how-to-message-a-recruiter', 'linkedin-connection-note-examples',
