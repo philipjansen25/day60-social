@@ -103,7 +103,7 @@ def specs(entry, one):
         li("2027-w01", "LI-charging", "2027-01-12", "11:32", "A sprint is now $179"),
         li("2027-w01", "LI-buys", "2027-01-15", "12:22", "What under $3 a day buys"),
         li("2027-w02", "LI-45min", "2027-01-22", "12:43", "Where the 45 minutes go"),
-        li("2027-w03", "LI-math", "2027-01-26", "09:01", "$2.98 a day"),
+        li("2027-w03", "LI-math", "2027-01-26", "09:01", "Under $3 a day"),
         li("2027-w03", "LI-onejob", "2027-01-29", "12:37", "Prove it on one job"),
         li("2027-w04", "LI-resprint", "2027-02-02", "12:43", "Re-sprint: under $1 a day"),
         car("instagram", "IG-startfree", "2027-01-10", "19:41", "Free sprints end January 11", "p01_startfree"),

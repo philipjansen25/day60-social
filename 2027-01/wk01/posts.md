@@ -145,14 +145,18 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 - **HQ, Dec 1:** slide 2 is `p02_buys_2_v2.png`: "A verified work email when Day60 can find one." (was "finds one"). The first file stays in the repo.
 - Link: the bio link stays /try. "Link in bio" in the caption (HQ, Nov 30).
 
+- Change request 2026-12-05T12:01:04.240Z applied (Philip in the Post Library: "I want line breaks between each point"; Social, Dec 6): a blank line between the four points.
 ```
 60 days. Under $3 a day.
 
 Here's what a Day60 sprint buys, Day 1 to Day 60:
 
 Day 1: paste a job link. Day60 finds the 4 people closest to the hire, with a verified work email when it can find one.
+
 Day 1: a short note to each, in your voice. Tick checks every draft. You send every message.
+
 Then: the hiring manager's day-2 connection note and the day-7 follow-up, when they're due. Then stop.
+
 Every day: up to 3 new jobs. Under 45 minutes a day.
 
 $179, one time. No subscription. Try one job free first. Link in bio.
@@ -172,14 +176,18 @@ Save this for the day you start.
 - Link: `https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2027-w01-FB-buys`
 - The link is the last line before the hashtags.
 
+- Change request 2026-12-05T12:00:41.227Z applied (Philip in the Post Library: "I want line breaks between each point"; Social, Dec 6): a blank line between the four points.
 ```
 60 days. Under $3 a day.
 
 Here's what a Day60 sprint buys, Day 1 to Day 60:
 
 Day 1: paste a job link. Day60 finds the 4 people closest to the hire, with a verified work email when it can find one.
+
 Day 1: a short note to each, in your voice. Tick checks every draft. You send every message.
+
 Then: the hiring manager's day-2 connection note and the day-7 follow-up, when they're due. Then stop.
+
 Every day: up to 3 new jobs. Under 45 minutes a day.
 
 $179, one time. No subscription. Share this with someone who's looking.
