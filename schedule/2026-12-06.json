@@ -1,0 +1,470 @@
+{
+ "date": "2026-12-06",
+ "commit": "b7c7f76c1d84d900de0ba60eae8716caf36d9b57",
+ "schedule_now": [
+  {
+   "id": "2026-w50-IG-firstline",
+   "status": "approved",
+   "channelId": "6ae3d20f2f1f5ed648169e9a",
+   "channel": "instagram",
+   "dueAt": "2026-12-12T20:28:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "Your first line is about them.\n\nNot your degree, not your life story. One thing their team is working on, that you noticed.\n\nIllustrative: \"Saw your team is opening a second support office this spring.\"\n\nThen one line of proof you can help, and one easy question.\n\nToday: rewrite the first line of the next message you send so it's about their team.\n\nDay60 drafts a first note to each of the 4 people closest to the hire. You make it yours and send it. Link in bio.\n\n#day60 #jobsearch #networkingtips #careertips #coverletter",
+   "imageKind": "none",
+   "metadata": {
+    "instagram": {
+     "type": "post",
+     "shouldShareToFeed": true
+    }
+   },
+   "assets": [
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/b7c7f76c1d84d900de0ba60eae8716caf36d9b57/2026-12/wk50/p04_first_line_lime.png",
+     "altText": "Your first line is about them: one thing their team is working on. An illustrative example of a first line."
+    }
+   ]
+  },
+  {
+   "id": "2026-w50-FB-sticky",
+   "status": "approved",
+   "channelId": "6ae3d3f92f1f5ed64816d5b5",
+   "channel": "facebook",
+   "dueAt": "2026-12-12T22:58:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "Next week's whole plan fits on a sticky note.\n\n1. Pick one job.\n2. Find the hiring manager.\n3. Send three lines.\n\nBad handwriting still counts.\n\nIf someone you love is looking for work, this is a kind thing to send them this weekend.\n\nShare this with someone who's looking.\n\nToday: write the note and stick it somewhere you'll see Monday morning.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w50-FB-sticky&utm_content=fb-1212-sticky\n\n#jobsearch #day60 #jobhunting",
+   "imageKind": "none",
+   "utm_content": "fb-1212-sticky",
+   "metadata": {
+    "facebook": {
+     "type": "post"
+    }
+   },
+   "assets": [
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/b7c7f76c1d84d900de0ba60eae8716caf36d9b57/2026-12/wk50/p05_sticky_pink.png",
+     "altText": "Monday's whole plan on a sticky note: pick one job, find the hiring manager, send three lines."
+    }
+   ]
+  },
+  {
+   "id": "2026-w50-IG-sticky",
+   "status": "approved",
+   "channelId": "6ae3d20f2f1f5ed648169e9a",
+   "channel": "instagram",
+   "dueAt": "2026-12-13T21:16:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "Monday's whole plan fits on a sticky note.\n\n1. Pick one job.\n2. Find the hiring manager.\n3. Send three lines.\n\nBad handwriting still counts.\n\nToday: write the note tonight and stick it where you'll see it at 9 AM.\n\nDay60 finds the 4 people for one job and drafts a short note to each. Link in bio.\n\n#day60 #jobsearch #jobsearchtips #careertips #networking",
+   "imageKind": "none",
+   "metadata": {
+    "instagram": {
+     "type": "post",
+     "shouldShareToFeed": true
+    }
+   },
+   "assets": [
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/b7c7f76c1d84d900de0ba60eae8716caf36d9b57/2026-12/wk50/p05_sticky_pink.png",
+     "altText": "Monday's whole plan on a sticky note: pick one job, find the hiring manager, send three lines."
+    }
+   ]
+  },
+  {
+   "id": "2026-w50-FB-keywords",
+   "status": "approved",
+   "channelId": "6ae3d3f92f1f5ed64816d5b5",
+   "channel": "facebook",
+   "dueAt": "2026-12-13T08:47:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "Some keywords belong off a resume.\n\nIf a posting asks for a skill someone doesn't have yet, adding it anyway can lead straight to a hard interview question.\n\nThe free resume builder lists those as keywords you can't claim yet, and keeps them off. Learn the skill first, then add it.\n\nShare this with someone who's looking.\n\nThe resume builder: https://getday60.com/resume-builder?utm_source=facebook&utm_medium=social&utm_campaign=2026-w50&utm_content=keywords\n\nToday: find one skill a job you want asks for, and plan how to show it or learn it.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w50-FB-keywords&utm_content=fb-1213-keywords\n\n#jobsearch #day60 #resumetips",
+   "imageKind": "none",
+   "utm_content": "fb-1213-keywords",
+   "metadata": {
+    "facebook": {
+     "type": "post"
+    }
+   },
+   "assets": [
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/b7c7f76c1d84d900de0ba60eae8716caf36d9b57/2026-12/wk50/p03_keywords_coral.png",
+     "altText": "Some keywords belong off your resume. The free resume builder lists the ones you can't claim yet. Learn it, then add it."
+    }
+   ]
+  },
+  {
+   "id": "2026-w46-IG4-r2",
+   "status": "approved",
+   "channelId": "6ae3d20f2f1f5ed648169e9a",
+   "channel": "instagram",
+   "dueAt": "2026-12-14T20:21:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "Day 0, day 2, day 7. Then stop.\n\nSend one message and give up, and you miss the people who were only busy. Send ten, and you get muted. Three touches is the middle ground: a first note about their problem, a two-line nudge with something new, and a kind last word.\n\nDay60 caps it at 3 touches per person and tells you when each follow-up is due. You send every one. Link in bio to try one job free.\n\nToday: find one message that got no reply and send the two-line nudge. Save this for the next one.\n\n#day60 #jobsearch #careeradvice #networkingtips #coverletter",
+   "imageKind": "none",
+   "metadata": {
+    "instagram": {
+     "type": "post",
+     "shouldShareToFeed": true
+    }
+   },
+   "assets": [
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/b7c7f76c1d84d900de0ba60eae8716caf36d9b57/2026-11/wk46/p06_three_touches_1_safe.png",
+     "altText": "3 touches. Then stop. The follow-up rhythm that's persistent, not pushy."
+    },
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/b7c7f76c1d84d900de0ba60eae8716caf36d9b57/2026-11/wk46/p06_three_touches_2_safe.png",
+     "altText": "Day 0, the first note: their problem, one line of proof, one easy ask."
+    },
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/b7c7f76c1d84d900de0ba60eae8716caf36d9b57/2026-11/wk46/p06_three_touches_3_safe.png",
+     "altText": "Day 2, the nudge: two lines that add something new. Never \"just following up.\""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/b7c7f76c1d84d900de0ba60eae8716caf36d9b57/2026-11/wk46/p06_three_touches_4_safe.png",
+     "altText": "Day 7, the last word: close the loop kindly and leave the door open."
+    },
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/b7c7f76c1d84d900de0ba60eae8716caf36d9b57/2026-11/wk46/p06_three_touches_5_safe.png",
+     "altText": "Then stop. Three touches is persistence; ten is spam. Day60 keeps it to 3 per person."
+    },
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/b7c7f76c1d84d900de0ba60eae8716caf36d9b57/2026-11/wk46/p06_three_touches_6_safe.png",
+     "altText": "Four people, three touches, you send every one. Try one job free at getday60.com/try"
+    }
+   ]
+  },
+  {
+   "id": "2026-w51-LI-H-showcase",
+   "status": "approved",
+   "channelId": "6ae3d4262f1f5ed64816d784",
+   "channel": "linkedin",
+   "dueAt": "2026-12-14T11:43:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "\"Each project shows one piece of what computer-use agents can do today, and there's a lot more left to build.\"\n\nThat's H Company introducing the H Showcase, \"a public gallery of computer-use agents built with H.\"\n\nFrom the announcement:\n\n- \"It brings together projects from our hackathons, from people building on their own and from the H team.\"\n- For builders, it gives a project \"a place where others can find it and try it.\"\n- For companies, \"it shows the kind of work they already take on.\"\n- \"We review every submission before it goes live.\"\n\nIf you've built an agent that works on a screen, which project would you add?\n\n#AIagents #computeruse #developers\n\nThe full announcement: https://hcompany.ai/newsroom/h-showcase-computer-use-agents",
+   "imageKind": "none",
+   "metadata": {
+    "linkedin": {
+     "annotations": [
+      {
+       "id": "103833400",
+       "entity": "urn:li:organization:103833400",
+       "vanityName": "h-company-ai",
+       "localizedName": "H Company",
+       "link": "https://www.linkedin.com/company/103833400",
+       "start": 119,
+       "length": 9
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "2026-w51-FB-touches",
+   "status": "approved",
+   "channelId": "6ae3d3f92f1f5ed64816d5b5",
+   "channel": "facebook",
+   "dueAt": "2026-12-15T08:12:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "Day 0, day 2, day 7. Then stop.\n\nIf you or someone you love is following up on job applications, this is the rhythm that's persistent without being pushy:\n1. Day 0: the first note. Their problem, one line of proof, one easy ask.\n2. Day 2: a two-line nudge with something new. Never \"just following up.\"\n3. Day 7: a kind last word that leaves the door open.\n\nThree touches is persistence. Ten is spam. Day60 caps it at 3 per person and tells you when each follow-up is due. You send every one.\n\nShare this with someone who's looking.\n\nToday: find one message that got no reply and send the two-line nudge.\nFree sprints end January 11. Start yours now and keep all 60 days.\nFrom January 11, a sprint is $179. Under $3 a day.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=fb-1215-touches\n\n#jobsearch #day60 #careeradvice",
+   "imageKind": "none",
+   "utm_content": "fb-1215-touches",
+   "metadata": {
+    "facebook": {
+     "type": "post"
+    }
+   },
+   "assets": [
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/b7c7f76c1d84d900de0ba60eae8716caf36d9b57/2026-11/wk46/p06_three_touches_1_safe.png",
+     "altText": "3 touches. Then stop. The follow-up rhythm that's persistent, not pushy."
+    },
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/b7c7f76c1d84d900de0ba60eae8716caf36d9b57/2026-11/wk46/p06_three_touches_2_safe.png",
+     "altText": "Day 0, the first note: their problem, one line of proof, one easy ask."
+    },
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/b7c7f76c1d84d900de0ba60eae8716caf36d9b57/2026-11/wk46/p06_three_touches_3_safe.png",
+     "altText": "Day 2, the nudge: two lines that add something new. Never \"just following up.\""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/b7c7f76c1d84d900de0ba60eae8716caf36d9b57/2026-11/wk46/p06_three_touches_4_safe.png",
+     "altText": "Day 7, the last word: close the loop kindly and leave the door open."
+    },
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/b7c7f76c1d84d900de0ba60eae8716caf36d9b57/2026-11/wk46/p06_three_touches_5_safe.png",
+     "altText": "Then stop. Three touches is persistence; ten is spam. Day60 keeps it to 3 per person."
+    },
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/b7c7f76c1d84d900de0ba60eae8716caf36d9b57/2026-11/wk46/p06_three_touches_6_safe.png",
+     "altText": "Four people, three touches, you send every one. Try one job free at getday60.com/try"
+    }
+   ]
+  },
+  {
+   "id": "2026-w51-LI-instead",
+   "status": "approved",
+   "channelId": "6ae3d4262f1f5ed64816d784",
+   "channel": "linkedin",
+   "dueAt": "2026-12-16T10:46:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "Six cold email lines to swap before your next sequence.\n\nInstead of: \"I hope this finds you well.\"\nWrite: one fact from their week.\n\nInstead of: \"Just following up.\"\nWrite: one new reason to write.\n\nInstead of: \"We help companies like yours.\"\nWrite: one customer like them.\n\nInstead of: \"Do you have 15 minutes?\"\nWrite: \"Tuesday or Wednesday afternoon?\"\n\nInstead of: \"I'd love to pick your brain.\"\nWrite: one question they can answer in a line.\n\nInstead of: \"Sorry to bother you.\"\nWrite: nothing. Cut it.\n\nEvery line on the left is about you. Every line on the right is about them.\n\nWhich line on the left did you send this week?\n\n#salesdevelopment #prospecting #coldemail",
+   "imageKind": "none",
+   "metadata": {}
+  },
+  {
+   "id": "2026-w51-LI-H-samescreen",
+   "status": "approved",
+   "channelId": "6ae3d4262f1f5ed64816d784",
+   "channel": "linkedin",
+   "dueAt": "2026-12-17T11:58:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "\"Nothing went wrong with the script. It did exactly what it was written to do.\"\n\nThat's H Company on a test it runs \"in the first week of most deployments\": a scripted bot and a computer-use agent, one claims portal, and a redesign shipped overnight.\n\nWhat changed:\n\n- The \"Claimed amount\" field moves from the right column to a new \"Financials\" tab.\n- The Approve button is renamed \"Submit decision\".\n\nThe script looks for the field where it used to be, finds nothing, and the item goes to the exception queue. The agent \"sees a 'Financials' tab, opens it, and finds the amount.\"\n\nThe piece also says: \"It doesn't mean every bot should be replaced.\" And the agent \"starts read-only, in a sandbox.\"\n\nWhich screen in your stack changes most often?\n\n#automation #RPA #AIagents\n\nThe full piece: https://hcompany.ai/newsroom/same-screen-two-approaches",
+   "imageKind": "none",
+   "metadata": {
+    "linkedin": {
+     "annotations": [
+      {
+       "id": "103833400",
+       "entity": "urn:li:organization:103833400",
+       "vanityName": "h-company-ai",
+       "localizedName": "H Company",
+       "link": "https://www.linkedin.com/company/103833400",
+       "start": 88,
+       "length": 9
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "schedule_on_approval": [
+  {
+   "id": "2026-w53-LI-extension",
+   "status": "draft",
+   "channelId": "6ae3d4262f1f5ed64816d784",
+   "channel": "linkedin",
+   "dueAt": "2026-12-11T09:44:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "I tried our Chrome extension like a job seeker.\n\nIt's the Day60 extension in the Chrome Web Store, and I wanted to see it the way someone looking for work would.\n\nSay the job shows up on LinkedIn. The hard part comes after: the people who decide aren't in the posting.\n\nOn LinkedIn, the extension does two things, and only when you press its buttons.\n\nOn a job, one button looks for the same job on the company's own careers page.\n\nOn a profile, the other button adds that person to one of your jobs.\n\nBoth use only the tab's address and title. It never reads the LinkedIn page, never fills in forms, never applies and never sends messages. You send every message.\n\nToday, open one job you saved on LinkedIn and find it on the company's own careers page.\n\nWhich job are you starting with this week?\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w53-LI-extension&utm_content=li-1211-extension\n\n#jobsearch #networking #careeradvice",
+   "imageKind": "none",
+   "utm_content": "li-1211-extension",
+   "metadata": {
+    "linkedin": {
+     "annotations": [
+      {
+       "id": "144030699",
+       "entity": "urn:li:organization:144030699",
+       "vanityName": "day60",
+       "localizedName": "Day60",
+       "link": "https://www.linkedin.com/company/144030699",
+       "start": 58,
+       "length": 5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "2026-w51-FB-hook",
+   "status": "draft",
+   "channelId": "6ae3d3f92f1f5ed64816d5b5",
+   "channel": "facebook",
+   "dueAt": "2026-12-14T19:02:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "If you or someone you know wants a job at Gong, start with what Gong just wrote.\n\nOn December 3, Gong’s CISO published a post on shadow AI in revenue teams. One line from it: “The problem is not that employees are using AI. The problem is that the fastest way to do their work is outside the organization’s control.”\n\nThat's a first line about them. Add one line on what you've done that fits, and one question.\n\nAny company's newest blog post works the same way.\n\nShare this with someone who's looking.\n\nToday: pick one company you want to work for and read the newest post on its own blog.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-hook&utm_content=fb-1214-gong\n\n#jobsearch #day60 #networking",
+   "imageKind": "none",
+   "utm_content": "fb-1214-gong",
+   "metadata": {
+    "facebook": {
+     "type": "post"
+    }
+   }
+  }
+ ],
+ "drafts_for_wednesday": [
+  {
+   "id": "2026-w51-IG-guide",
+   "status": "draft",
+   "channelId": "6ae3d20f2f1f5ed648169e9a",
+   "channel": "instagram",
+   "dueAt": "2026-12-15T18:37:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "Find the hiring manager before you write a word.\n\nOur free guide starts like this: “Find the hiring manager for a job from the posting, the company’s own pages and a LinkedIn search you run yourself. Then write one short, checked message.”\n\nToday: open one job you want and find who would be your boss. The guide is free, no account.\n\nDay60 finds the 4 people closest to the hire for one job. Link in bio.\n\n#day60 #jobsearch #jobsearchtips #careertips #networking",
+   "imageKind": "a",
+   "metadata": {
+    "instagram": {
+     "type": "post",
+     "shouldShareToFeed": true
+    }
+   },
+   "assets": [
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/b7c7f76c1d84d900de0ba60eae8716caf36d9b57/2026-12/wk51/t01_guide_headline.png",
+     "altText": "A free guide: how to find the hiring manager for a job, from the posting, company pages and a LinkedIn search."
+    }
+   ]
+  },
+  {
+   "id": "2026-w51-FB-guide",
+   "status": "draft",
+   "channelId": "6ae3d3f92f1f5ed64816d5b5",
+   "channel": "facebook",
+   "dueAt": "2026-12-16T08:34:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "Find the hiring manager before you write a word.\n\nIf you or someone you know is applying this week, this free guide shows how: “Find the hiring manager for a job from the posting, the company’s own pages and a LinkedIn search you run yourself. Then write one short, checked message.”\n\nShare this with someone who's looking.\n\nThe guide: https://getday60.com/guides/how-to-find-the-hiring-manager?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51&utm_content=fb-1216-guide\n\nToday: open one job you want and find its hiring manager.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-guide&utm_content=fb-1216-guide\n\n#jobsearch #day60 #careeradvice",
+   "imageKind": "a",
+   "utm_content": "fb-1216-guide",
+   "metadata": {
+    "facebook": {
+     "type": "post"
+    }
+   },
+   "assets": [
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/b7c7f76c1d84d900de0ba60eae8716caf36d9b57/2026-12/wk51/t01_guide_headline.png",
+     "altText": "A free guide: how to find the hiring manager for a job, from the posting, company pages and a LinkedIn search."
+    }
+   ]
+  },
+  {
+   "id": "2026-w51-IG-varemail",
+   "status": "draft",
+   "channelId": "6ae3d20f2f1f5ed648169e9a",
+   "channel": "instagram",
+   "dueAt": "2026-12-16T12:14:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "They're right about the email. Now send four.\n\nThe advice going around is good: skip the pile and email the person who posted the job. What it skips is who else to write to, and what to say to each.\n\nThe hiring manager: one problem their team has.\n\nTheir boss: why their goal is yours too.\n\nSomeone on the team: one real question.\n\nThe recruiter: the role, and when you're free.\n\nSave this for your next application.\n\nDay60 finds the 4 people for one job and drafts a note to each. You send every message. Link in bio.\n\n#day60 #jobsearch #jobsearchtips #careertips #networking",
+   "imageKind": "none",
+   "metadata": {
+    "instagram": {
+     "type": "post",
+     "shouldShareToFeed": true
+    }
+   },
+   "assets": [
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/b7c7f76c1d84d900de0ba60eae8716caf36d9b57/2026-12/wk51/t03_variant_email_ink.png",
+     "altText": "They're right about the email. Now send four: the hiring manager, their boss, someone on the team, the recruiter."
+    }
+   ]
+  },
+  {
+   "id": "2026-w51-FB-varemail",
+   "status": "draft",
+   "channelId": "6ae3d3f92f1f5ed64816d5b5",
+   "channel": "facebook",
+   "dueAt": "2026-12-17T08:32:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "They're right about the email. Now send four.\n\nIf you or someone you know is job hunting, the advice going around is good: email the person who posted the job. What it skips is who else to write to.\n\nThe hiring manager: one problem their team has.\n\nTheir boss: why their goal is yours too.\n\nSomeone on the team: one real question.\n\nThe recruiter: the role, and when you're free.\n\nShare this with someone who's looking.\n\nToday: pick one job and write the first of the four notes.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-varemail&utm_content=fb-1217-email\n\n#jobsearch #day60 #networking",
+   "imageKind": "none",
+   "utm_content": "fb-1217-email",
+   "metadata": {
+    "facebook": {
+     "type": "post"
+    }
+   },
+   "assets": [
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/b7c7f76c1d84d900de0ba60eae8716caf36d9b57/2026-12/wk51/t03_variant_email_ink.png",
+     "altText": "They're right about the email. Now send four: the hiring manager, their boss, someone on the team, the recruiter."
+    }
+   ]
+  },
+  {
+   "id": "2026-w51-IG-demo",
+   "status": "draft",
+   "channelId": "6ae3d20f2f1f5ed648169e9a",
+   "channel": "instagram",
+   "dueAt": "2026-12-17T07:23:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "Know who to write to before you write.\n\nFor one job, Day60 lays out the 4 people closest to the hire. Circled: the hiring manager, the person who feels the empty seat. Illustrative example, from the demo on our homepage.\n\nEach of the four gets a short note in your voice. You send every message.\n\nToday: pick one job and find its hiring manager. Link in bio.\n\n#day60 #jobsearch #jobsearchtips #careertips #networking",
+   "imageKind": "b",
+   "metadata": {
+    "instagram": {
+     "type": "post",
+     "shouldShareToFeed": true
+    }
+   },
+   "assets": [
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/b7c7f76c1d84d900de0ba60eae8716caf36d9b57/2026-12/wk51/t02_demo_hiring_manager_circled.png",
+     "altText": "Day60's plan for one job: the hiring manager, their boss, an internal champion and the recruiter."
+    }
+   ]
+  },
+  {
+   "id": "2026-w51-FB-demo",
+   "status": "draft",
+   "channelId": "6ae3d3f92f1f5ed64816d5b5",
+   "channel": "facebook",
+   "dueAt": "2026-12-19T21:26:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "Know who to write to before you write.\n\nIf you or someone you know is applying this week: for one job, Day60 lays out the 4 people closest to the hire. Circled is the hiring manager, the person who feels the empty seat. Illustrative example, from the demo on our homepage.\n\nEach of the four gets a short note in your voice. You send every message.\n\nShare this with someone who's looking.\n\nToday: pick one job and find its hiring manager.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-demo&utm_content=fb-1219-demo\n\n#jobsearch #day60 #networking",
+   "imageKind": "b",
+   "utm_content": "fb-1219-demo",
+   "metadata": {
+    "facebook": {
+     "type": "post"
+    }
+   },
+   "assets": [
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/b7c7f76c1d84d900de0ba60eae8716caf36d9b57/2026-12/wk51/t02_demo_hiring_manager_circled.png",
+     "altText": "Day60's plan for one job: the hiring manager, their boss, an internal champion and the recruiter."
+    }
+   ]
+  },
+  {
+   "id": "2027-w01-LI-varemail",
+   "status": "draft",
+   "channelId": "6ae3d4262f1f5ed64816d784",
+   "channel": "linkedin",
+   "dueAt": "2027-01-05T10:38:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "Email the person who posted the job. Good advice. It's also a quarter of the work.\n\nEvery job has four people who decide whether you get it. Each one needs a different note.\n\nThe hiring manager feels the empty seat. Name one problem their team has (the posting usually tells you), add one line of proof you can help, and ask one easy question.\n\nTheir boss approved the role. Say why their team's goal is the one you want to work on, and keep it shorter.\n\nSomeone on the team knows what the job really needs. Ask one real question about the work. Not for a referral, not yet.\n\nThe recruiter runs the process. Say you applied and why: the role, one line on fit, and when you're free to talk.\n\nFour people, four short notes, each in your own words.\n\nThat's the method I used to land jobs at ClickUp, Deel and Google, and it's what we built Day60 to run: it finds the four people for one job and drafts a first note to each. You rewrite it until it sounds like you, then you send it.\n\nBeing good at the work still matters most. This just gets the right people to see it.\n\nWho will you write to first?\n\nFree sprints end January 11. Start yours now and keep all 60 days.\nFrom January 11, a sprint is $179. Under $3 a day.\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0105-email\n\n#jobsearch #networking #hiring",
+   "imageKind": "none",
+   "utm_content": "li-0105-email",
+   "metadata": {
+    "linkedin": {
+     "annotations": [
+      {
+       "id": "12949663",
+       "entity": "urn:li:organization:12949663",
+       "vanityName": "clickup-app",
+       "localizedName": "ClickUp",
+       "link": "https://www.linkedin.com/company/12949663",
+       "start": 788,
+       "length": 7
+      },
+      {
+       "id": "144030699",
+       "entity": "urn:li:organization:144030699",
+       "vanityName": "day60",
+       "localizedName": "Day60",
+       "link": "https://www.linkedin.com/company/144030699",
+       "start": 837,
+       "length": 5
+      }
+     ]
+    }
+   }
+  }
+ ]
+}
