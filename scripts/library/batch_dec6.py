@@ -87,6 +87,8 @@ BUFFER = {"2026-w50-IG-firstline": "6b1686036a04f8c9505a6952", "2026-w50-FB-stic
           "2026-w51-LI-instead": "6b1691df0215682ff0b3e1b6", "2026-w51-LI-H-samescreen": "6b1691e27efd394917f442e2",
           "2026-w53-LI-extension": "6b1691e67efd394917f44870"}
 APPROVED_DEC6 = {"2026-w53-LI-extension", "2026-w51-FB-hook"}  # HQ approved both, Dec 7
+APPROVED_WED = {"2026-w51-IG-guide", "2026-w51-FB-guide", "2026-w51-IG-varemail", "2026-w51-FB-varemail",
+                "2026-w51-IG-demo", "2026-w51-FB-demo", "2027-w01-LI-varemail"}  # HQ approved as written, Dec 7; Wednesday's SCHEDULE
 
 
 def record(SPECS):
@@ -98,3 +100,6 @@ def record(SPECS):
             e["notes"] += "\nApproved by HQ (Dec 7)."
         e["postedVia"] = "buffer"
         e["notes"] += f"\nIn Buffer: scheduled by HQ from the Dec 6 SCHEDULE (b7c7f76), post {bid}."
+    for i in APPROVED_WED:
+        by[i]["status"] = "approved"
+        by[i]["notes"] += "\nApproved by HQ as written (Dec 7). Goes in Wednesday's SCHEDULE (Dec 9)."
