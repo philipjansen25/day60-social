@@ -77,3 +77,24 @@ def apply(SPECS):
         e["utm_content"] = s
         if i not in NOTES_D6:
             e["notes"] += "\n" + SLUG.format(s)
+
+
+# Sunday top-up Dec 6: scheduled in Buffer by HQ from Social's SCHEDULE (b7c7f76); IDs from HQ, Dec 7.
+BUFFER = {"2026-w50-IG-firstline": "6b1686036a04f8c9505a6952", "2026-w50-FB-sticky": "6b16901c7112d89e68282e56",
+          "2026-w50-FB-keywords": "6b1691b67fdb9995a0817c76", "2026-w50-IG-sticky": "6b1691ac0215682ff0b36dba",
+          "2026-w51-LI-H-showcase": "6b1691c83564661f451d3c45", "2026-w51-FB-hook": "6b1691e9ab5936738010fe84",
+          "2026-w46-IG4-r2": "6b1691c57fdb9995a081a617", "2026-w51-FB-touches": "6b1691dc3564661f451d58bc",
+          "2026-w51-LI-instead": "6b1691df0215682ff0b3e1b6", "2026-w51-LI-H-samescreen": "6b1691e27efd394917f442e2",
+          "2026-w53-LI-extension": "6b1691e67efd394917f44870"}
+APPROVED_DEC6 = {"2026-w53-LI-extension", "2026-w51-FB-hook"}  # HQ approved both, Dec 7
+
+
+def record(SPECS):
+    by = {e["id"]: e for e in SPECS}
+    for i, bid in BUFFER.items():
+        e = by[i]
+        if i in APPROVED_DEC6:
+            e["status"] = "approved"
+            e["notes"] += "\nApproved by HQ (Dec 7)."
+        e["postedVia"] = "buffer"
+        e["notes"] += f"\nIn Buffer: scheduled by HQ from the Dec 6 SCHEDULE (b7c7f76), post {bid}."

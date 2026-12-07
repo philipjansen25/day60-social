@@ -631,6 +631,8 @@ from batch_thennow import apply as _thennow  # noqa: E402  HQ, Dec 1: then vs no
 _thennow(SPECS)
 from batch_dec6 import apply as _dec6  # noqa: E402  HQ, Dec 4: utm_content slugs, the image test, variants; moves
 _dec6(SPECS)
+from batch_dec6 import record as _dec6_ids  # noqa: E402  Buffer IDs for the Dec 6 SCHEDULE (HQ, Dec 7)
+_dec6_ids(SPECS)
 
 # Philip via HQ, Dec 2: every LinkedIn post tags every company it names (linkedin-company-ids.md).
 from tags import annotate as _annotate  # noqa: E402

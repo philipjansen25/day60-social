@@ -2778,15 +2778,15 @@
     "topic": "day60",
     "date": "2026-12-11",
     "time": "09:44",
-    "status": "draft",
+    "status": "approved",
     "title": "I tried our Chrome extension",
     "format": "text",
     "text": "I tried our Chrome extension like a job seeker.\n\nIt's the Day60 extension in the Chrome Web Store, and I wanted to see it the way someone looking for work would.\n\nSay the job shows up on LinkedIn. The hard part comes after: the people who decide aren't in the posting.\n\nOn LinkedIn, the extension does two things, and only when you press its buttons.\n\nOn a job, one button looks for the same job on the company's own careers page.\n\nOn a profile, the other button adds that person to one of your jobs.\n\nBoth use only the tab's address and title. It never reads the LinkedIn page, never fills in forms, never applies and never sends messages. You send every message.\n\nToday, open one job you saved on LinkedIn and find it on the company's own careers page.\n\nWhich job are you starting with this week?\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w53-LI-extension&utm_content=li-1211-extension\n\n#jobsearch #networking #careeradvice",
     "firstComment": "",
     "link": "",
     "files": [],
-    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag the first \"Day60\" with the page annotation in linkedin-company-ids.md (page 144030699; Philip, Nov 26).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nDraft for HQ (Nov 27 batch).\nEnds with the try link on its own last line before the hashtags (HQ, Nov 22).\n\"I tried it\" post: every claim is checked against the extension's published 1.2.0 pages (Chrome Web Store and getday60.com/chrome-extension; Social, Dec 3).\nPhilip confirmed he tried it, Dec 3 (HQ). The [VERIFY] line is met and HQ's Nov 27 hold is lifted. Next: check every claim against the extension's current published version (1.2.0), then propose it for Fri Dec 11 in Sunday's top-up (HQ, Dec 3).\n1.2.0 check done (Social, Dec 3): \"two things\" is scoped to LinkedIn; the address-and-title line is LinkedIn-only (\"Both use\"); \"never sends anything\" became \"never sends messages\"; the paste fallback, the role list, \"free\" and two unsourced lines are cut. No price or free wording left, so it reads the same after Jan 11.\n\"LinkedIn\" is named untagged until its ID is verified (pending list for HQ).\nHELD by HQ (Nov 27): stays a draft until Philip confirms he did this; HQ asks him on Monday's list.\nPhilip's weekday rule (Nov 27): LinkedIn is H on Mon and Thu, Day60 on Tue and Fri, pipeline on Wed and Sun. BENCHED: was 2026-12-28 10:29; no December Tue/Fri left. Parked on a Tue/Fri after the paid-launch window. Before it loads, check the wording for paid mode (no \"free sprint\"; the dated \"Free sprints end\" line comes out). HQ may swap it in earlier.\nPROPOSED for Fri Dec 11 (HQ, Dec 3), pending HQ's approval of the 1.2.0 text.\nutm_content slug (HQ, Dec 4): li-1211-extension.",
-    "postedVia": "",
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag the first \"Day60\" with the page annotation in linkedin-company-ids.md (page 144030699; Philip, Nov 26).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nDraft for HQ (Nov 27 batch).\nEnds with the try link on its own last line before the hashtags (HQ, Nov 22).\n\"I tried it\" post: every claim is checked against the extension's published 1.2.0 pages (Chrome Web Store and getday60.com/chrome-extension; Social, Dec 3).\nPhilip confirmed he tried it, Dec 3 (HQ). The [VERIFY] line is met and HQ's Nov 27 hold is lifted. Next: check every claim against the extension's current published version (1.2.0), then propose it for Fri Dec 11 in Sunday's top-up (HQ, Dec 3).\n1.2.0 check done (Social, Dec 3): \"two things\" is scoped to LinkedIn; the address-and-title line is LinkedIn-only (\"Both use\"); \"never sends anything\" became \"never sends messages\"; the paste fallback, the role list, \"free\" and two unsourced lines are cut. No price or free wording left, so it reads the same after Jan 11.\n\"LinkedIn\" is named untagged until its ID is verified (pending list for HQ).\nHELD by HQ (Nov 27): stays a draft until Philip confirms he did this; HQ asks him on Monday's list.\nPhilip's weekday rule (Nov 27): LinkedIn is H on Mon and Thu, Day60 on Tue and Fri, pipeline on Wed and Sun. BENCHED: was 2026-12-28 10:29; no December Tue/Fri left. Parked on a Tue/Fri after the paid-launch window. Before it loads, check the wording for paid mode (no \"free sprint\"; the dated \"Free sprints end\" line comes out). HQ may swap it in earlier.\nPROPOSED for Fri Dec 11 (HQ, Dec 3), pending HQ's approval of the 1.2.0 text.\nutm_content slug (HQ, Dec 4): li-1211-extension.\nApproved by HQ (Dec 7).\nIn Buffer: scheduled by HQ from the Dec 6 SCHEDULE (b7c7f76), post 6b1691e67efd394917f44870.",
+    "postedVia": "buffer",
     "utm_content": "li-1211-extension",
     "annotations": [
       {
@@ -2841,8 +2841,8 @@
         "alt": "Your first line is about them: one thing their team is working on. An illustrative example of a first line."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nMessage-craft lesson (HQ verdict, Nov 26).\nDraft for HQ (Social, Nov 27): week 50 batch, HQ approves in one pass. Nothing in Buffer yet.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.",
-    "postedVia": ""
+    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nMessage-craft lesson (HQ verdict, Nov 26).\nDraft for HQ (Social, Nov 27): week 50 batch, HQ approves in one pass. Nothing in Buffer yet.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nIn Buffer: scheduled by HQ from the Dec 6 SCHEDULE (b7c7f76), post 6b1686036a04f8c9505a6952.",
+    "postedVia": "buffer"
   },
   {
     "id": "2026-w50-FB-sticky",
@@ -2863,8 +2863,8 @@
         "alt": "Monday's whole plan on a sticky note: pick one job, find the hiring manager, send three lines."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe links stay in the text, as written.\nhumor (light)\nDraft for HQ (Social, Nov 27): week 50 batch, HQ approves in one pass. Nothing in Buffer yet.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nutm_content slug (HQ, Dec 4): fb-1212-sticky.",
-    "postedVia": "",
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe links stay in the text, as written.\nhumor (light)\nDraft for HQ (Social, Nov 27): week 50 batch, HQ approves in one pass. Nothing in Buffer yet.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nutm_content slug (HQ, Dec 4): fb-1212-sticky.\nIn Buffer: scheduled by HQ from the Dec 6 SCHEDULE (b7c7f76), post 6b16901c7112d89e68282e56.",
+    "postedVia": "buffer",
     "utm_content": "fb-1212-sticky"
   },
   {
@@ -2886,8 +2886,8 @@
         "alt": "Some keywords belong off your resume. The free resume builder lists the ones you can't claim yet. Learn it, then add it."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe links stay in the text, as written.\nDraft for HQ (Social, Nov 27): week 50 batch, HQ approves in one pass. Nothing in Buffer yet.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nutm_content slug (HQ, Dec 4): fb-1213-keywords.",
-    "postedVia": "",
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe links stay in the text, as written.\nDraft for HQ (Social, Nov 27): week 50 batch, HQ approves in one pass. Nothing in Buffer yet.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nutm_content slug (HQ, Dec 4): fb-1213-keywords.\nIn Buffer: scheduled by HQ from the Dec 6 SCHEDULE (b7c7f76), post 6b1691b67fdb9995a0817c76.",
+    "postedVia": "buffer",
     "utm_content": "fb-1213-keywords"
   },
   {
@@ -2944,8 +2944,8 @@
         "alt": "Monday's whole plan on a sticky note: pick one job, find the hiring manager, send three lines."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nhumor (light)\nDraft for HQ (Social, Nov 27): week 50 batch, HQ approves in one pass. Nothing in Buffer yet.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.",
-    "postedVia": ""
+    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nhumor (light)\nDraft for HQ (Social, Nov 27): week 50 batch, HQ approves in one pass. Nothing in Buffer yet.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nIn Buffer: scheduled by HQ from the Dec 6 SCHEDULE (b7c7f76), post 6b1691ac0215682ff0b36dba.",
+    "postedVia": "buffer"
   },
   {
     "id": "2026-w51-LI-H-showcase",
@@ -2961,8 +2961,8 @@
     "firstComment": "",
     "link": "",
     "files": [],
-    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nH day. Entirely professional, H's own words and facts, from H's newsroom. Hashtags above the link; the article link ends the post (HQ, Nov 27).\nDrafted by Social (Wed Dec 2 top-up). Approved by HQ (Dec 2); LI-H-samescreen with HQ's quote fix (single quotes inside).\nSource: hcompany.ai newsroom, \"Introducing the H Showcase\" (Dec 1), read Dec 2; the newest article not yet posted.",
-    "postedVia": "",
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nH day. Entirely professional, H's own words and facts, from H's newsroom. Hashtags above the link; the article link ends the post (HQ, Nov 27).\nDrafted by Social (Wed Dec 2 top-up). Approved by HQ (Dec 2); LI-H-samescreen with HQ's quote fix (single quotes inside).\nSource: hcompany.ai newsroom, \"Introducing the H Showcase\" (Dec 1), read Dec 2; the newest article not yet posted.\nIn Buffer: scheduled by HQ from the Dec 6 SCHEDULE (b7c7f76), post 6b1691c83564661f451d3c45.",
+    "postedVia": "buffer",
     "annotations": [
       {
         "id": "103833400",
@@ -2982,15 +2982,15 @@
     "topic": "day60",
     "date": "2026-12-14",
     "time": "19:02",
-    "status": "draft",
+    "status": "approved",
     "title": "Gong's CISO on shadow AI",
     "format": "text",
     "text": "If you or someone you know wants a job at Gong, start with what Gong just wrote.\n\nOn December 3, Gong’s CISO published a post on shadow AI in revenue teams. One line from it: “The problem is not that employees are using AI. The problem is that the fastest way to do their work is outside the organization’s control.”\n\nThat's a first line about them. Add one line on what you've done that fits, and one question.\n\nAny company's newest blog post works the same way.\n\nShare this with someone who's looking.\n\nToday: pick one company you want to work for and read the newest post on its own blog.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-hook&utm_content=fb-1214-gong\n\n#jobsearch #day60 #networking",
     "firstComment": "",
     "link": "https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-hook&utm_content=fb-1214-gong",
     "files": [],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe link stays in the text, as written.\nnews hook (HQ, Nov 27 and Dec 2): Gong's own blog, Dec 3, quote word for word; Gong's careers page links open roles (Dec 6). Text only, so no Facebook-only creative.\nDrafted by Social (Sun Dec 6 top-up), for HQ's approval.\nutm_content slug (HQ, Dec 4): fb-1214-gong.",
-    "postedVia": "",
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe link stays in the text, as written.\nnews hook (HQ, Nov 27 and Dec 2): Gong's own blog, Dec 3, quote word for word; Gong's careers page links open roles (Dec 6). Text only, so no Facebook-only creative.\nDrafted by Social (Sun Dec 6 top-up), for HQ's approval.\nutm_content slug (HQ, Dec 4): fb-1214-gong.\nApproved by HQ (Dec 7).\nIn Buffer: scheduled by HQ from the Dec 6 SCHEDULE (b7c7f76), post 6b1691e9ab5936738010fe84.",
+    "postedVia": "buffer",
     "utm_content": "fb-1214-gong"
   },
   {
@@ -3032,8 +3032,8 @@
         "alt": "Four people, three touches, you send every one. Try one job free at getday60.com/try"
       }
     ],
-    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nSlides go up in the listed order, each with its alt text.\nNo link in the caption; the bio link stays as it is.\nRecycled from 2026-w46-IG4 (HQ, Nov 22): the original was cropped to a square when it was scheduled in the Instagram app. Same images at Instagram's size; the caption is lightly refreshed.\nBefore it goes into Buffer, HQ confirms getday60.com/try still lets you try one job free with no account (slide 6 says so).\nApproved: it keeps the original's approval (HQ, Nov 22).",
-    "postedVia": ""
+    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nSlides go up in the listed order, each with its alt text.\nNo link in the caption; the bio link stays as it is.\nRecycled from 2026-w46-IG4 (HQ, Nov 22): the original was cropped to a square when it was scheduled in the Instagram app. Same images at Instagram's size; the caption is lightly refreshed.\nBefore it goes into Buffer, HQ confirms getday60.com/try still lets you try one job free with no account (slide 6 says so).\nApproved: it keeps the original's approval (HQ, Nov 22).\nIn Buffer: scheduled by HQ from the Dec 6 SCHEDULE (b7c7f76), post 6b1691c57fdb9995a081a617.",
+    "postedVia": "buffer"
   },
   {
     "id": "2026-w51-FB-touches",
@@ -3074,8 +3074,8 @@
         "alt": "Four people, three touches, you send every one. Try one job free at getday60.com/try"
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nImages go up in the listed order, each with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDraft for HQ's one-pass approval (Social, Nov 27).\nSame 6 slides as IG4-r2 (Mon Dec 14); none says \"Link in bio\".\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\n$3-a-day push (HQ, Nov 30): the dated line now reads \"Free sprints end January 11. Start yours now and keep all 60 days.\" and adds \"From January 11, a sprint is $179. Under $3 a day.\" (HQ's two lines for Dec 15 to Jan 10; the date moved from January 5 to 12 on Dec 2, then to 11 the same day). The try link carries utm_campaign=3aday, the post id as utm_content. Re-approved as written by HQ (Nov 30).\nutm_content slug (HQ, Dec 4): fb-1215-touches.",
-    "postedVia": "",
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nImages go up in the listed order, each with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDraft for HQ's one-pass approval (Social, Nov 27).\nSame 6 slides as IG4-r2 (Mon Dec 14); none says \"Link in bio\".\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\n$3-a-day push (HQ, Nov 30): the dated line now reads \"Free sprints end January 11. Start yours now and keep all 60 days.\" and adds \"From January 11, a sprint is $179. Under $3 a day.\" (HQ's two lines for Dec 15 to Jan 10; the date moved from January 5 to 12 on Dec 2, then to 11 the same day). The try link carries utm_campaign=3aday, the post id as utm_content. Re-approved as written by HQ (Nov 30).\nutm_content slug (HQ, Dec 4): fb-1215-touches.\nIn Buffer: scheduled by HQ from the Dec 6 SCHEDULE (b7c7f76), post 6b1691dc3564661f451d58bc.",
+    "postedVia": "buffer",
     "utm_content": "fb-1215-touches"
   },
   {
@@ -3165,8 +3165,8 @@
     "firstComment": "",
     "link": "",
     "files": [],
-    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nPipeline best practices day. No link and no Day60 (playbook §4).\nDrafted by Social (Wed Dec 2 top-up). Approved by HQ (Dec 2); LI-H-samescreen with HQ's quote fix (single quotes inside).\ninstead-of (HQ, Dec 2: the \"Instead of / Write\" format; HQ compares its saves and shares in the weekly review).\nThe pipeline version: weak and strong prospecting lines of our own, in Phil's sales voice.",
-    "postedVia": "",
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nPipeline best practices day. No link and no Day60 (playbook §4).\nDrafted by Social (Wed Dec 2 top-up). Approved by HQ (Dec 2); LI-H-samescreen with HQ's quote fix (single quotes inside).\ninstead-of (HQ, Dec 2: the \"Instead of / Write\" format; HQ compares its saves and shares in the weekly review).\nThe pipeline version: weak and strong prospecting lines of our own, in Phil's sales voice.\nIn Buffer: scheduled by HQ from the Dec 6 SCHEDULE (b7c7f76), post 6b1691df0215682ff0b3e1b6.",
+    "postedVia": "buffer",
     "annotations": []
   },
   {
@@ -3250,8 +3250,8 @@
     "firstComment": "",
     "link": "",
     "files": [],
-    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nH day. Entirely professional, H's own words and facts, from H's newsroom. Hashtags above the link; the article link ends the post (HQ, Nov 27).\nDrafted by Social (Wed Dec 2 top-up). Approved by HQ (Dec 2); LI-H-samescreen with HQ's quote fix (single quotes inside).\nSource: hcompany.ai newsroom, \"Same screen, two approaches\" (Nov 10), read Dec 2; the next newest article not yet posted.",
-    "postedVia": "",
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nH day. Entirely professional, H's own words and facts, from H's newsroom. Hashtags above the link; the article link ends the post (HQ, Nov 27).\nDrafted by Social (Wed Dec 2 top-up). Approved by HQ (Dec 2); LI-H-samescreen with HQ's quote fix (single quotes inside).\nSource: hcompany.ai newsroom, \"Same screen, two approaches\" (Nov 10), read Dec 2; the next newest article not yet posted.\nIn Buffer: scheduled by HQ from the Dec 6 SCHEDULE (b7c7f76), post 6b1691e27efd394917f442e2.",
+    "postedVia": "buffer",
     "annotations": [
       {
         "id": "103833400",

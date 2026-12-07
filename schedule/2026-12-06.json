@@ -23,7 +23,8 @@
      "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/b7c7f76c1d84d900de0ba60eae8716caf36d9b57/2026-12/wk50/p04_first_line_lime.png",
      "altText": "Your first line is about them: one thing their team is working on. An illustrative example of a first line."
     }
-   ]
+   ],
+   "bufferId": "6b1686036a04f8c9505a6952"
   },
   {
    "id": "2026-w50-FB-sticky",
@@ -46,7 +47,8 @@
      "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/b7c7f76c1d84d900de0ba60eae8716caf36d9b57/2026-12/wk50/p05_sticky_pink.png",
      "altText": "Monday's whole plan on a sticky note: pick one job, find the hiring manager, send three lines."
     }
-   ]
+   ],
+   "bufferId": "6b16901c7112d89e68282e56"
   },
   {
    "id": "2026-w50-IG-sticky",
@@ -69,7 +71,8 @@
      "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/b7c7f76c1d84d900de0ba60eae8716caf36d9b57/2026-12/wk50/p05_sticky_pink.png",
      "altText": "Monday's whole plan on a sticky note: pick one job, find the hiring manager, send three lines."
     }
-   ]
+   ],
+   "bufferId": "6b1691ac0215682ff0b36dba"
   },
   {
    "id": "2026-w50-FB-keywords",
@@ -92,7 +95,8 @@
      "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/b7c7f76c1d84d900de0ba60eae8716caf36d9b57/2026-12/wk50/p03_keywords_coral.png",
      "altText": "Some keywords belong off your resume. The free resume builder lists the ones you can't claim yet. Learn it, then add it."
     }
-   ]
+   ],
+   "bufferId": "6b1691b67fdb9995a0817c76"
   },
   {
    "id": "2026-w46-IG4-r2",
@@ -135,7 +139,8 @@
      "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/b7c7f76c1d84d900de0ba60eae8716caf36d9b57/2026-11/wk46/p06_three_touches_6_safe.png",
      "altText": "Four people, three touches, you send every one. Try one job free at getday60.com/try"
     }
-   ]
+   ],
+   "bufferId": "6b1691c57fdb9995a081a617"
   },
   {
    "id": "2026-w51-LI-H-showcase",
@@ -161,7 +166,8 @@
       }
      ]
     }
-   }
+   },
+   "bufferId": "6b1691c83564661f451d3c45"
   },
   {
    "id": "2026-w51-FB-touches",
@@ -204,7 +210,8 @@
      "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/b7c7f76c1d84d900de0ba60eae8716caf36d9b57/2026-11/wk46/p06_three_touches_6_safe.png",
      "altText": "Four people, three touches, you send every one. Try one job free at getday60.com/try"
     }
-   ]
+   ],
+   "bufferId": "6b1691dc3564661f451d58bc"
   },
   {
    "id": "2026-w51-LI-instead",
@@ -216,7 +223,8 @@
    "schedulingType": "automatic",
    "text": "Six cold email lines to swap before your next sequence.\n\nInstead of: \"I hope this finds you well.\"\nWrite: one fact from their week.\n\nInstead of: \"Just following up.\"\nWrite: one new reason to write.\n\nInstead of: \"We help companies like yours.\"\nWrite: one customer like them.\n\nInstead of: \"Do you have 15 minutes?\"\nWrite: \"Tuesday or Wednesday afternoon?\"\n\nInstead of: \"I'd love to pick your brain.\"\nWrite: one question they can answer in a line.\n\nInstead of: \"Sorry to bother you.\"\nWrite: nothing. Cut it.\n\nEvery line on the left is about you. Every line on the right is about them.\n\nWhich line on the left did you send this week?\n\n#salesdevelopment #prospecting #coldemail",
    "imageKind": "none",
-   "metadata": {}
+   "metadata": {},
+   "bufferId": "6b1691df0215682ff0b3e1b6"
   },
   {
    "id": "2026-w51-LI-H-samescreen",
@@ -242,7 +250,8 @@
       }
      ]
     }
-   }
+   },
+   "bufferId": "6b1691e27efd394917f442e2"
   }
  ],
  "schedule_on_approval": [
@@ -271,7 +280,8 @@
       }
      ]
     }
-   }
+   },
+   "bufferId": "6b1691e67efd394917f44870"
   },
   {
    "id": "2026-w51-FB-hook",
@@ -288,7 +298,8 @@
     "facebook": {
      "type": "post"
     }
-   }
+   },
+   "bufferId": "6b1691e9ab5936738010fe84"
   }
  ],
  "drafts_for_wednesday": [
@@ -466,5 +477,19 @@
     }
    }
   }
- ]
+ ],
+ "buffer_ids": {
+  "2026-w50-IG-firstline": "6b1686036a04f8c9505a6952",
+  "2026-w50-FB-sticky": "6b16901c7112d89e68282e56",
+  "2026-w50-FB-keywords": "6b1691b67fdb9995a0817c76",
+  "2026-w50-IG-sticky": "6b1691ac0215682ff0b36dba",
+  "2026-w51-LI-H-showcase": "6b1691c83564661f451d3c45",
+  "2026-w51-FB-hook": "6b1691e9ab5936738010fe84",
+  "2026-w46-IG4-r2": "6b1691c57fdb9995a081a617",
+  "2026-w51-FB-touches": "6b1691dc3564661f451d58bc",
+  "2026-w51-LI-instead": "6b1691df0215682ff0b3e1b6",
+  "2026-w51-LI-H-samescreen": "6b1691e27efd394917f442e2",
+  "2026-w53-LI-extension": "6b1691e67efd394917f44870"
+ },
+ "scheduled_by_hq": "Dec 7 (HQ's message); all 11 posts, none returned an error"
 }
