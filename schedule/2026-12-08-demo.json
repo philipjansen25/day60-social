@@ -61,5 +61,10 @@
    "bufferId": "6b1191340b6844dfee231460",
    "action": "move to Buffer drafts (library: Sat Feb 6)"
   }
- ]
+ ],
+ "buffer_ids": {
+  "2026-w50-IG-demoreel": "6b17e15207c0aaa851d6b5c2",
+  "2026-w50-LI-demo": "6b17e4802ad9763be7369e21"
+ },
+ "scheduled_by_hq": "Dec 8; Reel cover = frame at 1 s; IG5-r2 and LI-extension now Buffer drafts"
 }

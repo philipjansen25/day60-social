@@ -45,3 +45,21 @@ def apply(SPECS):
     for i, (d, t, why) in MOVE.items():
         by[i].update(date=d, time=t, postedVia="")
         by[i]["notes"] += f"\n{why}"
+
+
+# Scheduled by HQ from the Dec 8 SCHEDULE; IDs from HQ, Dec 8. The Reel's cover is the frame at 1 s (Buffer takes a
+# frame offset, not a png). HQ's ruling on the flag: post as is; the on-screen 178,021 is the product's live /jobs
+# screen on the day it was recorded; the "more than 147,000" rule covers our own words.
+BUFFER = {"2026-w50-IG-demoreel": "6b17e15207c0aaa851d6b5c2", "2026-w50-LI-demo": "6b17e4802ad9763be7369e21"}
+
+
+def record(SPECS):
+    by = {e["id"]: e for e in SPECS}
+    for i, bid in BUFFER.items():
+        by[i]["postedVia"] = "buffer"
+        by[i]["notes"] += f"\nIn Buffer: scheduled by HQ from the Dec 8 SCHEDULE, post {bid}."
+    by["2026-w50-IG-demoreel"]["notes"] += "\nCover: Buffer takes only a frame offset, so the cover is the frame at 1 s (HQ, Dec 8)."
+    for i in ("2026-w50-IG-demoreel", "2026-w50-LI-demo"):
+        by[i]["notes"] += "\nOn-screen job count (178,021 at 7,759 companies) is the product's live screen when recorded; HQ: post as is (Dec 8)."
+    for i in ("2026-w53-LI-extension", "2026-w46-IG5-r2"):
+        by[i]["notes"] += "\nNow a draft in Buffer (HQ, Dec 8)."
