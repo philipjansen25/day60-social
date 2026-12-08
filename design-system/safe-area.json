@@ -1007,6 +1007,11 @@
    "sha256": "1688f1fbd807526426336a6708fa798356e74042281495deb494345c4d3c51a3",
    "checked": "2026-11-30",
    "note": "By eye and by construction: the 1080x1350 cover sits at y 285 to 1635 on the 1080x1920 frame (build_3aday.py vertical()); sticker, headline, button-free cover, Tick and the Day60 footer all inside y 240 to 1680"
+  },
+  "2026-12/video/day60-demo-v2-cover-1080x1920.png": {
+   "sha256": "0e0cfaa1ee3d491dcf073489a403dec097550a810c5bd3e10a5bb4b232c6e995",
+   "checked": "2026-12-08",
+   "check": "by eye (Social, Dec 8): wordmark, line, Tick and \"Illustrative: names changed.\" sit inside y 620 to 1310, well inside y 240 to 1680"
   }
  }
 }

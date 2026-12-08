@@ -665,3 +665,57 @@ Try one job free. Link in bio.
 
 #day60 #jobsearch #jobsearchtips #careertips #networking
 ```
+
+
+## Demo video v2 (Philip's yes via HQ, Tue Dec 8): once on LinkedIn, once as an Instagram Reel
+
+QA recorded it on the demo account: a 67.6-second phone screen recording (1080x1920, H.264, silent AAC track). Invented job seeker, every company name and fact swapped; it opens with "Illustrative: names changed." QA pushed the mp4 and the cover to branch `media/demo-v2` (commit 813b763), not main; Social checked both against HQ's sizes and sha256 sums (Dec 8). Slots, captions and moves approved by HQ (Dec 8), with LinkedIn's first line HQ's.
+
+### IG-demoreel · Thu Dec 10 · 7:37 PM · APPROVED (HQ, Dec 8) · DEMO VIDEO V2 (Reel)
+- Status: approved. Replaces IG5-r2 (Thu Dec 10, 7:04 AM; Buffer 6b1191340b6844dfee231460), which goes to Buffer drafts and to Sat Feb 6 in the library. This week's one Reel.
+- Video: `2026-12/video/day60-demo-v2-1080x1920.mp4` at commit 813b763370316f7cd0b49afa1cf8ed9a5174d391 (branch media/demo-v2).
+- Cover: `2026-12/video/day60-demo-v2-cover-1080x1920.png` at the same commit. Use it as the Reel's cover if Buffer allows it.
+- Alt text (cover): A 60-day job-search sprint for anyone looking for work.
+- Link: the bio link stays /try. "Link in bio" in the caption.
+
+```
+One job, start to finish, in 68 seconds.
+
+The four people closest to the hire. The first email Day60 drafted for one of them. Today's sends.
+
+Illustrative: names changed.
+
+You read every draft. You send every message.
+
+Try one job free. Link in bio.
+
+#day60 #jobsearch #jobsearchtips #careertips #networking
+```
+
+### LI-demo · Fri Dec 11 · 9:44 AM · APPROVED (HQ, Dec 8) · DEMO VIDEO V2 (Phil's LinkedIn)
+- Status: approved. Replaces LI-extension (Buffer 6b1691e67efd394917f44870), which goes to Buffer drafts and to Fri Apr 2 in the library (the next open LinkedIn Day60 day).
+- Video: `2026-12/video/day60-demo-v2-1080x1920.mp4` at commit 813b763370316f7cd0b49afa1cf8ed9a5174d391 (branch media/demo-v2).
+- Tag: Day60, the first "Day60" (page 144030699).
+- Link: `https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w50-LI-demo&utm_content=li-1211-demo`, the body's last line before the hashtags.
+
+```
+Here's one job in Day60, on a phone, in 68 seconds.
+
+It's our demo account. Illustrative: names changed.
+
+You'll see three things:
+
+The four people closest to the hire for one job.
+
+The first email Day60 drafted for one of them.
+
+The Today page, with the day's sends.
+
+You read every draft and you send every message yourself.
+
+Which of the three would save you the most time?
+
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w50-LI-demo&utm_content=li-1211-demo
+
+#jobsearch #networking #careeradvice
+```

@@ -17,6 +17,7 @@
 // MP4's video track), never by its name. Any mismatch fails the run. The table is SIZE_RULES below and playbook §9b.
 // The feed record must also confirm the Instagram grid's 3:4 view (key content inside x 34 to 1046: grid: true),
 // and an Instagram Reel's cover needs a record in reelCovers (key content inside the center 1080x1440, y 240 to 1680).
+import { execFileSync } from 'node:child_process';
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -107,8 +108,17 @@ function mp4Size(b) {
   }
   return { w: 0, h: 0 };
 }
-function mediaInfo(abs) {
-  const b = fs.readFileSync(abs);
+// A file entry may carry "commit": the file lives at that pinned commit on another branch (HQ, Dec 8: QA's
+// demo video on media/demo-v2, not main). Its bytes are read with git, so the checks below still run on them.
+function blob(f) {
+  try {
+    return f.commit ? execFileSync('git', ['-C', ROOT, 'show', `${f.commit}:${f.path}`], { maxBuffer: 1 << 28 })
+      : fs.readFileSync(path.join(ROOT, f.path));
+  } catch { return null; }
+}
+const hasFile = (f) => (f.commit ? blob(f) !== null : fs.existsSync(path.join(ROOT, f.path)));
+function mediaInfo(abs) { return mediaInfoBuf(fs.readFileSync(abs)); }
+function mediaInfoBuf(b) {
   if (b.length > 24 && b.readUInt32BE(0) === 0x89504e47) return { kind: 'image', w: b.readUInt32BE(16), h: b.readUInt32BE(20) };
   if (b[0] === 0xff && b[1] === 0xd8) {
     for (let i = 2; i + 9 < b.length;) {
@@ -143,7 +153,7 @@ function checkSizes(p) {
   const rule = SIZE_RULES[p.channel]?.[p.format];
   if (!rule) return [`no ${p.channel} ${p.format} posts (no size rule for it)`];
   const out = [], files = p.files ?? [];
-  const info = files.map((f) => ({ path: f.path, ...(fs.existsSync(path.join(ROOT, f.path)) ? mediaInfo(path.join(ROOT, f.path)) : { kind: 'missing' }) }));
+  const info = files.map((f) => { const b = hasFile(f) ? blob(f) : null; return { path: f.path, ...(b ? mediaInfoBuf(b) : { kind: 'missing' }) }; });
   const dim = (x) => `${x.w}x${x.h}`;
   const want = (x, sizes, what) => { if (!sizes.includes(dim(x))) out.push(`${x.path} is ${dim(x)}; ${p.channel} ${what} must be ${sizes.join(' or ')}`); };
   const kind = (x, k) => { if (x.kind !== k) { out.push(`${x.path} is ${x.kind === 'unknown' ? 'not an image, video or PDF' : `a ${x.kind}`}, expected a ${k}`); return false; } return true; };
@@ -231,7 +241,7 @@ for (const p of lib) {
     p.files.forEach((f, i) => {
       if (typeof f?.path !== 'string' || typeof f?.alt !== 'string') return err(id, `files[${i}] needs path and alt`);
       if (f.path.startsWith('/') || f.path.includes('..')) err(id, `files[${i}] path must be relative to the repo root`);
-      else if (!fs.existsSync(path.join(ROOT, f.path))) err(id, `missing file ${f.path}`);
+      else if (!hasFile(f)) err(id, `missing file ${f.path}${f.commit ? ` at ${f.commit} (git fetch origin, then run again)` : ''}`);
     });
     if (p.format === 'document' && !p.files[0]?.path.endsWith('.pdf')) err(id, 'document post: the PDF must be listed first');
     if (['image', 'carousel', 'document', 'video'].includes(p.format) && p.files.length === 0) err(id, `${p.format} post with no files`);
@@ -251,7 +261,8 @@ for (const p of lib) {
   if (p.channel === 'linkedin' && live && p.date > NATIVE_UNTIL) {
     if (p.firstComment) err(id, 'LinkedIn first comment: Buffer\'s plan can\'t post one (HQ, Nov 19); leave firstComment empty');
     if (/first comment/i.test(p.text)) err(id, 'LinkedIn text points to a first comment (HQ, Nov 19: never)');
-    if (p.format !== 'text') err(id, `LinkedIn is text only from Nov 19 (HQ), not ${p.format}`);
+    // Text only from Nov 19 (HQ); a video post is allowed from Dec 8 (HQ: the demo video on Phil's LinkedIn).
+    if (!['text', 'video'].includes(p.format)) err(id, `LinkedIn is text only from Nov 19 (HQ; video allowed from Dec 8), not ${p.format}`);
   }
 
   // guide of the week: LinkedIn and Facebook link the guide with UTMs; Instagram's caption names getday60.com/guides
@@ -287,10 +298,10 @@ for (const p of toPost) {
   // an Instagram Reel's cover: key content inside the center 1080x1440 the grid shows (HQ, Nov 22)
   if (p.channel === 'instagram' && p.format === 'video') {
     for (const f of (p.files ?? []).slice(1)) {
-      const abs = path.join(ROOT, f.path);
-      if (!fs.existsSync(abs)) continue;
+      const b = hasFile(f) ? blob(f) : null;
+      if (!b) continue;
       const rec = safe.reelCovers?.[f.path];
-      const sha = crypto.createHash('sha256').update(fs.readFileSync(abs)).digest('hex');
+      const sha = crypto.createHash('sha256').update(b).digest('hex');
       if (!rec || rec.sha256 !== sha) { bad.push('cover'); err(p.id, `${f.path} has no passing Reel-cover record (key content inside y 240 to 1680) in design-system/safe-area.json`); }
     }
   }

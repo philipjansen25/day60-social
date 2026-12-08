@@ -2658,48 +2658,6 @@
     "postedVia": "buffer"
   },
   {
-    "id": "2026-w46-IG5-r2",
-    "week": "2026-w50",
-    "channel": "instagram",
-    "topic": "day60",
-    "date": "2026-12-10",
-    "time": "07:04",
-    "status": "approved",
-    "title": "The extension in three steps",
-    "format": "carousel",
-    "text": "One click on a careers page, and the job opens in Day60.\n\nOn a company's careers page? Click the Day60 icon, press \"Find the 4 people with Day60\", and you see the 4 people closest to the hire, with a short note to each in your voice. You send it.\n\nIt only runs when you click it, and it never reads LinkedIn.\n\nFree: search \"Day60\" in the Chrome Web Store.\n\nToday: open one job on a company's own careers page and give it one click. Link in bio.\n\n#day60 #jobsearch #jobsearchtips #careertips #networking",
-    "firstComment": "",
-    "link": "https://getday60.com/try?utm_source=instagram&utm_medium=social&utm_campaign=bio",
-    "files": [
-      {
-        "path": "2026-11/wk46/p14_ext_steps_1_mint_safe.png",
-        "alt": "From a careers page to your sprint in one click: how the free Day60 Chrome extension works, in 3 steps."
-      },
-      {
-        "path": "2026-11/wk46/p14_ext_steps_2_safe.png",
-        "alt": "Step 1: Open a job on the company's careers page."
-      },
-      {
-        "path": "2026-11/wk46/p14_ext_steps_3_safe.png",
-        "alt": "Step 2: Click the Day60 icon and press \"Find the 4 people with Day60\". It runs only when you click it."
-      },
-      {
-        "path": "2026-11/wk46/p14_ext_steps_4_safe.png",
-        "alt": "Step 3: The job opens in Day60 with its link filled in, ready to find the 4 people closest to the hire."
-      },
-      {
-        "path": "2026-11/wk46/p14_ext_steps_5_safe.png",
-        "alt": "What it never does: read your LinkedIn pages, fill in forms, apply or send messages. It runs only when you click it."
-      },
-      {
-        "path": "2026-11/wk46/p14_ext_steps_6_v2_safe.png",
-        "alt": "Free in the Chrome Web Store: getday60.com/chrome-extension"
-      }
-    ],
-    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nSlides go up in the listed order, each with its alt text.\nNo link in the caption; the bio link stays as it is.\nRecycled from 2026-w46-IG5 (HQ, Nov 22): the original was cropped to a square when it was scheduled in the Instagram app. Same images at Instagram's size; the caption is lightly refreshed.\nApproved: it keeps the original's approval (HQ, Nov 22).\nIn Buffer: scheduled by HQ Dec 3 (Wednesday Dec 2 top-up), post 6b1191340b6844dfee231460.",
-    "postedVia": "buffer"
-  },
-  {
     "id": "2026-w50-FB-rounds",
     "week": "2026-w50",
     "channel": "facebook",
@@ -2750,6 +2708,34 @@
     ]
   },
   {
+    "id": "2026-w50-IG-demoreel",
+    "week": "2026-w50",
+    "channel": "instagram",
+    "topic": "day60",
+    "date": "2026-12-10",
+    "time": "19:37",
+    "status": "approved",
+    "title": "One job, start to finish",
+    "format": "video",
+    "text": "One job, start to finish, in 68 seconds.\n\nThe four people closest to the hire. The first email Day60 drafted for one of them. Today's sends.\n\nIllustrative: names changed.\n\nYou read every draft. You send every message.\n\nTry one job free. Link in bio.\n\n#day60 #jobsearch #jobsearchtips #careertips #networking",
+    "firstComment": "",
+    "link": "https://getday60.com/try?utm_source=instagram&utm_medium=social&utm_campaign=bio",
+    "files": [
+      {
+        "path": "2026-12/video/day60-demo-v2-1080x1920.mp4",
+        "alt": "",
+        "commit": "813b763370316f7cd0b49afa1cf8ed9a5174d391"
+      },
+      {
+        "path": "2026-12/video/day60-demo-v2-cover-1080x1920.png",
+        "alt": "A 60-day job-search sprint for anyone looking for work.",
+        "commit": "813b763370316f7cd0b49afa1cf8ed9a5174d391"
+      }
+    ],
+    "notes": "Publishes through Buffer, automatically, as an Instagram Reel with the QA cover if Buffer allows it.\nNo link in the caption; the bio link stays as it is.\nDemo video v2 (Philip's yes via HQ, Dec 8; QA recorded it on the demo account, invented job seeker, swapped names and facts, opens with \"Illustrative: names changed.\"). Files on branch media/demo-v2 at 813b763, checked by Social against HQ's sizes and sha256 (Dec 8): mp4 17,604,023 bytes, 67.6 s, 1080x1920; cover 139,496 bytes.\nSlot, caption and move approved by HQ (Dec 8). No price, no real names, never suggests Day60 applies for you.\nReplaces IG5-r2 on Thu Dec 10 (IG5-r2 to Buffer drafts and to Sat Feb 6). This week's one Reel.",
+    "postedVia": ""
+  },
+  {
     "id": "2026-w50-FB-firstline",
     "week": "2026-w50",
     "channel": "facebook",
@@ -2772,22 +2758,28 @@
     "postedVia": "buffer"
   },
   {
-    "id": "2026-w53-LI-extension",
-    "week": "2026-w53",
+    "id": "2026-w50-LI-demo",
+    "week": "2026-w50",
     "channel": "linkedin",
     "topic": "day60",
     "date": "2026-12-11",
     "time": "09:44",
     "status": "approved",
-    "title": "I tried our Chrome extension",
-    "format": "text",
-    "text": "I tried our Chrome extension like a job seeker.\n\nIt's the Day60 extension in the Chrome Web Store, and I wanted to see it the way someone looking for work would.\n\nSay the job shows up on LinkedIn. The hard part comes after: the people who decide aren't in the posting.\n\nOn LinkedIn, the extension does two things, and only when you press its buttons.\n\nOn a job, one button looks for the same job on the company's own careers page.\n\nOn a profile, the other button adds that person to one of your jobs.\n\nBoth use only the tab's address and title. It never reads the LinkedIn page, never fills in forms, never applies and never sends messages. You send every message.\n\nToday, open one job you saved on LinkedIn and find it on the company's own careers page.\n\nWhich job are you starting with this week?\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w53-LI-extension&utm_content=li-1211-extension\n\n#jobsearch #networking #careeradvice",
+    "title": "One job in Day60",
+    "format": "video",
+    "text": "Here's one job in Day60, on a phone, in 68 seconds.\n\nIt's our demo account. Illustrative: names changed.\n\nYou'll see three things:\n\nThe four people closest to the hire for one job.\n\nThe first email Day60 drafted for one of them.\n\nThe Today page, with the day's sends.\n\nYou read every draft and you send every message yourself.\n\nWhich of the three would save you the most time?\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w50-LI-demo&utm_content=li-1211-demo\n\n#jobsearch #networking #careeradvice",
     "firstComment": "",
     "link": "",
-    "files": [],
-    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag the first \"Day60\" with the page annotation in linkedin-company-ids.md (page 144030699; Philip, Nov 26).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nDraft for HQ (Nov 27 batch).\nEnds with the try link on its own last line before the hashtags (HQ, Nov 22).\n\"I tried it\" post: every claim is checked against the extension's published 1.2.0 pages (Chrome Web Store and getday60.com/chrome-extension; Social, Dec 3).\nPhilip confirmed he tried it, Dec 3 (HQ). The [VERIFY] line is met and HQ's Nov 27 hold is lifted. Next: check every claim against the extension's current published version (1.2.0), then propose it for Fri Dec 11 in Sunday's top-up (HQ, Dec 3).\n1.2.0 check done (Social, Dec 3): \"two things\" is scoped to LinkedIn; the address-and-title line is LinkedIn-only (\"Both use\"); \"never sends anything\" became \"never sends messages\"; the paste fallback, the role list, \"free\" and two unsourced lines are cut. No price or free wording left, so it reads the same after Jan 11.\n\"LinkedIn\" is named untagged until its ID is verified (pending list for HQ).\nHELD by HQ (Nov 27): stays a draft until Philip confirms he did this; HQ asks him on Monday's list.\nPhilip's weekday rule (Nov 27): LinkedIn is H on Mon and Thu, Day60 on Tue and Fri, pipeline on Wed and Sun. BENCHED: was 2026-12-28 10:29; no December Tue/Fri left. Parked on a Tue/Fri after the paid-launch window. Before it loads, check the wording for paid mode (no \"free sprint\"; the dated \"Free sprints end\" line comes out). HQ may swap it in earlier.\nPROPOSED for Fri Dec 11 (HQ, Dec 3), pending HQ's approval of the 1.2.0 text.\nutm_content slug (HQ, Dec 4): li-1211-extension.\nApproved by HQ (Dec 7).\nIn Buffer: scheduled by HQ from the Dec 6 SCHEDULE (b7c7f76), post 6b1691e67efd394917f44870.",
-    "postedVia": "buffer",
-    "utm_content": "li-1211-extension",
+    "files": [
+      {
+        "path": "2026-12/video/day60-demo-v2-1080x1920.mp4",
+        "alt": "",
+        "commit": "813b763370316f7cd0b49afa1cf8ed9a5174d391"
+      }
+    ],
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a video post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nDemo video v2 (Philip's yes via HQ, Dec 8; QA recorded it on the demo account, invented job seeker, swapped names and facts, opens with \"Illustrative: names changed.\"). Files on branch media/demo-v2 at 813b763, checked by Social against HQ's sizes and sha256 (Dec 8): mp4 17,604,023 bytes, 67.6 s, 1080x1920; cover 139,496 bytes.\nSlot, caption and move approved by HQ (Dec 8). No price, no real names, never suggests Day60 applies for you.\nHQ's first line (Dec 8): a sprint is 60 days, the video shows one job.\nReplaces LI-extension on Fri Dec 11 (LI-extension to Buffer drafts and to Fri Apr 2).\nutm_content slug (HQ, Dec 4): li-1211-demo.",
+    "postedVia": "",
+    "utm_content": "li-1211-demo",
     "annotations": [
       {
         "id": "144030699",
@@ -2795,7 +2787,7 @@
         "vanityName": "day60",
         "localizedName": "Day60",
         "link": "https://www.linkedin.com/company/144030699",
-        "start": 58,
+        "start": 18,
         "length": 5
       }
     ]
@@ -5313,6 +5305,48 @@
     "postedVia": ""
   },
   {
+    "id": "2026-w46-IG5-r2",
+    "week": "2026-w50",
+    "channel": "instagram",
+    "topic": "day60",
+    "date": "2027-02-06",
+    "time": "07:04",
+    "status": "approved",
+    "title": "The extension in three steps",
+    "format": "carousel",
+    "text": "One click on a careers page, and the job opens in Day60.\n\nOn a company's careers page? Click the Day60 icon, press \"Find the 4 people with Day60\", and you see the 4 people closest to the hire, with a short note to each in your voice. You send it.\n\nIt only runs when you click it, and it never reads LinkedIn.\n\nFree: search \"Day60\" in the Chrome Web Store.\n\nToday: open one job on a company's own careers page and give it one click. Link in bio.\n\n#day60 #jobsearch #jobsearchtips #careertips #networking",
+    "firstComment": "",
+    "link": "https://getday60.com/try?utm_source=instagram&utm_medium=social&utm_campaign=bio",
+    "files": [
+      {
+        "path": "2026-11/wk46/p14_ext_steps_1_mint_safe.png",
+        "alt": "From a careers page to your sprint in one click: how the free Day60 Chrome extension works, in 3 steps."
+      },
+      {
+        "path": "2026-11/wk46/p14_ext_steps_2_safe.png",
+        "alt": "Step 1: Open a job on the company's careers page."
+      },
+      {
+        "path": "2026-11/wk46/p14_ext_steps_3_safe.png",
+        "alt": "Step 2: Click the Day60 icon and press \"Find the 4 people with Day60\". It runs only when you click it."
+      },
+      {
+        "path": "2026-11/wk46/p14_ext_steps_4_safe.png",
+        "alt": "Step 3: The job opens in Day60 with its link filled in, ready to find the 4 people closest to the hire."
+      },
+      {
+        "path": "2026-11/wk46/p14_ext_steps_5_safe.png",
+        "alt": "What it never does: read your LinkedIn pages, fill in forms, apply or send messages. It runs only when you click it."
+      },
+      {
+        "path": "2026-11/wk46/p14_ext_steps_6_v2_safe.png",
+        "alt": "Free in the Chrome Web Store: getday60.com/chrome-extension"
+      }
+    ],
+    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nSlides go up in the listed order, each with its alt text.\nNo link in the caption; the bio link stays as it is.\nRecycled from 2026-w46-IG5 (HQ, Nov 22): the original was cropped to a square when it was scheduled in the Instagram app. Same images at Instagram's size; the caption is lightly refreshed.\nApproved: it keeps the original's approval (HQ, Nov 22).\nIn Buffer: scheduled by HQ Dec 3 (Wednesday Dec 2 top-up), post 6b1191340b6844dfee231460.\nMOVED Dec 8: the demo Reel takes Thu Dec 10 (HQ). HQ moves it to Buffer drafts (post 6b1191340b6844dfee231460 kept); Instagram's next open day is Sat Feb 6.",
+    "postedVia": ""
+  },
+  {
     "id": "2026-w49-LI-hiringside",
     "week": "2026-w49",
     "channel": "linkedin",
@@ -5757,6 +5791,35 @@
         "link": "https://www.linkedin.com/company/113232052",
         "start": 385,
         "length": 8
+      }
+    ]
+  },
+  {
+    "id": "2026-w53-LI-extension",
+    "week": "2026-w53",
+    "channel": "linkedin",
+    "topic": "day60",
+    "date": "2027-04-02",
+    "time": "09:44",
+    "status": "approved",
+    "title": "I tried our Chrome extension",
+    "format": "text",
+    "text": "I tried our Chrome extension like a job seeker.\n\nIt's the Day60 extension in the Chrome Web Store, and I wanted to see it the way someone looking for work would.\n\nSay the job shows up on LinkedIn. The hard part comes after: the people who decide aren't in the posting.\n\nOn LinkedIn, the extension does two things, and only when you press its buttons.\n\nOn a job, one button looks for the same job on the company's own careers page.\n\nOn a profile, the other button adds that person to one of your jobs.\n\nBoth use only the tab's address and title. It never reads the LinkedIn page, never fills in forms, never applies and never sends messages. You send every message.\n\nToday, open one job you saved on LinkedIn and find it on the company's own careers page.\n\nWhich job are you starting with this week?\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w53-LI-extension&utm_content=li-1211-extension\n\n#jobsearch #networking #careeradvice",
+    "firstComment": "",
+    "link": "",
+    "files": [],
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag the first \"Day60\" with the page annotation in linkedin-company-ids.md (page 144030699; Philip, Nov 26).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nDraft for HQ (Nov 27 batch).\nEnds with the try link on its own last line before the hashtags (HQ, Nov 22).\n\"I tried it\" post: every claim is checked against the extension's published 1.2.0 pages (Chrome Web Store and getday60.com/chrome-extension; Social, Dec 3).\nPhilip confirmed he tried it, Dec 3 (HQ). The [VERIFY] line is met and HQ's Nov 27 hold is lifted. Next: check every claim against the extension's current published version (1.2.0), then propose it for Fri Dec 11 in Sunday's top-up (HQ, Dec 3).\n1.2.0 check done (Social, Dec 3): \"two things\" is scoped to LinkedIn; the address-and-title line is LinkedIn-only (\"Both use\"); \"never sends anything\" became \"never sends messages\"; the paste fallback, the role list, \"free\" and two unsourced lines are cut. No price or free wording left, so it reads the same after Jan 11.\n\"LinkedIn\" is named untagged until its ID is verified (pending list for HQ).\nHELD by HQ (Nov 27): stays a draft until Philip confirms he did this; HQ asks him on Monday's list.\nPhilip's weekday rule (Nov 27): LinkedIn is H on Mon and Thu, Day60 on Tue and Fri, pipeline on Wed and Sun. BENCHED: was 2026-12-28 10:29; no December Tue/Fri left. Parked on a Tue/Fri after the paid-launch window. Before it loads, check the wording for paid mode (no \"free sprint\"; the dated \"Free sprints end\" line comes out). HQ may swap it in earlier.\nPROPOSED for Fri Dec 11 (HQ, Dec 3), pending HQ's approval of the 1.2.0 text.\nutm_content slug (HQ, Dec 4): li-1211-extension.\nApproved by HQ (Dec 7).\nIn Buffer: scheduled by HQ from the Dec 6 SCHEDULE (b7c7f76), post 6b1691e67efd394917f44870.\nMOVED Dec 8: the demo video takes Fri Dec 11 (HQ). HQ moves it to Buffer drafts (post 6b1691e67efd394917f44870 kept); the next open LinkedIn Day60 day is Fri Apr 2.",
+    "postedVia": "",
+    "utm_content": "li-1211-extension",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 58,
+        "length": 5
       }
     ]
   }

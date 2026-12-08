@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-08",
+ "media_commit": "813b763370316f7cd0b49afa1cf8ed9a5174d391",
+ "schedule_now": [
+  {
+   "id": "2026-w50-IG-demoreel",
+   "channelId": "6ae3d20f2f1f5ed648169e9a",
+   "channel": "instagram",
+   "dueAt": "2026-12-10T19:37:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "One job, start to finish, in 68 seconds.\n\nThe four people closest to the hire. The first email Day60 drafted for one of them. Today's sends.\n\nIllustrative: names changed.\n\nYou read every draft. You send every message.\n\nTry one job free. Link in bio.\n\n#day60 #jobsearch #jobsearchtips #careertips #networking",
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true
+    }
+   },
+   "assets": {
+    "video": "https://raw.githubusercontent.com/philipjansen25/day60-social/813b763370316f7cd0b49afa1cf8ed9a5174d391/2026-12/video/day60-demo-v2-1080x1920.mp4",
+    "cover": "https://raw.githubusercontent.com/philipjansen25/day60-social/813b763370316f7cd0b49afa1cf8ed9a5174d391/2026-12/video/day60-demo-v2-cover-1080x1920.png"
+   }
+  },
+  {
+   "id": "2026-w50-LI-demo",
+   "channelId": "6ae3d4262f1f5ed64816d784",
+   "channel": "linkedin",
+   "dueAt": "2026-12-11T09:44:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "Here's one job in Day60, on a phone, in 68 seconds.\n\nIt's our demo account. Illustrative: names changed.\n\nYou'll see three things:\n\nThe four people closest to the hire for one job.\n\nThe first email Day60 drafted for one of them.\n\nThe Today page, with the day's sends.\n\nYou read every draft and you send every message yourself.\n\nWhich of the three would save you the most time?\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w50-LI-demo&utm_content=li-1211-demo\n\n#jobsearch #networking #careeradvice",
+   "metadata": {
+    "linkedin": {
+     "annotations": [
+      {
+       "id": "144030699",
+       "entity": "urn:li:organization:144030699",
+       "vanityName": "day60",
+       "localizedName": "Day60",
+       "link": "https://www.linkedin.com/company/144030699",
+       "start": 18,
+       "length": 5
+      }
+     ]
+    }
+   },
+   "assets": {
+    "video": "https://raw.githubusercontent.com/philipjansen25/day60-social/813b763370316f7cd0b49afa1cf8ed9a5174d391/2026-12/video/day60-demo-v2-1080x1920.mp4"
+   },
+   "utm_content": "li-1211-demo"
+  }
+ ],
+ "edits": [
+  {
+   "id": "2026-w53-LI-extension",
+   "bufferId": "6b1691e67efd394917f44870",
+   "action": "move to Buffer drafts (library: Fri Apr 2)"
+  },
+  {
+   "id": "2026-w46-IG5-r2",
+   "bufferId": "6b1191340b6844dfee231460",
+   "action": "move to Buffer drafts (library: Sat Feb 6)"
+  }
+ ]
+}
