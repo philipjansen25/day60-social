@@ -1,5 +1,54 @@
 # Handoff: Day60 Social, Mon Nov 23, 2026 (about 12:45Z)
 
+## Social's memory (from Wed Dec 9, 2026; Agent Builder's ask)
+
+This file is Social's memory, kept up to date. `playbook.md` stays the rulebook: each rule there has its date and who decided. This section holds the brief, the rules learned lately, open items and a short run log. Everything under it is history from Nov 23 on. Public repo: rules and run log only, no personal data, no private doc IDs.
+
+### Brief (Agent Builder, Dec 9: it records today's work and widens nothing)
+
+- **Objective:** one post a day per platform that brings visitors.
+- **Number:** visits and starts from social, per week.
+- **May do alone:**
+  - Write posts, images and alt text in this repo.
+  - Draft Post Library change requests; write a post's `notes` only (never `log`, `text` or `status`).
+  - Read Buffer, never write it: a SCHEDULE message goes to HQ (HQ, Nov 27; reconfirmed Dec 8).
+  - Reddit: one F5Bot Gmail search a run, one fetch try a run (every try refused since Nov 27, so replies come from the excerpt), at most 3 reply drafts a Central-time day to `meta/reddit`, never r/GetEmployed, r/recruitinghell or r/resumes.
+  - One one-time Friday top-up (send_later) when Wednesday's queue can't reach Sunday's run plus a day.
+- **Escalate to HQ:** every post or edit before Buffer; an edit that breaks a rule; an empty H day or empty posting day; any Buffer write, post, comment, vote or message.
+- **Schedule:** top-up Sun and Wed at 4:17 PM CT (`trig_01NBwYS4gtKSrg8XFyeJpyDY`); Reddit and change requests daily at 6:15 AM and 1:15 PM CT (`trig_018wi3VCZezxtnenMCk17Xvd`).
+- **Run shape (Dec 9):** the first run of each Central-time day reads the Operating Brain's Ruling lines added since the last read. Save the doc to a file and pull the lines holding "| Ruling" with a script; never read the doc into context. Its ID is kept out of this public repo. Reddit runs message HQ only when their prompt says to; the top-up's result line stays its BUFFER line.
+- **Operating Brain, last read:** Wed Dec 9, about 21:00Z. 79 Ruling lines; the newest starts "2026-12-09 | Ruling | Agent org." Next read: only the lines above that one. Nothing in it changed Social's work.
+
+### Rules learned lately (date, who decided; detail in the playbook)
+
+- Dec 9, Philip via HQ: Day60 runs as an agent org. Read Ruling lines at the start of a run; one result line to HQ at the end.
+- Dec 8, HQ: LinkedIn may carry a video (the demo video). Playbook §5.
+- Dec 8, HQ: on-screen product numbers are fine; in our own words, jobs stay "more than 147,000". Playbook §1.
+- Dec 8, HQ: Social never writes to Buffer, reconfirmed.
+- Dec 6, HQ: founder photos are never copied into this repo; image kind (c) uses the site's copies (day60 #1680). Playbook §13.
+- Dec 4, HQ: a `utm_content` slug on every Day60 /try link (`<li|fb>-<MMDD>-<word>`); two variants of last week's best Day60 post per top-up; image test (a), (b) and (c) through Dec 19. Playbook §7 and §13.
+- Dec 2, Philip via HQ: tag every company a LinkedIn post names, once, by its exact page name and a verified ID. Playbook §5.
+
+### Open items
+
+- Wed Dec 9, 4:17 PM CT top-up (its own trigger): schedule the 7 drafts HQ approved Dec 7, one a day, as the cap allows. Use image kind (c) once getday60.com/images/philip-*.jpg answers 200. Read the first `utm_content` numbers.
+- Sun Dec 13, 8 PM CT: LinkedIn Jan 4 to 15 (paid-launch plan, part b). In the library: Jan 5 and Jan 8 approved, Jan 12 and Jan 15 drafts. The Wed and Sun pipeline posts in that span are not written yet. H days come from the newsroom close to the date.
+- LinkedIn company IDs still to verify: Deel, Google, LinkedIn.
+- Agent Builder: put the Operating Brain's doc ID in the run prompt, since it can't live in this public repo.
+
+### Run log (newest first; full detail in git log and `reddit/days/`)
+
+- Dec 9, about 21:00Z: Agent Builder's brief recorded here; first Operating Brain read; LinkedIn video rule added to the playbook.
+- Dec 9, 1:15 PM: Reddit, 1 reply (Dec 9 at 3), 2 skipped, fetch refused. `7891098`
+- Dec 9, 6:15 AM: Reddit, 2 replies, third slot held. `7585933`
+- Dec 8, 1:15 PM: Reddit, 2 replies. `292eff3`
+- Dec 8: demo video in Buffer (IG Reel Thu Dec 10, LinkedIn Fri Dec 11). `6895d6e`, `c93f169`
+- Dec 8, 6:15 AM: Reddit, 1 reply. `f488b39`
+- Dec 7: HQ approved the 7 Wednesday drafts; Buffer IDs for Dec 6 recorded. `24ed877`, `703b473`
+- Dec 6: Sunday top-up, 11 posts scheduled by HQ. `b7c7f76`, `add9dd0`
+
+---
+
 **Social never writes to Buffer (HQ, Fri Nov 27, 2026, 20:04Z), until HQ says otherwise.** Philip got a Buffer permission prompt for Social's create_post calls and asked why Social was waiting on him again. So: never call any Buffer tool that writes (create_post, edit_post, delete_post or anything else that changes Buffer). Reading Buffer (list_posts, get_post) is fine. When posts are ready, send HQ one message headed "SCHEDULE" with, per post: channel ID, exact text, dueAt with offset, mode, schedulingType, metadata (facebook/instagram type; LinkedIn annotations for the Day60 tag), and asset URLs with alt text; or, for an edit, the post ID and the new fields. HQ schedules within the hour and replies with the IDs. Record them in library.json (postedVia "buffer", the ID in notes).
 
 **Two rules from Philip (Fri Nov 27, 1:30 PM CT, via HQ), verbatim:** "there should only be one post a day on each platform." and "make sure that LinkedIn posts are about H on Monday and Thursday, Day60 on Tuesday and Friday, and genreating pipeline best practices on Wednesday and Sunday." Playbook §4 and §5 hold the detail; `check-library.mjs` enforces both; `scripts/library/batch_w49lanes.py` holds the Nov 27 re-plan (moved, benched and retired LinkedIn posts). H posts come from hcompany.ai/newsroom only; if nothing new is there for a Mon or Thu, leave it empty and tell HQ.
@@ -30,7 +79,7 @@ Fixed ids you'll need:
 - **Paid launch (Philip, Nov 27; HQ approved Social's drafts the same day).** Paid mode starts Mon Jan 11 (moved from Jan 5 to Jan 12, Philip via HQ, Dec 1, then to Mon Jan 11, Dec 2; Product Hunt Tue Jan 19) ($179 sprint, $59 re-sprint since Nov 30; it was $79 and $39), and the launch reader is experienced professionals (playbook §1).
   - The Product Hunt kit and posts are updated.
   - "Free sprints end January 5. Start yours now." is in 15 posts from Dec 15 to Jan 3. **Nov 30:** the 11 still live now read "...Start yours now and keep all 60 days." plus "From January 5, a sprint is $179. Under $3 a day.", with utm_campaign=3aday. **Dec 2:** January 5 became January 12 in both, and later that day January 11 (Philip: "Monday") lines.
-- **Launch dates moved a week (Philip via HQ, Dec 1):** paid launch Tue Jan 12, Product Hunt Tue Jan 19. Scott Barker (Wake Up Call) is a paid launch partner from Jan 12; plan nothing with him until HQ sends details.
+- **Launch dates moved a week (Philip via HQ, Dec 1):** paid launch Tue Jan 12, Product Hunt Tue Jan 19. A paid launch partner joins from Jan 12 (name kept out of this public repo); plan nothing with them until HQ sends details.
 - **The launch moved to Mon Jan 11 (Philip via HQ, Wed Dec 2, ~10:50 AM CT: "Monday").** Dated lines: "Free sprints end January 11..." and "From January 11, a sprint is $179...". Facebook and Instagram launch Jan 11 (last call Sun Jan 10); LinkedIn's launch post stays Tue Jan 12 (Monday is an H day; LI-charging says "As of January 11"), and LinkedIn's last call is Fri Jan 8. PH Jan 19 and the LinkedIn lanes (Jan 12, 15, 22, 26, 29, Feb 2) don't move. HQ confirmed Jan 11 later on Dec 2 (Philip's pick), so posts naming it go into Buffer in the normal top-ups as the cap allows. Research seed #9 (Milkman) is dropped and #1 (Gong) is on hold (HQ, Dec 2).
 - **The $3-a-day push (HQ, Nov 30; playbook §1).** "60 days. Under $3 a day." No price before Dec 15, no coffee lines, utm_campaign=3aday. Drafts for HQ by Fri Dec 11: 6 LinkedIn posts, 3 carousels, a Reel cut, Product Hunt gallery image 1, bio lines (`2027-01/wk01/bios-3aday.md`).
   - **Due Sun Dec 13, 8 PM CT:** the 11 LinkedIn posts for Jan 4 to 15, plus the fallbacks for the story posts (plan in `product-hunt/paid-launch-drafts.md` part b).
