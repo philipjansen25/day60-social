@@ -60,5 +60,5 @@ def record(SPECS):
         by[i]["postedVia"] = "buffer"
         by[i]["notes"] += f"\nIn Buffer: scheduled by HQ from the Dec 9 SCHEDULE, post {bid}."
     by["2027-w01-FB-varplan"]["notes"] += "\nWaits for room: Facebook was at 10 of 10 on Dec 9 (HQ). Goes in the next top-up."
-    by["2027-w01-IG-varplan"]["notes"] += ("\nEdit sent to HQ (Dec 9): \"#169\" becomes \"employee number 169\" (Buffer read \"#169\" as a hashtag). "
-                                           "The repo text has the edit; Buffer's copy changes when HQ applies it.")
+    by["2027-w01-IG-varplan"]["notes"] += ("\nEdited (Dec 9): \"#169\" becomes \"employee number 169\" (Buffer read \"#169\" as a hashtag). "
+                                           "HQ applied it in Buffer (Dec 9); schedule, image and alt text unchanged.")

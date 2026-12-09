@@ -33,7 +33,6 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 ### Open items
 
 - FB-varplan (draft B, approved Dec 9) waits for Facebook room (10 of 10 on Dec 9): put it in Sunday Dec 13's SCHEDULE for Wed Jan 6, 9:17 AM, with the "employee number 169" text.
-- IG-varplan (Buffer 6b19d765c48a849739601fcb, Tue Jan 5): edit sent to HQ Dec 9, "#169" to "employee number 169". Check Buffer's copy on Sunday.
 - Image kind (c): the three getday60.com/images/philip-*.jpg answered 404 on Dec 9 (22:20Z). Recheck Sunday Dec 13; (a) and (b) hold the slots until then.
 - Sun Dec 13, 8 PM CT: LinkedIn Jan 4 to 15 (paid-launch plan, part b). In the library: Jan 5 and Jan 8 approved, Jan 12 and Jan 15 drafts. The Wed and Sun pipeline posts in that span are not written yet. H days come from the newsroom close to the date.
 - LinkedIn company IDs still to verify: Deel, Google, LinkedIn.
