@@ -97,7 +97,7 @@ His rules include: Doesn't start with "I". Short subject line. Asks one clear qu
 ------------------------------------------------------------
 
 
-=== YOUR DAY, TUE JAN 12 (Central time) ===
+=== YOUR DAY, TUE JAN 19 (Central time) ===
 2:01 AM   The launch goes live (12:01 AM Pacific).
 7:28 AM   Social's Facebook post (the launch link in the body, the try link last), through Buffer.
 7:53 AM   Social's Instagram post, through Buffer.
