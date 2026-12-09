@@ -466,7 +466,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 
 ### IG-varplan · Tue Jan 5 · 3:41 PM · DRAFT (Social, Dec 9) · VARIANT OF THE BEST POST: A 13-PAGE PLAN GOT THE JOB (new picture)
 - Status: draft for HQ. Variant 1 of 2 (HQ, Dec 4): Phil's story (LI-story, Tue Dec 8: 5,309 reach, 8,135 impressions, 17 reactions, 2 comments; Buffer, read Dec 9), the best Day60 post Dec 2 to 8, with a new picture (`t04_variant_plan_cobalt.png`) and a new first line.
-- The story's facts are LI-story's founder.ts lines, word for word; nothing added.
+- The story's facts are LI-story's founder.ts lines, word for word; nothing added. "employee number 169" (not "#169"): Buffer's parser read "#169" as a hashtag (HQ, Dec 9).
 - Image: `2027-01/wk01/t04_variant_plan_cobalt.png` (1080x1350, safe-area check passed at render).
 - Alt text: A 13-page plan got the job. You need three lines: their team, your proof, your question.
 - Slot: Instagram's first open day before the launch, Tue Jan 5. The two dated lines are HQ's, word for word.
@@ -474,7 +474,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 ```
 A 13-page plan got the job. You need three lines.
 
-ClickUp had an opening for a Sales Development Manager. Phil, who built Day60, sent them a 13-page plan for building their sales development team, with a 90-day action plan inside. They hired him as employee #169 to build that team.
+ClickUp had an opening for a Sales Development Manager. Phil, who built Day60, sent them a 13-page plan for building their sales development team, with a 90-day action plan inside. They hired him as employee number 169 to build that team.
 
 The plan wasn't magic. It showed the people who decide what his first 90 days would look like.
 
@@ -492,6 +492,7 @@ From January 11, a sprint is $179. Under $3 a day.
 
 ### FB-varplan · Wed Jan 6 · 9:17 AM · DRAFT (Social, Dec 9) · VARIANT OF THE BEST POST: A 13-PAGE PLAN GOT THE JOB (new picture)
 - Status: draft for HQ. Variant 1 of 2, the Facebook copy of IG-varplan (same card, no Facebook-only creative).
+- "employee number 169" (not "#169") on Instagram and Facebook: Buffer's parser read "#169" as a hashtag (HQ, Dec 9). Same fact as founder.ts.
 - Image: `2027-01/wk01/t04_variant_plan_cobalt.png` (the card names no link, so Facebook uses it as it is).
 - Alt text: A 13-page plan got the job. You need three lines: their team, your proof, your question.
 - Link: `https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=fb-0106-plan`
@@ -500,7 +501,7 @@ From January 11, a sprint is $179. Under $3 a day.
 ```
 A 13-page plan got the job. You need three lines.
 
-ClickUp had an opening for a Sales Development Manager. Phil, who built Day60, sent them a 13-page plan for building their sales development team, with a 90-day action plan inside. They hired him as employee #169 to build that team.
+ClickUp had an opening for a Sales Development Manager. Phil, who built Day60, sent them a 13-page plan for building their sales development team, with a 90-day action plan inside. They hired him as employee number 169 to build that team.
 
 The plan wasn't magic. It showed the people who decide what his first 90 days would look like.
 

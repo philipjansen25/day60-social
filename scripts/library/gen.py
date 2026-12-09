@@ -639,6 +639,8 @@ from batch_dec8 import apply as _dec8  # noqa: E402  demo video moves (HQ, Dec 8
 _dec8(SPECS)
 from batch_dec8 import record as _dec8_ids  # noqa: E402  Buffer IDs for the demo video (HQ, Dec 8)
 _dec8_ids(SPECS)
+from batch_dec9 import record as _dec9_ids  # noqa: E402  Buffer IDs for the Dec 9 SCHEDULE (HQ, Dec 9)
+_dec9_ids(SPECS)
 
 # Philip via HQ, Dec 2: every LinkedIn post tags every company it names (linkedin-company-ids.md).
 from tags import annotate as _annotate  # noqa: E402

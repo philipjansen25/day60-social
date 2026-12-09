@@ -40,3 +40,25 @@ def specs(entry, one):
             e["topic"] = "pipeline"
         out.append(e)
     return out
+
+
+# Wed Dec 9 top-up: scheduled in Buffer by HQ from schedule/2026-12-09.json (45bb759), byte for byte; IDs from HQ, Dec 9.
+BUFFER = {"2026-w51-IG-guide": "6b19d73dffb6fd582ebf9c21", "2026-w51-FB-guide": "6b19d747e63d8e6a1bc73495",
+          "2026-w51-IG-varemail": "6b19d749c48a849739601ba3", "2026-w51-FB-varemail": "6b19d74b98a36609c6c78019",
+          "2026-w51-IG-demo": "6b19d74fd456f1c6e627f353", "2026-w51-FB-demo": "6b19d752d456f1c6e627f369",
+          "2027-w01-LI-varemail": "6b19d735c48a849739601b47",
+          "2027-w01-IG-varplan": "6b19d765c48a849739601fcb", "2027-w01-LI-planpipe": "6b19d767c48a849739601fce"}
+APPROVED = {"2027-w01-IG-varplan", "2027-w01-FB-varplan", "2027-w01-LI-planpipe"}  # HQ approved A, B, C as written, Dec 9
+
+
+def record(SPECS):
+    by = {e["id"]: e for e in SPECS}
+    for i in APPROVED:
+        by[i]["status"] = "approved"
+        by[i]["notes"] += "\nApproved by HQ as written (Dec 9); the facts match founder.ts."
+    for i, bid in BUFFER.items():
+        by[i]["postedVia"] = "buffer"
+        by[i]["notes"] += f"\nIn Buffer: scheduled by HQ from the Dec 9 SCHEDULE, post {bid}."
+    by["2027-w01-FB-varplan"]["notes"] += "\nWaits for room: Facebook was at 10 of 10 on Dec 9 (HQ). Goes in the next top-up."
+    by["2027-w01-IG-varplan"]["notes"] += ("\nEdit sent to HQ (Dec 9): \"#169\" becomes \"employee number 169\" (Buffer read \"#169\" as a hashtag). "
+                                           "The repo text has the edit; Buffer's copy changes when HQ applies it.")

@@ -32,14 +32,15 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 
 ### Open items
 
-- Waiting on HQ: Buffer IDs for the 7 posts in the Dec 9 SCHEDULE (`schedule/2026-12-09.json`), then record them (batch_dec9 BUFFER, Post Library notes). Approval of drafts A to C: IG-varplan (Jan 5), FB-varplan (Jan 6), LI-planpipe (Jan 6, pipeline lane).
+- FB-varplan (draft B, approved Dec 9) waits for Facebook room (10 of 10 on Dec 9): put it in Sunday Dec 13's SCHEDULE for Wed Jan 6, 9:17 AM, with the "employee number 169" text.
+- IG-varplan (Buffer 6b19d765c48a849739601fcb, Tue Jan 5): edit sent to HQ Dec 9, "#169" to "employee number 169". Check Buffer's copy on Sunday.
 - Image kind (c): the three getday60.com/images/philip-*.jpg answered 404 on Dec 9 (22:20Z). Recheck Sunday Dec 13; (a) and (b) hold the slots until then.
-- Correct in the next HQ message: the Dec 9 SCHEDULE said Instagram reached 8 to 26 (Dec 9's post, hours old, had 3) and "next best was 367" (that was an H post; the next best Day60 post was Fri Dec 4, 351).
 - Sun Dec 13, 8 PM CT: LinkedIn Jan 4 to 15 (paid-launch plan, part b). In the library: Jan 5 and Jan 8 approved, Jan 12 and Jan 15 drafts. The Wed and Sun pipeline posts in that span are not written yet. H days come from the newsroom close to the date.
 - LinkedIn company IDs still to verify: Deel, Google, LinkedIn.
 
 ### Run log (newest first; full detail in git log and `reddit/days/`)
 
+- Dec 9, 4:34 PM: HQ scheduled the 7 plus IG-varplan and LI-planpipe; IDs recorded (batch_dec9), Post Library notes updated for the 7.
 - Dec 9, 4:17 PM top-up: 7 approved posts sent to HQ (FB at the 10 cap); 3 variant drafts of Phil's story (5,309 reach) for approval; no Friday run needed. `2f7b509`, `45bb759`
 - Dec 9, about 21:10Z: Ruling-read line added to both task prompts (HQ); session IDs and private doc links taken out of this repo. `87b519b`
 - Dec 9, about 21:05Z: Product Hunt posts checked (already on Tue Jan 19); day-plan heading fixed. `461fa0a`
