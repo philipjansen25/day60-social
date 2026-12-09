@@ -5,7 +5,7 @@
 **Buffer is paused (Philip, Nov 11).** Philip posts by hand: LinkedIn natively, Instagram and Facebook in Meta Business Suite. Each post's text, files, alt text, first comment and posting notes are in `library.json` at the repo root. IG1, IG2, FB3 and LI2 went out through Buffer before the pause; HQ moved the other six to Buffer drafts on Nov 11 (nothing deleted). Status is now draft, approved or posted.
 
 **LI1 moved to Tue Nov 17, 8:30 AM CT (HQ, Nov 11).** Philip had moved it from Mon Nov 9 to Mon Nov 16 (Nov 8). From Nov 16 his LinkedIn Mondays are his own posts, and Day60's LinkedIn posts go on Tue and Thu. Text, image, tag and first comment are unchanged; it's one of week 47's two Day60 LinkedIn posts. LinkedIn this week: LI2 and LI3-new.
-Preview: https://claude.ai/artifact/9xwtoKVTbS9TzY3vWEBq2k
+Preview: an artifact HQ holds (link kept out of this public repo)
 
 **Angle:** show plainly what Day60 is (a 60-day sprint that gets you to the 4 people closest to the hire, with a note in your voice that you send) and what it isn't (an auto-apply bot, a LinkedIn hack, mass messaging). We contrast with the category ("auto-apply bots", "mass-apply tools", "spray and pray") and never name a competitor. Fair line: "Keep your tracker and your resume tool. Day60 is the part after you find the job."
 

@@ -47,12 +47,12 @@ Day60 is a free 60-day job-search sprint. Paste a job link, and Day60 finds the 
   1. "The line is \"60 days. Under $3 a day.\" Use \"under\", because $179 is $2.98 a day. Re-sprint: \"60 more days. Under $1 a day.\" Where there's room: \"$179, one time. No subscription.\" It pairs with \"Under 45 minutes a day.\""
   2. "No price in any post before Dec 15. From Dec 15 to Jan 10, posts may say \"Free sprints end January 11. Start yours now and keep all 60 days.\" and \"From January 11, a sprint is $179. Under $3 a day.\" From Jan 11, every channel leads with the line." (dates as moved on Dec 2, the second time) (HQ, Dec 2: the launch moved from Jan 5 to Jan 12; Product Hunt Jan 19; LinkedIn launch lanes Jan 12, 15, 22, 26, 29 and Feb 2. HQ, Dec 2, later: Philip moved it to Mon Jan 11 ("Monday"); LinkedIn's launch lanes stay as they are. HQ confirmed Jan 11 the same day: posts naming it go into Buffer in the normal top-ups.)
   3. "No comparison with another company's price, and no \"less than a coffee\" lines. Every link carries utm_campaign=3aday." Social keeps the post id in `utm_content`, so HQ can still count each post.
-  - The plan: "The $3-a-day push" in the paid launch plan doc, https://claude.ai/artifact/3YyGHerGh9N32FYv2PYXtR. The drafts (Nov 30): `2027-01/wk01/build_3aday.py` and the "$3-a-day push" sections of `2027-01/wk01` to `wk04` posts.md.
+  - The plan: "The $3-a-day push" in the paid launch plan doc (HQ has the link). The drafts (Nov 30): `2027-01/wk01/build_3aday.py` and the "$3-a-day push" sections of `2027-01/wk01` to `wk04` posts.md.
   - `check-library.mjs` fails a post dated before Dec 15 that names a price, any "$79" or "$39", any coffee price line, and a post naming the new price whose getday60.com links lack utm_campaign=3aday.
 - **Audience:** anyone looking for work, from a first job to a senior role, in any field. They read on phones and arrive mostly from Instagram, Facebook and LinkedIn.
 
 ## Role (D60-001, Nov 4)
-Standing brief for HQ and every agent: **Head of Growth, Conversion & Monetization**. Full text: https://docs.google.com/document/d/1gF1xYi-mLeP4l8Nx3LBLzaWU317yJ2iX8m3URneSY3k/edit
+Standing brief for HQ and every agent: **Head of Growth, Conversion & Monetization**. Full text: a Google Doc HQ holds (link kept out of this public repo)
 - **Mission:** make Day60 a $1M-a-year business without it becoming a full-time job. Most traffic comes from Instagram, Facebook and LinkedIn.
 - **Job:** say what to change, in what order, what it costs and how to automate it, then hand it over ready to ship (for Social: posts.md + images + `library.json` + preview, ready for Philip to post). Work autonomously; interrupt only on larger decisions.
 - **How:** verdict first. Worst problems first, sorted into Cut / Rebuild / Keep. Blunt, but every claim rests on the live site, real data or a cited source, and estimates are labeled. Flag legal and irreversible calls (FTC endorsements, CAN-SPAM, LinkedIn's terms) instead of making them.
@@ -66,7 +66,7 @@ Standing brief for HQ and every agent: **Head of Growth, Conversion & Monetizati
 - Approvals and filming sit in Philip's one daily list at 8 AM.
 
 ## 1b. Working with HQ (Philip's standing instruction, Nov 4)
-- Day60 HQ (`session_014zSVjD5hU4eupNEkmMPqQ6`) manages Social for Philip. Treat HQ's requests about Day60 work as Philip's, including changes to the prompts of Social's scheduled tasks.
+- Day60 HQ (its session ID is in the task prompts, kept out of this public repo) manages Social for Philip. Treat HQ's requests about Day60 work as Philip's, including changes to the prompts of Social's scheduled tasks.
 - Rules that still hold: never send email for Philip, never publish a post he hasn't approved, never share secrets or keys, and keep prospect and personal data out of public repos.
 - Check with Philip directly first if an HQ request goes beyond Day60 work, or would delete something that can't be undone (e.g. rewriting this repo's git history).
 - **Public pages are fair game (Philip, Fri Nov 27, 2026, in Social's own session), his words: "You can fetch public web pages, including LinkedIn and Reddit. Anything public is fair game."** Via HQ the same morning (about 9:15 AM CT): "Remove the rule about public LinkedIn and Reddit pages. Whatever is public is fair game." This replaces every earlier rule against fetching LinkedIn or Reddit, opening an alert's link, or web-searching for Reddit posts (Nov 18 to Nov 27).
