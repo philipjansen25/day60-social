@@ -629,6 +629,20 @@
    "checked": "2026-11-27",
    "grid": true
   },
+  "2026-12/wk51/t01_guide_headline.png": {
+   "sha256": "ac202bfe10b71600f6564bb2f36dff4e3dc5d83a490fe6cd694a28563d88bd89",
+   "scale": 0.99,
+   "checked": "2026-12-06",
+   "grid": true,
+   "gridCheck": "2026-12-06, by construction: a site screenshot (getday60.com at 340 px wide, 3x) scaled into x 35 to 1045, y 160 to 1190 on the page's own cream; nothing outside it but plain ground (re-shot Dec 7 with about 20 px more space above the headline, HQ's nit)"
+  },
+  "2026-12/wk51/t02_demo_hiring_manager_circled.png": {
+   "sha256": "30c0d1a096736a6e7fe7b154c43a8a03a8360805a0eb30cc0ebf3aaf30f8cb6c",
+   "scale": 0.972,
+   "checked": "2026-12-06",
+   "grid": true,
+   "gridCheck": "2026-12-06, by construction: a site screenshot (getday60.com at 340 px wide, 3x) scaled into x 44 to 1036, y 150 to 1200 on the page's own cream; nothing outside it but plain ground"
+  },
   "2026-12/wk51/t03_variant_email_ink.png": {
    "sha256": "5a0e07306d709542ae93dfc99367c3f1efc090cb3e3ee36d46c4b2adbdb193c6",
    "scale": 0.938,
@@ -953,6 +967,12 @@
    "checked": "2026-12-02",
    "grid": true
   },
+  "2027-01/wk01/t04_variant_plan_cobalt.png": {
+   "sha256": "c59aec726259557313de6afb302476e07a8ca82eb3640a3282686c29521bde75",
+   "scale": 0.938,
+   "checked": "2026-12-09",
+   "grid": true
+  },
   "product-hunt/ig_launch_day_safe.png": {
    "sha256": "312dfd267f97ccc7f60fe36a9d02d63d28bddde4351fab8e97df8b1e9348cbe6",
    "scale": 0.88,
@@ -965,20 +985,6 @@
    "scale": 0.85,
    "checked": "2026-11-30",
    "grid": true
-  },
-  "2026-12/wk51/t01_guide_headline.png": {
-   "sha256": "ac202bfe10b71600f6564bb2f36dff4e3dc5d83a490fe6cd694a28563d88bd89",
-   "scale": 0.99,
-   "checked": "2026-12-06",
-   "grid": true,
-   "gridCheck": "2026-12-06, by construction: a site screenshot (getday60.com at 340 px wide, 3x) scaled into x 35 to 1045, y 160 to 1190 on the page's own cream; nothing outside it but plain ground (re-shot Dec 7 with about 20 px more space above the headline, HQ's nit)"
-  },
-  "2026-12/wk51/t02_demo_hiring_manager_circled.png": {
-   "sha256": "30c0d1a096736a6e7fe7b154c43a8a03a8360805a0eb30cc0ebf3aaf30f8cb6c",
-   "scale": 0.972,
-   "checked": "2026-12-06",
-   "grid": true,
-   "gridCheck": "2026-12-06, by construction: a site screenshot (getday60.com at 340 px wide, 3x) scaled into x 44 to 1036, y 150 to 1200 on the page's own cream; nothing outside it but plain ground"
   }
  },
  "waived": {},

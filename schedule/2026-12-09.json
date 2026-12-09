@@ -1,0 +1,180 @@
+{
+ "date": "2026-12-09",
+ "commit": "7ec523cb0e2529a0d535d6b87883f61e2837e979",
+ "schedule_now": [
+  {
+   "id": "2026-w51-IG-guide",
+   "status": "approved",
+   "channelId": "6ae3d20f2f1f5ed648169e9a",
+   "channel": "instagram",
+   "dueAt": "2026-12-15T18:37:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "Find the hiring manager before you write a word.\n\nOur free guide starts like this: “Find the hiring manager for a job from the posting, the company’s own pages and a LinkedIn search you run yourself. Then write one short, checked message.”\n\nToday: open one job you want and find who would be your boss. The guide is free, no account.\n\nDay60 finds the 4 people closest to the hire for one job. Link in bio.\n\n#day60 #jobsearch #jobsearchtips #careertips #networking",
+   "imageKind": "a",
+   "metadata": {
+    "instagram": {
+     "type": "post",
+     "shouldShareToFeed": true
+    }
+   },
+   "assets": [
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/7ec523cb0e2529a0d535d6b87883f61e2837e979/2026-12/wk51/t01_guide_headline.png",
+     "altText": "A free guide: how to find the hiring manager for a job, from the posting, company pages and a LinkedIn search."
+    }
+   ]
+  },
+  {
+   "id": "2026-w51-FB-guide",
+   "status": "approved",
+   "channelId": "6ae3d3f92f1f5ed64816d5b5",
+   "channel": "facebook",
+   "dueAt": "2026-12-16T08:34:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "Find the hiring manager before you write a word.\n\nIf you or someone you know is applying this week, this free guide shows how: “Find the hiring manager for a job from the posting, the company’s own pages and a LinkedIn search you run yourself. Then write one short, checked message.”\n\nShare this with someone who's looking.\n\nThe guide: https://getday60.com/guides/how-to-find-the-hiring-manager?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51&utm_content=fb-1216-guide\n\nToday: open one job you want and find its hiring manager.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-guide&utm_content=fb-1216-guide\n\n#jobsearch #day60 #careeradvice",
+   "imageKind": "a",
+   "utm_content": "fb-1216-guide",
+   "metadata": {
+    "facebook": {
+     "type": "post"
+    }
+   },
+   "assets": [
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/7ec523cb0e2529a0d535d6b87883f61e2837e979/2026-12/wk51/t01_guide_headline.png",
+     "altText": "A free guide: how to find the hiring manager for a job, from the posting, company pages and a LinkedIn search."
+    }
+   ]
+  },
+  {
+   "id": "2026-w51-IG-varemail",
+   "status": "approved",
+   "channelId": "6ae3d20f2f1f5ed648169e9a",
+   "channel": "instagram",
+   "dueAt": "2026-12-16T12:14:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "They're right about the email. Now send four.\n\nThe advice going around is good: skip the pile and email the person who posted the job. What it skips is who else to write to, and what to say to each.\n\nThe hiring manager: one problem their team has.\n\nTheir boss: why their goal is yours too.\n\nSomeone on the team: one real question.\n\nThe recruiter: the role, and when you're free.\n\nSave this for your next application.\n\nDay60 finds the 4 people for one job and drafts a note to each. You send every message. Link in bio.\n\n#day60 #jobsearch #jobsearchtips #careertips #networking",
+   "imageKind": "none",
+   "metadata": {
+    "instagram": {
+     "type": "post",
+     "shouldShareToFeed": true
+    }
+   },
+   "assets": [
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/7ec523cb0e2529a0d535d6b87883f61e2837e979/2026-12/wk51/t03_variant_email_ink.png",
+     "altText": "They're right about the email. Now send four: the hiring manager, their boss, someone on the team, the recruiter."
+    }
+   ]
+  },
+  {
+   "id": "2026-w51-FB-varemail",
+   "status": "approved",
+   "channelId": "6ae3d3f92f1f5ed64816d5b5",
+   "channel": "facebook",
+   "dueAt": "2026-12-17T08:32:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "They're right about the email. Now send four.\n\nIf you or someone you know is job hunting, the advice going around is good: email the person who posted the job. What it skips is who else to write to.\n\nThe hiring manager: one problem their team has.\n\nTheir boss: why their goal is yours too.\n\nSomeone on the team: one real question.\n\nThe recruiter: the role, and when you're free.\n\nShare this with someone who's looking.\n\nToday: pick one job and write the first of the four notes.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-varemail&utm_content=fb-1217-email\n\n#jobsearch #day60 #networking",
+   "imageKind": "none",
+   "utm_content": "fb-1217-email",
+   "metadata": {
+    "facebook": {
+     "type": "post"
+    }
+   },
+   "assets": [
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/7ec523cb0e2529a0d535d6b87883f61e2837e979/2026-12/wk51/t03_variant_email_ink.png",
+     "altText": "They're right about the email. Now send four: the hiring manager, their boss, someone on the team, the recruiter."
+    }
+   ]
+  },
+  {
+   "id": "2026-w51-IG-demo",
+   "status": "approved",
+   "channelId": "6ae3d20f2f1f5ed648169e9a",
+   "channel": "instagram",
+   "dueAt": "2026-12-17T07:23:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "Know who to write to before you write.\n\nFor one job, Day60 lays out the 4 people closest to the hire. Circled: the hiring manager, the person who feels the empty seat. Illustrative example, from the demo on our homepage.\n\nEach of the four gets a short note in your voice. You send every message.\n\nToday: pick one job and find its hiring manager. Link in bio.\n\n#day60 #jobsearch #jobsearchtips #careertips #networking",
+   "imageKind": "b",
+   "metadata": {
+    "instagram": {
+     "type": "post",
+     "shouldShareToFeed": true
+    }
+   },
+   "assets": [
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/7ec523cb0e2529a0d535d6b87883f61e2837e979/2026-12/wk51/t02_demo_hiring_manager_circled.png",
+     "altText": "Day60's plan for one job: the hiring manager, their boss, an internal champion and the recruiter."
+    }
+   ]
+  },
+  {
+   "id": "2026-w51-FB-demo",
+   "status": "approved",
+   "channelId": "6ae3d3f92f1f5ed64816d5b5",
+   "channel": "facebook",
+   "dueAt": "2026-12-19T21:26:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "Know who to write to before you write.\n\nIf you or someone you know is applying this week: for one job, Day60 lays out the 4 people closest to the hire. Circled is the hiring manager, the person who feels the empty seat. Illustrative example, from the demo on our homepage.\n\nEach of the four gets a short note in your voice. You send every message.\n\nShare this with someone who's looking.\n\nToday: pick one job and find its hiring manager.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-demo&utm_content=fb-1219-demo\n\n#jobsearch #day60 #networking",
+   "imageKind": "b",
+   "utm_content": "fb-1219-demo",
+   "metadata": {
+    "facebook": {
+     "type": "post"
+    }
+   },
+   "assets": [
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/7ec523cb0e2529a0d535d6b87883f61e2837e979/2026-12/wk51/t02_demo_hiring_manager_circled.png",
+     "altText": "Day60's plan for one job: the hiring manager, their boss, an internal champion and the recruiter."
+    }
+   ]
+  },
+  {
+   "id": "2027-w01-LI-varemail",
+   "status": "approved",
+   "channelId": "6ae3d4262f1f5ed64816d784",
+   "channel": "linkedin",
+   "dueAt": "2027-01-05T10:38:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "Email the person who posted the job. Good advice. It's also a quarter of the work.\n\nEvery job has four people who decide whether you get it. Each one needs a different note.\n\nThe hiring manager feels the empty seat. Name one problem their team has (the posting usually tells you), add one line of proof you can help, and ask one easy question.\n\nTheir boss approved the role. Say why their team's goal is the one you want to work on, and keep it shorter.\n\nSomeone on the team knows what the job really needs. Ask one real question about the work. Not for a referral, not yet.\n\nThe recruiter runs the process. Say you applied and why: the role, one line on fit, and when you're free to talk.\n\nFour people, four short notes, each in your own words.\n\nThat's the method I used to land jobs at ClickUp, Deel and Google, and it's what we built Day60 to run: it finds the four people for one job and drafts a first note to each. You rewrite it until it sounds like you, then you send it.\n\nBeing good at the work still matters most. This just gets the right people to see it.\n\nWho will you write to first?\n\nFree sprints end January 11. Start yours now and keep all 60 days.\nFrom January 11, a sprint is $179. Under $3 a day.\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0105-email\n\n#jobsearch #networking #hiring",
+   "imageKind": "none",
+   "utm_content": "li-0105-email",
+   "metadata": {
+    "linkedin": {
+     "annotations": [
+      {
+       "id": "12949663",
+       "entity": "urn:li:organization:12949663",
+       "vanityName": "clickup-app",
+       "localizedName": "ClickUp",
+       "link": "https://www.linkedin.com/company/12949663",
+       "start": 788,
+       "length": 7
+      },
+      {
+       "id": "144030699",
+       "entity": "urn:li:organization:144030699",
+       "vanityName": "day60",
+       "localizedName": "Day60",
+       "link": "https://www.linkedin.com/company/144030699",
+       "start": 837,
+       "length": 5
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

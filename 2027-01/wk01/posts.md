@@ -463,3 +463,78 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 
 #jobsearch #networking #hiring
 ```
+
+### IG-varplan · Tue Jan 5 · 3:41 PM · DRAFT (Social, Dec 9) · VARIANT OF THE BEST POST: A 13-PAGE PLAN GOT THE JOB (new picture)
+- Status: draft for HQ. Variant 1 of 2 (HQ, Dec 4): Phil's story (LI-story, Tue Dec 8: 5,309 reach, 8,135 impressions, 17 reactions, 2 comments; Buffer, read Dec 9), the best Day60 post Dec 2 to 8, with a new picture (`t04_variant_plan_cobalt.png`) and a new first line.
+- The story's facts are LI-story's founder.ts lines, word for word; nothing added.
+- Image: `2027-01/wk01/t04_variant_plan_cobalt.png` (1080x1350, safe-area check passed at render).
+- Alt text: A 13-page plan got the job. You need three lines: their team, your proof, your question.
+- Slot: Instagram's first open day before the launch, Tue Jan 5. The two dated lines are HQ's, word for word.
+
+```
+A 13-page plan got the job. You need three lines.
+
+ClickUp had an opening for a Sales Development Manager. Phil, who built Day60, sent them a 13-page plan for building their sales development team, with a 90-day action plan inside. They hired him as employee #169 to build that team.
+
+The plan wasn't magic. It showed the people who decide what his first 90 days would look like.
+
+You don't need 13 pages. Three lines about their team will do: one thing they're working on, one line of proof, one easy question.
+
+Today: pick one job you want and write down one problem that team is probably trying to solve.
+
+Day60 finds the 4 people closest to the hire and drafts a short note to each. You send every message. Link in bio.
+
+Free sprints end January 11. Start yours now and keep all 60 days.
+From January 11, a sprint is $179. Under $3 a day.
+
+#day60 #jobsearch #jobsearchtips #careertips #networking
+```
+
+### FB-varplan · Wed Jan 6 · 9:17 AM · DRAFT (Social, Dec 9) · VARIANT OF THE BEST POST: A 13-PAGE PLAN GOT THE JOB (new picture)
+- Status: draft for HQ. Variant 1 of 2, the Facebook copy of IG-varplan (same card, no Facebook-only creative).
+- Image: `2027-01/wk01/t04_variant_plan_cobalt.png` (the card names no link, so Facebook uses it as it is).
+- Alt text: A 13-page plan got the job. You need three lines: their team, your proof, your question.
+- Link: `https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=fb-0106-plan`
+- The link is the last line before the hashtags, utm_content=fb-0106-plan. The two dated lines are HQ's, word for word.
+
+```
+A 13-page plan got the job. You need three lines.
+
+ClickUp had an opening for a Sales Development Manager. Phil, who built Day60, sent them a 13-page plan for building their sales development team, with a 90-day action plan inside. They hired him as employee #169 to build that team.
+
+The plan wasn't magic. It showed the people who decide what his first 90 days would look like.
+
+You don't need 13 pages. Three lines about their team will do: one thing they're working on, one line of proof, one easy question.
+
+Share this with someone who's looking.
+
+Today: pick one job you want and write down one problem that team is probably trying to solve.
+Free sprints end January 11. Start yours now and keep all 60 days.
+From January 11, a sprint is $179. Under $3 a day.
+https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=fb-0106-plan
+
+#jobsearch #day60 #careeradvice
+```
+
+### LI-planpipe · Wed Jan 6 · 10:59 AM · DRAFT (Social, Dec 9) · VARIANT OF THE BEST POST, PIPELINE LANE: BRING A PLAN, NOT A PITCH (new first line)
+- Status: draft for HQ. Variant 2 of 2 (HQ, Dec 4): the same story and idea with a new first line, told as a pipeline lesson, so it takes an open Wednesday pipeline slot instead of moving a launch post. Every LinkedIn Day60 day through Fri Feb 19 is already planned.
+- Pipeline lane: no link and no Day60. Tag: ClickUp (verified).
+- The story's facts are LI-story's founder.ts lines, word for word; nothing added.
+
+```
+Want a first meeting that turns into pipeline? Bring a plan, not a pitch.
+
+ClickUp had an opening for a Sales Development Manager. I sent them a 13-page plan for building their sales development team, with a 90-day action plan inside.
+
+They hired me as employee #169 to build that team.
+
+The plan wasn't magic. It showed the people who decide what my first 90 days would look like. A first meeting works the same way.
+
+Most first meetings show the product. Show the buyer's next quarter instead: their goal at the top, the first three steps, and who owns each one.
+
+Before your next first meeting, write that page. Bring it, and ask what's wrong with it.
+
+What's the most useful thing a seller ever brought to a first meeting with you?
+
+#salesdevelopment #prospecting #pipeline
+```
