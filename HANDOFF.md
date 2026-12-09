@@ -16,12 +16,12 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
   - One one-time Friday top-up (send_later) when Wednesday's queue can't reach Sunday's run plus a day.
 - **Escalate to HQ:** every post or edit before Buffer; an edit that breaks a rule; an empty H day or empty posting day; any Buffer write, post, comment, vote or message.
 - **Schedule:** top-up Sun and Wed at 4:17 PM CT (`trig_01NBwYS4gtKSrg8XFyeJpyDY`); Reddit and change requests daily at 6:15 AM and 1:15 PM CT (`trig_018wi3VCZezxtnenMCk17Xvd`).
-- **Run shape (Dec 9):** the first run of each Central-time day reads the Operating Brain's Ruling lines added since the last read. Save the doc to a file and pull the lines holding "| Ruling" with a script; never read the doc into context. Its ID is kept out of this public repo. Reddit runs message HQ only when their prompt says to; the top-up's result line stays its BUFFER line.
+- **Run shape (Dec 9; HQ put it in both task prompts):** every run starts by reading the Operating Brain's Ruling lines added since the last read. Save the doc to a file and pull the lines holding "| Ruling" with a script; never read the doc into context. Its ID is in both task prompts, never in this public repo. Reddit runs message HQ only when their prompt says to; the top-up's result line stays its BUFFER line.
 - **Operating Brain, last read:** Wed Dec 9, about 21:00Z. 79 Ruling lines; the newest starts "2026-12-09 | Ruling | Agent org." Next read: only the lines above that one. Nothing in it changed Social's work.
 
 ### Rules learned lately (date, who decided; detail in the playbook)
 
-- Dec 9, HQ: this public repo (HANDOFF.md, memory notes, any file) names no partner, prospect or person who isn't already public in a Day60 post. Use the role ("the paid launch partner"); names stay in private places (the day60 repo, the CRM, the Brain). Git history stays as is: no force-push to main.
+- Dec 9, HQ: this public repo (HANDOFF.md, memory notes, any file) names no partner, prospect or person who isn't already public in a Day60 post, and holds no doc IDs or private doc links, session IDs, user or partner numbers, or ruling text that names a person. Use the role ("the paid launch partner"); names stay in private places (the day60 repo, the CRM, the Brain). Git history stays as is: no force-push to main.
 - Dec 9, Philip via HQ: Day60 runs as an agent org. Read Ruling lines at the start of a run; one result line to HQ at the end.
 - Dec 8, HQ: LinkedIn may carry a video (the demo video). Playbook §5.
 - Dec 8, HQ: on-screen product numbers are fine; in our own words, jobs stay "more than 147,000". Playbook §1.
@@ -35,10 +35,10 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 - Wed Dec 9, 4:17 PM CT top-up (its own trigger): schedule the 7 drafts HQ approved Dec 7, one a day, as the cap allows. Use image kind (c) once getday60.com/images/philip-*.jpg answers 200. Read the first `utm_content` numbers.
 - Sun Dec 13, 8 PM CT: LinkedIn Jan 4 to 15 (paid-launch plan, part b). In the library: Jan 5 and Jan 8 approved, Jan 12 and Jan 15 drafts. The Wed and Sun pipeline posts in that span are not written yet. H days come from the newsroom close to the date.
 - LinkedIn company IDs still to verify: Deel, Google, LinkedIn.
-- Agent Builder: put the Operating Brain's doc ID in the run prompt, since it can't live in this public repo.
 
 ### Run log (newest first; full detail in git log and `reddit/days/`)
 
+- Dec 9, about 21:10Z: Ruling-read line added to both task prompts (HQ); session IDs and private doc links taken out of this repo. `87b519b`
 - Dec 9, about 21:05Z: Product Hunt posts checked (already on Tue Jan 19); day-plan heading fixed. `461fa0a`
 - Dec 9, about 21:00Z: Agent Builder's brief recorded here; first Operating Brain read; LinkedIn video rule added to the playbook.
 - Dec 9, 1:15 PM: Reddit, 1 reply (Dec 9 at 3), 2 skipped, fetch refused. `7891098`
