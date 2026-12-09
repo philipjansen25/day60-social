@@ -454,6 +454,7 @@ Cut on sight in final copy (fine only inside a quoted "bad message" example bein
 
 ## 12. Hard rules (checklist before every hand-off)
 
+- [ ] No partner, prospect or person who isn't already public in a Day60 post is named anywhere in this public repo: use the role ("the paid launch partner"). Names stay in the day60 repo, the CRM or the Brain (HQ, Dec 9).
 - [ ] Hashtags on every post.
 - [ ] "resume", never "résumé", in text, alt text and image text (Philip, Nov 25).
 - [ ] LinkedIn: every company or organization the post names is tagged once, Day60 included (Philip, Nov 26; standing rule Dec 2). Its first mention is the page's exact name (`localizedName`), and the tag sits on it. Its ID is verified in `linkedin-company-ids.md`; a pending one is named untagged and listed for HQ. People are never tagged; Huntr is never named.

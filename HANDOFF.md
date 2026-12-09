@@ -21,6 +21,7 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 
 ### Rules learned lately (date, who decided; detail in the playbook)
 
+- Dec 9, HQ: this public repo (HANDOFF.md, memory notes, any file) names no partner, prospect or person who isn't already public in a Day60 post. Use the role ("the paid launch partner"); names stay in private places (the day60 repo, the CRM, the Brain). Git history stays as is: no force-push to main.
 - Dec 9, Philip via HQ: Day60 runs as an agent org. Read Ruling lines at the start of a run; one result line to HQ at the end.
 - Dec 8, HQ: LinkedIn may carry a video (the demo video). Playbook §5.
 - Dec 8, HQ: on-screen product numbers are fine; in our own words, jobs stay "more than 147,000". Playbook §1.
@@ -38,6 +39,7 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 
 ### Run log (newest first; full detail in git log and `reddit/days/`)
 
+- Dec 9, about 21:05Z: Product Hunt posts checked (already on Tue Jan 19); day-plan heading fixed. `461fa0a`
 - Dec 9, about 21:00Z: Agent Builder's brief recorded here; first Operating Brain read; LinkedIn video rule added to the playbook.
 - Dec 9, 1:15 PM: Reddit, 1 reply (Dec 9 at 3), 2 skipped, fetch refused. `7891098`
 - Dec 9, 6:15 AM: Reddit, 2 replies, third slot held. `7585933`
