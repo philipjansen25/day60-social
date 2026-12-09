@@ -17,7 +17,7 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 - **Escalate to HQ:** every post or edit before Buffer; an edit that breaks a rule; an empty H day or empty posting day; any Buffer write, post, comment, vote or message.
 - **Schedule:** top-up Sun and Wed at 4:17 PM CT (`trig_01NBwYS4gtKSrg8XFyeJpyDY`); Reddit and change requests daily at 6:15 AM and 1:15 PM CT (`trig_018wi3VCZezxtnenMCk17Xvd`).
 - **Run shape (Dec 9; HQ put it in both task prompts):** every run starts by reading the Operating Brain's Ruling lines added since the last read. Save the doc to a file and pull the lines holding "| Ruling" with a script; never read the doc into context. Its ID is in both task prompts, never in this public repo. Reddit runs message HQ only when their prompt says to; the top-up's result line stays its BUFFER line.
-- **Operating Brain, last read:** Wed Dec 9, about 21:00Z. 79 Ruling lines; the newest starts "2026-12-09 | Ruling | Agent org." Next read: only the lines above that one. Nothing in it changed Social's work.
+- **Operating Brain, last read:** Wed Dec 9, 22:17Z (top-up). 81 Ruling lines; the newest starts "2026-12-09 | Ruling | Ads (HQ, clarifies item 6". Next read: only the lines above that one. The new ones (ads, automation) don't change Social's work.
 
 ### Rules learned lately (date, who decided; detail in the playbook)
 
@@ -32,12 +32,15 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 
 ### Open items
 
-- Wed Dec 9, 4:17 PM CT top-up (its own trigger): schedule the 7 drafts HQ approved Dec 7, one a day, as the cap allows. Use image kind (c) once getday60.com/images/philip-*.jpg answers 200. Read the first `utm_content` numbers.
+- Waiting on HQ: Buffer IDs for the 7 posts in the Dec 9 SCHEDULE (`schedule/2026-12-09.json`), then record them (batch_dec9 BUFFER, Post Library notes). Approval of drafts A to C: IG-varplan (Jan 5), FB-varplan (Jan 6), LI-planpipe (Jan 6, pipeline lane).
+- Image kind (c): the three getday60.com/images/philip-*.jpg answered 404 on Dec 9 (22:20Z). Recheck Sunday Dec 13; (a) and (b) hold the slots until then.
+- Correct in the next HQ message: the Dec 9 SCHEDULE said Instagram reached 8 to 26 (Dec 9's post, hours old, had 3) and "next best was 367" (that was an H post; the next best Day60 post was Fri Dec 4, 351).
 - Sun Dec 13, 8 PM CT: LinkedIn Jan 4 to 15 (paid-launch plan, part b). In the library: Jan 5 and Jan 8 approved, Jan 12 and Jan 15 drafts. The Wed and Sun pipeline posts in that span are not written yet. H days come from the newsroom close to the date.
 - LinkedIn company IDs still to verify: Deel, Google, LinkedIn.
 
 ### Run log (newest first; full detail in git log and `reddit/days/`)
 
+- Dec 9, 4:17 PM top-up: 7 approved posts sent to HQ (FB at the 10 cap); 3 variant drafts of Phil's story (5,309 reach) for approval; no Friday run needed. `2f7b509`, `45bb759`
 - Dec 9, about 21:10Z: Ruling-read line added to both task prompts (HQ); session IDs and private doc links taken out of this repo. `87b519b`
 - Dec 9, about 21:05Z: Product Hunt posts checked (already on Tue Jan 19); day-plan heading fixed. `461fa0a`
 - Dec 9, about 21:00Z: Agent Builder's brief recorded here; first Operating Brain read; LinkedIn video rule added to the playbook.
