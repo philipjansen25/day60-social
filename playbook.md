@@ -481,6 +481,12 @@ Cut on sight in final copy (fine only inside a quoted "bad message" example bein
 
 ## 13. What worked (filled from HQ's numbers)
 
+**HQ's brief, Thu Dec 10 (Dec 3 to 10), and HQ's answers the same day.** Phil's ClickUp story (LinkedIn, Tue Dec 8) reached 17,096, 93% of the week's reach; other LinkedIn posts averaged 286. So:
+- **Grow:** a founder story in the Tuesday LinkedIn Day60 slot every week, LinkedIn only. Facts only from §1's founder.ts lines. The first line carries one concrete detail of what Phil made or did, never a result number (quota, ARR, pipeline, percentages, "four applications" stay out, Nov 6 rule). Work numbers founder.ts states are fine: 13 pages, a 90-day plan, employee #169, the team size. Then the idea, the three-line Day60 step, one question. Not ClickUp again as the weekly story. After Deel and Google: stories about building Day60 from what the live site and replit.md say (why the four people, why you send every message, why it isn't an auto-apply bot, why a few messages a day). If facts run short, tell HQ.
+- **Keep:** pipeline posts that open on a number ("Ten minutes of research per account", 334 reach); humor at about 1 in 4, ending on a question tied to one step.
+- **Rebuild:** H posts open on the event and a number, strictly professional; pipeline posts open on a number or a common mistake, not an instruction.
+- **Cut:** carousels over 5 slides; at most 2 Instagram carousels a week; Facebook gets single cards only, reused from Instagram (Facebook reached 1 person in 7 posts).
+
 | Week | Post | Platform | Format | Result | Lesson |
 | --- | --- | --- | --- | --- | --- |
 | w45 | (awaiting first brief, Thu Nov 5) | | | | |
