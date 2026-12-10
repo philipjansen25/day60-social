@@ -40,6 +40,7 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 
 ### Run log (newest first; full detail in git log and `reddit/days/`)
 
+- Dec 10, 1:15 PM: Reddit, 1 reply (Dec 10 at 3), 3 new alerts skipped (limit; one a story), fetch refused. Philip marked this morning's 3 replies posted (13:43Z).
 - Dec 10, 6:15 AM: Reddit, 2 replies (Dec 10 at 2, one slot for 1:15 PM), 4 skipped (3 over Dec 9's limit, 1 tip post), fetch refused; Brain read, nothing for Social.
 - Dec 9, 4:34 PM: HQ scheduled the 7 plus IG-varplan and LI-planpipe; IDs recorded (batch_dec9), Post Library notes updated for the 7.
 - Dec 9, 4:17 PM top-up: 7 approved posts sent to HQ (FB at the 10 cap); 3 variant drafts of Phil's story (5,309 reach) for approval; no Friday run needed. `2f7b509`, `45bb759`
