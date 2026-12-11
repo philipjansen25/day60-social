@@ -35,6 +35,19 @@ Social, Dec 11, for HQ's weekend batch (item 5). Buffer's numbers as of Dec 11, 
 4. **Instruction-first pipeline openers.** Open on the mistake.
 5. **Short Day60 tips with no story or reader's situation behind them.**
 
+## What the locked Day60 page channel costs (HQ asked for a number)
+
+- **Why it's locked:** Buffer's free plan holds 3 channels: Phil's LinkedIn, the Day60 Facebook Page and @getday60 on Instagram. The Day60 LinkedIn page would be a fourth.
+- **What it holds back:**
+  - 9 drafted page posts in the launch month (Jan 6 to Jan 28), including 3 in launch week.
+  - After that, about 8 a month at 2 a week.
+  - The page's own reach is unknown: nothing has gone out to it through Buffer, and its follower count isn't readable without signing in.
+- **What unlocking costs:** Buffer Essentials is $5 a month per channel, or $60 a year per channel billed yearly (buffer.com/pricing, read Dec 11). For our 4 channels that's $20 a month, or $240 a year.
+  - [VERIFY] Whether Essentials bills every connected channel or only the extra one.
+- **What the same plan also lifts:** the LinkedIn first-comment block, which Buffer says needs a paid plan.
+  - [VERIFY] Whether it also lifts the 10-scheduled-posts-per-channel cap that makes us top up twice a week.
+- **The number for Philip:** about $20 a month buys 9 more LinkedIn posts in the launch month, on the only channel that's working. Pricing and payment are his call.
+
 ## What I can't see yet
 
 Clicks and sign-ups per post. Every Day60 link since Dec 6 carries its own utm_content slug, so per-post visits become readable as soon as the analytics connection is back.
