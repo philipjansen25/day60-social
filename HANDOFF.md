@@ -37,6 +37,7 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 ### Open items
 
 - FB-varplan (draft B, approved Dec 9) waits for Facebook room (10 of 10 on Dec 9): put it in Sunday Dec 13's SCHEDULE for Wed Jan 6, 9:17 AM, with the "employee number 169" text.
+- Weekend batch for HQ (asked Dec 11, due Sun Dec 13, 6 AM CT): items 1, 2, 3 and 5 done in `2027-01/weekend-batch/` (c90aeb0). Item 4 (affiliate cards) waits on Ads & Launch for the kit's words. HQ to answer three picks: Phil keeps 2 job-seeker posts a week and the Day60 page takes the rest; founder.ts employers count as allowed names; Dec 1's post is the long Tuesday format. Then HQ loads the page drafts, or adds a page channel.
 - FB-varplan still goes in Sunday's SCHEDULE (HQ, Dec 10: the three Dec 9 variants stay as scheduled).
 - Sunday Dec 13: IG4-r2 (Dec 14) to 5 slides and FB-touches (Dec 15) to its first card, as edits in the SCHEDULE; trim long carousels before they load; the demo Reel's views and average watch time in the note.
 - Image kind (c): the three getday60.com/images/philip-*.jpg answered 404 on Dec 9 (22:20Z). Recheck Sunday Dec 13; (a) and (b) hold the slots until then.
@@ -45,6 +46,7 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 
 ### Run log (newest first; full detail in git log and `reddit/days/`)
 
+- Dec 11, evening: weekend batch items 1, 2, 3 and 5 pushed (c90aeb0); item 4 waits on Ads & Launch.
 - Dec 11, 1:15 PM: Reddit, 1 reply (Dec 11 at 3), 2 new alerts skipped (limit; a seller's post), fetch refused. F5Bot paused the "hiring manager" keyword for 24 h (daily limit).
 - Dec 11, 6:15 AM: Reddit, 2 replies (Dec 11 at 2, one slot for 1:15 PM), 7 new alerts skipped (all Dec 10 evening, over that day's limit), fetch refused; Brain read.
 - Dec 10, 1:15 PM: Reddit, 1 reply (Dec 10 at 3), 3 new alerts skipped (limit; one a story), fetch refused. Philip marked this morning's 3 replies posted (13:43Z).
