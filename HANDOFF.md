@@ -45,6 +45,7 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 
 ### Run log (newest first; full detail in git log and `reddit/days/`)
 
+- Dec 11, 1:15 PM: Reddit, 1 reply (Dec 11 at 3), 2 new alerts skipped (limit; a seller's post), fetch refused. F5Bot paused the "hiring manager" keyword for 24 h (daily limit).
 - Dec 11, 6:15 AM: Reddit, 2 replies (Dec 11 at 2, one slot for 1:15 PM), 7 new alerts skipped (all Dec 10 evening, over that day's limit), fetch refused; Brain read.
 - Dec 10, 1:15 PM: Reddit, 1 reply (Dec 10 at 3), 3 new alerts skipped (limit; one a story), fetch refused. Philip marked this morning's 3 replies posted (13:43Z).
 - Dec 10, 6:15 AM: Reddit, 2 replies (Dec 10 at 2, one slot for 1:15 PM), 4 skipped (3 over Dec 9's limit, 1 tip post), fetch refused; Brain read, nothing for Social.
