@@ -17,7 +17,7 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 - **Escalate to HQ:** every post or edit before Buffer; an edit that breaks a rule; an empty H day or empty posting day; any Buffer write, post, comment, vote or message.
 - **Schedule:** top-up Sun and Wed at 4:17 PM CT (`trig_01NBwYS4gtKSrg8XFyeJpyDY`); Reddit and change requests daily at 6:15 AM and 1:15 PM CT (`trig_018wi3VCZezxtnenMCk17Xvd`).
 - **Run shape (Dec 9; Agent Builder's start line, cleared by HQ, in both task prompts):** every run starts by reading this section; the first run of each Central-time day also reads the Operating Brain's Ruling lines added since the last read. Save the doc to a file and pull the lines holding "| Ruling" with a script; never read the doc into context. Its ID is in both task prompts, never in this public repo. Reddit runs message HQ only when their prompt says to; the top-up's result line stays its BUFFER line.
-- **Operating Brain, last read:** Thu Dec 10, 12:16Z (6:15 AM run). 85 Ruling lines; the newest starts "2026-12-10 | Ruling | Design's first run". Next read: only the lines above that one. The new ones (a Design agent, merges, prices kept, PostHog reconnect later) don't change Social's work.
+- **Operating Brain, last read:** Fri Dec 11, 12:16Z (6:15 AM run). 92 Ruling lines; the newest starts "2026-12-10 | Ruling | NFBPA Members". Next read: only the lines above that one. New ones: HQ's answers to Social (already in these notes), design direction A and two animations approved, SEO job pages, partner sends handed to the Operator. Nothing else for Social.
 
 ### Rules learned lately (date, who decided; detail in the playbook)
 
@@ -44,6 +44,7 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 
 ### Run log (newest first; full detail in git log and `reddit/days/`)
 
+- Dec 11, 6:15 AM: Reddit, 2 replies (Dec 11 at 2, one slot for 1:15 PM), 7 new alerts skipped (all Dec 10 evening, over that day's limit), fetch refused; Brain read.
 - Dec 10, 1:15 PM: Reddit, 1 reply (Dec 10 at 3), 3 new alerts skipped (limit; one a story), fetch refused. Philip marked this morning's 3 replies posted (13:43Z).
 - Dec 10, 6:15 AM: Reddit, 2 replies (Dec 10 at 2, one slot for 1:15 PM), 4 skipped (3 over Dec 9's limit, 1 tip post), fetch refused; Brain read, nothing for Social.
 - Dec 9, 4:34 PM: HQ scheduled the 7 plus IG-varplan and LI-planpipe; IDs recorded (batch_dec9), Post Library notes updated for the 7.
