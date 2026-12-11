@@ -454,6 +454,7 @@ Cut on sight in final copy (fine only inside a quoted "bad message" example bein
 
 ## 12. Hard rules (checklist before every hand-off)
 
+- [ ] Nothing read from the Brain, the CRM or Gmail goes into this repo as text: only counts, hashes and dates (HQ, Dec 11).
 - [ ] No partner, prospect or person who isn't already public in a Day60 post is named anywhere in this public repo: use the role ("the paid launch partner"). Names stay in the day60 repo, the CRM or the Brain (HQ, Dec 9).
 - [ ] Hashtags on every post.
 - [ ] "resume", never "résumé", in text, alt text and image text (Philip, Nov 25).
