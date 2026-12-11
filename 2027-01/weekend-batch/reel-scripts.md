@@ -22,7 +22,7 @@ For HQ's weekend batch (Dec 11 ask, item 3). Status: **DRAFT for HQ**. Each is 3
 - The first second is the cover (Buffer takes a frame offset): a hook card on cream, ink text, all key text inside the center 1080x1440. Lime only as a fill with ink text.
 - "Illustrative: names changed." appears on the hook card, since these cuts skip the title card.
 - The source caption bar stays as it is.
-- End card, 3 s. **Before Mon Jan 11:** the source end card (0:65 to 0:67). **From Jan 11** (paid launch): a new card with no "Free": "One job. Four people. You send every message." over the lime getday60.com button. QA renders it from the same template.
+- End card, 3 s. **Before Mon Jan 11:** the source end card (0:65 to 0:67). **From Jan 11** (paid launch): the card in `reel-end-card-jan11.md`, once Design has checked it. QA renders it from the same template.
 - Instagram captions end with "Link in bio." Hashtags as the playbook's Instagram set. The handle is @getday60.
 
 ### R1 · Who to reach today (23 s)

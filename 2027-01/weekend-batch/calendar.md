@@ -10,6 +10,8 @@ For HQ's weekend batch (item 1). Status: **DRAFT for HQ**. Only LinkedIn, the on
 - Every job-seeker post ends on one thing to do that day.
 - The Day60 page channel is locked on Buffer's plan. Page posts are drafts until HQ settles how they publish.
 
+**Page posts are in the library** (channel `linkedin-page`, HQ Dec 11; drafts only while Buffer has the page locked; ids `2027-w01-LIP-*`).
+
 **Legend:** ✅ approved (in Buffer where noted) · 📝 draft in the library · 🆕 new draft in this batch · H = H newsroom post, written at the top-up from the newest article · P = pipeline post, written at the top-up.
 
 | Date | Phil's LinkedIn | Day60 page | Today's step for a job seeker |
@@ -33,7 +35,7 @@ For HQ's weekend batch (item 1). Status: **DRAFT for HQ**. Only LinkedIn, the on
 | Fri Jan 22 | 📝 LI-45min | — | (in the post) |
 | Sun Jan 24 | P | — | — |
 | Mon Jan 25 | H | — | — |
-| Tue Jan 26 | 📝 LI-math, or 🆕 LI-deel (founder story, long format; `phil-posts.md`) | — | Write one page for the job you want most |
+| Tue Jan 26 | 📝 LI-math (stays for now); 🆕 LI-deel drafted beside it for Philip (`phil-posts.md`) | — | Write one page for the job you want most |
 | Wed Jan 27 | P | 🆕 LIP-finalround | Send a thank-you on the last final round you lost |
 | Thu Jan 28 | H | 🆕 LIP-noshow | Send the follow-up with two times |
 | Fri Jan 29 | 📝 LI-onejob | — | (in the post) |
@@ -42,8 +44,8 @@ For HQ's weekend batch (item 1). Status: **DRAFT for HQ**. Only LinkedIn, the on
 **Tuesdays and the long format (HQ: keep the long Tuesday post).**
 - Jan 5 (1,356 characters) and Jan 19 (1,137) are long already.
 - Jan 12, LI-charging (805), is the launch-day price post; I'd keep it short so the price is the news.
-- Jan 26, LI-math (625), is the one to change. LI-deel is the long founder story for that slot.
+- Jan 26, LI-math (625), is the short one. LI-deel, a long founder story, is drafted beside it; HQ puts both to Philip with the January set (HQ, Dec 11).
 
-**Founder stories after Deel:** Google next (from founder.ts: the Partner Lead Development Program he designed, and the promotion into the Google Cloud Security channel team; no quota or pipeline numbers), then the "building Day60" stories HQ listed. First open Tuesday for Google: after Feb 2 (Feb 2 holds LI-resprint).
+**Founder stories after Deel (HQ, Dec 11: two more for Feb 2 and Feb 9):** LI-google (Tue Feb 2, the Partner Lead Development Program) and LI-oneplaybook (Tue Feb 9, three jobs, one playbook), both in `phil-posts.md`, founder.ts facts only, no result numbers. Feb 2 holds LI-resprint and Feb 9 LI-hiringside; Philip picks. After those, the "building Day60" stories HQ listed.
 
 **Times:** page posts sit between 8:00 AM and 12:59 PM CT, never on a multiple of 5 and never in the same minute as Phil's post that day: Jan 6 9:41, Jan 7 10:23, Jan 11 9:13, Jan 13 8:47, Jan 14 11:06, Jan 20 10:52, Jan 21 9:28, Jan 27 11:43, Jan 28 10:37.

@@ -27,7 +27,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const WEEK_DIR = { '2026-w45': '2026-11/wk1' }; // week 1 kept its first folder name
 
 const ENUMS = {
-  channel: ['linkedin', 'instagram', 'facebook'],
+  channel: ['linkedin', 'instagram', 'facebook', 'linkedin-page'],  // linkedin-page: the Day60 LinkedIn page (HQ, Dec 11), drafts only
   status: ['posted', 'approved', 'draft', 'replaced'],
   format: ['text', 'image', 'carousel', 'document', 'video'],
   postedVia: ['buffer', 'native', ''],
@@ -148,6 +148,7 @@ const SIZE_RULES = {
     video: { video: ['1080x1920'], cover: ['1080x1920'] } },
   linkedin: { text: {}, image: { feed: ['1080x1350', '1200x1200'] }, document: { pdf: true, page: ['1080x1350'] },
     video: { video: ['1080x1350', '1080x1920'] } },
+  'linkedin-page': { text: {}, image: { feed: ['1080x1350', '1200x1200'] } },
 };
 function checkSizes(p) {
   const rule = SIZE_RULES[p.channel]?.[p.format];
@@ -330,7 +331,8 @@ for (const p of toPost) {
   if (p.channel === 'instagram' && !/link in bio/i.test(p.text)) err(p.id, 'Day60 Instagram caption without "Link in bio" (HQ, Nov 30)');
   if (p.channel !== 'instagram') {
     const last = p.text.split(/\n\n#/)[0].trimEnd().split('\n').pop();
-    if (!new RegExp(`^https://getday60\\.com/try\\?utm_source=${p.channel}&utm_medium=social&utm_campaign=`).test(last)) err(p.id, `Day60 ${p.channel} post does not end with the utm-tagged /try link (HQ, Nov 30)`);
+    const src = p.channel === 'linkedin-page' ? 'linkedin' : p.channel;  // the page posts on LinkedIn; utm_content tells it apart
+    if (!new RegExp(`^https://getday60\\.com/try\\?utm_source=${src}&utm_medium=social&utm_campaign=`).test(last)) err(p.id, `Day60 ${p.channel} post does not end with the utm-tagged /try link (HQ, Nov 30)`);
   }
 }
 // The link field holds one bare URL, the one in a Facebook or LinkedIn post's text (HQ, Dec 2): no backticks, no prose.
@@ -339,6 +341,8 @@ for (const p of toPost) {
   if (!/^https?:\/\/\S+$/.test(p.link)) err(p.id, `link field is not a bare URL: ${p.link.slice(0, 60)}`);
   else if (p.channel !== 'instagram' && !p.text.includes(p.link)) err(p.id, `link field is not the URL in the text: ${p.link.slice(0, 70)}`);
 }
+// The Day60 LinkedIn page channel is locked on Buffer's free plan (3 channels): its posts stay drafts (HQ, Dec 11).
+for (const p of toPost) if (p.channel === 'linkedin-page' && p.status !== 'draft') err(p.id, 'linkedin-page is locked in Buffer: page posts stay drafts (HQ, Dec 11)');
 for (const [k, ids] of perDay) if (ids.length > 1) err(ids.join(', '), `two posts on ${k}: one post a day on each platform (Philip, Nov 27)`);
 // The $3-a-day push (HQ, Nov 30): no price in any post before Dec 15; the old prices ($79, $39) are gone; no coffee
 // price lines; a post that names the new price carries utm_campaign=3aday on every getday60.com link.
