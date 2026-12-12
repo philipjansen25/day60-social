@@ -124,7 +124,7 @@ As of January 11, a Day60 sprint is $179.
 
 Here's what it buys. Paste a job link, and Day60 finds the four people closest to the hire: the hiring manager, their boss, an internal champion and the recruiter. It finds a verified work email when it can and drafts a short note to each in your voice. Tick checks every draft. You send every message.
 
-About 3 new jobs a week, in under 45 minutes a day.
+Up to 3 new jobs a day, in under 45 minutes a day.
 
 If you started a free sprint before January 11, you keep all 60 days.
 
@@ -140,7 +140,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 ### IG-buys · Mon Jan 11 · 3:12 PM · DRAFT (Social, Nov 30) · $3-A-DAY PUSH: WHAT UNDER $3 A DAY BUYS
 - Status: DRAFT for HQ (Social, Nov 30). Library only, not Buffer, until HQ approves.
 - Carousel (6): `2027-01/wk01/p02_buys_1.png`, `2027-01/wk01/p02_buys_2_v2.png`, `2027-01/wk01/p02_buys_3.png`, `2027-01/wk01/p02_buys_4.png`, `2027-01/wk01/p02_buys_5.png`, `2027-01/wk01/p02_buys_6.png`. Each 1080x1350, safe-area check passed at render.
-- Alt text (per slide): 1 "What under $3 a day buys: a Day60 sprint, Day 1 to Day 60, in six slides." · 2 "Day 1: paste a job link. Day60 finds the hiring manager, their boss, an internal champion and the recruiter." · 3 "Day 1: a short note to each, in your voice. Tick checks every draft. You send every message." · 4 "Follow-ups when due: day 2 a note to the hiring manager, day 7 one follow-up. 3 touches, never more." · 5 "Each week: about 3 new jobs. Under 45 minutes a day, for 60 days." · 6 "60 days. Under $3 a day. $179, one time. No subscription. Try one job free. Link in bio."
+- Alt text (per slide): 1 "What under $3 a day buys: a Day60 sprint, Day 1 to Day 60, in six slides." · 2 "Day 1: paste a job link. Day60 finds the hiring manager, their boss, an internal champion and the recruiter." · 3 "Day 1: a short note to each, in your voice. Tick checks every draft. You send every message." · 4 "Follow-ups when due: day 2 a note to the hiring manager, day 7 one follow-up. 3 touches, never more." · 5 "Every day: up to 3 new jobs. Under 45 minutes a day, for 60 days." · 6 "60 days. Under $3 a day. $179, one time. No subscription. Try one job free. Link in bio."
 - Ground: lime cover; inner slides cream; slide 6 ink.
 - **HQ, Dec 1:** slide 2 is `p02_buys_2_v2.png`: "A verified work email when Day60 can find one." (was "finds one"). The first file stays in the repo.
 - Link: the bio link stays /try. "Link in bio" in the caption (HQ, Nov 30).
@@ -157,7 +157,7 @@ Day 1: a short note to each, in your voice. Tick checks every draft. You send ev
 
 Then: the hiring manager's day-2 connection note and the day-7 follow-up, when they're due. Then stop.
 
-About 3 new jobs a week. Under 45 minutes a day.
+Every day: up to 3 new jobs. Under 45 minutes a day.
 
 $179, one time. No subscription. Try one job free first. Link in bio.
 
@@ -169,7 +169,7 @@ Save this for the day you start.
 ### FB-buys · Mon Jan 11 · 8:06 AM · DRAFT (Social, Nov 30) · $3-A-DAY PUSH: WHAT UNDER $3 A DAY BUYS
 - Status: DRAFT for HQ (Social, Nov 30). Library only, not Buffer, until HQ approves.
 - Carousel (6): `2027-01/wk01/p02_buys_1.png`, `2027-01/wk01/p02_buys_2_v2.png`, `2027-01/wk01/p02_buys_3.png`, `2027-01/wk01/p02_buys_4.png`, `2027-01/wk01/p02_buys_5.png`, `2027-01/wk01/p02_buys_6_fb.png`. Each 1080x1350, safe-area check passed at render.
-- Alt text (per slide): 1 "What under $3 a day buys: a Day60 sprint, Day 1 to Day 60, in six slides." · 2 "Day 1: paste a job link. Day60 finds the hiring manager, their boss, an internal champion and the recruiter." · 3 "Day 1: a short note to each, in your voice. Tick checks every draft. You send every message." · 4 "Follow-ups when due: day 2 a note to the hiring manager, day 7 one follow-up. 3 touches, never more." · 5 "Each week: about 3 new jobs. Under 45 minutes a day, for 60 days." · 6 "60 days. Under $3 a day. $179, one time. No subscription. Try one job free at getday60.com."
+- Alt text (per slide): 1 "What under $3 a day buys: a Day60 sprint, Day 1 to Day 60, in six slides." · 2 "Day 1: paste a job link. Day60 finds the hiring manager, their boss, an internal champion and the recruiter." · 3 "Day 1: a short note to each, in your voice. Tick checks every draft. You send every message." · 4 "Follow-ups when due: day 2 a note to the hiring manager, day 7 one follow-up. 3 touches, never more." · 5 "Every day: up to 3 new jobs. Under 45 minutes a day, for 60 days." · 6 "60 days. Under $3 a day. $179, one time. No subscription. Try one job free at getday60.com."
 - Ground: lime cover; inner slides cream; slide 6 ink.
 - **HQ, Dec 1:** slide 2 is `p02_buys_2_v2.png`: "A verified work email when Day60 can find one." (was "finds one"). The first file stays in the repo.
 - Slide 6 is the Facebook copy: it names getday60.com instead of "Link in bio".
@@ -188,7 +188,7 @@ Day 1: a short note to each, in your voice. Tick checks every draft. You send ev
 
 Then: the hiring manager's day-2 connection note and the day-7 follow-up, when they're due. Then stop.
 
-About 3 new jobs a week. Under 45 minutes a day.
+Every day: up to 3 new jobs. Under 45 minutes a day.
 
 $179, one time. No subscription. Share this with someone who's looking.
 
@@ -260,7 +260,7 @@ Two days later: a connection note for the hiring manager.
 
 Seven days after the first note: one follow-up, when it's due. Then it stops. Three touches per person, never more.
 
-After that: about 3 new jobs a week. Under 45 minutes a day.
+Every day after that: up to 3 new jobs. Under 45 minutes a day.
 
 $179, one time. No subscription.
 

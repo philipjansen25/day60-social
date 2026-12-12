@@ -79,7 +79,7 @@ def _car(pid, stem):
     alts = _alts(pid)
     assert len(alts) == 6, pid
     fb = pid.split("-")[2] == "FB"
-    v2 = lambda k: ("_v2" if (stem, k) in (("p02_buys", 2), ("p02_buys", 5))  # HQ, Dec 1: "when Day60 can find one"; Dec 12: "About 3 new jobs a week."
+    v2 = lambda k: ("_v2" if (stem, k) == ("p02_buys", 2)  # HQ, Dec 1: "when Day60 can find one"
                    else "_v3" if (stem, k) in (("p01_startfree", 1), ("p01_startfree", 5), ("p01_startfree", 6))  # Dec 2: January 11
                    else "")
     return [{"path": f"{F}/{stem}_{k}{'_fb' if fb and k == 6 else ''}{v2(k)}.png", "alt": alts[k - 1]} for k in range(1, 7)]
@@ -87,7 +87,7 @@ def _car(pid, stem):
 
 def _reel(pid):
     alt = _bullet(_section(F, pid), "Alt text (cover):")
-    files = [{"path": f"{F}/p03_buys_reel_v3.mp4", "alt": ""}]  # v2 (HQ, Dec 1): "when Day60 can find one" in scene 2; v3 (HQ, Dec 12): scene 5 "About 3 new jobs a week."
+    files = [{"path": f"{F}/p03_buys_reel_v2.mp4", "alt": ""}]  # v2 (HQ, Dec 1): "when Day60 can find one" in scene 2
     return files + ([{"path": f"{F}/p03_buys_reel_cover.png", "alt": alt}] if "-IG-" in pid else [])
 
 
@@ -139,14 +139,8 @@ def apply(SPECS):
         by[i]["notes"] += '\nHQ, Dec 1: slide 2 is now p02_buys_2_v2.png: "A verified work email when Day60 can find one." (was "finds one"). The first file stays in the repo.'
     for i in ("2027-w01-IG-reel", "2027-w01-FB-reel"):
         by[i]["notes"] += '\nHQ, Dec 1: the video is now p03_buys_reel_v2.mp4: scene 2 says "when Day60 can find one" (was "finds one"). The cover didn\'t change. The first file stays in the repo.'
-    PACE = ('\nHQ, Dec 12 (via Ads & Launch): Day60\'s pace is about three new target jobs a week (the site: "Start with three target jobs a week. Find more good ones? Add up to three a day."); '
-            'never "a few jobs a day". ')
-    for i in ("2027-w01-IG-buys", "2027-w01-FB-buys"):
-        by[i]["notes"] += PACE + 'Slide 5 is now p02_buys_5_v2.png, "About 3 new jobs a week." (was "Up to 3 new jobs a day."); the text line changed the same way.'
-    for i in ("2027-w01-IG-reel", "2027-w01-FB-reel"):
-        by[i]["notes"] += PACE + 'The video is now p03_buys_reel_v3.mp4: scene 5 says "About 3 new jobs a week." The cover didn\'t change.'
-    for i in ("2027-w01-LI-charging", "2027-w01-LI-buys", "2027-w03-LI-math"):
-        by[i]["notes"] += PACE + 'The jobs line now says "about 3 new jobs a week" (Social, Dec 12).'
+    by["2027-w03-LI-math"]["notes"] += ('\nPace (HQ, Dec 12): this line describes how to work the method, so it says "about 3 new jobs a week" '
+                                        '(was "with up to 3 new jobs"). "Up to 3 new jobs a day" stays where a post lists what the sprint includes.')
 
 
 # HQ, Nov 30: images that said "Verified work email" on every person, "Meet the 4"/"Meet your 4", or (the red pen
