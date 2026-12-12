@@ -52,6 +52,7 @@ def rows(items):
 
 
 V2 = {"p02_buys_2": "p02_buys_2_v2",  # HQ, Dec 1: "when Day60 can find one"
+      "p02_buys_5": "p02_buys_5_v2",  # HQ, Dec 12: "About 3 new jobs a week." (was "Up to 3 new jobs a day.")
       # HQ, Dec 2: the launch moved to January 12 (_v2), then to Monday, January 11 (_v3, Philip via HQ, Dec 2)
       "p01_startfree_1": "p01_startfree_1_v3", "p01_startfree_5": "p01_startfree_5_v3",
       "p01_startfree_6": "p01_startfree_6_v3", "p01_startfree_6_fb": "p01_startfree_6_fb_v3"}
@@ -160,7 +161,7 @@ BUYS = [
     ("inner", dict(label="When they're due", label_bg=PINK, head="Follow-ups. Then stop.",
                    card_html=rows(["Day 2: a connection note to the hiring manager", "Day 7: one follow-up",
                                    "3 touches per person, never more"]), pose="thinking", small="Counted from your first note.")),
-    ("inner", dict(label="Every day", label_bg=MINT, head="Up to 3 new jobs a day.",
+    ("inner", dict(label="Each week", label_bg=MINT, head="About 3 new jobs a week.",  # HQ, Dec 12: the pace is about three new target jobs a week
                    card_html="Under 45 minutes a day, for 60 days.", pose="running")),
     ("end", dict(top_html="60 days.<br>Under $3 a day.", card_title="$179, one time.", card_sub="No subscription.",
                  cta="Try one job free. Link in bio.")),
@@ -236,8 +237,8 @@ if __name__ == "__main__":
     subprocess.run(["node", os.path.join(ROOT, "templates", "render_many.js"), jf], check=True)
     if only and "--reel" not in sys.argv:
         sys.exit(0)
-    make_reel(REEL, os.path.join(WK, "p03_buys_reel_v2.mp4"), os.path.join(TMP, "reel"))
+    make_reel(REEL, os.path.join(WK, "p03_buys_reel_v3.mp4"), os.path.join(TMP, "reel"))  # v3 (HQ, Dec 12): scene 5 says "About 3 new jobs a week."
     import shutil
     # scene 1 (the cover) is unchanged since Nov 30, so p03_buys_reel_cover.png and its cover record stay as they are;
     # frame 2 is the one that changed (Dec 1)
-    shutil.copy(os.path.join(TMP, "reel", "reel_2.png"), os.path.join(WK, "p03_buys_reel_2_v2.png"))
+    shutil.copy(os.path.join(TMP, "reel", "reel_5.png"), os.path.join(WK, "p03_buys_reel_5_v3.png"))  # Dec 12: frame 5 is the one that changed

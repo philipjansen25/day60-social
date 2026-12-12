@@ -52,7 +52,7 @@ HQ, Nov 30, from Philip's new prices: a sprint is $179 and a re-sprint $59 from 
 ```
 A Day60 sprint is $179 for 60 days. Under $3 a day.
 
-A daily price fits daily work: a short session each day, with up to 3 new jobs, the four people closest to each hire, a short note to each, and the follow-ups that are due.
+A daily price fits daily work: a short session each day, about 3 new jobs a week, the four people closest to each hire, a short note to each, and the follow-ups that are due.
 
 Under 45 minutes. Then close the laptop.
 
