@@ -57,6 +57,7 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 
 ### Run log (newest first; full detail in git log and `reddit/days/`)
 
+- Dec 13, about 23:00Z: HQ closed Philip's posts: the price footer stays on Jan 4, 5 and 8; Jan 4 keeps "From August to October 2026" (founder.ts:82's words, no paraphrase).
 - Dec 13, about 23:05Z: HQ reworked Philip's three Buffer posts under his new ruling; library synced (LI-27of39 to Jan 4, new texts, tags), playbook §5 and memory updated; Jan 4 to 8 line check sent to HQ.
 - Dec 13, about 23:00Z (HQ's 4:30 PM update): Philip's three Buffer changes recorded (LI-planpipe edit, LI-27of39 Dec 21, LI-lastcall-phil Jan 8; our LI-lastcall replaced); no-repeats check added to the checker and playbook; it caught IG-thanks-r2 (cut to one card) and IG-resume-r2 (moved to Jan 22).
 - Dec 13, 4:17 PM top-up: no change requests; Buffer covered through Thu Dec 17 on all channels, rules pass; SCHEDULE: FB-varplan (Jan 6); carousels trimmed in the library; best Day60 post Dec 7 to 13 is again the Dec 8 ClickUp story (19,877 reach); Facebook reach 0 on 6 of 7 posts; demo Reel 40 views.
