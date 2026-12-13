@@ -33,3 +33,23 @@ def record(SPECS):
     for i in APPROVED:
         by[i]["status"] = "approved"
         by[i]["notes"] += "\nApproved by HQ as written (Dec 13); queue with the January set."
+
+
+# Dec 10 brief, CUT: no carousel over 5 slides; Facebook gets single cards (Social trims before they load, Dec 13).
+KEEP = {  # post id: 1-based slides kept, and the note
+    "2026-w46-IG4-r2": ([1, 2, 3, 4, 6], "Trimmed to 5 slides (slide 5 dropped). HQ applied it in Buffer on Dec 13, 11:27 AM CT, with uploaded assets."),
+    "2026-w51-FB-touches": ([1], "Trimmed to its first card (Facebook single cards). HQ applied it in Buffer on Dec 13, 11:27 AM CT."),
+    "2026-w48-IG-thanks-r2": ([1, 2, 3, 4, 6], "Trimmed to 5 slides (Dec 13): slide 5 (how to write it) dropped; the caption already says it."),
+    "2026-w52-FB-thanks-holiday": ([1], "Trimmed to its first card (Dec 13); the line \"The slides show what to say to each.\" was cut to match. HQ to confirm the cut."),
+    "2026-w51-FB-firstjob": ([1], "Trimmed to its first card (Dec 13); the text already lists the four steps."),
+}
+
+
+def apply(SPECS):
+    by = {e["id"]: e for e in SPECS}
+    for i, (keep, note) in KEEP.items():
+        e = by[i]
+        e["files"] = [e["files"][k - 1] for k in keep]
+        if len(e["files"]) == 1 and e["format"] == "carousel":
+            e["format"] = "image"
+        e["notes"] += "\n" + note

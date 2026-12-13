@@ -645,6 +645,8 @@ from batch_dec9 import record as _dec9_ids  # noqa: E402  Buffer IDs for the Dec
 _dec9_ids(SPECS)
 from batch_dec13 import record as _dec13_ok  # noqa: E402  HQ approved the part b pipeline posts (Dec 13)
 _dec13_ok(SPECS)
+from batch_dec13 import apply as _dec13_cut  # noqa: E402  carousel trims (Dec 10 brief, CUT)
+_dec13_cut(SPECS)
 
 # Philip via HQ, Dec 2: every LinkedIn post tags every company it names (linkedin-company-ids.md).
 from tags import annotate as _annotate  # noqa: E402

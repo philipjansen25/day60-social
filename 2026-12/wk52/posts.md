@@ -360,7 +360,7 @@ If you or someone you love is looking for work, here's one small thing worth doi
 
 Someone who told you no instead of leaving you waiting. Someone who accepted your connection request. Someone who made an intro or gave you advice.
 
-Keep it short, name one specific thing, and ask for nothing. The slides show what to say to each.
+Keep it short, name one specific thing, and ask for nothing.
 
 Share this with someone who's looking.
 
