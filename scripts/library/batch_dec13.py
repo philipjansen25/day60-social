@@ -22,7 +22,7 @@ def specs(entry, one):
         e["topic"] = "pipeline"
         assert "http" not in e["text"] and "Day60" not in e["text"], p
         out.append(e)
-    return out
+    return out + specs_own(entry)
 
 
 APPROVED = {"2027-w01-LI-newlist", "2027-w01-LI-daybefore"}  # HQ approved both as written, Dec 13
@@ -39,17 +39,55 @@ def record(SPECS):
 KEEP = {  # post id: 1-based slides kept, and the note
     "2026-w46-IG4-r2": ([1, 2, 3, 4, 6], "Trimmed to 5 slides (slide 5 dropped). HQ applied it in Buffer on Dec 13, 11:27 AM CT, with uploaded assets."),
     "2026-w51-FB-touches": ([1], "Trimmed to its first card (Facebook single cards). HQ applied it in Buffer on Dec 13, 11:27 AM CT."),
-    "2026-w48-IG-thanks-r2": ([1, 2, 3, 4, 6], "Trimmed to 5 slides (Dec 13): slide 5 (how to write it) dropped; the caption already says it."),
+    "2026-w48-IG-thanks-r2": ([1], "Cut to its first card, the new holiday slide (Dec 13): slides 2 to 4 ran on Instagram on Nov 22 (HQ, Dec 13: no repeats within 60 days). \"Swipe for what to say.\" cut from the caption to match."),
     "2026-w52-FB-thanks-holiday": ([1], "Trimmed to its first card (Dec 13); the line \"The slides show what to say to each.\" was cut to match. HQ to confirm the cut."),
     "2026-w51-FB-firstjob": ([1], "Trimmed to its first card (Dec 13); the text already lists the four steps."),
 }
 
 
+MOVE = {  # post id: new date and the note (HQ, Dec 13: no repeats within 60 days)
+    "2026-w47-IG-resume-r2": ("2027-01-22", "Moved from Thu Jan 7 to Fri Jan 22 (Dec 13): IG-resume ran on Nov 15, and the same carousel can't run again within 60 days. Still 6 slides: trim to 5 before it loads."),
+}
+
+
 def apply(SPECS):
     by = {e["id"]: e for e in SPECS}
+    for i, (d, note) in MOVE.items():
+        by[i]["date"] = d
+        by[i]["notes"] += "\n" + note
     for i, (keep, note) in KEEP.items():
         e = by[i]
         e["files"] = [e["files"][k - 1] for k in keep]
         if len(e["files"]) == 1 and e["format"] == "carousel":
             e["format"] = "image"
         e["notes"] += "\n" + note
+
+
+# Philip's own posts (HQ, Dec 13): he scheduled them himself in Buffer; never edit, move or delete them.
+OWN = "Philip's own post: he scheduled it himself in Buffer (HQ, Dec 13). Never edit, move or delete it."
+PHIL = [  # week, pid, date, time, title, Buffer ID, extra notes
+    ("2026-w52", "LI-27of39", "2026-12-21", "08:41", "39 applications, 27 interviews", "6b1ee852cc218f1d97c1492e",
+     ["Takes Mon Dec 21, an H day. HQ asked Philip (Dec 13): it conflicts with the Oct 29 decision and the Dec 10 ruling on career-result numbers. No new draft uses 27 of 39 until HQ passes on his answer."]),
+    ("2027-w01", "LI-lastcall-phil", "2027-01-08", "08:37", "Free sprints end Monday", "6b1ee72f576400542894b6a4",
+     ["Takes Fri Jan 8 from LI-lastcall, which is replaced."]),
+]
+for (w, p, d, t, ti, bid, n) in PHIL:
+    NOTES_D13[f"{w}-{p}"] = [OWN] + n + [f"Buffer post {bid}."]
+LATER |= {f"{w}-{p}" for (w, p, d, t, ti, bid, n) in PHIL}
+
+
+def specs_own(entry):
+    out = []
+    for (w, p, d, t, ti, bid, n) in PHIL:
+        e = entry(w, p, channel="linkedin", date=d, time=t, title=ti, format="text", status="approved", postedVia="buffer")
+        e["utm_content"] = e["text"].split("utm_content=")[1].split()[0]
+        out.append(e)
+    return out
+
+
+def record_own(SPECS):
+    by = {e["id"]: e for e in SPECS}
+    by["2027-w01-LI-lastcall"]["status"] = "replaced"
+    by["2027-w01-LI-lastcall"]["notes"] += "\nReplaced (Dec 13): Philip scheduled his own last-call post for Fri Jan 8, 8:37 AM (LI-lastcall-phil)."
+    by["2027-w01-LI-planpipe"]["notes"] += ("\nEdited by Philip in Buffer on Dec 13: the story is now one line pointing back to the Dec 8 ClickUp post. "
+                                             "His change; never edit, move or delete it. Buffer no longer tags ClickUp on it.")

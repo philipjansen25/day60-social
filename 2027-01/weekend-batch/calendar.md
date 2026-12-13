@@ -18,9 +18,9 @@ For HQ's weekend batch (item 1). Status: **DRAFT for HQ**. Checked Dec 13: uncha
 | --- | --- | --- | --- |
 | Mon Jan 4 | H | — | — |
 | Tue Jan 5 | ✅ LI-varemail (Buffer), long format, 1,356 chars | — | Write the first of four notes |
-| Wed Jan 6 | ✅ LI-planpipe (P, Buffer) | 🆕 LIP-ghosted | Send one note on an interview that went quiet |
+| Wed Jan 6 | ✅ LI-planpipe (P, Buffer; opening edited by Philip, Dec 13) | 🆕 LIP-ghosted | Send one note on an interview that went quiet |
 | Thu Jan 7 | H | 🆕 LIP-noreply | Find the hiring manager for one job |
-| Fri Jan 8 | ✅ LI-lastcall | — | Start before Jan 11 |
+| Fri Jan 8 | ✅ LI-lastcall-phil, 8:37 AM (Philip's own, in Buffer; replaces LI-lastcall) | — | Start before Jan 11 |
 | Sun Jan 10 | ✅ LI-newlist (P), 11:38 AM | — | — |
 | **Mon Jan 11** (launch) | H | 🆕 LIP-launch | Pick one job and paste its link |
 | **Tue Jan 12** | 📝 LI-charging | — | (in the post) |

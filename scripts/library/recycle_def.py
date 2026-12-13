@@ -55,7 +55,7 @@ Three people in your job search worth thanking:
 2. Someone who accepted your connection request
 3. Someone who gave you an intro, a referral or advice
 
-Keep it short, name one specific thing, and ask for nothing. Swipe for what to say.
+Keep it short, name one specific thing, and ask for nothing.
 
 Next week, back to one job and one message. Paste a job link. Get your 4 people. Link in bio.
 

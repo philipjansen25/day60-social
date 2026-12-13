@@ -10,7 +10,7 @@
 
 ## Instagram
 
-### IG-thanks-r2 · Mon Dec 21 · 6:31 PM · DRAFT (recycled, HQ Nov 22; three slides reworded) · SEND ONE THANK-YOU THIS WEEK
+### IG-thanks-r2 · Mon Dec 21 · 6:31 PM · DRAFT (recycled, HQ Nov 22; now one holiday card, Dec 13: no repeats) · SEND ONE THANK-YOU THIS WEEK
 - **Recycled (HQ, Nov 22):** a new copy of `2026-w48-IG-thanks` (Send one thank-you this week, 2026-11/wk48), which was cropped to a square when it was scheduled in the Instagram app. Library id: `2026-w48-IG-thanks-r2`. The caption is lightly refreshed so it isn't a word-for-word repeat.
 - Status: draft, for HQ. Slides 1, 5 and 6 swap their Thanksgiving words for holiday ones ("Holiday week", "Send it before the holidays.", "Happy holidays."; source: `2026-12/wk52/build_thanks_r2.py`). Slides 2 to 4 are the original's. Once HQ says yes to the three swaps, it is approved like the others.
 - Publishes through Buffer only, at the sizes in playbook §9b. Nothing for Philip to do.
@@ -27,7 +27,7 @@ Three people in your job search worth thanking:
 2. Someone who accepted your connection request
 3. Someone who gave you an intro, a referral or advice
 
-Keep it short, name one specific thing, and ask for nothing. Swipe for what to say.
+Keep it short, name one specific thing, and ask for nothing.
 
 Next week, back to one job and one message. Paste a job link. Get your 4 people. Link in bio.
 
@@ -517,4 +517,38 @@ Before your next send, cut the first email to one problem, one line of proof and
 How long was the last first email you sent?
 
 #salesdevelopment #coldemail #prospecting
+```
+
+## Philip's own posts (scheduled by Philip in Buffer, Dec 13)
+
+Philip scheduled this himself through his Claude in Chrome extension (HQ, Dec 13). It is his: never edit, move or delete it. Recorded here to match Buffer.
+
+### LI-27of39 · Mon Dec 21 · 8:41 AM · PHILIP'S OWN (Buffer 6b1ee852cc218f1d97c1492e) · 39 APPLICATIONS, 27 INTERVIEWS
+- Takes Mon Dec 21 (an H day) on LinkedIn. HQ asked Philip about it on Dec 13: it conflicts with the Oct 29 decision (his results stay off LinkedIn while he is interviewing) and the Dec 10 ruling against career-result numbers. Until HQ passes on his answer, no new draft uses 27 of 39.
+
+```
+39 applications. 27 interviews.
+
+That was my job search this fall, for sales leadership roles.
+
+My resume didn't get better. I stopped sending it alone.
+
+For every job, I applied. Then I found the people closest to the hire: the hiring manager, their boss, someone on the team and the recruiter. Each got a short note about a problem their team had. Not my passion. Not my history.
+
+Applications land in a pile. A note to the person who decides lands in an inbox.
+
+That was my search. Yours will look different. The method is the same.
+
+Today: pick one job you applied to this month and find out who would be your boss.
+
+Day60 runs this method with you: it finds the 4 people for one job and drafts a note to each. You send every message.
+
+Free sprints end January 11. Start yours now and keep all 60 days.
+From January 11, a sprint is $179. Under $3 a day.
+
+How many of your applications turned into interviews this year?
+
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-1221-27of39
+
+#jobsearch #careeradvice #hiring
 ```

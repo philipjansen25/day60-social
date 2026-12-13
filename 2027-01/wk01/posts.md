@@ -37,7 +37,7 @@ Today: open one job you saved on LinkedIn and press the button.
 #day60 #jobsearch #jobsearchtips #careertips #networking
 ```
 
-### IG-resume-r2 · Thu Jan 7 · 9:32 AM · APPROVED (HQ fix Nov 23, #967 email step; approved by HQ Nov 23) · ONE RESUME, TAILORED TO ONE JOB
+### IG-resume-r2 · Fri Jan 22 · 9:32 AM (moved from Thu Jan 7, Dec 13: no repeats within 60 days) · APPROVED (HQ fix Nov 23, #967 email step; approved by HQ Nov 23) · ONE RESUME, TAILORED TO ONE JOB
 - **Recycled (HQ, Nov 22):** a new copy of `2026-w47-IG-resume` (One resume, tailored to one job, 2026-11/wk47), which was cropped to a square when it was scheduled in the Instagram app. Library id: `2026-w47-IG-resume-r2`. The caption is lightly refreshed so it isn't a word-for-word repeat.
 - **HQ fix Nov 23 (night), #967 email step:** the builder asks for an email before the Word file and doesn't store the resume. Caption line and slide 6 changed (slide 6 is now `2026-11/wk47/p02_resume_builder_6_v3.png`: "Read every line. Add your email, get a Word file." / "Free. No account. Your resume isn't stored."). Approved by HQ (Nov 23, night) as written; it goes into Buffer with the run that reaches Jan 7.
 - Status: approved. The recycled copy keeps the original's approval: the words and images were approved before (HQ, Nov 22).
@@ -518,6 +518,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3ada
 ```
 
 ### LI-planpipe · Wed Jan 6 · 10:59 AM · DRAFT (Social, Dec 9) · VARIANT OF THE BEST POST, PIPELINE LANE: BRING A PLAN, NOT A PITCH (new first line)
+- Edited by Philip in Buffer on Dec 13 (his own change, recorded here to match Buffer; never edit, move or delete it): the story is now one line pointing back to the Dec 8 ClickUp post. Buffer no longer tags ClickUp on it.
 - Status: draft for HQ. Variant 2 of 2 (HQ, Dec 4): the same story and idea with a new first line, told as a pipeline lesson, so it takes an open Wednesday pipeline slot instead of moving a launch post. Every LinkedIn Day60 day through Fri Feb 19 is already planned.
 - Pipeline lane: no link and no Day60. Tag: ClickUp (verified).
 - The story's facts are LI-story's founder.ts lines, word for word; nothing added.
@@ -525,11 +526,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3ada
 ```
 Want a first meeting that turns into pipeline? Bring a plan, not a pitch.
 
-ClickUp had an opening for a Sales Development Manager. I sent them a 13-page plan for building their sales development team, with a 90-day action plan inside.
-
-They hired me as employee #169 to build that team.
-
-The plan wasn't magic. It showed the people who decide what my first 90 days would look like. A first meeting works the same way.
+Last month I shared the 13-page plan that got me hired at ClickUp. It worked because it showed the people who decide what my first 90 days would look like. A first meeting works the same way.
 
 Most first meetings show the product. Show the buyer's next quarter instead: their goal at the top, the first three steps, and who owns each one.
 
@@ -806,4 +803,36 @@ Today: if you're waiting on a reschedule, send the follow-up with two times.
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0128-noshow
 
 #jobsearch #interviewtips #careeradvice
+```
+
+## Philip's own posts (scheduled by Philip in Buffer, Dec 13)
+
+Philip scheduled these himself through his Claude in Chrome extension (HQ, Dec 13). They are his: never edit, move or delete them. Recorded here to match Buffer.
+
+### LI-lastcall-phil · Fri Jan 8 · 8:37 AM · PHILIP'S OWN (Buffer 6b1ee72f576400542894b6a4) · FREE SPRINTS END MONDAY
+- Takes Jan 8 from LI-lastcall, which is replaced.
+
+```
+Free sprints end Monday.
+
+If you've been meaning to start, here's what the first week looks like.
+
+Day 0: pick one job you'd say yes to. Day60 finds the 4 people closest to the hire: the hiring manager, their boss, an internal champion and the recruiter.
+
+Day 0: send each a short note. Their problem, one line of proof, one easy question. You send every message.
+
+Day 2: a two-line nudge to anyone who hasn't answered. Something new. Never "just following up."
+
+Day 7: a kind last word that leaves the door open.
+
+Then pick the next job.
+
+Free sprints end January 11. Start yours now and keep all 60 days.
+From January 11, a sprint is $179. Under $3 a day.
+
+Which job would you start with?
+
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0108-lastcall
+
+#jobsearch #careeradvice #hiring
 ```

@@ -3439,6 +3439,35 @@
     "postedVia": ""
   },
   {
+    "id": "2026-w52-LI-27of39",
+    "week": "2026-w52",
+    "channel": "linkedin",
+    "topic": "day60",
+    "date": "2026-12-21",
+    "time": "08:41",
+    "status": "approved",
+    "title": "39 applications, 27 interviews",
+    "format": "text",
+    "text": "39 applications. 27 interviews.\n\nThat was my job search this fall, for sales leadership roles.\n\nMy resume didn't get better. I stopped sending it alone.\n\nFor every job, I applied. Then I found the people closest to the hire: the hiring manager, their boss, someone on the team and the recruiter. Each got a short note about a problem their team had. Not my passion. Not my history.\n\nApplications land in a pile. A note to the person who decides lands in an inbox.\n\nThat was my search. Yours will look different. The method is the same.\n\nToday: pick one job you applied to this month and find out who would be your boss.\n\nDay60 runs this method with you: it finds the 4 people for one job and drafts a note to each. You send every message.\n\nFree sprints end January 11. Start yours now and keep all 60 days.\nFrom January 11, a sprint is $179. Under $3 a day.\n\nHow many of your applications turned into interviews this year?\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-1221-27of39\n\n#jobsearch #careeradvice #hiring",
+    "firstComment": "",
+    "link": "",
+    "files": [],
+    "notes": "Philip's own post: he scheduled it himself in Buffer (HQ, Dec 13). Never edit, move or delete it.\nTakes Mon Dec 21, an H day. HQ asked Philip (Dec 13): it conflicts with the Oct 29 decision and the Dec 10 ruling on career-result numbers. No new draft uses 27 of 39 until HQ passes on his answer.\nBuffer post 6b1ee852cc218f1d97c1492e.",
+    "postedVia": "buffer",
+    "utm_content": "li-1221-27of39",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 621,
+        "length": 5
+      }
+    ]
+  },
+  {
     "id": "2026-w48-IG-thanks-r2",
     "week": "2026-w52",
     "channel": "instagram",
@@ -3447,33 +3476,17 @@
     "time": "18:31",
     "status": "draft",
     "title": "Send one thank-you this week",
-    "format": "carousel",
-    "text": "Holiday week is a good week to send one thank-you.\n\nThree people in your job search worth thanking:\n1. Someone who told you no, instead of leaving you waiting\n2. Someone who accepted your connection request\n3. Someone who gave you an intro, a referral or advice\n\nKeep it short, name one specific thing, and ask for nothing. Swipe for what to say.\n\nNext week, back to one job and one message. Paste a job link. Get your 4 people. Link in bio.\n\nToday: pick one of the three and send your thank-you before the holidays.\n\n#day60 #jobsearch #jobsearchtips #careertips #networking",
+    "format": "image",
+    "text": "Holiday week is a good week to send one thank-you.\n\nThree people in your job search worth thanking:\n1. Someone who told you no, instead of leaving you waiting\n2. Someone who accepted your connection request\n3. Someone who gave you an intro, a referral or advice\n\nKeep it short, name one specific thing, and ask for nothing.\n\nNext week, back to one job and one message. Paste a job link. Get your 4 people. Link in bio.\n\nToday: pick one of the three and send your thank-you before the holidays.\n\n#day60 #jobsearch #jobsearchtips #careertips #networking",
     "firstComment": "",
     "link": "https://getday60.com/try?utm_source=instagram&utm_medium=social&utm_campaign=bio",
     "files": [
       {
         "path": "2026-12/wk52/p01_thanks_1_pink_holiday.png",
         "alt": "Holiday week: send one thank-you. 3 people in your job search worth thanking, and what to say."
-      },
-      {
-        "path": "2026-11/wk48/p01_thanks_2_safe.png",
-        "alt": "Thank someone who told you no instead of leaving you waiting: a clear answer helps, and you appreciated it."
-      },
-      {
-        "path": "2026-11/wk48/p01_thanks_3_safe.png",
-        "alt": "Thank someone who accepted your connection request, and name one thing they shared."
-      },
-      {
-        "path": "2026-11/wk48/p01_thanks_4_safe.png",
-        "alt": "Thank someone who gave you an intro, a referral or advice, and say what came of it."
-      },
-      {
-        "path": "2026-12/wk52/p01_thanks_6_holiday.png",
-        "alt": "Happy holidays. Next week: one job, one message. Paste a job link to get your 4 people at getday60.com"
       }
     ],
-    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nSlides go up in the listed order, each with its alt text.\nNo link in the caption; the bio link stays as it is.\nRecycled from 2026-w48-IG-thanks (HQ, Nov 22): the original was cropped to a square when it was scheduled in the Instagram app. Same images at Instagram's size; the caption is lightly refreshed.\nSlides 1, 5 and 6 say \"holiday\" where the original said Thanksgiving. Waits for HQ's yes to those three slides.\nTrimmed to 5 slides (Dec 13): slide 5 (how to write it) dropped; the caption already says it.",
+    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nSlides go up in the listed order, each with its alt text.\nNo link in the caption; the bio link stays as it is.\nRecycled from 2026-w48-IG-thanks (HQ, Nov 22): the original was cropped to a square when it was scheduled in the Instagram app. Same images at Instagram's size; the caption is lightly refreshed.\nSlides 1, 5 and 6 say \"holiday\" where the original said Thanksgiving. Waits for HQ's yes to those three slides.\nCut to its first card, the new holiday slide (Dec 13): slides 2 to 4 ran on Instagram on Nov 22 (HQ, Dec 13: no repeats within 60 days). \"Swipe for what to say.\" cut from the caption to match.",
     "postedVia": ""
   },
   {
@@ -4405,11 +4418,11 @@
     "status": "approved",
     "title": "Bring a plan, not a pitch",
     "format": "text",
-    "text": "Want a first meeting that turns into pipeline? Bring a plan, not a pitch.\n\nClickUp had an opening for a Sales Development Manager. I sent them a 13-page plan for building their sales development team, with a 90-day action plan inside.\n\nThey hired me as employee #169 to build that team.\n\nThe plan wasn't magic. It showed the people who decide what my first 90 days would look like. A first meeting works the same way.\n\nMost first meetings show the product. Show the buyer's next quarter instead: their goal at the top, the first three steps, and who owns each one.\n\nBefore your next first meeting, write that page. Bring it, and ask what's wrong with it.\n\nWhat's the most useful thing a seller ever brought to a first meeting with you?\n\n#salesdevelopment #prospecting #pipeline",
+    "text": "Want a first meeting that turns into pipeline? Bring a plan, not a pitch.\n\nLast month I shared the 13-page plan that got me hired at ClickUp. It worked because it showed the people who decide what my first 90 days would look like. A first meeting works the same way.\n\nMost first meetings show the product. Show the buyer's next quarter instead: their goal at the top, the first three steps, and who owns each one.\n\nBefore your next first meeting, write that page. Bring it, and ask what's wrong with it.\n\nWhat's the most useful thing a seller ever brought to a first meeting with you?\n\n#salesdevelopment #prospecting #pipeline",
     "firstComment": "",
     "link": "",
     "files": [],
-    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nVariant 2 of 2 of last week's best Day60 post (HQ, Dec 4): LinkedIn Tue Dec 8, Phil's story, \"ClickUp had an opening for a Sales Development Manager.\" (5,309 reach, 8,135 impressions, 17 reactions, 2 comments; Buffer, read Dec 9). New first line, told as a pipeline lesson for a Wednesday pipeline slot.\nThe story's facts are LI-story's founder.ts lines, word for word; nothing added. No year, no result numbers.\nPipeline lane: no link and no Day60. Tag: ClickUp (verified).\nDrafted by Social (Wed Dec 9 top-up), for HQ's approval.\nApproved by HQ as written (Dec 9); the facts match founder.ts.\nIn Buffer: scheduled by HQ from the Dec 9 SCHEDULE, post 6b19d767c48a849739601fce.",
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nVariant 2 of 2 of last week's best Day60 post (HQ, Dec 4): LinkedIn Tue Dec 8, Phil's story, \"ClickUp had an opening for a Sales Development Manager.\" (5,309 reach, 8,135 impressions, 17 reactions, 2 comments; Buffer, read Dec 9). New first line, told as a pipeline lesson for a Wednesday pipeline slot.\nThe story's facts are LI-story's founder.ts lines, word for word; nothing added. No year, no result numbers.\nPipeline lane: no link and no Day60. Tag: ClickUp (verified).\nDrafted by Social (Wed Dec 9 top-up), for HQ's approval.\nApproved by HQ as written (Dec 9); the facts match founder.ts.\nIn Buffer: scheduled by HQ from the Dec 9 SCHEDULE, post 6b19d767c48a849739601fce.\nEdited by Philip in Buffer on Dec 13: the story is now one line pointing back to the Dec 8 ClickUp post. His change; never edit, move or delete it. Buffer no longer tags ClickUp on it.",
     "postedVia": "buffer",
     "annotations": [
       {
@@ -4418,52 +4431,10 @@
         "vanityName": "clickup-app",
         "localizedName": "ClickUp",
         "link": "https://www.linkedin.com/company/12949663",
-        "start": 75,
+        "start": 133,
         "length": 7
       }
     ]
-  },
-  {
-    "id": "2026-w47-IG-resume-r2",
-    "week": "2027-w01",
-    "channel": "instagram",
-    "topic": "day60",
-    "date": "2027-01-07",
-    "time": "09:32",
-    "status": "approved",
-    "title": "One resume, tailored to one job",
-    "format": "carousel",
-    "text": "One resume, tailored to one job.\n\nSwipe to see Day60's free resume builder at work on an invented resume and job. Add the job and your resume (a PDF, a Word file or the text), and it rewrites the resume for that one job, using only what your resume and your notes show. Keywords you can't claim yet get their own list.\n\nRead every line, then give your email and get a Word file. No account needed, and it doesn't store your resume.\n\nIt's at getday60.com/resume-builder, or tap the link in bio and choose Free tools.\n\nToday: pick the one job you want most and tailor your resume to it.\n\n#day60 #jobhunting #jobsearch #newjob #careeradvice",
-    "firstComment": "",
-    "link": "https://getday60.com/try?utm_source=instagram&utm_medium=social&utm_campaign=bio",
-    "files": [
-      {
-        "path": "2026-11/wk47/p02_resume_builder_1_lime_safe.png",
-        "alt": "One resume, tailored to one job: how the free resume builder works."
-      },
-      {
-        "path": "2026-11/wk47/p02_resume_builder_2_safe.png",
-        "alt": "Step 1: Add the job (a link to the posting, not LinkedIn, or the posting itself), then your resume."
-      },
-      {
-        "path": "2026-11/wk47/p02_resume_builder_3_safe.png",
-        "alt": "Step 2: See what the job wants: its keywords and the 3 problems the role solves."
-      },
-      {
-        "path": "2026-11/wk47/p02_resume_builder_4_safe.png",
-        "alt": "Step 3: Tailored, with only what's true. Your lines are reworded for the job, with no new skill, number or title."
-      },
-      {
-        "path": "2026-11/wk47/p02_resume_builder_5_safe.png",
-        "alt": "Step 4: Know the gap before they do. Keywords you can't claim yet stay off your resume."
-      },
-      {
-        "path": "2026-11/wk47/p02_resume_builder_6_v3.png",
-        "alt": "Read every line, add your email, get a Word file. Free, no account, resume not stored: getday60.com/resume-builder"
-      }
-    ],
-    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nSlides go up in the listed order, each with its alt text.\nNo link in the caption; the bio link stays as it is.\nRecycled from 2026-w47-IG-resume (HQ, Nov 22): the original was cropped to a square when it was scheduled in the Instagram app. Same images at Instagram's size; the caption is lightly refreshed.\nHQ fix Nov 23 (night), #967 email step: caption line and slide 6 changed. Approved by HQ (Nov 23, night); it goes into Buffer with the run that reaches Jan 7.",
-    "postedVia": ""
   },
   {
     "id": "2027-w01-LIP-noreply",
@@ -4506,21 +4477,22 @@
     "postedVia": "buffer"
   },
   {
-    "id": "2027-w01-LI-lastcall",
+    "id": "2027-w01-LI-lastcall-phil",
     "week": "2027-w01",
     "channel": "linkedin",
     "topic": "day60",
     "date": "2027-01-08",
-    "time": "11:27",
+    "time": "08:37",
     "status": "approved",
-    "title": "Free sprints end January 11",
+    "title": "Free sprints end Monday",
     "format": "text",
-    "text": "Free sprints end January 11. Start yours now and keep all 60 days.\n\nIf you've been meaning to try Day60, this weekend is the window. Start a sprint before Monday and you keep all 60 days of it.\n\nHere's what those days look like. Paste a job link and it finds the four people closest to the hire, with a verified work email for each when it can find one. It drafts a short note to each in your voice. Tick checks every draft. You send every message.\n\nFrom January 11, a sprint is $179. Under $3 a day.\n\nToday, paste one job you'd actually take and see who's behind it. Which job would you start with?\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=2027-w01-LI-lastcall\n\n#jobsearch #careeradvice #hiring",
+    "text": "Free sprints end Monday.\n\nIf you've been meaning to start, here's what the first week looks like.\n\nDay 0: pick one job you'd say yes to. Day60 finds the 4 people closest to the hire: the hiring manager, their boss, an internal champion and the recruiter.\n\nDay 0: send each a short note. Their problem, one line of proof, one easy question. You send every message.\n\nDay 2: a two-line nudge to anyone who hasn't answered. Something new. Never \"just following up.\"\n\nDay 7: a kind last word that leaves the door open.\n\nThen pick the next job.\n\nFree sprints end January 11. Start yours now and keep all 60 days.\nFrom January 11, a sprint is $179. Under $3 a day.\n\nWhich job would you start with?\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0108-lastcall\n\n#jobsearch #careeradvice #hiring",
     "firstComment": "",
     "link": "",
     "files": [],
-    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nDrafted by Social (Wed Dec 2 top-up). Approved by HQ (Dec 2); LI-H-samescreen with HQ's quote fix (single quotes inside).\nLinkedIn's last call before the paid launch (HQ, Dec 2: Sunday is a pipeline day, so LinkedIn's is Fri Jan 8). \"Before Monday\" means Jan 11.\nNames the launch date, Mon Jan 11, which HQ confirmed (Dec 2, Philip's pick): it goes into Buffer in a normal top-up as the cap allows. The two dated lines are HQ's, word for word; utm_campaign=3aday, utm_content = the post id.",
-    "postedVia": "",
+    "notes": "Philip's own post: he scheduled it himself in Buffer (HQ, Dec 13). Never edit, move or delete it.\nTakes Fri Jan 8 from LI-lastcall, which is replaced.\nBuffer post 6b1ee72f576400542894b6a4.",
+    "postedVia": "buffer",
+    "utm_content": "li-0108-lastcall",
     "annotations": [
       {
         "id": "144030699",
@@ -4528,10 +4500,27 @@
         "vanityName": "day60",
         "localizedName": "Day60",
         "link": "https://www.linkedin.com/company/144030699",
-        "start": 98,
+        "start": 137,
         "length": 5
       }
     ]
+  },
+  {
+    "id": "2027-w01-LI-lastcall",
+    "week": "2027-w01",
+    "channel": "linkedin",
+    "topic": "day60",
+    "date": "2027-01-08",
+    "time": "11:27",
+    "status": "replaced",
+    "title": "Free sprints end January 11",
+    "format": "text",
+    "text": "Free sprints end January 11. Start yours now and keep all 60 days.\n\nIf you've been meaning to try Day60, this weekend is the window. Start a sprint before Monday and you keep all 60 days of it.\n\nHere's what those days look like. Paste a job link and it finds the four people closest to the hire, with a verified work email for each when it can find one. It drafts a short note to each in your voice. Tick checks every draft. You send every message.\n\nFrom January 11, a sprint is $179. Under $3 a day.\n\nToday, paste one job you'd actually take and see who's behind it. Which job would you start with?\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=2027-w01-LI-lastcall\n\n#jobsearch #careeradvice #hiring",
+    "firstComment": "",
+    "link": "",
+    "files": [],
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nDrafted by Social (Wed Dec 2 top-up). Approved by HQ (Dec 2); LI-H-samescreen with HQ's quote fix (single quotes inside).\nLinkedIn's last call before the paid launch (HQ, Dec 2: Sunday is a pipeline day, so LinkedIn's is Fri Jan 8). \"Before Monday\" means Jan 11.\nNames the launch date, Mon Jan 11, which HQ confirmed (Dec 2, Philip's pick): it goes into Buffer in a normal top-up as the cap allows. The two dated lines are HQ's, word for word; utm_campaign=3aday, utm_content = the post id.\nReplaced (Dec 13): Philip scheduled his own last-call post for Fri Jan 8, 8:37 AM (LI-lastcall-phil).",
+    "postedVia": ""
   },
   {
     "id": "2026-w49-IG-stronger",
@@ -5152,6 +5141,48 @@
     "notes": "Day60 LinkedIn page (not Phil's profile), as a text post. Locked in Buffer on the free plan, so it stays a draft (HQ, Dec 11).\nInside 8 AM to 12:59 PM CT, never on a multiple of 5, never in Phil's minute that day.\nNo company tags: the post names no company.\nBuilt from a common problem in the Reddit alerts (about 1 in 15 threads); no usernames, no quotes.\nDrafted by Social (HQ's weekend batch, Dec 11), for HQ's approval.\nutm_content slug (HQ, Dec 4): li-0121-askonce.",
     "postedVia": "",
     "utm_content": "li-0121-askonce"
+  },
+  {
+    "id": "2026-w47-IG-resume-r2",
+    "week": "2027-w01",
+    "channel": "instagram",
+    "topic": "day60",
+    "date": "2027-01-22",
+    "time": "09:32",
+    "status": "approved",
+    "title": "One resume, tailored to one job",
+    "format": "carousel",
+    "text": "One resume, tailored to one job.\n\nSwipe to see Day60's free resume builder at work on an invented resume and job. Add the job and your resume (a PDF, a Word file or the text), and it rewrites the resume for that one job, using only what your resume and your notes show. Keywords you can't claim yet get their own list.\n\nRead every line, then give your email and get a Word file. No account needed, and it doesn't store your resume.\n\nIt's at getday60.com/resume-builder, or tap the link in bio and choose Free tools.\n\nToday: pick the one job you want most and tailor your resume to it.\n\n#day60 #jobhunting #jobsearch #newjob #careeradvice",
+    "firstComment": "",
+    "link": "https://getday60.com/try?utm_source=instagram&utm_medium=social&utm_campaign=bio",
+    "files": [
+      {
+        "path": "2026-11/wk47/p02_resume_builder_1_lime_safe.png",
+        "alt": "One resume, tailored to one job: how the free resume builder works."
+      },
+      {
+        "path": "2026-11/wk47/p02_resume_builder_2_safe.png",
+        "alt": "Step 1: Add the job (a link to the posting, not LinkedIn, or the posting itself), then your resume."
+      },
+      {
+        "path": "2026-11/wk47/p02_resume_builder_3_safe.png",
+        "alt": "Step 2: See what the job wants: its keywords and the 3 problems the role solves."
+      },
+      {
+        "path": "2026-11/wk47/p02_resume_builder_4_safe.png",
+        "alt": "Step 3: Tailored, with only what's true. Your lines are reworded for the job, with no new skill, number or title."
+      },
+      {
+        "path": "2026-11/wk47/p02_resume_builder_5_safe.png",
+        "alt": "Step 4: Know the gap before they do. Keywords you can't claim yet stay off your resume."
+      },
+      {
+        "path": "2026-11/wk47/p02_resume_builder_6_v3.png",
+        "alt": "Read every line, add your email, get a Word file. Free, no account, resume not stored: getday60.com/resume-builder"
+      }
+    ],
+    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nSlides go up in the listed order, each with its alt text.\nNo link in the caption; the bio link stays as it is.\nRecycled from 2026-w47-IG-resume (HQ, Nov 22): the original was cropped to a square when it was scheduled in the Instagram app. Same images at Instagram's size; the caption is lightly refreshed.\nHQ fix Nov 23 (night), #967 email step: caption line and slide 6 changed. Approved by HQ (Nov 23, night); it goes into Buffer with the run that reaches Jan 7.\nMoved from Thu Jan 7 to Fri Jan 22 (Dec 13): IG-resume ran on Nov 15, and the same carousel can't run again within 60 days. Still 6 slides: trim to 5 before it loads.",
+    "postedVia": ""
   },
   {
     "id": "2027-w02-LI-45min",

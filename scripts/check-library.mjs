@@ -317,7 +317,7 @@ const perDay = new Map();
 for (const p of toPost) {
   const k = `${p.channel} ${p.date}`;
   perDay.set(k, [...(perDay.get(k) ?? []), p.id]);
-  if (p.channel === 'linkedin') {
+  if (p.channel === 'linkedin' && !/Philip's own post/.test(p.notes ?? '')) {  // Philip's own posts are his (HQ, Dec 13)
     const want = LANE[new Date(`${p.date}T12:00:00Z`).getUTCDay()];
     if (want === null) err(p.id, `LinkedIn on a Saturday (${p.date}): no LinkedIn post on Saturday (playbook §4)`);
     else if (p.topic !== want) err(p.id, `LinkedIn ${p.date} is a "${want}" day, but the post's topic is "${p.topic}" (Philip, Nov 27; playbook §4)`);
@@ -344,6 +344,30 @@ for (const p of toPost) {
 // The Day60 LinkedIn page channel is locked on Buffer's free plan (3 channels): its posts stay drafts (HQ, Dec 11).
 for (const p of toPost) if (p.channel === 'linkedin-page' && p.status !== 'draft') err(p.id, 'linkedin-page is locked in Buffer: page posts stay drafts (HQ, Dec 11)');
 for (const [k, ids] of perDay) if (ids.length > 1) err(ids.join(', '), `two posts on ${k}: one post a day on each platform (Philip, Nov 27)`);
+// No repeats (HQ, Dec 13, standing): never the same post text, or the same carousel, on the same channel within 60 days.
+// A post counts once it has run or is set to run (posted or approved, or a draft still to post); a replaced one never ran.
+// Same art: the two posts share at least half of the smaller one's files (one shared file for single images).
+const REPEAT_OK = {
+  '2026-w46-IG4-r2': 'HQ, Dec 13: already queued, too close to swap; leave it',
+  '2026-w51-FB-touches': 'HQ, Dec 13: already queued, too close to swap; leave it',
+};
+const ran = lib.filter((p) => p && p.status !== 'replaced' && typeof p.date === 'string' && (p.status !== 'draft' || toPost.includes(p)));
+const norm = (t) => (t ?? '').replace(/\s+/g, ' ').trim();
+const art = (p) => (p.files ?? []).map((f) => f.path);
+const dayNo = (d) => Date.parse(`${d}T12:00:00Z`) / 86400000;
+for (const p of toPost) {
+  if (REPEAT_OK[p.id]) continue;
+  for (const q of ran) {
+    if (q === p || q.channel !== p.channel || Math.abs(dayNo(q.date) - dayNo(p.date)) >= 60) continue;
+    if (toPost.includes(q) && q.id < p.id) continue;  // a pair of future posts is reported once
+    const a = art(p), b = art(q), shared = a.filter((x) => b.includes(x)).length;
+    const sameText = norm(p.text) !== '' && norm(p.text) === norm(q.text);
+    const sameArt = shared > 0 && shared >= Math.ceil(Math.min(a.length, b.length) / 2);
+    const base = (x) => x.replace(/-r\d+$/, '');  // a recycle (-r2) is the same post as its original, re-rendered
+    const sameArtOrRecycle = sameArt || (base(p.id) === base(q.id) && a.length > 1 && b.length > 1);
+    if (sameText || sameArtOrRecycle) err(p.id, `repeats ${q.id} (${q.date}) on ${p.channel} within 60 days: ${sameText ? 'same text' : sameArt ? `${shared} shared file(s)` : 'a recycle of the same carousel'} (HQ, Dec 13: no repeats)`);
+  }
+}
 // The $3-a-day push (HQ, Nov 30): no price in any post before Dec 15; the old prices ($79, $39) are gone; no coffee
 // price lines; a post that names the new price carries utm_campaign=3aday on every getday60.com link.
 for (const p of toPost) {

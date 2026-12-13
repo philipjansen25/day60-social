@@ -647,6 +647,8 @@ from batch_dec13 import record as _dec13_ok  # noqa: E402  HQ approved the part 
 _dec13_ok(SPECS)
 from batch_dec13 import apply as _dec13_cut  # noqa: E402  carousel trims (Dec 10 brief, CUT)
 _dec13_cut(SPECS)
+from batch_dec13 import record_own as _dec13_own  # noqa: E402  Philip's own Buffer changes (HQ, Dec 13)
+_dec13_own(SPECS)
 
 # Philip via HQ, Dec 2: every LinkedIn post tags every company it names (linkedin-company-ids.md).
 from tags import annotate as _annotate  # noqa: E402
