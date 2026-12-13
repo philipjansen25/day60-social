@@ -494,7 +494,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026
 
 ### LI-length · Sun Dec 20 · 9:13 AM · APPROVED (HQ, Dec 2) · SHORTER FIRST EMAILS (pipeline, research)
 - Status: DRAFT for HQ (Social, Dec 2). Pipeline lane (Sunday), for sellers, in Phil's voice. No link, no Day60.
-- Research seed #2 (HQ, Dec 2; playbook §2): Smartlead, 2026, 850M+ emails, first emails by length. Figures checked on smartlead.ai/benchmarks/ideal-cold-email-length Dec 2. Correlation, not a promise. Notes say "research".
+- Research seed #2 (HQ, Dec 2; playbook §2): Smartlead, 2026, 850M+ emails, first emails by length. Figures checked on smartlead.ai/benchmarks/ideal-cold-email-length Dec 2, and again Dec 13 (HQ's condition: quoted exactly as the source states it, source named). The page lists five bands; the post now shows all five (Dec 13), since three alone implied a steady fall the data doesn't show. The page says these are first emails; "2026" is in its report's name (The State of Cold Email 2026, Jan to Jun data), not its visible text. Correlation, not a promise. Notes say "research".
 - Tags: Smartlead (82542152), its first mention, exact name ("Smartlead's" starts with it).
 
 ```
@@ -505,6 +505,8 @@ Smartlead looked at more than 850 million emails sent on its platform. Reply rat
 Under 50 words: 1.47%
 50 to 99 words: 1.35%
 100 to 149 words: 1.03%
+150 to 199 words: 1.31%
+200 words or more: 1.18%
 
 That's a correlation, not a law. People who write short emails may also pick better lists.
 

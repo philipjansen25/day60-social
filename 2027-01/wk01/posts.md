@@ -544,8 +544,8 @@ What's the most useful thing a seller ever brought to a first meeting with you?
 
 The last two unwritten posts on Phil's profile for Jan 4 to 15. H days (Jan 4, 7, 11, 14) are written at the top-up from the newest newsroom article.
 
-### LI-newlist · Sun Jan 10 · 11:38 AM · DRAFT (Social, Dec 13) · PIPELINE: A NEW LIST, NOT NEW WORDS
-- Status: draft for HQ. Pipeline lane: no link and no Day60. Opens on a common mistake. Names no company.
+### LI-newlist · Sun Jan 10 · 11:38 AM · APPROVED (HQ, Dec 13) · PIPELINE: A NEW LIST, NOT NEW WORDS
+- Status: approved by HQ as written (Dec 13). Pipeline lane: no link and no Day60. Opens on a common mistake. Names no company.
 
 ```
 A common January mistake: a new sequence for an old list.
@@ -563,8 +563,8 @@ Which will you change first on Monday: the words or the list?
 #salesdevelopment #prospecting #pipeline
 ```
 
-### LI-daybefore · Wed Jan 13 · 10:14 AM · DRAFT (Social, Dec 13) · PIPELINE (HUMOR): THE DAY BEFORE A FIRST MEETING
-- Status: draft for HQ. Pipeline lane: no link and no Day60. Humor post (about 1 in 4), ends on a question tied to one step. Names no company.
+### LI-daybefore · Wed Jan 13 · 10:14 AM · APPROVED (HQ, Dec 13) · PIPELINE (HUMOR): THE DAY BEFORE A FIRST MEETING
+- Status: approved by HQ as written (Dec 13). Pipeline lane: no link and no Day60. Humor post (about 1 in 4), ends on a question tied to one step. Names no company.
 
 ```
 A calendar invite isn't a meeting yet. It's a maybe with a time zone.

@@ -23,3 +23,13 @@ def specs(entry, one):
         assert "http" not in e["text"] and "Day60" not in e["text"], p
         out.append(e)
     return out
+
+
+APPROVED = {"2027-w01-LI-newlist", "2027-w01-LI-daybefore"}  # HQ approved both as written, Dec 13
+
+
+def record(SPECS):
+    by = {e["id"]: e for e in SPECS}
+    for i in APPROVED:
+        by[i]["status"] = "approved"
+        by[i]["notes"] += "\nApproved by HQ as written (Dec 13); queue with the January set."

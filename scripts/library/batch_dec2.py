@@ -22,7 +22,7 @@ NOTES_D2 = {
     "2026-w51-LI-H-showcase": LI_N + H_N + [DRAFT, "Source: hcompany.ai newsroom, \"Introducing the H Showcase\" (Dec 1), read Dec 2; the newest article not yet posted."],
     "2026-w51-LI-instead": LI_N + P_N + [DRAFT, INSTEAD, "The pipeline version: weak and strong prospecting lines of our own, in Phil's sales voice."],
     "2026-w51-LI-H-samescreen": LI_N + H_N + [DRAFT, "Source: hcompany.ai newsroom, \"Same screen, two approaches\" (Nov 10), read Dec 2; the next newest article not yet posted."],
-    "2026-w52-LI-length": LI_N + P_N + [DRAFT, "research (HQ, Dec 2): seed #2, Smartlead 2026, 850M+ emails; figures checked on the page Dec 2. At most one stat post a week per channel."],
+    "2026-w52-LI-length": LI_N + P_N + [DRAFT, "research (HQ, Dec 2): seed #2, Smartlead 2026, 850M+ emails; figures checked on the page Dec 2. At most one stat post a week per channel.", "Edited Dec 13 (Social): all five length bands, as the source lists them (rechecked Dec 13); HQ to confirm before Wednesday's top-up schedules it."],
     "2027-w01-IG-instead": IG_N + [DRAFT, INSTEAD, DATED, "Grid: Jan 1 pink, Jan 2 lime, Jan 3 mint, Jan 4 cobalt."],
     "2027-w01-FB-instead": FB_N + [DRAFT, INSTEAD, DATED],
     "2027-w01-LI-moltsets": LI_N + [DRAFT, "MoltSets post (HQ, Dec 2: Philip's yes): the first open Day60 slot from Dec 15. No promise of an email for every person; no numbers about MoltSets.", DATED],
