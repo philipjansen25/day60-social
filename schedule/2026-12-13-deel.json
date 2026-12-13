@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-13",
+ "note": "Second SCHEDULE of Dec 13: the founder story for Tue Dec 22 (HQ's pick). HQ checks the facts against founder.ts before loading.",
+ "schedule_now": [
+  {
+   "id": "2026-w52-LI-deel",
+   "status": "approved",
+   "channelId": "6ae3d4262f1f5ed64816d784",
+   "channel": "linkedin",
+   "dueAt": "2026-12-22T09:17:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "At Deel, I wrote the Enterprise SDR Target Account Playbook. Deel's global Enterprise SDR organization adopted it.\n\nA target account playbook settles one question before anyone writes a word: which accounts deserve the effort, and who inside them to reach.\n\nA job search needs the same answer, and most people skip it. They start writing before they've picked the job or the person.\n\nHere's the job-search version, on one page.\n\nWhich job: one you'd say yes to tomorrow.\n\nWhy now: one thing that team is trying to get done this quarter. The posting usually tells you.\n\nWho: the four people closest to the hire. The hiring manager, their boss, someone on the team and the recruiter.\n\nThen three lines to each: their problem, one line of proof, one question.\n\nThat's the page we built Day60 on. It finds the four people for one job and drafts a first note to each. You make it yours and send it.\n\nToday: write that page for the one job you want most.\n\nWhat would you put on yours?\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-1222-playbook\n\n#jobsearch #networking #careeradvice",
+   "metadata": {
+    "linkedin": {
+     "annotations": [
+      {
+       "id": "144030699",
+       "entity": "urn:li:organization:144030699",
+       "vanityName": "day60",
+       "localizedName": "Day60",
+       "link": "https://www.linkedin.com/company/144030699",
+       "start": 783,
+       "length": 5
+      }
+     ]
+    }
+   },
+   "assets": []
+  }
+ ]
+}

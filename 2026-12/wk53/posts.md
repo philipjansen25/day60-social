@@ -562,3 +562,34 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3ada
 
 #jobsearch #day60 #interviewtips
 ```
+
+## Founder stories, HQ's picks (Dec 13): LI-google on Tue Dec 29
+
+### LI-google · Tue Dec 29 · 9:03 AM · APPROVED (HQ's pick, Dec 13; facts checked by HQ before loading) · FOUNDER STORY: THE PARTNER PROGRAM
+- Facts used, from §1's founder.ts lines only: at Google, Phil designed the Partner Lead Development Program. Nothing else about the program is claimed. No quota, pipeline or dollar figures.
+- Takes Tue Dec 29 from LI-ooo, which is replaced. Drafted Dec 12 in `2027-01/weekend-batch/phil-posts.md`; moved here Dec 13 with a new date and utm_content only. Goes into a SCHEDULE when the rolling window reaches it (10-post cap).
+- Tags: Day60. Google is named untagged (ID pending).
+
+```
+At Google, I designed the Partner Lead Development Program.
+
+A partner program rests on one simple idea: the fastest way to a customer is often through someone they already trust.
+
+A job search works the same way, and most people skip that person.
+
+Of the four people closest to the hire, three are obvious: the hiring manager, their boss and the recruiter. The fourth is someone already on the team. They know what the job really needs, and the hiring manager listens to them.
+
+Write to that person differently. Not for a referral, and not yet. Ask one real question about the work, like what a good first month looks like on their team.
+
+Their answer will make your note to the hiring manager sharper than anything in the posting.
+
+That's why Day60 helps you identify four people for every job, not one, and drafts a first note to each. You make it yours and send it.
+
+Today: find one person already on the team you want, and write down the one question you'd ask them.
+
+Who on that team would you ask first?
+
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-1229-partner
+
+#jobsearch #networking #careeradvice
+```

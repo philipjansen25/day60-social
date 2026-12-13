@@ -3534,21 +3534,22 @@
     "postedVia": ""
   },
   {
-    "id": "2026-w52-LI-holidaynote",
+    "id": "2026-w52-LI-deel",
     "week": "2026-w52",
     "channel": "linkedin",
     "topic": "day60",
     "date": "2026-12-22",
     "time": "09:17",
     "status": "approved",
-    "title": "Holiday notes get read in January",
+    "title": "The target account playbook",
     "format": "text",
-    "text": "A note sent this week gets read in January.\n\nHiring managers are slow over the holidays. That's fine. Write for the week they're back.\n\nThree rules for a holiday-week note:\n\n1. Two or three lines. They'll read it on a phone, between everything else they're catching up on.\n2. No ask for a call. Ask a question they can answer in one line.\n3. Say why now. \"Saw the role is open for January\" beats \"Hope you're well.\"\n\nAn example (illustrative): \"Saw the support lead role is open for January. I've run onboarding for small-business accounts and liked fixing where new customers got stuck. Is the team still hiring for it after the holidays?\"\n\nDay60 drafts a note like this for each of the 4 people closest to the hire. You send it.\n\nToday, write one and schedule it for the first Monday back.\n\nWhat's harder for you to write: the first line or the last?\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w52-LI-holidaynote\n\n#jobsearch #careeradvice #networking",
+    "text": "At Deel, I wrote the Enterprise SDR Target Account Playbook. Deel's global Enterprise SDR organization adopted it.\n\nA target account playbook settles one question before anyone writes a word: which accounts deserve the effort, and who inside them to reach.\n\nA job search needs the same answer, and most people skip it. They start writing before they've picked the job or the person.\n\nHere's the job-search version, on one page.\n\nWhich job: one you'd say yes to tomorrow.\n\nWhy now: one thing that team is trying to get done this quarter. The posting usually tells you.\n\nWho: the four people closest to the hire. The hiring manager, their boss, someone on the team and the recruiter.\n\nThen three lines to each: their problem, one line of proof, one question.\n\nThat's the page we built Day60 on. It finds the four people for one job and drafts a first note to each. You make it yours and send it.\n\nToday: write that page for the one job you want most.\n\nWhat would you put on yours?\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-1222-playbook\n\n#jobsearch #networking #careeradvice",
     "firstComment": "",
     "link": "",
     "files": [],
-    "notes": "Draft for HQ (Social, Nov 27): HQ approves the December batch in one pass.\nHoliday season (Dec 21 to Jan 1): lighter and kind, never about being laid off.\nPublishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment.\nTag the first \"Day60\" (page 144030699) with the annotation in linkedin-company-ids.md.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.",
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nFounder story (Dec 10 brief, GROW): HQ's pick, Dec 13. Facts only from playbook §1's founder.ts lines; no result numbers. HQ checks every fact against founder.ts before loading.\nTakes Tue Dec 22 from LI-holidaynote (replaced). Deel named untagged: its LinkedIn ID is pending.\nutm_content slug (HQ, Dec 4): li-1222-playbook.",
     "postedVia": "",
+    "utm_content": "li-1222-playbook",
     "annotations": [
       {
         "id": "144030699",
@@ -3556,10 +3557,27 @@
         "vanityName": "day60",
         "localizedName": "Day60",
         "link": "https://www.linkedin.com/company/144030699",
-        "start": 642,
+        "start": 783,
         "length": 5
       }
     ]
+  },
+  {
+    "id": "2026-w52-LI-holidaynote",
+    "week": "2026-w52",
+    "channel": "linkedin",
+    "topic": "day60",
+    "date": "2026-12-22",
+    "time": "09:17",
+    "status": "replaced",
+    "title": "Holiday notes get read in January",
+    "format": "text",
+    "text": "A note sent this week gets read in January.\n\nHiring managers are slow over the holidays. That's fine. Write for the week they're back.\n\nThree rules for a holiday-week note:\n\n1. Two or three lines. They'll read it on a phone, between everything else they're catching up on.\n2. No ask for a call. Ask a question they can answer in one line.\n3. Say why now. \"Saw the role is open for January\" beats \"Hope you're well.\"\n\nAn example (illustrative): \"Saw the support lead role is open for January. I've run onboarding for small-business accounts and liked fixing where new customers got stuck. Is the team still hiring for it after the holidays?\"\n\nDay60 drafts a note like this for each of the 4 people closest to the hire. You send it.\n\nToday, write one and schedule it for the first Monday back.\n\nWhat's harder for you to write: the first line or the last?\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w52-LI-holidaynote\n\n#jobsearch #careeradvice #networking",
+    "firstComment": "",
+    "link": "",
+    "files": [],
+    "notes": "Draft for HQ (Social, Nov 27): HQ approves the December batch in one pass.\nHoliday season (Dec 21 to Jan 1): lighter and kind, never about being laid off.\nPublishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment.\nTag the first \"Day60\" (page 144030699) with the annotation in linkedin-company-ids.md.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nReplaced (Dec 13): the weekly Tuesday founder story (LI-deel, HQ's pick) takes this slot.",
+    "postedVia": ""
   },
   {
     "id": "2026-w52-IG-postingwords",
@@ -3927,21 +3945,22 @@
     "postedVia": ""
   },
   {
-    "id": "2026-w53-LI-ooo",
+    "id": "2026-w53-LI-google",
     "week": "2026-w53",
     "channel": "linkedin",
     "topic": "day60",
     "date": "2026-12-29",
     "time": "09:03",
     "status": "approved",
-    "title": "Holiday out-of-office replies, decoded",
+    "title": "The partner program",
     "format": "text",
-    "text": "A short guide to holiday out-of-office replies.\n\n\"Back on January 4\": back on January 6.\n\"Limited access to email\": full access, zero intention.\n\"For urgent matters, contact my colleague\": the colleague is also out.\n\"I'll respond when I return\": to the newest email first.\n\nHere's the useful part. An out-of-office reply is information, not a rejection. It tells you when to follow up, and sometimes it names who covers the team.\n\nSo when you get one, don't resend. Note the return date and put a follow-up on your calendar for the day after. If the reply names a colleague, that's a new name worth knowing.\n\nDay60 keeps the same habit: it tells you when each follow-up is due, and you send it.\n\nWhat's the best out-of-office reply you've seen this month?\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w53-LI-ooo\n\n#jobsearch #careeradvice #hiring",
+    "text": "At Google, I designed the Partner Lead Development Program.\n\nA partner program rests on one simple idea: the fastest way to a customer is often through someone they already trust.\n\nA job search works the same way, and most people skip that person.\n\nOf the four people closest to the hire, three are obvious: the hiring manager, their boss and the recruiter. The fourth is someone already on the team. They know what the job really needs, and the hiring manager listens to them.\n\nWrite to that person differently. Not for a referral, and not yet. Ask one real question about the work, like what a good first month looks like on their team.\n\nTheir answer will make your note to the hiring manager sharper than anything in the posting.\n\nThat's why Day60 helps you identify four people for every job, not one, and drafts a first note to each. You make it yours and send it.\n\nToday: find one person already on the team you want, and write down the one question you'd ask them.\n\nWho on that team would you ask first?\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-1229-partner\n\n#jobsearch #networking #careeradvice",
     "firstComment": "",
     "link": "",
     "files": [],
-    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag the first \"Day60\" with the page annotation in linkedin-company-ids.md (page 144030699; Philip, Nov 26).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nDraft for HQ (Nov 27 batch).\nEnds with the try link on its own last line before the hashtags (HQ, Nov 22).\nhumor (deadpan list; the joke is on holiday auto-replies).\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nPhilip's weekday rule (Nov 27): LinkedIn is H on Mon and Thu, Day60 on Tue and Fri, pipeline on Wed and Sun. Moved from Wed Dec 30 to Tue Dec 29: out-of-office week.",
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nFounder story (Dec 10 brief, GROW): HQ's pick, Dec 13. Facts only from playbook §1's founder.ts lines; no result numbers. HQ checks every fact against founder.ts before loading.\nTakes Tue Dec 29 from LI-ooo (replaced). Google named untagged: its LinkedIn ID is pending. SCHEDULE when the rolling window reaches it.\nutm_content slug (HQ, Dec 4): li-1229-partner.",
     "postedVia": "",
+    "utm_content": "li-1229-partner",
     "annotations": [
       {
         "id": "144030699",
@@ -3949,10 +3968,27 @@
         "vanityName": "day60",
         "localizedName": "Day60",
         "link": "https://www.linkedin.com/company/144030699",
-        "start": 609,
+        "start": 745,
         "length": 5
       }
     ]
+  },
+  {
+    "id": "2026-w53-LI-ooo",
+    "week": "2026-w53",
+    "channel": "linkedin",
+    "topic": "day60",
+    "date": "2026-12-29",
+    "time": "09:03",
+    "status": "replaced",
+    "title": "Holiday out-of-office replies, decoded",
+    "format": "text",
+    "text": "A short guide to holiday out-of-office replies.\n\n\"Back on January 4\": back on January 6.\n\"Limited access to email\": full access, zero intention.\n\"For urgent matters, contact my colleague\": the colleague is also out.\n\"I'll respond when I return\": to the newest email first.\n\nHere's the useful part. An out-of-office reply is information, not a rejection. It tells you when to follow up, and sometimes it names who covers the team.\n\nSo when you get one, don't resend. Note the return date and put a follow-up on your calendar for the day after. If the reply names a colleague, that's a new name worth knowing.\n\nDay60 keeps the same habit: it tells you when each follow-up is due, and you send it.\n\nWhat's the best out-of-office reply you've seen this month?\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w53-LI-ooo\n\n#jobsearch #careeradvice #hiring",
+    "firstComment": "",
+    "link": "",
+    "files": [],
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag the first \"Day60\" with the page annotation in linkedin-company-ids.md (page 144030699; Philip, Nov 26).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nDraft for HQ (Nov 27 batch).\nEnds with the try link on its own last line before the hashtags (HQ, Nov 22).\nhumor (deadpan list; the joke is on holiday auto-replies).\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nPhilip's weekday rule (Nov 27): LinkedIn is H on Mon and Thu, Day60 on Tue and Fri, pipeline on Wed and Sun. Moved from Wed Dec 30 to Tue Dec 29: out-of-office week.\nReplaced (Dec 13): the weekly Tuesday founder story (LI-google, HQ's pick) takes this slot.",
+    "postedVia": ""
   },
   {
     "id": "2026-w53-IG-question",
@@ -4386,8 +4422,8 @@
         "alt": "A 13-page plan got the job. You need three lines: their team, your proof, your question."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nVariant 1 of 2 of last week's best Day60 post (HQ, Dec 4): LinkedIn Tue Dec 8, Phil's story, \"ClickUp had an opening for a Sales Development Manager.\" (5,309 reach, 8,135 impressions, 17 reactions, 2 comments; Buffer, read Dec 9). The Facebook copy of IG-varplan.\nThe story's facts are LI-story's founder.ts lines, word for word; nothing added. No year, no result numbers.\nNames the launch date, Mon Jan 11; the two dated lines are HQ's, word for word; utm_campaign=3aday.\nDrafted by Social (Wed Dec 9 top-up), for HQ's approval.\nutm_content slug (HQ, Dec 4): fb-0106-plan.\nApproved by HQ as written (Dec 9); the facts match founder.ts.\nWaits for room: Facebook was at 10 of 10 on Dec 9 (HQ). Goes in the next top-up.",
-    "postedVia": "",
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nVariant 1 of 2 of last week's best Day60 post (HQ, Dec 4): LinkedIn Tue Dec 8, Phil's story, \"ClickUp had an opening for a Sales Development Manager.\" (5,309 reach, 8,135 impressions, 17 reactions, 2 comments; Buffer, read Dec 9). The Facebook copy of IG-varplan.\nThe story's facts are LI-story's founder.ts lines, word for word; nothing added. No year, no result numbers.\nNames the launch date, Mon Jan 11; the two dated lines are HQ's, word for word; utm_campaign=3aday.\nDrafted by Social (Wed Dec 9 top-up), for HQ's approval.\nutm_content slug (HQ, Dec 4): fb-0106-plan.\nApproved by HQ as written (Dec 9); the facts match founder.ts.\nWaits for room: Facebook was at 10 of 10 on Dec 9 (HQ). Goes in the next top-up.\nScheduled by HQ on Dec 13 from schedule/2026-12-13.json: Buffer post 6b1f1c2ebee0e9daae0936d1, Wed Jan 6, 9:17 AM CT.",
+    "postedVia": "buffer",
     "utm_content": "fb-0106-plan"
   },
   {

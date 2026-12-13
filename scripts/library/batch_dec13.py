@@ -22,7 +22,7 @@ def specs(entry, one):
         e["topic"] = "pipeline"
         assert "http" not in e["text"] and "Day60" not in e["text"], p
         out.append(e)
-    return out + specs_own(entry)
+    return out + specs_own(entry) + specs_founder(entry)
 
 
 APPROVED = {"2027-w01-LI-newlist", "2027-w01-LI-daybefore"}  # HQ approved both as written, Dec 13
@@ -91,3 +91,36 @@ def record_own(SPECS):
     by["2027-w01-LI-lastcall"]["notes"] += "\nReplaced (Dec 13): Philip scheduled his own last-call post for Fri Jan 8, 8:37 AM (LI-lastcall-phil)."
     by["2027-w01-LI-planpipe"]["notes"] += ("\nEdited by Philip in Buffer on Dec 13: the story is now one line pointing back to the Dec 8 ClickUp post. "
                                              "His change; never edit, move or delete it. Buffer no longer tags ClickUp on it.")
+
+
+# Founder stories, HQ's picks (Dec 13): LI-deel Tue Dec 22, LI-google Tue Dec 29; HQ checks facts before loading.
+FOUNDER = [  # week, pid, date, time, title, slug, extra notes
+    ("2026-w52", "LI-deel", "2026-12-22", "09:17", "The target account playbook", "li-1222-playbook",
+     ["Takes Tue Dec 22 from LI-holidaynote (replaced). Deel named untagged: its LinkedIn ID is pending."]),
+    ("2026-w53", "LI-google", "2026-12-29", "09:03", "The partner program", "li-1229-partner",
+     ["Takes Tue Dec 29 from LI-ooo (replaced). Google named untagged: its LinkedIn ID is pending. SCHEDULE when the rolling window reaches it."]),
+]
+FN = ["Founder story (Dec 10 brief, GROW): HQ's pick, Dec 13. Facts only from playbook §1's founder.ts lines; no result numbers. HQ checks every fact against founder.ts before loading."]
+for (w, p, d, t, ti, slug, n) in FOUNDER:
+    NOTES_D13[f"{w}-{p}"] = LI_N + FN + n + [f"utm_content slug (HQ, Dec 4): {slug}."]
+LATER |= {f"{w}-{p}" for (w, p, d, t, ti, slug, n) in FOUNDER}
+
+
+def specs_founder(entry):
+    out = []
+    for (w, p, d, t, ti, slug, n) in FOUNDER:
+        e = entry(w, p, channel="linkedin", date=d, time=t, title=ti, format="text", status="approved")
+        assert f"utm_content={slug}" in e["text"], p
+        e["utm_content"] = slug
+        out.append(e)
+    return out
+
+
+def record_founder(SPECS):
+    by = {e["id"]: e for e in SPECS}
+    for i, new in (("2026-w52-LI-holidaynote", "LI-deel"), ("2026-w53-LI-ooo", "LI-google")):
+        by[i]["status"] = "replaced"
+        by[i]["notes"] += f"\nReplaced (Dec 13): the weekly Tuesday founder story ({new}, HQ's pick) takes this slot."
+    v = by["2027-w01-FB-varplan"]
+    v["postedVia"] = "buffer"
+    v["notes"] += "\nScheduled by HQ on Dec 13 from schedule/2026-12-13.json: Buffer post 6b1f1c2ebee0e9daae0936d1, Wed Jan 6, 9:17 AM CT."

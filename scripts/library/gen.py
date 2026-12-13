@@ -649,6 +649,8 @@ from batch_dec13 import apply as _dec13_cut  # noqa: E402  carousel trims (Dec 1
 _dec13_cut(SPECS)
 from batch_dec13 import record_own as _dec13_own  # noqa: E402  Philip's own Buffer changes (HQ, Dec 13)
 _dec13_own(SPECS)
+from batch_dec13 import record_founder as _dec13_fs  # noqa: E402  founder stories Dec 22 and 29; FB-varplan's Buffer ID (HQ, Dec 13)
+_dec13_fs(SPECS)
 
 # Philip via HQ, Dec 2: every LinkedIn post tags every company it names (linkedin-company-ids.md).
 from tags import annotate as _annotate  # noqa: E402

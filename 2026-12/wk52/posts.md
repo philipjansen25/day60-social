@@ -552,3 +552,40 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 
 #jobsearch #careeradvice #hiring
 ```
+
+## Founder stories, HQ's picks (Dec 13): LI-deel on Tue Dec 22
+
+HQ picked the next founder stories on Dec 13 (not Philip): LI-deel on Tue Dec 22, LI-google on Tue Dec 29, LI-oneplaybook after that. HQ checks every fact against founder.ts before loading. Drafted Dec 11 in `2027-01/weekend-batch/phil-posts.md`; moved here Dec 13 with three changes: the date and utm_content, "organization" as founder.ts says it, and two lines reworded so they don't echo Philip's own Dec 21 post the day before.
+
+### LI-deel · Tue Dec 22 · 9:17 AM · APPROVED (HQ's pick, Dec 13; facts checked by HQ before loading) · FOUNDER STORY: THE TARGET ACCOUNT PLAYBOOK
+- Facts used, from §1's founder.ts lines only: Deel hired Phil as Senior Manager, Enterprise Sales Development; he wrote the Enterprise SDR Target Account Playbook, adopted across Deel's global Enterprise SDR organization. No result numbers (the 81% stays out). Nothing about the playbook's contents is claimed.
+- Takes Tue Dec 22 from LI-holidaynote, which is replaced.
+- Tags: Day60 (page 144030699). Deel is named untagged: its LinkedIn ID is still pending.
+
+```
+At Deel, I wrote the Enterprise SDR Target Account Playbook. Deel's global Enterprise SDR organization adopted it.
+
+A target account playbook settles one question before anyone writes a word: which accounts deserve the effort, and who inside them to reach.
+
+A job search needs the same answer, and most people skip it. They start writing before they've picked the job or the person.
+
+Here's the job-search version, on one page.
+
+Which job: one you'd say yes to tomorrow.
+
+Why now: one thing that team is trying to get done this quarter. The posting usually tells you.
+
+Who: the four people closest to the hire. The hiring manager, their boss, someone on the team and the recruiter.
+
+Then three lines to each: their problem, one line of proof, one question.
+
+That's the page we built Day60 on. It finds the four people for one job and drafts a first note to each. You make it yours and send it.
+
+Today: write that page for the one job you want most.
+
+What would you put on yours?
+
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-1222-playbook
+
+#jobsearch #networking #careeradvice
+```
