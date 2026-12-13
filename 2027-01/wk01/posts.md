@@ -518,7 +518,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3ada
 ```
 
 ### LI-planpipe · Wed Jan 6 · 10:59 AM · DRAFT (Social, Dec 9) · VARIANT OF THE BEST POST, PIPELINE LANE: BRING A PLAN, NOT A PITCH (new first line)
-- Edited by Philip in Buffer on Dec 13 (his own change, recorded here to match Buffer; never edit, move or delete it): the story is now one line pointing back to the Dec 8 ClickUp post. Buffer no longer tags ClickUp on it.
+- Edited by Philip in Buffer on Dec 13 (recorded here to match Buffer): the story is now one line pointing back to the Dec 8 ClickUp post. HQ kept his text and tagged ClickUp (Dec 13, under his ruling that HQ may rework his Buffer posts).
 - Status: draft for HQ. Variant 2 of 2 (HQ, Dec 4): the same story and idea with a new first line, told as a pipeline lesson, so it takes an open Wednesday pipeline slot instead of moving a launch post. Every LinkedIn Day60 day through Fri Feb 19 is already planned.
 - Pipeline lane: no link and no Day60. Tag: ClickUp (verified).
 - The story's facts are LI-story's founder.ts lines, word for word; nothing added.
