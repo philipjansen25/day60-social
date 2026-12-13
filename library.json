@@ -4624,6 +4624,24 @@
     "postedVia": "buffer"
   },
   {
+    "id": "2027-w01-LI-newlist",
+    "week": "2027-w01",
+    "channel": "linkedin",
+    "topic": "pipeline",
+    "date": "2027-01-10",
+    "time": "11:38",
+    "status": "draft",
+    "title": "A new list, not new words",
+    "format": "text",
+    "text": "A common January mistake: a new sequence for an old list.\n\nOver the break, plenty of teams rewrite their templates. New subject lines, new openers, a new case study. Then they send them to the same accounts that didn't answer in December.\n\nThe list matters more than the words. An account with a reason to talk this month will forgive an average email. An account with no reason rarely reads a great one.\n\nBefore you write anything tomorrow, build the list: 20 accounts, each with one dated reason to reach out. A new leader, a new office, a job posting for the team you help.\n\nThen write 20 first lines, one for each reason.\n\nWhich will you change first on Monday: the words or the list?\n\n#salesdevelopment #prospecting #pipeline",
+    "firstComment": "",
+    "link": "",
+    "files": [],
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nPipeline best practices day. No link and no Day60 (playbook §4).\nOpens on a common mistake (HQ, Dec 10 brief).\nDrafted by Social (Sun Dec 13, paid-launch plan part b), for HQ's approval.",
+    "postedVia": "",
+    "annotations": []
+  },
+  {
     "id": "2027-w01-IG-startfree",
     "week": "2027-w01",
     "channel": "instagram",
@@ -4876,6 +4894,24 @@
     "notes": "Day60 LinkedIn page (not Phil's profile), as a text post. Locked in Buffer on the free plan, so it stays a draft (HQ, Dec 11).\nInside 8 AM to 12:59 PM CT, never on a multiple of 5, never in Phil's minute that day.\nNo company tags: the post names no company.\nLaunch week.\nDrafted by Social (HQ's weekend batch, Dec 11), for HQ's approval.\nutm_content slug (HQ, Dec 4): li-0113-firsthour.",
     "postedVia": "",
     "utm_content": "li-0113-firsthour"
+  },
+  {
+    "id": "2027-w01-LI-daybefore",
+    "week": "2027-w01",
+    "channel": "linkedin",
+    "topic": "pipeline",
+    "date": "2027-01-13",
+    "time": "10:14",
+    "status": "draft",
+    "title": "The day before a first meeting",
+    "format": "text",
+    "text": "A calendar invite isn't a meeting yet. It's a maybe with a time zone.\n\nPlenty of first meetings that fall through don't fail on the call. They fail the day before, when nothing reminds the buyer why they said yes.\n\nThe day before, send two lines:\n1. The one thing they said they want to fix.\n2. One question you'll bring an answer to.\n\nNo \"just confirming.\" No deck attached.\n\nThat turns a maybe into a reason to show up.\n\nWhat do you send the day before a first meeting?\n\n#salesdevelopment #prospecting #pipeline",
+    "firstComment": "",
+    "link": "",
+    "files": [],
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nPipeline best practices day. No link and no Day60 (playbook §4).\nHumor post (about 1 in 4), ends on a question tied to one step (HQ, Dec 10 brief).\nDrafted by Social (Sun Dec 13, paid-launch plan part b), for HQ's approval.",
+    "postedVia": "",
+    "annotations": []
   },
   {
     "id": "2027-w01-IG-reel",

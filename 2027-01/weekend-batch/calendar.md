@@ -1,6 +1,6 @@
 # Launch-month LinkedIn calendar, Jan 4 to Jan 31 (Social, Dec 11)
 
-For HQ's weekend batch (item 1). Status: **DRAFT for HQ**. Checked Dec 13: unchanged since Dec 11 except LI-math's pace line ("about 3 new jobs a week", Dec 12). Still to write for Jan 4 to 15: the Sun Jan 10 and Wed Jan 13 pipeline posts (due Dec 13, 8 PM CT). Only LinkedIn, the one channel that works (`read-last-4-weeks.md`).
+For HQ's weekend batch (item 1). Status: **DRAFT for HQ**. Checked Dec 13: unchanged since Dec 11 except LI-math's pace line ("about 3 new jobs a week", Dec 12). The Sun Jan 10 and Wed Jan 13 pipeline posts were added Dec 13 (LI-newlist, LI-daybefore; drafts), so every Jan 4 to 15 post on Phil's profile is written except the H days. Only LinkedIn, the one channel that works (`read-last-4-weeks.md`).
 
 **How the counts work (Social's pick, sent to HQ Dec 11):**
 - Philip's weekday lanes stand: Phil's profile carries H on Mon and Thu, Day60 on Tue and Fri, pipeline on Wed and Sun. So Phil gets 2 job-seeker posts a week (Tue, Fri), and the Day60 page carries the rest.
@@ -21,10 +21,10 @@ For HQ's weekend batch (item 1). Status: **DRAFT for HQ**. Checked Dec 13: uncha
 | Wed Jan 6 | ✅ LI-planpipe (P, Buffer) | 🆕 LIP-ghosted | Send one note on an interview that went quiet |
 | Thu Jan 7 | H | 🆕 LIP-noreply | Find the hiring manager for one job |
 | Fri Jan 8 | ✅ LI-lastcall | — | Start before Jan 11 |
-| Sun Jan 10 | P | — | — |
+| Sun Jan 10 | 📝 LI-newlist (P), 11:38 AM | — | — |
 | **Mon Jan 11** (launch) | H | 🆕 LIP-launch | Pick one job and paste its link |
 | **Tue Jan 12** | 📝 LI-charging | — | (in the post) |
-| **Wed Jan 13** | P | 🆕 LIP-firsthour | Do the first two steps for one job |
+| **Wed Jan 13** | 📝 LI-daybefore (P, humor), 10:14 AM | 🆕 LIP-firsthour | Do the first two steps for one job |
 | **Thu Jan 14** | H | 🆕 LIP-notyet | Fix the one reason a send is waiting |
 | **Fri Jan 15** | 📝 LI-buys | — | (in the post) |
 | Sun Jan 17 | P | — | — |

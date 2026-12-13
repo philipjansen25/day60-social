@@ -21,7 +21,7 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 
 ### Rules learned lately (date, who decided; detail in the playbook)
 
-- Dec 13, from the Brain (ruling 0c614eb58a78, Dec 11): statistics from a third-party source never go in public copy, even when they support our method. Our own words and our own numbers only.
+- Dec 13, from the Brain (ruling 0c614eb58a78, Dec 11): the numbers in the third-party job-search source HQ received on Dec 11 stay internal and never go in public copy (third-party, not ours to verify). Asked HQ on Dec 13 whether that reasoning also covers LI-length (Sun Dec 20, a cited public benchmark); my pick: keep it.
 - Dec 11, HQ: nothing read from the Brain, the CRM or Gmail goes into day60-social as text: only counts, hashes and dates. Reddit day files keep public thread links and titles (HQ, Dec 11: public Reddit content, even when learned from an F5Bot email); never usernames, quotes from posts or comments, or anything else from the alert emails (sender, subject line, alert settings).
 - Dec 12, HQ (pace): never "a few jobs a day". "Up to 3 new jobs a day" is the true daily limit, approved by Philip: use it where a post lists what the sprint includes. Where a post describes how to work the method, say "about 3 new jobs a week" (the site: "Start with three target jobs a week. Find more good ones? Add up to three a day.").
 - Dec 12, HQ (one job free): the ten January posts that say one job is free stay as written; the launch plan has the free one-job sprint on from Jan 11, and HQ confirms it on Jan 11 (if off, re-word and re-render the same day). No post promises more than "start free on one job, no card"; none says or suggests the whole sprint is free (checked Dec 12: all ten pass).
@@ -44,7 +44,7 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 - Jan 11 Reel end card PNGs (Design, day60 branch agents/design at d6a8242): HQ moves them into `2027-01/weekend-batch/` on Mon Dec 14 (this session can't read day60). When they land, check: no "Free", no price, lime as a fill only, a still. Design: no card says "Start free on one job" until /brand's free one-job plan is confirmed on for Jan 11.
 - IG4-r2 (Dec 14) to 5 slides (drop image 5) and FB-touches (Dec 15) to its first card: SENT to HQ as edits on Dec 13 about 15:40Z, so the 4:17 PM top-up doesn't resend them; it checks Buffer shows them done. Still for the top-up: trim long carousels before they load; the demo Reel's views and average watch time in the note. Facebook Fri Dec 18 is empty (Wednesday's run covers it, or today's).
 - Image kind (c): the three getday60.com/images/philip-*.jpg answered 404 on Dec 9 (22:20Z). Recheck Sunday Dec 13; (a) and (b) hold the slots until then.
-- Sun Dec 13, 8 PM CT: LinkedIn Jan 4 to 15 (paid-launch plan, part b). In the library: Jan 5, Jan 6 and Jan 8 approved, Jan 12 and Jan 15 drafts. Still to write: the Sun Jan 10 and Wed Jan 13 pipeline posts (told HQ Dec 13). H days come from the newsroom close to the date.
+- Paid-launch plan part b (LinkedIn Jan 4 to 15): DONE Dec 13. Jan 5, 6 and 8 approved; Jan 10 LI-newlist and Jan 13 LI-daybefore (pipeline, new Dec 13), Jan 12 and Jan 15 are drafts waiting on HQ. H days come from the newsroom close to the date.
 - LinkedIn company IDs still to verify: Deel, Google, LinkedIn.
 
 ### Run log (newest first; full detail in git log and `reddit/days/`)

@@ -540,6 +540,50 @@ What's the most useful thing a seller ever brought to a first meeting with you?
 #salesdevelopment #prospecting #pipeline
 ```
 
+## LinkedIn pipeline posts for Sun Jan 10 and Wed Jan 13 (Social, Dec 13; paid-launch plan, part b)
+
+The last two unwritten posts on Phil's profile for Jan 4 to 15. H days (Jan 4, 7, 11, 14) are written at the top-up from the newest newsroom article.
+
+### LI-newlist · Sun Jan 10 · 11:38 AM · DRAFT (Social, Dec 13) · PIPELINE: A NEW LIST, NOT NEW WORDS
+- Status: draft for HQ. Pipeline lane: no link and no Day60. Opens on a common mistake. Names no company.
+
+```
+A common January mistake: a new sequence for an old list.
+
+Over the break, plenty of teams rewrite their templates. New subject lines, new openers, a new case study. Then they send them to the same accounts that didn't answer in December.
+
+The list matters more than the words. An account with a reason to talk this month will forgive an average email. An account with no reason rarely reads a great one.
+
+Before you write anything tomorrow, build the list: 20 accounts, each with one dated reason to reach out. A new leader, a new office, a job posting for the team you help.
+
+Then write 20 first lines, one for each reason.
+
+Which will you change first on Monday: the words or the list?
+
+#salesdevelopment #prospecting #pipeline
+```
+
+### LI-daybefore · Wed Jan 13 · 10:14 AM · DRAFT (Social, Dec 13) · PIPELINE (HUMOR): THE DAY BEFORE A FIRST MEETING
+- Status: draft for HQ. Pipeline lane: no link and no Day60. Humor post (about 1 in 4), ends on a question tied to one step. Names no company.
+
+```
+A calendar invite isn't a meeting yet. It's a maybe with a time zone.
+
+Plenty of first meetings that fall through don't fail on the call. They fail the day before, when nothing reminds the buyer why they said yes.
+
+The day before, send two lines:
+1. The one thing they said they want to fix.
+2. One question you'll bring an answer to.
+
+No "just confirming." No deck attached.
+
+That turns a maybe into a reason to show up.
+
+What do you send the day before a first meeting?
+
+#salesdevelopment #prospecting #pipeline
+```
+
 ## Day60 LinkedIn page: launch-month drafts (Social, Dec 11; HQ's weekend batch)
 
 Channel `linkedin-page` (HQ, Dec 11: added to the library and checker, drafts only while Buffer has the page channel locked). Six are built from the most common problems in the Reddit alerts (233 threads, Nov 20 to Dec 11; no usernames, no quotes); three are launch-week posts. Calendar: `2027-01/weekend-batch/calendar.md`.
