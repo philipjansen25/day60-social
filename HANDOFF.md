@@ -50,6 +50,7 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 
 ### Run log (newest first; full detail in git log and `reddit/days/`)
 
+- Dec 13, 1:15 PM: Reddit, 1 reply (Dec 13 at 3), 1 new alert skipped (limit), 5 skips past 24 h dropped from the card, fetch refused; no change requests.
 - Dec 13, about 15:40Z (HQ: resume after the account's usage limit; the Dec 12 6:15 AM and 1:15 PM and Dec 13 6:15 AM runs never ran): Reddit, 3 replies (by alert day: Dec 12 at 1, Dec 13 at 2, one slot for 1:15 PM), 8 skipped (2 on-topic threads passed 24 h during the pause), fetch refused; Brain read (8 new). Buffer Dec 13 to 16: all 12 slots filled, no gap, no errors; two carousel edits and the January calendar sent to HQ.
 - Dec 12, about 00:50Z: pace fix narrowed (HQ): reverted in FB/IG-buys, the buys slide and Reel, LI-charging and LI-buys (lists of what the sprint includes); kept in LI-math (how to work the method).
 - Dec 11, evening: weekend batch done: items 1, 2, 3 and 5 (c90aeb0), item 4 affiliate cards and the page channel's cost (2644f4d).
