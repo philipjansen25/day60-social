@@ -1,6 +1,6 @@
 # Launch-month LinkedIn calendar, Jan 4 to Jan 31 (Social, Dec 11)
 
-For HQ's weekend batch (item 1). Status: **DRAFT for HQ**. Only LinkedIn, the one channel that works (`read-last-4-weeks.md`).
+For HQ's weekend batch (item 1). Status: **DRAFT for HQ**. Checked Dec 13: unchanged since Dec 11 except LI-math's pace line ("about 3 new jobs a week", Dec 12). Still to write for Jan 4 to 15: the Sun Jan 10 and Wed Jan 13 pipeline posts (due Dec 13, 8 PM CT). Only LinkedIn, the one channel that works (`read-last-4-weeks.md`).
 
 **How the counts work (Social's pick, sent to HQ Dec 11):**
 - Philip's weekday lanes stand: Phil's profile carries H on Mon and Thu, Day60 on Tue and Fri, pipeline on Wed and Sun. So Phil gets 2 job-seeker posts a week (Tue, Fri), and the Day60 page carries the rest.
