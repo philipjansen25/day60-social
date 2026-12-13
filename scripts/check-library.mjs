@@ -438,6 +438,7 @@ const tagWarnings = [];
 for (const p of toPost.filter((x) => x.channel === 'linkedin')) {
   const anns = Array.isArray(p.annotations) ? p.annotations : [];
   if (!Array.isArray(p.annotations)) err(p.id, 'LinkedIn post without an annotations list (run gen.py)');
+  if (/Philip's own post|Edited by Philip in Buffer/.test(p.notes ?? '')) continue;  // his version stands, untagged (HQ, Dec 13)
   for (const row of tagRows) {
     const hit = firstHit(p.text, row);
     if (!hit) continue;

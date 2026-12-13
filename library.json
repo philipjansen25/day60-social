@@ -3464,17 +3464,7 @@
     "notes": "Philip's own post: he scheduled it himself in Buffer (HQ, Dec 13). Never edit, move or delete it.\nTakes Mon Dec 21, an H day. HQ asked Philip (Dec 13): it conflicts with the Oct 29 decision and the Dec 10 ruling on career-result numbers. No new draft uses 27 of 39 until HQ passes on his answer.\nBuffer post 6b1ee852cc218f1d97c1492e.",
     "postedVia": "buffer",
     "utm_content": "li-1221-27of39",
-    "annotations": [
-      {
-        "id": "144030699",
-        "entity": "urn:li:organization:144030699",
-        "vanityName": "day60",
-        "localizedName": "Day60",
-        "link": "https://www.linkedin.com/company/144030699",
-        "start": 621,
-        "length": 5
-      }
-    ]
+    "annotations": []
   },
   {
     "id": "2026-w48-IG-thanks-r2",
@@ -4487,17 +4477,7 @@
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nVariant 2 of 2 of last week's best Day60 post (HQ, Dec 4): LinkedIn Tue Dec 8, Phil's story, \"ClickUp had an opening for a Sales Development Manager.\" (5,309 reach, 8,135 impressions, 17 reactions, 2 comments; Buffer, read Dec 9). New first line, told as a pipeline lesson for a Wednesday pipeline slot.\nThe story's facts are LI-story's founder.ts lines, word for word; nothing added. No year, no result numbers.\nPipeline lane: no link and no Day60. Tag: ClickUp (verified).\nDrafted by Social (Wed Dec 9 top-up), for HQ's approval.\nApproved by HQ as written (Dec 9); the facts match founder.ts.\nIn Buffer: scheduled by HQ from the Dec 9 SCHEDULE, post 6b19d767c48a849739601fce.\nEdited by Philip in Buffer on Dec 13: the story is now one line pointing back to the Dec 8 ClickUp post. His change; never edit, move or delete it. Buffer no longer tags ClickUp on it.",
     "postedVia": "buffer",
-    "annotations": [
-      {
-        "id": "12949663",
-        "entity": "urn:li:organization:12949663",
-        "vanityName": "clickup-app",
-        "localizedName": "ClickUp",
-        "link": "https://www.linkedin.com/company/12949663",
-        "start": 133,
-        "length": 7
-      }
-    ]
+    "annotations": []
   },
   {
     "id": "2027-w01-LIP-noreply",
@@ -4556,17 +4536,7 @@
     "notes": "Philip's own post: he scheduled it himself in Buffer (HQ, Dec 13). Never edit, move or delete it.\nTakes Fri Jan 8 from LI-lastcall, which is replaced.\nBuffer post 6b1ee72f576400542894b6a4.",
     "postedVia": "buffer",
     "utm_content": "li-0108-lastcall",
-    "annotations": [
-      {
-        "id": "144030699",
-        "entity": "urn:li:organization:144030699",
-        "vanityName": "day60",
-        "localizedName": "Day60",
-        "link": "https://www.linkedin.com/company/144030699",
-        "start": 137,
-        "length": 5
-      }
-    ]
+    "annotations": []
   },
   {
     "id": "2027-w01-LI-lastcall",
