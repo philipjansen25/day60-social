@@ -121,6 +121,9 @@ def record_founder(SPECS):
     for i, new in (("2026-w52-LI-holidaynote", "LI-deel"), ("2026-w53-LI-ooo", "LI-google")):
         by[i]["status"] = "replaced"
         by[i]["notes"] += f"\nReplaced (Dec 13): the weekly Tuesday founder story ({new}, HQ's pick) takes this slot."
+    t = by["2026-w48-IG-thanks-r2"]
+    t["status"] = "approved"
+    t["notes"] += "\nApproved by HQ as one image (Dec 13): p01_thanks_1_pink_holiday.png, its alt text, the caption without the swipe line. Goes in Wednesday's SCHEDULE."
     v = by["2027-w01-FB-varplan"]
     v["postedVia"] = "buffer"
     v["notes"] += "\nScheduled by HQ on Dec 13 from schedule/2026-12-13.json: Buffer post 6b1f1c2ebee0e9daae0936d1, Wed Jan 6, 9:17 AM CT."

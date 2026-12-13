@@ -10,7 +10,7 @@
 
 ## Instagram
 
-### IG-thanks-r2 · Mon Dec 21 · 6:31 PM · DRAFT (recycled, HQ Nov 22; now one holiday card, Dec 13: no repeats) · SEND ONE THANK-YOU THIS WEEK
+### IG-thanks-r2 · Mon Dec 21 · 6:31 PM · APPROVED (HQ, Dec 13, as one holiday card; recycled, HQ Nov 22; no repeats) · SEND ONE THANK-YOU THIS WEEK
 - **Recycled (HQ, Nov 22):** a new copy of `2026-w48-IG-thanks` (Send one thank-you this week, 2026-11/wk48), which was cropped to a square when it was scheduled in the Instagram app. Library id: `2026-w48-IG-thanks-r2`. The caption is lightly refreshed so it isn't a word-for-word repeat.
 - Status: draft, for HQ. Slides 1, 5 and 6 swap their Thanksgiving words for holiday ones ("Holiday week", "Send it before the holidays.", "Happy holidays."; source: `2026-12/wk52/build_thanks_r2.py`). Slides 2 to 4 are the original's. Once HQ says yes to the three swaps, it is approved like the others.
 - Publishes through Buffer only, at the sizes in playbook §9b. Nothing for Philip to do.
