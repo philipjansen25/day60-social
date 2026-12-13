@@ -3448,25 +3448,6 @@
     "postedVia": ""
   },
   {
-    "id": "2026-w52-LI-27of39",
-    "week": "2026-w52",
-    "channel": "linkedin",
-    "topic": "day60",
-    "date": "2026-12-21",
-    "time": "08:41",
-    "status": "approved",
-    "title": "39 applications, 27 interviews",
-    "format": "text",
-    "text": "39 applications. 27 interviews.\n\nThat was my job search this fall, for sales leadership roles.\n\nMy resume didn't get better. I stopped sending it alone.\n\nFor every job, I applied. Then I found the people closest to the hire: the hiring manager, their boss, someone on the team and the recruiter. Each got a short note about a problem their team had. Not my passion. Not my history.\n\nApplications land in a pile. A note to the person who decides lands in an inbox.\n\nThat was my search. Yours will look different. The method is the same.\n\nToday: pick one job you applied to this month and find out who would be your boss.\n\nDay60 runs this method with you: it finds the 4 people for one job and drafts a note to each. You send every message.\n\nFree sprints end January 11. Start yours now and keep all 60 days.\nFrom January 11, a sprint is $179. Under $3 a day.\n\nHow many of your applications turned into interviews this year?\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-1221-27of39\n\n#jobsearch #careeradvice #hiring",
-    "firstComment": "",
-    "link": "",
-    "files": [],
-    "notes": "Philip's own post: he scheduled it himself in Buffer (HQ, Dec 13). Never edit, move or delete it.\nTakes Mon Dec 21, an H day. HQ asked Philip (Dec 13): it conflicts with the Oct 29 decision and the Dec 10 ruling on career-result numbers. No new draft uses 27 of 39 until HQ passes on his answer.\nBuffer post 6b1ee852cc218f1d97c1492e.",
-    "postedVia": "buffer",
-    "utm_content": "li-1221-27of39",
-    "annotations": []
-  },
-  {
     "id": "2026-w48-IG-thanks-r2",
     "week": "2026-w52",
     "channel": "instagram",
@@ -4286,6 +4267,35 @@
     "postedVia": ""
   },
   {
+    "id": "2027-w01-LI-27of39",
+    "week": "2027-w01",
+    "channel": "linkedin",
+    "topic": "day60",
+    "date": "2027-01-04",
+    "time": "08:47",
+    "status": "approved",
+    "title": "27 of 39 into interviews",
+    "format": "text",
+    "text": "From August to October 2026, 27 of my 39 applications turned into interviews.\n\nThat was my search, for sales leadership roles.\n\nYour resume goes into a pile. The person who decides never sees it. So I stopped waiting in the pile and went to the people who decide.\n\nFor every job, I applied. Then I sent the people closest to the hire a short note each, about a problem their team had. Not my passion. Not my history.\n\nYours will look different. The method is the same.\n\nToday: pick one job you applied to last month and find out who would be your boss.\n\nDay60 runs this method with you, one job at a time. You send every message.\n\nFree sprints end January 11. Start yours now and keep all 60 days.\nFrom January 11, a sprint is $179. Under $3 a day.\n\nHow many of your applications turned into interviews last year?\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0104-27of39\n\n#jobsearch #careeradvice #hiring",
+    "firstComment": "",
+    "link": "",
+    "files": [],
+    "notes": "Philip's own post: he scheduled it himself in Buffer (Dec 13). HQ reworked it on Dec 13 under his ruling that HQ may rework, reschedule or delete his Buffer posts; it stays his until HQ says otherwise.\nMoved by HQ from Mon Dec 21 to Mon Jan 4 (Dec 13) and reworked: result in founder.ts:82's words (Philip, Dec 13: \"yes 27\"). On a Monday (an H day) as his own post.\nBuffer post 6b1ee852cc218f1d97c1492e.",
+    "postedVia": "buffer",
+    "utm_content": "li-0104-27of39",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 554,
+        "length": 5
+      }
+    ]
+  },
+  {
     "id": "2027-w01-IG-instead",
     "week": "2027-w01",
     "channel": "instagram",
@@ -4475,9 +4485,19 @@
     "firstComment": "",
     "link": "",
     "files": [],
-    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nVariant 2 of 2 of last week's best Day60 post (HQ, Dec 4): LinkedIn Tue Dec 8, Phil's story, \"ClickUp had an opening for a Sales Development Manager.\" (5,309 reach, 8,135 impressions, 17 reactions, 2 comments; Buffer, read Dec 9). New first line, told as a pipeline lesson for a Wednesday pipeline slot.\nThe story's facts are LI-story's founder.ts lines, word for word; nothing added. No year, no result numbers.\nPipeline lane: no link and no Day60. Tag: ClickUp (verified).\nDrafted by Social (Wed Dec 9 top-up), for HQ's approval.\nApproved by HQ as written (Dec 9); the facts match founder.ts.\nIn Buffer: scheduled by HQ from the Dec 9 SCHEDULE, post 6b19d767c48a849739601fce.\nEdited by Philip in Buffer on Dec 13: the story is now one line pointing back to the Dec 8 ClickUp post. His change; never edit, move or delete it. Buffer no longer tags ClickUp on it.",
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nVariant 2 of 2 of last week's best Day60 post (HQ, Dec 4): LinkedIn Tue Dec 8, Phil's story, \"ClickUp had an opening for a Sales Development Manager.\" (5,309 reach, 8,135 impressions, 17 reactions, 2 comments; Buffer, read Dec 9). New first line, told as a pipeline lesson for a Wednesday pipeline slot.\nThe story's facts are LI-story's founder.ts lines, word for word; nothing added. No year, no result numbers.\nPipeline lane: no link and no Day60. Tag: ClickUp (verified).\nDrafted by Social (Wed Dec 9 top-up), for HQ's approval.\nApproved by HQ as written (Dec 9); the facts match founder.ts.\nIn Buffer: scheduled by HQ from the Dec 9 SCHEDULE, post 6b19d767c48a849739601fce.\nEdited by Philip in Buffer on Dec 13: the story is now one line pointing back to the Dec 8 ClickUp post. HQ kept his text and tagged ClickUp (Dec 13).",
     "postedVia": "buffer",
-    "annotations": []
+    "annotations": [
+      {
+        "id": "12949663",
+        "entity": "urn:li:organization:12949663",
+        "vanityName": "clickup-app",
+        "localizedName": "ClickUp",
+        "link": "https://www.linkedin.com/company/12949663",
+        "start": 133,
+        "length": 7
+      }
+    ]
   },
   {
     "id": "2027-w01-LIP-noreply",
@@ -4529,14 +4549,24 @@
     "status": "approved",
     "title": "Free sprints end Monday",
     "format": "text",
-    "text": "Free sprints end Monday.\n\nIf you've been meaning to start, here's what the first week looks like.\n\nDay 0: pick one job you'd say yes to. Day60 finds the 4 people closest to the hire: the hiring manager, their boss, an internal champion and the recruiter.\n\nDay 0: send each a short note. Their problem, one line of proof, one easy question. You send every message.\n\nDay 2: a two-line nudge to anyone who hasn't answered. Something new. Never \"just following up.\"\n\nDay 7: a kind last word that leaves the door open.\n\nThen pick the next job.\n\nFree sprints end January 11. Start yours now and keep all 60 days.\nFrom January 11, a sprint is $179. Under $3 a day.\n\nWhich job would you start with?\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0108-lastcall\n\n#jobsearch #careeradvice #hiring",
+    "text": "Free sprints end Monday.\n\nIf you've been meaning to start, here's your first week.\n\nDay 0: pick one job you'd say yes to. Day60 finds the four people closest to the hire and drafts a short note to each. Tick checks every draft. You send every message.\n\nDay 2: connect with the hiring manager on LinkedIn.\n\nDay 7: one short follow-up to anyone who hasn't answered. Something new. Never \"just following up.\"\n\nThen stop, and pick the next job.\n\nStart yours before Monday and keep all 60 days. From January 11, a sprint is $179. Under $3 a day.\n\nWhich job would you start with?\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0108-lastcall\n\n#jobsearch #careeradvice #hiring",
     "firstComment": "",
     "link": "",
     "files": [],
-    "notes": "Philip's own post: he scheduled it himself in Buffer (HQ, Dec 13). Never edit, move or delete it.\nTakes Fri Jan 8 from LI-lastcall, which is replaced.\nBuffer post 6b1ee72f576400542894b6a4.",
+    "notes": "Philip's own post: he scheduled it himself in Buffer (Dec 13). HQ reworked it on Dec 13 under his ruling that HQ may rework, reschedule or delete his Buffer posts; it stays his until HQ says otherwise.\nTakes Fri Jan 8 from LI-lastcall, which is replaced.\nBuffer post 6b1ee72f576400542894b6a4.",
     "postedVia": "buffer",
     "utm_content": "li-0108-lastcall",
-    "annotations": []
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 122,
+        "length": 5
+      }
+    ]
   },
   {
     "id": "2027-w01-LI-lastcall",

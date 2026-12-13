@@ -805,30 +805,55 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 #jobsearch #interviewtips #careeradvice
 ```
 
-## Philip's own posts (scheduled by Philip in Buffer, Dec 13)
+## Philip's own posts (scheduled by Philip in Buffer, Dec 13; reworked by HQ, Dec 13)
 
-Philip scheduled these himself through his Claude in Chrome extension (HQ, Dec 13). They are his: never edit, move or delete them. Recorded here to match Buffer.
+Philip scheduled these himself through his Claude in Chrome extension. On Dec 13 (about 4:45 PM CT) he ruled: "look at anything that i scheduled myself. delete, rework, and reschedule any that are worthwhile and don't duplicqte past posts". HQ checked both against the 83 sent LinkedIn posts and reworked them in Buffer at 22:53Z. They stay his posts until HQ says otherwise. The text here matches Buffer.
 
-### LI-lastcall-phil · Fri Jan 8 · 8:37 AM · PHILIP'S OWN (Buffer 6b1ee72f576400542894b6a4) · FREE SPRINTS END MONDAY
-- Takes Jan 8 from LI-lastcall, which is replaced.
+### LI-27of39 · Mon Jan 4 · 8:47 AM · PHILIP'S OWN, REWORKED BY HQ (Buffer 6b1ee852cc218f1d97c1492e) · 27 OF 39 APPLICATIONS TURNED INTO INTERVIEWS
+- Moved by HQ from Mon Dec 21, 8:41 AM: the first workday of 2027, a week before free sprints end, and no longer the day before LI-deel. Result in founder.ts:82's words (Philip, Dec 13: "yes 27"); founder.ts's pile line; the four-roles list cut (8 sent posts already list the four people). Day60 tagged.
+
+```
+From August to October 2026, 27 of my 39 applications turned into interviews.
+
+That was my search, for sales leadership roles.
+
+Your resume goes into a pile. The person who decides never sees it. So I stopped waiting in the pile and went to the people who decide.
+
+For every job, I applied. Then I sent the people closest to the hire a short note each, about a problem their team had. Not my passion. Not my history.
+
+Yours will look different. The method is the same.
+
+Today: pick one job you applied to last month and find out who would be your boss.
+
+Day60 runs this method with you, one job at a time. You send every message.
+
+Free sprints end January 11. Start yours now and keep all 60 days.
+From January 11, a sprint is $179. Under $3 a day.
+
+How many of your applications turned into interviews last year?
+
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0104-27of39
+
+#jobsearch #careeradvice #hiring
+```
+
+### LI-lastcall-phil · Fri Jan 8 · 8:37 AM · PHILIP'S OWN, REWORKED BY HQ (Buffer 6b1ee72f576400542894b6a4) · FREE SPRINTS END MONDAY
+- Takes Jan 8 from LI-lastcall, which is replaced. HQ cut the four-roles list and the doubled "Day 0"; Day 2 is connecting with the hiring manager on LinkedIn and Day 7 one follow-up, then stop (as the app's outreach rules say). Day60 tagged.
 
 ```
 Free sprints end Monday.
 
-If you've been meaning to start, here's what the first week looks like.
+If you've been meaning to start, here's your first week.
 
-Day 0: pick one job you'd say yes to. Day60 finds the 4 people closest to the hire: the hiring manager, their boss, an internal champion and the recruiter.
+Day 0: pick one job you'd say yes to. Day60 finds the four people closest to the hire and drafts a short note to each. Tick checks every draft. You send every message.
 
-Day 0: send each a short note. Their problem, one line of proof, one easy question. You send every message.
+Day 2: connect with the hiring manager on LinkedIn.
 
-Day 2: a two-line nudge to anyone who hasn't answered. Something new. Never "just following up."
+Day 7: one short follow-up to anyone who hasn't answered. Something new. Never "just following up."
 
-Day 7: a kind last word that leaves the door open.
+Then stop, and pick the next job.
 
-Then pick the next job.
-
-Free sprints end January 11. Start yours now and keep all 60 days.
-From January 11, a sprint is $179. Under $3 a day.
+Start yours before Monday and keep all 60 days. From January 11, a sprint is $179. Under $3 a day.
 
 Which job would you start with?
 

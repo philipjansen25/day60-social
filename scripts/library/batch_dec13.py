@@ -64,10 +64,11 @@ def apply(SPECS):
 
 
 # Philip's own posts (HQ, Dec 13): he scheduled them himself in Buffer; never edit, move or delete them.
-OWN = "Philip's own post: he scheduled it himself in Buffer (HQ, Dec 13). Never edit, move or delete it."
+OWN = ("Philip's own post: he scheduled it himself in Buffer (Dec 13). HQ reworked it on Dec 13 under his ruling that HQ may rework, "
+       "reschedule or delete his Buffer posts; it stays his until HQ says otherwise.")
 PHIL = [  # week, pid, date, time, title, Buffer ID, extra notes
-    ("2026-w52", "LI-27of39", "2026-12-21", "08:41", "39 applications, 27 interviews", "6b1ee852cc218f1d97c1492e",
-     ["Takes Mon Dec 21, an H day. HQ asked Philip (Dec 13): it conflicts with the Oct 29 decision and the Dec 10 ruling on career-result numbers. No new draft uses 27 of 39 until HQ passes on his answer."]),
+    ("2027-w01", "LI-27of39", "2027-01-04", "08:47", "27 of 39 into interviews", "6b1ee852cc218f1d97c1492e",
+     ["Moved by HQ from Mon Dec 21 to Mon Jan 4 (Dec 13) and reworked: result in founder.ts:82's words (Philip, Dec 13: \"yes 27\"). On a Monday (an H day) as his own post."]),
     ("2027-w01", "LI-lastcall-phil", "2027-01-08", "08:37", "Free sprints end Monday", "6b1ee72f576400542894b6a4",
      ["Takes Fri Jan 8 from LI-lastcall, which is replaced."]),
 ]
@@ -90,7 +91,7 @@ def record_own(SPECS):
     by["2027-w01-LI-lastcall"]["status"] = "replaced"
     by["2027-w01-LI-lastcall"]["notes"] += "\nReplaced (Dec 13): Philip scheduled his own last-call post for Fri Jan 8, 8:37 AM (LI-lastcall-phil)."
     by["2027-w01-LI-planpipe"]["notes"] += ("\nEdited by Philip in Buffer on Dec 13: the story is now one line pointing back to the Dec 8 ClickUp post. "
-                                             "His change; never edit, move or delete it. Buffer no longer tags ClickUp on it.")
+                                             "HQ kept his text and tagged ClickUp (Dec 13).")
 
 
 # Founder stories, HQ's picks (Dec 13): LI-deel Tue Dec 22, LI-google Tue Dec 29; HQ checks facts before loading.

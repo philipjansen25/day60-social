@@ -45,9 +45,6 @@ def annotate(entries):
     for e in entries:
         if e["channel"] != "linkedin" or e["status"] in ("posted", "replaced"):
             continue
-        if "Philip's own post" in e.get("notes", "") or "Edited by Philip in Buffer" in e.get("notes", ""):
-            e["annotations"] = []  # HQ, Dec 13: no tags added to posts Philip scheduled or edited himself; Buffer holds his version
-            continue
         anns = []
         for r in rows:
             mo = pattern(r["localizedName"]).search(e["text"])
