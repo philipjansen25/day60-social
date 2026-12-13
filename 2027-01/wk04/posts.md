@@ -66,3 +66,35 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 
 #jobsearch #careeradvice #jobhunting
 ```
+
+## Founder stories, HQ's picks (Dec 13): LI-oneplaybook on Tue Jan 26
+
+### LI-oneplaybook · Tue Jan 26 · 9:01 AM · APPROVED (HQ's pick, Dec 13; facts checked by HQ before loading) · FOUNDER STORY: THREE JOBS, ONE PLAYBOOK
+- Facts used, from §1's founder.ts lines only: the playbook that landed Phil jobs at ClickUp, Deel and Google (proofBar and founderLine); he founded ClickUp's sales development team, which grew from 0 to 32 reps (FAQ line: a team size, allowed); at Deel he wrote the Enterprise SDR Target Account Playbook; at Google he designed the Partner Lead Development Program. No result numbers.
+- Takes Tue Jan 26 from LI-math, which is retired (HQ, Dec 13). Drafted Dec 12 in `2027-01/weekend-batch/phil-posts.md`; moved here Dec 13 with the date, utm_content, and the Deel and Google lines worded exactly as founder.ts names them.
+- Tags: Day60 and ClickUp (verified). Deel and Google are named untagged (IDs pending).
+
+```
+I've landed jobs at ClickUp, Deel and Google with the same playbook.
+
+It fits in four lines.
+
+Pick one job you'd say yes to tomorrow.
+Find the four people closest to the hire: the hiring manager, their boss, someone on the team and the recruiter.
+Write each of them a short note about their problem, with one line of proof and one easy question.
+Follow up twice at most, then stop.
+
+No trick, and no volume.
+
+At ClickUp, I went on to found the sales development team and help grow it from 0 to 32 reps. At Deel, I wrote the Enterprise SDR Target Account Playbook. At Google, I designed the Partner Lead Development Program. Three different jobs, and the same first step every time: write to the right person about their problem.
+
+Day60 is that playbook as a 60-day sprint. It helps you identify the four people for each job and drafts a first note to each. You make it yours and send it.
+
+Today: pick one job and write down who the four people are.
+
+Which of the four do you usually skip?
+
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0126-playbook
+
+#jobsearch #networking #careeradvice
+```

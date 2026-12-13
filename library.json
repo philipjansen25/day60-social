@@ -1905,6 +1905,15 @@
         "length": 7
       },
       {
+        "id": "18922914",
+        "entity": "urn:li:organization:18922914",
+        "vanityName": "deel",
+        "localizedName": "Deel",
+        "link": "https://www.linkedin.com/company/18922914",
+        "start": 1082,
+        "length": 4
+      },
+      {
         "id": "144030699",
         "entity": "urn:li:organization:144030699",
         "vanityName": "day60",
@@ -3547,10 +3556,19 @@
     "firstComment": "",
     "link": "",
     "files": [],
-    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nFounder story (Dec 10 brief, GROW): HQ's pick, Dec 13. Facts only from playbook §1's founder.ts lines; no result numbers. HQ checks every fact against founder.ts before loading.\nTakes Tue Dec 22 from LI-holidaynote (replaced). Deel named untagged: its LinkedIn ID is pending.\nutm_content slug (HQ, Dec 4): li-1222-playbook.",
-    "postedVia": "",
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nFounder story (Dec 10 brief, GROW): HQ's pick, Dec 13. Facts only from playbook §1's founder.ts lines; no result numbers. HQ checks every fact against founder.ts before loading.\nTakes Tue Dec 22 from LI-holidaynote (replaced). Deel named untagged: its LinkedIn ID is pending.\nutm_content slug (HQ, Dec 4): li-1222-playbook.\nScheduled by HQ on Dec 13 from schedule/2026-12-13-deel.json: Buffer post 6b1f1d815764005428a509bd, Tue Dec 22, 9:17 AM CT. HQ checked the facts against founder.ts. Deel's tag: if its page ID is verified before Sun Dec 20, HQ adds it by editing the post; otherwise it runs untagged.",
+    "postedVia": "buffer",
     "utm_content": "li-1222-playbook",
     "annotations": [
+      {
+        "id": "18922914",
+        "entity": "urn:li:organization:18922914",
+        "vanityName": "deel",
+        "localizedName": "Deel",
+        "link": "https://www.linkedin.com/company/18922914",
+        "start": 3,
+        "length": 4
+      },
       {
         "id": "144030699",
         "entity": "urn:li:organization:144030699",
@@ -4371,6 +4389,15 @@
         "length": 7
       },
       {
+        "id": "18922914",
+        "entity": "urn:li:organization:18922914",
+        "vanityName": "deel",
+        "localizedName": "Deel",
+        "link": "https://www.linkedin.com/company/18922914",
+        "start": 797,
+        "length": 4
+      },
+      {
         "id": "144030699",
         "entity": "urn:li:organization:144030699",
         "vanityName": "day60",
@@ -5097,6 +5124,15 @@
         "length": 7
       },
       {
+        "id": "18922914",
+        "entity": "urn:li:organization:18922914",
+        "vanityName": "deel",
+        "localizedName": "Deel",
+        "link": "https://www.linkedin.com/company/18922914",
+        "start": 431,
+        "length": 4
+      },
+      {
         "id": "144030699",
         "entity": "urn:li:organization:144030699",
         "vanityName": "day60",
@@ -5281,23 +5317,59 @@
     "topic": "day60",
     "date": "2027-01-26",
     "time": "09:01",
-    "status": "draft",
+    "status": "replaced",
     "title": "Under $3 a day",
     "format": "text",
     "text": "A Day60 sprint is $179 for 60 days. Under $3 a day.\n\nA daily price fits daily work: a short session each day, about 3 new jobs a week, the four people closest to each hire, a short note to each, and the follow-ups that are due.\n\nUnder 45 minutes. Then close the laptop.\n\nWhen the 60 days are up, a re-sprint is $59 for 60 more. Under $1 a day.\n\nIf you can find 45 minutes today, start with one job. That part is free.\n\nHow much time does your search get on a normal weekday?\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=2027-w03-LI-math\n\n#jobsearch #careeradvice #jobsearchtips",
     "firstComment": "",
     "link": "",
     "files": [],
-    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag Day60: the first \"Day60\" in the text, page 144030699 (Philip, Nov 26; linkedin-company-ids.md).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24). Day60 lane: Tue and Fri (Philip, Nov 27).\nDraft for HQ (Social, Nov 30): the $3-a-day push. HQ reviews by Fri Dec 11. Library only, not Buffer, until HQ approves.\nThe line: \"60 days. Under $3 a day.\" Every getday60.com link carries utm_campaign=3aday, with the post id as utm_content (HQ, Nov 30). No price comparisons and no coffee lines.\nLaunch lanes (HQ, Dec 2): Jan 12, 15, 22, 26, 29 and Feb 2 on LinkedIn; Jan 19 is Product Hunt. The benched posts sit after them (batch_w49lanes.py).\nPace (HQ, Dec 12): this line describes how to work the method, so it says \"about 3 new jobs a week\" (was \"with up to 3 new jobs\"). \"Up to 3 new jobs a day\" stays where a post lists what the sprint includes.",
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag Day60: the first \"Day60\" in the text, page 144030699 (Philip, Nov 26; linkedin-company-ids.md).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24). Day60 lane: Tue and Fri (Philip, Nov 27).\nDraft for HQ (Social, Nov 30): the $3-a-day push. HQ reviews by Fri Dec 11. Library only, not Buffer, until HQ approves.\nThe line: \"60 days. Under $3 a day.\" Every getday60.com link carries utm_campaign=3aday, with the post id as utm_content (HQ, Nov 30). No price comparisons and no coffee lines.\nLaunch lanes (HQ, Dec 2): Jan 12, 15, 22, 26, 29 and Feb 2 on LinkedIn; Jan 19 is Product Hunt. The benched posts sit after them (batch_w49lanes.py).\nPace (HQ, Dec 12): this line describes how to work the method, so it says \"about 3 new jobs a week\" (was \"with up to 3 new jobs\"). \"Up to 3 new jobs a day\" stays where a post lists what the sprint includes.\nReplaced (Dec 13): the weekly Tuesday founder story (LI-oneplaybook, HQ's pick) takes this slot.\nRetired by HQ (Dec 13): the price line is already in most launch-month posts. It can come back on a later non-Tuesday slot after launch if it still fits.",
+    "postedVia": ""
+  },
+  {
+    "id": "2027-w04-LI-oneplaybook",
+    "week": "2027-w04",
+    "channel": "linkedin",
+    "topic": "day60",
+    "date": "2027-01-26",
+    "time": "09:01",
+    "status": "approved",
+    "title": "Three jobs, one playbook",
+    "format": "text",
+    "text": "I've landed jobs at ClickUp, Deel and Google with the same playbook.\n\nIt fits in four lines.\n\nPick one job you'd say yes to tomorrow.\nFind the four people closest to the hire: the hiring manager, their boss, someone on the team and the recruiter.\nWrite each of them a short note about their problem, with one line of proof and one easy question.\nFollow up twice at most, then stop.\n\nNo trick, and no volume.\n\nAt ClickUp, I went on to found the sales development team and help grow it from 0 to 32 reps. At Deel, I wrote the Enterprise SDR Target Account Playbook. At Google, I designed the Partner Lead Development Program. Three different jobs, and the same first step every time: write to the right person about their problem.\n\nDay60 is that playbook as a 60-day sprint. It helps you identify the four people for each job and drafts a first note to each. You make it yours and send it.\n\nToday: pick one job and write down who the four people are.\n\nWhich of the four do you usually skip?\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0126-playbook\n\n#jobsearch #networking #careeradvice",
+    "firstComment": "",
+    "link": "",
+    "files": [],
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nFounder story (Dec 10 brief, GROW): HQ's pick, Dec 13. Facts only from playbook §1's founder.ts lines; no result numbers. HQ checks every fact against founder.ts before loading.\nTakes Tue Jan 26 from LI-math (retired, HQ Dec 13). Deel and Google named untagged: IDs pending. SCHEDULE when the rolling window reaches it.\nutm_content slug (HQ, Dec 4): li-0126-playbook.",
     "postedVia": "",
+    "utm_content": "li-0126-playbook",
     "annotations": [
+      {
+        "id": "12949663",
+        "entity": "urn:li:organization:12949663",
+        "vanityName": "clickup-app",
+        "localizedName": "ClickUp",
+        "link": "https://www.linkedin.com/company/12949663",
+        "start": 20,
+        "length": 7
+      },
+      {
+        "id": "18922914",
+        "entity": "urn:li:organization:18922914",
+        "vanityName": "deel",
+        "localizedName": "Deel",
+        "link": "https://www.linkedin.com/company/18922914",
+        "start": 29,
+        "length": 4
+      },
       {
         "id": "144030699",
         "entity": "urn:li:organization:144030699",
         "vanityName": "day60",
         "localizedName": "Day60",
         "link": "https://www.linkedin.com/company/144030699",
-        "start": 2,
+        "start": 730,
         "length": 5
       }
     ]
@@ -5931,6 +6003,15 @@
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nDay60 stays untagged until Buffer has the Day60 page's LinkedIn details.\nNo link: the post's point is the method, not a page (HQ, Nov 19).\nFounder lane (Fri). One founder.ts fact (the Target Account Playbook at Deel). The Huntr stat came out (HQ, Dec 2: Huntr is a competitor and is never named).\nWaits for HQ's approval.\nPhilip's weekday rule (Nov 27): LinkedIn is H on Mon and Thu, Day60 on Tue and Fri, pipeline on Wed and Sun. BENCHED: was 2026-12-04 09:07; no December Tue/Fri left. Parked on a Tue/Fri after the paid-launch window. Before it loads, check the wording for paid mode (no \"free sprint\"; the dated \"Free sprints end\" line comes out). HQ may swap it in earlier.",
     "postedVia": "",
     "annotations": [
+      {
+        "id": "18922914",
+        "entity": "urn:li:organization:18922914",
+        "vanityName": "deel",
+        "localizedName": "Deel",
+        "link": "https://www.linkedin.com/company/18922914",
+        "start": 3,
+        "length": 4
+      },
       {
         "id": "144030699",
         "entity": "urn:li:organization:144030699",

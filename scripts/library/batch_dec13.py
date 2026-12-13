@@ -99,6 +99,8 @@ FOUNDER = [  # week, pid, date, time, title, slug, extra notes
      ["Takes Tue Dec 22 from LI-holidaynote (replaced). Deel named untagged: its LinkedIn ID is pending."]),
     ("2026-w53", "LI-google", "2026-12-29", "09:03", "The partner program", "li-1229-partner",
      ["Takes Tue Dec 29 from LI-ooo (replaced). Google named untagged: its LinkedIn ID is pending. SCHEDULE when the rolling window reaches it."]),
+    ("2027-w04", "LI-oneplaybook", "2027-01-26", "09:01", "Three jobs, one playbook", "li-0126-playbook",
+     ["Takes Tue Jan 26 from LI-math (retired, HQ Dec 13). Deel and Google named untagged: IDs pending. SCHEDULE when the rolling window reaches it."]),
 ]
 FN = ["Founder story (Dec 10 brief, GROW): HQ's pick, Dec 13. Facts only from playbook §1's founder.ts lines; no result numbers. HQ checks every fact against founder.ts before loading."]
 for (w, p, d, t, ti, slug, n) in FOUNDER:
@@ -118,12 +120,15 @@ def specs_founder(entry):
 
 def record_founder(SPECS):
     by = {e["id"]: e for e in SPECS}
-    for i, new in (("2026-w52-LI-holidaynote", "LI-deel"), ("2026-w53-LI-ooo", "LI-google")):
+    for i, new in (("2026-w52-LI-holidaynote", "LI-deel"), ("2026-w53-LI-ooo", "LI-google"), ("2027-w03-LI-math", "LI-oneplaybook")):
         by[i]["status"] = "replaced"
         by[i]["notes"] += f"\nReplaced (Dec 13): the weekly Tuesday founder story ({new}, HQ's pick) takes this slot."
     t = by["2026-w48-IG-thanks-r2"]
     t["status"] = "approved"
     t["notes"] += "\nApproved by HQ as one image (Dec 13): p01_thanks_1_pink_holiday.png, its alt text, the caption without the swipe line. Goes in Wednesday's SCHEDULE."
+    by["2027-w03-LI-math"]["notes"] += "\nRetired by HQ (Dec 13): the price line is already in most launch-month posts. It can come back on a later non-Tuesday slot after launch if it still fits."
+    by["2026-w52-LI-deel"]["postedVia"] = "buffer"
+    by["2026-w52-LI-deel"]["notes"] += "\nScheduled by HQ on Dec 13 from schedule/2026-12-13-deel.json: Buffer post 6b1f1d815764005428a509bd, Tue Dec 22, 9:17 AM CT. HQ checked the facts against founder.ts. Deel's tag: if its page ID is verified before Sun Dec 20, HQ adds it by editing the post; otherwise it runs untagged."
     v = by["2027-w01-FB-varplan"]
     v["postedVia"] = "buffer"
     v["notes"] += "\nScheduled by HQ on Dec 13 from schedule/2026-12-13.json: Buffer post 6b1f1c2ebee0e9daae0936d1, Wed Jan 6, 9:17 AM CT."

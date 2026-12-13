@@ -35,7 +35,7 @@ For HQ's weekend batch (item 1). Status: **DRAFT for HQ**. Checked Dec 13: uncha
 | Fri Jan 22 | 📝 LI-45min | — | (in the post) |
 | Sun Jan 24 | P | — | — |
 | Mon Jan 25 | H | — | — |
-| Tue Jan 26 | 📝 LI-math (stays for now); 🆕 LI-deel drafted beside it for Philip (`phil-posts.md`) | — | Write one page for the job you want most |
+| Tue Jan 26 | ✅ LI-oneplaybook (founder story, HQ's pick Dec 13; LI-math retired; LI-deel moved to Tue Dec 22) | — | Write one page for the job you want most |
 | Wed Jan 27 | P | 🆕 LIP-finalround | Send a thank-you on the last final round you lost |
 | Thu Jan 28 | H | 🆕 LIP-noshow | Send the follow-up with two times |
 | Fri Jan 29 | 📝 LI-onejob | — | (in the post) |
