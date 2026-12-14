@@ -71,6 +71,8 @@ Day60 drafts first lines like this for each of the 4 people closest to the hire,
 
 Today, rewrite the first line of one message you haven't sent yet.
 
+Day60 is free to try.
+
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w51-LI-firstline
 
 #jobsearch #coldemail #careeradvice
@@ -235,7 +237,7 @@ Just started a sprint? Here's the whole first step, in four moves.
 3. Start with the hiring manager.
 4. Read the draft, make it sound like you, and send it.
 
-That's day 0. Day60 drafts the day-2 connection note and the day-7 follow-up when they're due, and you send every one. Free sprints end January 11. Start yours now and keep all 60 days. From January 11, a sprint is $179. Under $3 a day. Link in bio.
+That's day 0. Day60 drafts the day-2 connection note and the day-7 follow-up when they're due, and you send every one. Free to try, link in bio.
 
 Today: pick the job you'd start with and paste its link.
 
@@ -255,7 +257,7 @@ Pick the top bullet on your resume and ask: what changed because of my work? Rew
 
 Our free resume builder rewrites your bullets for one job, using only what your resume and your notes show. No new skill, number or title. If it isn't true, it isn't there. (The example on the card is illustrative.)
 
-Today: rewrite your top bullet as a result. Link in bio, or getday60.com/resume-builder.
+Today: rewrite your top bullet as a result. Free to try, link in bio, or getday60.com/resume-builder.
 
 #day60 #jobsearch #resume #resumetips #careertips
 ```
@@ -271,7 +273,7 @@ Add your email. Get a Word file.
 
 That's the last step in our free resume builder: your resume, tailored to one job, as a Word file you can edit and send. It's free, there's no account, and your resume isn't stored.
 
-Today: pick one job you want and make its version of your resume. Link in bio.
+Today: pick one job you want and make its version of your resume. Free to try, link in bio.
 
 #day60 #jobsearch #resume #resumetips #careertips
 ```
@@ -407,6 +409,7 @@ Day60's free resume builder rewrites bullets for one job, using only what the re
 
 Share this with someone who's looking.
 
+Day60 is free to try.
 Today: rewrite your top bullet as a result. Then find the 4 people closest to the hire for the job you want:
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-bullet
 
@@ -427,6 +430,7 @@ That's the last step in Day60's free resume builder: a resume tailored to one jo
 
 Share this with someone who's looking.
 
+Day60 is free to try.
 Today: make the version of your resume for one job you want. Then find the 4 people closest to that hire:
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-wordfile
 
@@ -475,6 +479,7 @@ If you or someone you know is writing to employers, a message to everyone lands 
 Share this with someone who's looking.
 
 Today: take one message that starts "Dear Hiring Team" and put a name on it.
+Day60 is free to try.
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-dearteam
 
 #jobsearch #day60 #careeradvice

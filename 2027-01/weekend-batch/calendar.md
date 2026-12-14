@@ -23,10 +23,10 @@ For HQ's weekend batch (item 1). Status: **DRAFT for HQ**. Checked Dec 13: uncha
 | Fri Jan 8 | ✅ LI-lastcall-phil, 8:37 AM (Philip's own, in Buffer; replaces LI-lastcall) | — | Start before Jan 11 |
 | Sun Jan 10 | ✅ LI-newlist (P), 11:38 AM | — | — |
 | **Mon Jan 11** | H | — (LIP-launch retired, Dec 14 pricing rule) | — |
-| **Tue Jan 12** | Ads & Launch's approved post (LI-charging retired, Dec 14 pricing rule) | — | (in the post) |
+| **Tue Jan 12** | 📝 LI-jan12, Ads & Launch's post, draft pending Philip (Dec 16) (LI-charging retired, Dec 14 pricing rule) | — | (in the post) |
 | **Wed Jan 13** | ✅ LI-daybefore (P, humor), 10:14 AM | 🆕 LIP-firsthour | Do the first two steps for one job |
 | **Thu Jan 14** | H | 🆕 LIP-notyet | Fix the one reason a send is waiting |
-| **Fri Jan 15** | LI-firstline, proposed (LI-buys retired, Dec 14 pricing rule) | — | (in the post) |
+| **Fri Jan 15** | ✅ LI-firstline (moved up from Feb 5; LI-buys retired, Dec 14 pricing rule) | — | (in the post) |
 | Sun Jan 17 | P | — | — |
 | Mon Jan 18 | H (MLK Day: keep it plain) | — | — |
 | Tue Jan 19 | 📝 LI-PH (Product Hunt; link once Philip sends it) | — | (in the post) |

@@ -320,3 +320,5 @@ Approved evergreen posts move up from February, each with its "free to try" line
   - To: `Day60 is free to try.`
 
 Still open after the fills: Instagram Wed Jan 13 and Facebook Fri Jan 15 (new value posts, drafted at Wednesday's top-up). LinkedIn Tue Jan 12 takes Ads & Launch's approved post (text in the private repo; HQ to pass it on). LinkedIn Fri Jan 15 takes LI-firstline.
+
+Applied Dec 14 (HQ approved), with one correction: the 60-day check dates IG5 and IG-firstjob by their run dates (Nov 14 and Nov 21), not the Nov 11 and Nov 15 marks Social first used, so IG5-r2 went to Wed Jan 13 and IG-firstjob-r2 to Wed Jan 20. Open for new value posts: Instagram Jan 11 and Jan 15, Facebook Jan 15.

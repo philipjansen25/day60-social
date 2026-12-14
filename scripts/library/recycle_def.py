@@ -21,7 +21,7 @@ It only runs when you click it, and it never reads LinkedIn.
 
 Free: search "Day60" in the Chrome Web Store.
 
-Today: open one job on a company's own careers page and give it one click. Link in bio.
+Today: open one job on a company's own careers page and give it one click. Free to try, link in bio.
 
 #day60 #jobsearch #jobsearchtips #careertips #networking"""),
  dict(orig="2026-w46-IG4", pid="IG4-r2", week="2026-w51", dir="2026-12/wk51", date="2026-12-14", time="20:21", day="Mon Dec 14", t="8:21 PM",
@@ -42,7 +42,7 @@ Today: find one message that got no reply and send the two-line nudge. Save this
 3. Start with the hiring manager.
 4. Read the draft, make it sound like you, and send it.
 
-That's day 0. Day60 drafts the day-2 connection note and the day-7 follow-up when they're due, and you send every one. Free sprints end January 11. Start yours now and keep all 60 days. From January 11, a sprint is $179. Under $3 a day. Link in bio.
+That's day 0. Day60 drafts the day-2 connection note and the day-7 follow-up when they're due, and you send every one. Free to try, link in bio.
 
 Today: pick the job you'd start with and paste its link.
 

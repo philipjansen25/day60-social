@@ -114,7 +114,7 @@ It only runs when you click it, and it never reads LinkedIn.
 
 Free: search "Day60" in the Chrome Web Store.
 
-Today: open one job on a company's own careers page and give it one click. Link in bio.
+Today: open one job on a company's own careers page and give it one click. Free to try, link in bio.
 
 #day60 #jobsearch #jobsearchtips #careertips #networking
 ```

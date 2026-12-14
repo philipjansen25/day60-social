@@ -653,6 +653,8 @@ from batch_dec13 import record_founder as _dec13_fs  # noqa: E402  founder stori
 _dec13_fs(SPECS)
 from batch_dec13 import record_pricing as _dec14_price  # noqa: E402  Philip's pricing rule, Dec 14
 _dec14_price(SPECS)
+from batch_dec13 import record_fills as _dec14_fill  # noqa: E402  slot fills for the retired January posts (HQ, Dec 14)
+_dec14_fill(SPECS)
 
 # Philip via HQ, Dec 2: every LinkedIn post tags every company it names (linkedin-company-ids.md).
 from tags import annotate as _annotate  # noqa: E402

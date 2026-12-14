@@ -22,7 +22,7 @@ def specs(entry, one):
         e["topic"] = "pipeline"
         assert "http" not in e["text"] and "Day60" not in e["text"], p
         out.append(e)
-    return out + specs_own(entry) + specs_founder(entry)
+    return out + specs_own(entry) + specs_founder(entry) + specs_jan12(entry)
 
 
 APPROVED = {"2027-w01-LI-newlist", "2027-w01-LI-daybefore"}  # HQ approved both as written, Dec 13
@@ -235,3 +235,33 @@ def record_pricing(SPECS):
         by[i]["status"] = "replaced"
         by[i]["notes"] += f"\nRetired Dec 14 (Philip's pricing rule, HQ approved): built around the paid switch ({why})."
     by["2027-w01-LI-lastcall-phil"]["notes"] += "\nBuffer's copy lost its Day60 tag when HQ moved the word on Dec 14 (HQ: fine as plain text)."
+
+
+# Dec 14 slot fills (HQ approved): approved February posts move up into the retired January slots, with "free to try".
+SLOT_FILLS = {"2026-w51-IG-bullet": "2027-01-07", "2026-w51-IG-wordfile": "2027-01-10", "2026-w46-IG5-r2": "2027-01-13",
+              "2026-w47-IG-firstjob-r2": "2027-01-20", "2026-w51-FB-wordfile": "2027-01-10", "2026-w51-FB-dearteam": "2027-01-11",
+              "2026-w51-FB-bullet": "2027-01-13", "2026-w51-LI-firstline": "2027-01-15"}
+FILL_KEEP = {"2026-w46-IG5-r2": [1, 2, 3, 4, 5], "2026-w47-IG-firstjob-r2": [1, 2, 3, 4, 5]}  # slide 6 dropped: the caption carries it
+JAN12 = ("2027-w02", "LI-jan12", "2027-01-12", "09:21", "Try it free on one job")
+NOTES_D13[f"{JAN12[0]}-{JAN12[1]}"] = LI_N + [
+    "Ads & Launch's post (day60 repo 17bd417), passed on by HQ Dec 14. DRAFT, pending Philip's review on Dec 16: HQ says when he approves or sends edits.",
+    "No link in the body and no hashtags; Ads & Launch's first comment (Philip by hand) is in posts.md. Buffer can't post a LinkedIn first comment.",
+    "Replaces LI-charging (retired Dec 14). Lookups-off wording in paragraph 3; HQ picks the lookups-on line on Fri Jan 8 if lookups are on."]
+LATER |= {f"{JAN12[0]}-{JAN12[1]}"}
+
+
+def specs_jan12(entry):
+    w, p, d, t, ti = JAN12
+    return [entry(w, p, channel="linkedin", date=d, time=t, title=ti, format="text", status="draft")]
+
+
+def record_fills(SPECS):
+    by = {e["id"]: e for e in SPECS}
+    for i, d in SLOT_FILLS.items():
+        e = by[i]
+        old = e["date"]
+        e["date"] = d
+        e["notes"] += f"\nMoved {old} -> {d} (Dec 14, HQ approved): fills a slot freed by Philip's pricing rule; now says free to try."
+        if i in FILL_KEEP:
+            e["files"] = [e["files"][k - 1] for k in FILL_KEEP[i]]
+            e["notes"] += "\nTrimmed to 5 slides (slide 6 dropped; the caption carries it)."
