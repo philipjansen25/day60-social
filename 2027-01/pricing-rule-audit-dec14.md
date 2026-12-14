@@ -289,3 +289,34 @@ How each post was changed (Social's picks; nothing applied until HQ says yes):
 - No change: pipeline or H lane: no Day60 in the post (lane rule).
 ### 2027-01-13 · LinkedIn · 2027-w01-LI-daybefore · library only
 - No change: pipeline or H lane: no Day60 in the post (lane rule).
+
+## Slot fills for the retired posts (Ads & Launch's flags, HQ Dec 14)
+
+Approved evergreen posts move up from February, each with its "free to try" line. All pass the 60-day no-repeat check by date (IG5-r2: IG5 ran Nov 11; IG-firstjob-r2: IG-firstjob ran Nov 15). The two 6-slide carousels get trimmed to 5 before they load.
+
+### 2026-w51-IG-bullet · 2027-02-03 → 2027-01-07 at 18:37
+- Change: `Today: rewrite your top bullet as a result. Link in bio, or getday60.com/resume-builder.`
+  - To: `Today: rewrite your top bullet as a result. Free to try, link in bio, or getday60.com/resume-builder.`
+### 2026-w51-IG-wordfile · 2027-02-04 → 2027-01-10 at 12:14
+- Change: `Today: pick one job you want and make its version of your resume. Link in bio.`
+  - To: `Today: pick one job you want and make its version of your resume. Free to try, link in bio.`
+### 2026-w46-IG5-r2 · 2027-02-06 → 2027-01-11 at 07:04
+- Change: `Today: open one job on a company's own careers page and give it one click. Link in bio.`
+  - To: `Today: open one job on a company's own careers page and give it one click. Free to try, link in bio.`
+### 2026-w47-IG-firstjob-r2 · 2027-02-05 → 2027-01-15 at 07:23
+- Change: `That's day 0. Day60 drafts the day-2 connection note and the day-7 follow-up when they're due, and you send every one. Free sprints end January 11. Start yours now and keep all 60 days. From January 11, a sprint is $179. Under $3 a day. Link in bio.`
+  - To: `That's day 0. Day60 drafts the day-2 connection note and the day-7 follow-up when they're due, and you send every one. Free to try, link in bio.`
+### 2026-w51-FB-wordfile · 2027-02-04 → 2027-01-10 at 08:32
+- Add, on its own line just above the /try link:
+  - To: `Day60 is free to try.`
+### 2026-w51-FB-dearteam · 2027-02-05 → 2027-01-11 at 21:26
+- Add, on its own line just above the /try link:
+  - To: `Day60 is free to try.`
+### 2026-w51-FB-bullet · 2027-02-03 → 2027-01-13 at 08:34
+- Add, on its own line just above the /try link:
+  - To: `Day60 is free to try.`
+### 2026-w51-LI-firstline · 2027-02-05 → 2027-01-15 at 12:54
+- Add, on its own line just above the /try link:
+  - To: `Day60 is free to try.`
+
+Still open after the fills: Instagram Wed Jan 13 and Facebook Fri Jan 15 (new value posts, drafted at Wednesday's top-up). LinkedIn Tue Jan 12 takes Ads & Launch's approved post (text in the private repo; HQ to pass it on). LinkedIn Fri Jan 15 takes LI-firstline.
