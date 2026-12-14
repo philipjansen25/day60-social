@@ -28,7 +28,7 @@ Cut anything that's about you in general, and keep three lines:
 2. One line of proof
 3. One clear question
 
-Day60 drafts a short note to each of the 4 people closest to the hire, and Tick checks every draft. You send every message. Link in bio.
+Day60 drafts a short note to each of the 4 people closest to the hire, and Tick checks every draft. You send every message. Free to try, link in bio.
 
 Today: cut your next message to three lines and send it. One message today beats a perfect one next week.
 
@@ -89,6 +89,8 @@ At ClickUp, I went on to found the sales development team and help grow it from 
 Day60 is that playbook as a 60-day sprint. It helps you identify the four people for each job and drafts a first note to each. You make it yours and send it.
 
 Today: pick one job and write down who the four people are.
+
+Day60 is free to try.
 
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0126-playbook
 

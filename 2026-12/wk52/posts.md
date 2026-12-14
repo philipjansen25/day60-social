@@ -29,7 +29,7 @@ Three people in your job search worth thanking:
 
 Keep it short, name one specific thing, and ask for nothing.
 
-Next week, back to one job and one message. Paste a job link. Get your 4 people. Link in bio.
+Next week, back to one job and one message. Paste a job link. Get your 4 people. Free to try, link in bio.
 
 Today: pick one of the three and send your thank-you before the holidays.
 
@@ -112,6 +112,8 @@ Sales development habits that also work at holiday parties:
 A job search works the same way. A short, specific question to the right person gets further than a long pitch to everyone.
 
 I built Day60 around that idea.
+
+Day60 is free to try.
 
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w52-LI-party
 
@@ -203,7 +205,7 @@ The free resume builder shows what this job wants and flags the keywords you can
 
 Today: pick one job and underline three phrases in the posting that are true for you.
 
-The resume builder is at getday60.com/resume-builder. Link in bio.
+The resume builder is at getday60.com/resume-builder. Free to try, link in bio.
 
 #day60 #jobsearch #resumetips #careertips #jobsearchtips
 ```
@@ -229,7 +231,7 @@ Send to the person who decides and let it rest over the holidays. Serves one hir
 
 Today: write the three lines for one job you want in January.
 
-Day60 drafts a short first note to each of the 4 people closest to the hire. You send it. Link in bio.
+Day60 drafts a short first note to each of the 4 people closest to the hire. You send it. Free to try, link in bio.
 
 #day60 #jobsearch #jobsearchtips #careertips #networking
 ```
@@ -252,7 +254,7 @@ One introduction is a gift they can actually use.
 
 Today: think of one person you could introduce someone to in January.
 
-Send this to someone who's helping a friend look. Link in bio.
+Send this to someone who's helping a friend look. Free to try, link in bio.
 
 #day60 #jobsearch #careertips #networking #holidays
 ```
@@ -267,7 +269,7 @@ Send this to someone who's helping a friend look. Link in bio.
 ```
 Merry Christmas from Tick and Phil at Day60.
 
-Today's only task: rest. The notes can wait until next week. When you're ready: Link in bio.
+Today's only task: rest. The notes can wait until next week. When you're ready: Free to try, link in bio.
 
 #day60 #merrychristmas #jobsearch #careertips #networking
 ```
@@ -289,7 +291,7 @@ Three lines. One problem their team has, one line of proof, one easy question. N
 
 Today: pick one job you applied to and find the hiring manager's name.
 
-Paste a job link. Get your 4 people. Link in bio.
+Paste a job link. Get your 4 people. Free to try, link in bio.
 
 #day60 #jobsearch #jobsearchtips #careertips #networking
 ```
@@ -313,7 +315,7 @@ Three notes to the people who decide is a strong first week.
 
 Today: write down your three jobs.
 
-Paste a job link. Get your 4 people. Free sprints end January 11. Start yours now and keep all 60 days. From January 11, a sprint is $179. Under $3 a day. Link in bio.
+Paste a job link. Get your 4 people. Free to try, link in bio.
 
 #day60 #jobsearch #jobsearchtips #careertips #newyear
 ```
@@ -337,6 +339,7 @@ The resume builder: https://getday60.com/resume-builder?utm_source=facebook&utm_
 Share this with someone who's looking.
 
 Today: underline three phrases in one posting that are true for you.
+Day60 is free to try.
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w52-FB-postingwords
 
 #jobsearch #day60 #resumetips
@@ -361,6 +364,7 @@ Keep it short, name one specific thing, and ask for nothing.
 Share this with someone who's looking.
 
 Today: pick one and send your thank-you.
+Day60 is free to try.
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w52-FB-thanks-holiday
 
 #jobsearch #day60 #holidays
@@ -385,6 +389,7 @@ One introduction is a gift they can actually use.
 Share this with someone who's looking.
 
 Today: think of one person you could introduce someone to in January.
+Day60 is free to try.
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w52-FB-table
 
 #jobsearch #day60 #holidays
@@ -412,6 +417,7 @@ If you're looking, or helping someone who is, send it to the person who decides 
 Share this with someone who's looking.
 
 Today: write the three lines for one job you want in January.
+Day60 is free to try.
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w52-FB-recipe
 
 #jobsearch #day60 #holidays
@@ -427,7 +433,7 @@ Merry Christmas from Tick and Phil at Day60.
 
 Whatever this year looked like for you and your family, we hope today is a good one. Today's only task: rest.
 
-When you're ready in January:
+Day60 is free to try when you're ready in January:
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w52-FB-christmas
 
 #jobsearch #day60 #merrychristmas
@@ -453,8 +459,7 @@ Three notes to the people who decide is a strong first week.
 
 Share this with someone who's looking.
 
-Free sprints end January 11. Start yours now and keep all 60 days.
-From January 11, a sprint is $179. Under $3 a day.
+Day60 is free to try.
 Find the 4 people for one job:
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w52-FB-threejobs
 
@@ -479,6 +484,7 @@ If you're looking, or helping someone who is, that's the swap worth making in Ja
 Share this with someone who's looking.
 
 Today: pick one job you applied to and find the hiring manager's name.
+Day60 is free to try.
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w52-FB-returns
 
 #jobsearch #day60 #jobhunting
@@ -542,6 +548,8 @@ Then three lines to each: their problem, one line of proof, one question.
 That's the page we built Day60 on. It finds the four people for one job and drafts a first note to each. You make it yours and send it.
 
 Today: write that page for the one job you want most.
+
+Day60 is free to try.
 
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-1222-playbook
 

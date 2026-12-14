@@ -651,6 +651,8 @@ from batch_dec13 import record_own as _dec13_own  # noqa: E402  Philip's own Buf
 _dec13_own(SPECS)
 from batch_dec13 import record_founder as _dec13_fs  # noqa: E402  founder stories Dec 22 and 29; FB-varplan's Buffer ID (HQ, Dec 13)
 _dec13_fs(SPECS)
+from batch_dec13 import record_pricing as _dec14_price  # noqa: E402  Philip's pricing rule, Dec 14
+_dec14_price(SPECS)
 
 # Philip via HQ, Dec 2: every LinkedIn post tags every company it names (linkedin-company-ids.md).
 from tags import annotate as _annotate  # noqa: E402

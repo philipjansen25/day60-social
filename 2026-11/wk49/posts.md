@@ -547,7 +547,7 @@ Day60's free resume builder reads the job, then asks you about your work. Answer
 
 You read every line, then download a Word file or copy the text. Day60 keeps none of it.
 
-Today: paste one job you want and answer three of its questions. Free. Link in bio, or type getday60.com/resume-builder
+Today: paste one job you want and answer three of its questions. Free to try, link in bio, or type getday60.com/resume-builder
 
 #day60 #jobsearch #resume #resumetips #careeradvice
 ```
@@ -618,7 +618,7 @@ Share this with someone who's looking.
 Try it on one job, free:
 https://getday60.com/resume-builder?utm_source=facebook&utm_medium=social&utm_campaign=2026-w49-FB-stronger
 
-Then see the four people behind that job:
+Then see the four people behind that job. Day60 is free to try:
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w49-FB-stronger
 
 #jobsearch #day60 #resume

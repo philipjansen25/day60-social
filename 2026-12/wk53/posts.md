@@ -244,7 +244,7 @@ If the reply names a colleague who's covering, that's a new name worth knowing.
 
 Today: check your inbox for an out-of-office reply and put its follow-up date in your calendar.
 
-Day60 tells you when each follow-up is due. You send it. Link in bio.
+Day60 tells you when each follow-up is due. You send it. Free to try, link in bio.
 
 #day60 #jobsearch #jobsearchtips #careertips #networking
 ```
@@ -270,7 +270,7 @@ Write the answer down. It's the best material you'll have for your thank-you not
 
 Today: write one question for your next interview, or the next one you hope to get.
 
-Day60 finds the 4 people closest to the hire for one job. Free sprints end January 11. Start yours now and keep all 60 days. From January 11, a sprint is $179. Under $3 a day. Link in bio.
+Day60 finds the 4 people closest to the hire for one job. Free to try, link in bio.
 
 #day60 #jobsearch #interviewtips #careertips #jobsearchtips
 ```
@@ -297,7 +297,7 @@ These three become your strongest resume bullets and your best interview stories
 
 Today: open your notes app and write the first one.
 
-When you're ready to point it at a job, Day60 starts with one job link. Link in bio.
+When you're ready to point it at a job, Day60 starts with one job link. Free to try, link in bio.
 
 #day60 #jobsearch #resumetips #careertips #jobsearchtips
 ```
@@ -317,7 +317,7 @@ If this year's search was a long one, you don't need a big plan tonight. You nee
 
 Monday is soon enough for the small version: one job you'd say yes to, one person who decides, one short note.
 
-Happy New Year from Tick and everyone at Day60. Link in bio.
+Happy New Year from Tick and everyone at Day60. Free to try, link in bio.
 
 #day60 #jobsearch #newyear #careertips #networking
 ```
@@ -335,7 +335,7 @@ Rest today. The postings will still be there on Monday, and so will the people w
 
 If you want one small thing for this weekend: write down the one job you'd most like to hear back from. That's where Monday starts.
 
-From Tick and everyone at Day60. Link in bio.
+From Tick and everyone at Day60. Free to try, link in bio.
 
 #day60 #newyear #jobsearch #careertips #networking
 ```
@@ -361,7 +361,7 @@ Five good jobs beat fifty applications you don't remember sending.
 
 Today: write the list. Just the list.
 
-Paste one job link and Day60 shows you the 4 people closest to the hire. Free sprints end January 11. Start yours now and keep all 60 days. From January 11, a sprint is $179. Under $3 a day. Link in bio.
+Paste one job link and Day60 shows you the 4 people closest to the hire. Free to try, link in bio.
 
 #day60 #jobsearch #jobsearchtips #careertips #networking
 ```
@@ -381,7 +381,7 @@ Our free resume builder works the same way. It uses only what your resume and no
 
 Today: read your resume out loud once. Any line you wouldn't say to a hiring manager, rewrite it.
 
-Free, no account, at getday60.com/resume-builder. Or start a free sprint: link in bio.
+Free, no account, at getday60.com/resume-builder. Day60 is free to try: link in bio.
 
 #day60 #jobsearch #resumetips #careertips #jobsearchtips
 ```
@@ -407,8 +407,7 @@ Those three notes become the strongest resume bullets and the best interview sto
 Share this with someone who's looking.
 
 Today: write the first one.
-Free sprints end January 11. Start yours now and keep all 60 days.
-From January 11, a sprint is $179. Under $3 a day.
+Day60 is free to try.
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w53-FB-yearlist
 
 #jobsearch #day60 #resumetips
@@ -430,6 +429,7 @@ Don't resend. Write down the return date, then follow up the day after, in two l
 Share this with someone who's looking.
 
 Today: check for an out-of-office reply and put its follow-up date in your calendar.
+Day60 is free to try.
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w53-FB-ooo
 
 #jobsearch #day60 #jobhunting
@@ -452,7 +452,7 @@ Monday is soon enough for the small version: one job, one person who decides, on
 
 Share this with someone who's looking.
 
-Happy New Year from Day60. When Monday comes, start here:
+Happy New Year from Day60. It's free to try when Monday comes:
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w53-FB-lastcall
 
 #jobsearch #day60 #newyear
@@ -473,6 +473,7 @@ One small thing for the long weekend, if you want it: write down the one job you
 
 Share this with someone who's looking.
 
+Day60 is free to try.
 From all of us at Day60:
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w53-FB-newyear
 
@@ -499,6 +500,7 @@ Five good jobs beat fifty applications nobody remembers sending.
 
 Share this with someone who's looking.
 
+Day60 is free to try.
 Find the 4 people for one job:
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w53-FB-five
 
@@ -521,6 +523,7 @@ Our free resume builder works the same way: it uses only what your resume and no
 Share this with someone who's looking.
 
 Today: read your resume out loud once.
+Day60 is free to try.
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w53-FB-readline
 
 #jobsearch #day60 #resumetips
@@ -548,8 +551,7 @@ Write the answer down. It's the best material for the thank-you note and the nex
 Share this with someone who's looking.
 
 Today: write one question for the next interview.
-Free sprints end January 11. Start yours now and keep all 60 days.
-From January 11, a sprint is $179. Under $3 a day.
+Day60 is free to try.
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w53-FB-question
 
 #jobsearch #day60 #interviewtips
@@ -578,6 +580,8 @@ Their answer will make your note to the hiring manager sharper than anything in 
 That's why Day60 helps you identify four people for every job, not one, and drafts a first note to each. You make it yours and send it.
 
 Today: find one person already on the team you want, and write down the one question you'd ask them.
+
+Day60 is free to try.
 
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-1229-partner
 

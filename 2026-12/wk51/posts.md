@@ -209,7 +209,7 @@ Day 0, day 2, day 7. Then stop.
 
 Send one message and give up, and you miss the people who were only busy. Send ten, and you get muted. Three touches is the middle ground: a first note about their problem, a two-line nudge with something new, and a kind last word.
 
-Day60 caps it at 3 touches per person and tells you when each follow-up is due. You send every one. Link in bio to try one job free.
+Day60 caps it at 3 touches per person and tells you when each follow-up is due. You send every one. Free to try, link in bio.
 
 Today: find one message that got no reply and send the two-line nudge. Save this for the next one.
 
@@ -291,7 +291,7 @@ A message to everyone lands with no one. Find the hiring manager's name and writ
 
 Today: take one message that starts "Dear Hiring Team" and put a name on it.
 
-Day60 finds the 4 people closest to the hire, names included. Link in bio.
+Day60 finds the 4 people closest to the hire, names included. Free to try, link in bio.
 
 #day60 #jobsearch #careeradvice #networkingtips #coverletter
 ```
@@ -312,7 +312,7 @@ The person you're writing to may well read it between meetings, on that same sma
 
 Today: open your next draft on your phone and cut until it fits on one screen.
 
-Day60 drafts short first notes to the 4 people closest to the hire. You make them yours. Free sprints end January 11. Start yours now and keep all 60 days. From January 11, a sprint is $179. Under $3 a day. Link in bio.
+Day60 drafts short first notes to the 4 people closest to the hire. You make them yours. Free to try, link in bio.
 
 #day60 #jobsearch #careeradvice #networkingtips #coverletter
 ```
@@ -333,7 +333,7 @@ He isn't asking for much. Your next message can tick all three: a few lines abou
 
 Today: read your last unanswered message and check it against the list.
 
-Happy holidays from Day60. Link in bio.
+Happy holidays from Day60. Free to try, link in bio.
 
 #day60 #jobsearch #careertips #networkingtips #networking
 ```
@@ -359,6 +359,7 @@ That's day 0. Day60 drafts the day-2 connection note and the day-7 follow-up whe
 Share this with someone who's looking.
 
 Today: pick the job you'd start with and paste its link.
+Day60 is free to try.
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-firstjob
 
 #jobsearch #day60 #jobsearchtips
@@ -384,8 +385,7 @@ Three touches is persistence. Ten is spam. Day60 caps it at 3 per person and tel
 Share this with someone who's looking.
 
 Today: find one message that got no reply and send the two-line nudge.
-Free sprints end January 11. Start yours now and keep all 60 days.
-From January 11, a sprint is $179. Under $3 a day.
+Day60 is free to try.
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=fb-1215-touches
 
 #jobsearch #day60 #careeradvice
@@ -452,6 +452,7 @@ Happy holidays from Day60.
 Share this with someone who's looking.
 
 Today: read your last unanswered message and check it against the list.
+Day60 is free to try.
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-wishlist
 
 #jobsearch #day60 #careeradvice
@@ -495,8 +496,7 @@ Before you send a first message to an employer, read it on your phone. If you ha
 Share this with someone who's looking.
 
 Today: open your next draft on your phone and cut until it fits on one screen.
-Free sprints end January 11. Start yours now and keep all 60 days.
-From January 11, a sprint is $179. Under $3 a day.
+Day60 is free to try.
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w51-FB-phonetest
 
 #jobsearch #day60 #careeradvice
@@ -539,8 +539,7 @@ Follow up once.
 
 The 4 people are the ones closest to the hire: the hiring manager, their boss, an internal champion and the recruiter. The portal isn't going away, so apply. Then do the part it can't do, and reach the people who decide. That's the part I built Day60 around.
 
-Free sprints end January 11. Start yours now and keep all 60 days.
-From January 11, a sprint is $179. Under $3 a day.
+Day60 is free to try.
 
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=2026-w51-LI-thennow
 
@@ -652,6 +651,7 @@ Any company's newest blog post works the same way.
 Share this with someone who's looking.
 
 Today: pick one company you want to work for and read the newest post on its own blog.
+Day60 is free to try.
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-hook&utm_content=fb-1214-gong
 
 #jobsearch #day60 #networking
@@ -671,7 +671,7 @@ Our free guide starts like this: “Find the hiring manager for a job from the p
 
 Today: open one job you want and find who would be your boss. The guide is free, no account.
 
-Day60 finds the 4 people closest to the hire for one job. Link in bio.
+Day60 finds the 4 people closest to the hire for one job. Free to try, link in bio.
 
 #day60 #jobsearch #jobsearchtips #careertips #networking
 ```
@@ -693,6 +693,7 @@ Share this with someone who's looking.
 The guide: https://getday60.com/guides/how-to-find-the-hiring-manager?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51&utm_content=fb-1216-guide
 
 Today: open one job you want and find its hiring manager.
+Day60 is free to try.
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-guide&utm_content=fb-1216-guide
 
 #jobsearch #day60 #careeradvice
@@ -721,7 +722,7 @@ The recruiter: the role, and when you're free.
 
 Save this for your next application.
 
-Day60 finds the 4 people for one job and drafts a note to each. You send every message. Link in bio.
+Day60 finds the 4 people for one job and drafts a note to each. You send every message. Free to try, link in bio.
 
 #day60 #jobsearch #jobsearchtips #careertips #networking
 ```
@@ -749,6 +750,7 @@ The recruiter: the role, and when you're free.
 Share this with someone who's looking.
 
 Today: pick one job and write the first of the four notes.
+Day60 is free to try.
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-varemail&utm_content=fb-1217-email
 
 #jobsearch #day60 #networking
@@ -768,7 +770,7 @@ For one job, Day60 lays out the 4 people closest to the hire. Circled: the hirin
 
 Each of the four gets a short note in your voice. You send every message.
 
-Today: pick one job and find its hiring manager. Link in bio.
+Today: pick one job and find its hiring manager. Free to try, link in bio.
 
 #day60 #jobsearch #jobsearchtips #careertips #networking
 ```
@@ -790,6 +792,7 @@ Each of the four gets a short note in your voice. You send every message.
 Share this with someone who's looking.
 
 Today: pick one job and find its hiring manager.
+Day60 is free to try.
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-demo&utm_content=fb-1219-demo
 
 #jobsearch #day60 #networking

@@ -29,7 +29,7 @@ Today: open one job on a company's own careers page and give it one click. Link 
 
 Send one message and give up, and you miss the people who were only busy. Send ten, and you get muted. Three touches is the middle ground: a first note about their problem, a two-line nudge with something new, and a kind last word.
 
-Day60 caps it at 3 touches per person and tells you when each follow-up is due. You send every one. Link in bio to try one job free.
+Day60 caps it at 3 touches per person and tells you when each follow-up is due. You send every one. Free to try, link in bio.
 
 Today: find one message that got no reply and send the two-line nudge. Save this for the next one.
 
@@ -57,7 +57,7 @@ Three people in your job search worth thanking:
 
 Keep it short, name one specific thing, and ask for nothing.
 
-Next week, back to one job and one message. Paste a job link. Get your 4 people. Link in bio.
+Next week, back to one job and one message. Paste a job link. Get your 4 people. Free to try, link in bio.
 
 Today: pick one of the three and send your thank-you before the holidays.
 
@@ -123,7 +123,7 @@ Swipe to see Day60's free resume builder at work on an invented resume and job. 
 
 Read every line, then give your email and get a Word file. No account needed, and it doesn't store your resume.
 
-It's at getday60.com/resume-builder, or tap the link in bio and choose Free tools.
+It's at getday60.com/resume-builder, or tap the link in bio and choose Free tools. Day60 itself is free to try.
 
 Today: pick the one job you want most and tailor your resume to it.
 
@@ -145,7 +145,7 @@ Today: paste one job link and see your 4 people.
 2. Find it on the company's own careers page. Saw it on LinkedIn? Look for the same job on their site.
 3. Paste that one link into Day60 and see the 4 people closest to the hire.
 
-Then send one message. Day60 drafts it in your voice, and you send it. Link in bio.
+Then send one message. Day60 drafts it in your voice, and you send it. Free to try, link in bio.
 
 Today: do step 1, and only step 1.
 
@@ -158,7 +158,7 @@ Cut anything that's about you in general, and keep three lines:
 2. One line of proof
 3. One clear question
 
-Day60 drafts a short note to each of the 4 people closest to the hire, and Tick checks every draft. You send every message. Link in bio.
+Day60 drafts a short note to each of the 4 people closest to the hire, and Tick checks every draft. You send every message. Free to try, link in bio.
 
 Today: cut your next message to three lines and send it. One message today beats a perfect one next week.
 

@@ -28,7 +28,7 @@ You don't need 50 jobs to start. You need one.
 2. Find it on the company's own careers page. Saw it on LinkedIn? Look for the same job on their site.
 3. Paste that one link into Day60 and see the 4 people closest to the hire.
 
-Then send one message. Day60 drafts it in your voice, and you send it. Link in bio.
+Then send one message. Day60 drafts it in your voice, and you send it. Free to try, link in bio.
 
 Today: do step 1, and only step 1.
 
@@ -78,14 +78,14 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 ```
 Before you pay for any job-search tool, make it prove itself on one job.
 
-That's how Day60 works now. One job is free, with no card. Paste a real job link and see what you get: the four people closest to the hire, a verified work email when Day60 can find one, and a short note to each in your voice.
+Day60 is free to try on one job, with no card. Paste a real job link and see what you get: the four people closest to the hire, a verified work email when Day60 can find one, and a short note to each in your voice.
 
 Then judge it.
 Did it find the right people?
 Does the note sound like you?
 Would you send it?
 
-If yes, a sprint is $179 for 60 days. Under $3 a day. If no, close the tab.
+If yes, keep going for less than $3 a day. If no, close the tab.
 
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=2027-w03-LI-onejob
 

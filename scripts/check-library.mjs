@@ -357,6 +357,22 @@ for (const p of toPost) {
   if (!['linkedin', 'linkedin-page'].includes(p.channel) || p.date <= '2026-12-14') continue;
   if (bodyEnd(p.text).endsWith('?')) err(p.id, `LinkedIn body ends on a question: "${bodyEnd(p.text).split('\n').pop().slice(-80)}" (Philip, Dec 14: end on a strong statement or pure value)`);
 }
+// Free to try, no pricing-change posts (Philip, Dec 14, via HQ; Social's picks approved by HQ the same day): every Day60
+// post says "free to try"; no "Free sprints end"; no "$3 a day" or "$179" before Jan 11; from Jan 11 at most one
+// passing "$3 a day". Pipeline and H posts and greetings with no link or product line are exempt. Checked through
+// Jan 31 (the audited span); extend END when later posts get the same lines before they load.
+const PRICE_END = '2027-01-31';
+for (const p of toPost) {
+  if (!['linkedin', 'linkedin-page', 'facebook', 'instagram'].includes(p.channel) || p.date <= '2026-12-14' || p.date > PRICE_END) continue;
+  if (p.topic !== 'day60') continue;
+  const t = p.text ?? '';
+  const greeting = /no link/i.test(p.notes ?? '') && !/link in bio/i.test(t) && !t.includes('/try');
+  if (!greeting && !/free to try/i.test(t)) err(p.id, 'Day60 post without "free to try" (Philip, Dec 14)');
+  if (/free sprints end/i.test(t)) err(p.id, '"Free sprints end": no pricing-change lines (Philip, Dec 14)');
+  const per = (t.match(/\$\s?3 a day/gi) ?? []).length;
+  if (p.date < '2027-01-11' && (per || /\$179/.test(t))) err(p.id, 'price before Jan 11 (Philip, Dec 14: no "$3 a day" or "$179" in free mode)');
+  if (per > 1) err(p.id, '"$3 a day" more than once: one passing mention at most (Philip, Dec 14)');
+}
 // No repeats (HQ, Dec 13, standing): never the same post text, or the same carousel, on the same channel within 60 days.
 // A post counts once it has run or is set to run (posted or approved, or a draft still to post); a replaced one never ran.
 // Same art: the two posts share at least half of the smaller one's files (one shared file for single images).

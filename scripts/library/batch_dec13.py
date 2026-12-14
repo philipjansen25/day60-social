@@ -133,3 +133,105 @@ def record_founder(SPECS):
     v = by["2027-w01-FB-varplan"]
     v["postedVia"] = "buffer"
     v["notes"] += "\nScheduled by HQ on Dec 13 from schedule/2026-12-13.json: Buffer post 6b1f1c2ebee0e9daae0936d1, Wed Jan 6, 9:17 AM CT."
+
+
+# Pricing rule (Philip, Dec 14, via HQ): free to try in every Day60 post, no pricing-change posts. HQ approved Social's audit
+# (2027-01/pricing-rule-audit-dec14.md) on Dec 14; HQ made the 18 Buffer edits, Social the library ones.
+PRICING_EDITED = [
+    "2026-w46-IG4-r2",
+    "2026-w47-IG-onejob-r2",
+    "2026-w47-IG-redpen-r2",
+    "2026-w47-IG-resume-r2",
+    "2026-w48-IG-thanks-r2",
+    "2026-w49-FB-PH",
+    "2026-w49-FB-stronger",
+    "2026-w49-IG-PH",
+    "2026-w49-IG-stronger",
+    "2026-w49-LI-PH",
+    "2026-w51-FB-demo",
+    "2026-w51-FB-firstjob",
+    "2026-w51-FB-guide",
+    "2026-w51-FB-hook",
+    "2026-w51-FB-phonetest",
+    "2026-w51-FB-touches",
+    "2026-w51-FB-varemail",
+    "2026-w51-FB-wishlist",
+    "2026-w51-IG-dearteam",
+    "2026-w51-IG-demo",
+    "2026-w51-IG-guide",
+    "2026-w51-IG-phonetest",
+    "2026-w51-IG-varemail",
+    "2026-w51-IG-wishlist",
+    "2026-w51-LI-thennow",
+    "2026-w52-FB-christmas",
+    "2026-w52-FB-postingwords",
+    "2026-w52-FB-recipe",
+    "2026-w52-FB-returns",
+    "2026-w52-FB-table",
+    "2026-w52-FB-thanks-holiday",
+    "2026-w52-FB-threejobs",
+    "2026-w52-IG-christmas",
+    "2026-w52-IG-postingwords",
+    "2026-w52-IG-recipe",
+    "2026-w52-IG-returns",
+    "2026-w52-IG-table",
+    "2026-w52-IG-threejobs",
+    "2026-w52-LI-deel",
+    "2026-w52-LI-party",
+    "2026-w53-FB-five",
+    "2026-w53-FB-lastcall",
+    "2026-w53-FB-newyear",
+    "2026-w53-FB-ooo",
+    "2026-w53-FB-question",
+    "2026-w53-FB-readline",
+    "2026-w53-FB-yearlist",
+    "2026-w53-IG-five",
+    "2026-w53-IG-lastcall",
+    "2026-w53-IG-newyear",
+    "2026-w53-IG-ooo",
+    "2026-w53-IG-question",
+    "2026-w53-IG-readline",
+    "2026-w53-IG-yearlist",
+    "2026-w53-LI-google",
+    "2027-w01-FB-instead",
+    "2027-w01-FB-varplan",
+    "2027-w01-IG-instead",
+    "2027-w01-IG-varplan",
+    "2027-w01-LI-27of39",
+    "2027-w01-LI-lastcall-phil",
+    "2027-w01-LI-varemail",
+    "2027-w01-LIP-askonce",
+    "2027-w01-LIP-finalround",
+    "2027-w01-LIP-firsthour",
+    "2027-w01-LIP-ghosted",
+    "2027-w01-LIP-noreply",
+    "2027-w01-LIP-noshow",
+    "2027-w01-LIP-notyet",
+    "2027-w01-LIP-switch",
+    "2027-w02-LI-45min",
+    "2027-w03-LI-onejob",
+    "2027-w04-LI-oneplaybook"
+]
+PRICING_RETIRED = {
+    "2027-w01-FB-startfree": "\"Free sprints end January 11\" post",
+    "2027-w01-IG-startfree": "\"Free sprints end January 11\" post",
+    "2027-w01-FB-buys": "\"What under $3 a day buys\"",
+    "2027-w01-IG-buys": "\"What under $3 a day buys\"",
+    "2027-w01-LIP-launch": "\"Starting today, a Day60 sprint is $179\" (page draft)",
+    "2027-w01-LI-charging": "\"As of January 11, a Day60 sprint is $179\"",
+    "2027-w01-FB-reel": "\"What under $3 a day buys, in 18 seconds\" (Reel)",
+    "2027-w01-IG-reel": "\"What under $3 a day buys, in 18 seconds\" (Reel)",
+    "2027-w01-FB-45min": "\"Under 45 minutes a day. Under $3 a day.\" with $179 on the slides",
+    "2027-w01-IG-45min": "\"Under 45 minutes a day. Under $3 a day.\" with $179 on the slides",
+    "2027-w01-LI-buys": "\"What under $3 a day buys\""
+}
+
+
+def record_pricing(SPECS):
+    by = {e["id"]: e for e in SPECS}
+    for i in PRICING_EDITED:
+        by[i]["notes"] += "\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit)."
+    for i, why in PRICING_RETIRED.items():
+        by[i]["status"] = "replaced"
+        by[i]["notes"] += f"\nRetired Dec 14 (Philip's pricing rule, HQ approved): built around the paid switch ({why})."
+    by["2027-w01-LI-lastcall-phil"]["notes"] += "\nBuffer's copy lost its Day60 tag when HQ moved the word on Dec 14 (HQ: fine as plain text)."

@@ -54,7 +54,7 @@ Swipe to see Day60's free resume builder at work on an invented resume and job. 
 
 Read every line, then give your email and get a Word file. No account needed, and it doesn't store your resume.
 
-It's at getday60.com/resume-builder, or tap the link in bio and choose Free tools.
+It's at getday60.com/resume-builder, or tap the link in bio and choose Free tools. Day60 itself is free to try.
 
 Today: pick the one job you want most and tailor your resume to it.
 
@@ -340,10 +340,7 @@ Every line on the left is about you. Every line on the right is about them.
 
 Save this, then rewrite one note today.
 
-Day60 finds the 4 people closest to the hire and drafts a short note to each in your voice. Tick checks every draft. You send every message. Link in bio.
-
-Free sprints end January 11. Start yours now and keep all 60 days.
-From January 11, a sprint is $179. Under $3 a day.
+Day60 finds the 4 people closest to the hire and drafts a short note to each in your voice. Tick checks every draft. You send every message. Free to try, link in bio.
 
 #day60 #jobsearch #jobsearchtips #careertips #networking
 ```
@@ -364,8 +361,7 @@ Every line on the left is about you. Every line on the right is about them.
 
 Share this with someone who's looking.
 
-Free sprints end January 11. Start yours now and keep all 60 days.
-From January 11, a sprint is $179. Under $3 a day.
+Day60 is free to try.
 
 Find the 4 people for one job:
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2027-w01-FB-instead
@@ -450,8 +446,7 @@ That's the method I used to land jobs at ClickUp, Deel and Google, and it's what
 
 Being good at the work still matters most. This just gets the right people to see it.
 
-Free sprints end January 11. Start yours now and keep all 60 days.
-From January 11, a sprint is $179. Under $3 a day.
+Day60 is free to try.
 
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0105-email
 
@@ -476,10 +471,7 @@ You don't need 13 pages. Three lines about their team will do: one thing they're
 
 Today: pick one job you want and write down one problem that team is probably trying to solve.
 
-Day60 finds the 4 people closest to the hire and drafts a short note to each. You send every message. Link in bio.
-
-Free sprints end January 11. Start yours now and keep all 60 days.
-From January 11, a sprint is $179. Under $3 a day.
+Day60 finds the 4 people closest to the hire and drafts a short note to each. You send every message. Free to try, link in bio.
 
 #day60 #jobsearch #jobsearchtips #careertips #networking
 ```
@@ -504,8 +496,7 @@ You don't need 13 pages. Three lines about their team will do: one thing they're
 Share this with someone who's looking.
 
 Today: pick one job you want and write down one problem that team is probably trying to solve.
-Free sprints end January 11. Start yours now and keep all 60 days.
-From January 11, a sprint is $179. Under $3 a day.
+Day60 is free to try.
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=fb-0106-plan
 
 #jobsearch #day60 #careeradvice
@@ -594,8 +585,7 @@ Send it once. If a week passes with no answer, let it go and keep the rest of yo
 
 Today: find one interview that went quiet and send that note.
 
-Free sprints end January 11. Start yours now and keep all 60 days.
-From January 11, a sprint is $179. Under $3 a day.
+Day60 is free to try.
 
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0106-ghosted
 
@@ -623,8 +613,7 @@ Ten applications with a note to the right person will teach you more than a hund
 
 Today: pick the one job you want most this week and find its hiring manager.
 
-Free sprints end January 11. Start yours now and keep all 60 days.
-From January 11, a sprint is $179. Under $3 a day.
+Day60 is free to try.
 
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0107-pile
 
@@ -670,6 +659,8 @@ That's day 0. Day60 tells you when the day-2 connection note and the day-7 follo
 
 Today: do steps 1 and 2 for one job, even if you send nothing yet.
 
+Day60 is free to try.
+
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0113-firsthour
 
 #jobsearch #jobsearchtips #networking
@@ -696,6 +687,8 @@ Do one send before you open your email tomorrow.
 
 Today: pick the reason that sounds most like you and do its fix once.
 
+Day60 is free to try.
+
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0114-notyet
 
 #jobsearch #careeradvice #networking
@@ -720,6 +713,8 @@ Hiring managers hire people who already understand their problem. Show that you 
 
 Today: write down one result from your last job or your studies that matters to the team you want.
 
+Day60 is free to try.
+
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0120-switch
 
 #careerchange #jobsearch #newgrad
@@ -741,6 +736,8 @@ Something like: you're excited about the role, this is the number that gets you 
 Before the call, decide the number you'd still accept if they can't move. Write it down, so you don't decide it under pressure.
 
 Today: write your number, your one reason, and your walk-away number on one card.
+
+Day60 is free to try.
 
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0121-askonce
 
@@ -766,6 +763,8 @@ After a no, send the hiring manager a short thank-you that asks to be kept in mi
 
 Today: send that note for the last final round you lost.
 
+Day60 is free to try.
+
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0127-finalround
 
 #jobsearch #interviewtips #careeradvice
@@ -787,6 +786,8 @@ Wait ten minutes. Then send one email to the recruiter and the interviewer: you 
 If two business days pass with no answer, send one short follow-up with the same two times. Then put your energy into your other jobs until they reply.
 
 Today: if you're waiting on a reschedule, send the follow-up with two times.
+
+Day60 is free to try.
 
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0128-noshow
 
@@ -815,8 +816,7 @@ Today: pick one job you applied to last month and find out who would be your bos
 
 Day60 runs this method with you, one job at a time. You send every message.
 
-Free sprints end January 11. Start yours now and keep all 60 days.
-From January 11, a sprint is $179. Under $3 a day.
+Day60 is free to try.
 
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0104-27of39
 
@@ -827,9 +827,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 - Takes Jan 8 from LI-lastcall, which is replaced. HQ cut the four-roles list and the doubled "Day 0"; Day 2 is connecting with the hiring manager on LinkedIn and Day 7 one follow-up, then stop (as the app's outreach rules say). Day60 tagged.
 
 ```
-Free sprints end Monday.
-
-If you've been meaning to start, here's your first week.
+Your first week in Day60, one job at a time.
 
 Day 0: pick one job you'd say yes to. Day60 finds the four people closest to the hire and drafts a short note to each. Tick checks every draft. You send every message.
 
@@ -839,7 +837,7 @@ Day 7: one short follow-up to anyone who hasn't answered. Something new. Never "
 
 Then stop, and pick the next job.
 
-Start yours before Monday and keep all 60 days. From January 11, a sprint is $179. Under $3 a day.
+Day60 is free to try.
 
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0108-lastcall
 

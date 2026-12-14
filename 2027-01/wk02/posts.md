@@ -36,11 +36,9 @@ If you're a few years into your career and applying online to silence, you've se
 
 I've spent my career building teams that reach the people who decide. At ClickUp I founded the sales development team, which grew from 0 to 32 reps. At Deel I wrote the Enterprise SDR Target Account Playbook. At Google I designed the Partner Lead Development Program.
 
-Day60 is that playbook, rebuilt for your job search. Paste a job link, and it finds the four people closest to the hire and drafts a short note to each in your voice. You send every message. A 60-day sprint is $179, one time: under $3 a day.
+Day60 is that playbook, rebuilt for your job search. Paste a job link, and it finds the four people closest to the hire and drafts a short note to each in your voice. You send every message. It's free to try on one job, then less than $3 a day.
 
 It's on Product Hunt today. I'd rather hear what's wrong with it than collect compliments. Try it on one real job and tell me where it picked the wrong people, or where the note didn't sound like you.
-
-What would it need to get right before you'd trust it with your search?
 
 The launch: <Product Hunt launch link>
 
@@ -63,7 +61,7 @@ We're on Product Hunt today.
 
 Applying online and hearing nothing? Day60 is the part after you find the job. Paste a job link and it finds the four people closest to the hire: the hiring manager, their boss, an internal champion and the recruiter, and a verified work email for each when it can find one. It drafts a short note to each in your voice, and Tick checks every draft. You send every message.
 
-A 60-day sprint is $179, one time. Under $3 a day, and one job is free to try. We want the honest version: try it on one real job, then tell us where it picked the wrong people or where the note didn't sound like you. Search Day60 on Product Hunt, or tell us in the comments here.
+Day60 is free to try on one job, then less than $3 a day. We want the honest version: try it on one real job, then tell us where it picked the wrong people or where the note didn't sound like you. Search Day60 on Product Hunt, or tell us in the comments here.
 
 (The names on the cards are invented.)
 
@@ -87,13 +85,13 @@ Day60 launched on Product Hunt today, and we'd like your honest take.
 
 If you or someone you know is a few years into a career and applying online to silence, this is for you. Paste a job link, and Day60 finds the four people closest to the hire, and a verified work email for each when it can find one. It drafts a short note to each in your voice. Tick checks every draft. You send every message. It never applies for you and never logs in to your LinkedIn.
 
-A 60-day sprint is $179, one time. Under $3 a day. Try it on one real job, then tell us where it got the people or the note wrong. You can comment on the launch here: <Product Hunt launch link>
+It's free to try on one job, then less than $3 a day. Try it on one real job, then tell us where it got the people or the note wrong. You can comment on the launch here: <Product Hunt launch link>
 
 (The names on the image are invented.)
 
 Share this with someone who's looking.
 
-Try it free on one job:
+Free to try on one job:
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w49-FB-PH
 
 #jobsearch #day60 #producthunt
@@ -113,7 +111,7 @@ HQ, Nov 30, from Philip's new prices: a sprint is $179 and a re-sprint $59 from 
 - "Under 45 minutes a day" is the site's own line (plan doc). The five steps are the method, not a promise about time.
 
 ```
-Under 45 minutes a day. Under $3 a day.
+Under 45 minutes a day.
 
 That's a Day60 sprint. Here's where the 45 minutes go.
 
@@ -125,7 +123,7 @@ That's a Day60 sprint. Here's where the 45 minutes go.
 
 The same five steps on Day 1 and on Day 60.
 
-Try it on one job before lunch today.
+Day60 is free to try. Start on one job before lunch today.
 
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=2027-w02-LI-45min
 
