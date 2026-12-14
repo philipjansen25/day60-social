@@ -17,7 +17,7 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 - **Escalate to HQ:** every post or edit before Buffer; an edit that breaks a rule; an empty H day or empty posting day; any Buffer write, post, comment, vote or message.
 - **Schedule:** top-up Sun and Wed at 4:17 PM CT (`trig_01NBwYS4gtKSrg8XFyeJpyDY`); Reddit and change requests daily at 6:15 AM and 1:15 PM CT (`trig_018wi3VCZezxtnenMCk17Xvd`).
 - **Run shape (Dec 9; Agent Builder's start line, cleared by HQ, in both task prompts):** every run starts by reading this section; the first run of each Central-time day also reads the Operating Brain's Ruling lines added since the last read. Save the doc to a file and pull the lines holding "| Ruling" with a script; never read the doc into context. Its ID is in both task prompts, never in this public repo. Reddit runs message HQ only when their prompt says to; the top-up's result line stays its BUFFER line.
-- **Operating Brain, last read:** Sun Dec 13, about 23:15Z (extra read for HQ's "yes 27" message). 109 Ruling lines; 9 new since the morning read, all dated Dec 13; the newest hashes to 8f690b0b88c9. Next read: `python3 -I scripts/brain_rulings.py <saved read_doc file> --since 8f690b0b88c9` (the old 2026-11-12 "Rulings" line always prints first, ignore it; names in ruling text never come into this repo). For Social: 8f690b0b88c9 (27 of 39 on LinkedIn, rule below and playbook §1) and 1895a77fc784 (never "Day60 helped me land", playbook §1). The other 7: nothing for Social (one confirms that Philip's comment skill and extension are his, already a rule).
+- **Operating Brain, last read:** Mon Dec 14, 12:16Z (6:15 AM run). 110 Ruling lines; 1 new since Dec 13 23:15Z, the newest hashes to 417576ca2fee (Philip's ruling on his own Buffer posts, already in playbook §5). Next read: `python3 -I scripts/brain_rulings.py <saved read_doc file> --since 417576ca2fee` (the old 2026-11-12 "Rulings" line always prints first, ignore it; names in ruling text never come into this repo).
 
 ### Rules learned lately (date, who decided; detail in the playbook)
 
@@ -58,6 +58,7 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 
 ### Run log (newest first; full detail in git log and `reddit/days/`)
 
+- Dec 14, 6:15 AM: Reddit, 2 replies (Dec 14 at 2, one slot for 1:15 PM), 4 new Dec 13 alerts skipped (that day was full), fetch refused; Brain read (1 new, nothing new for Social); no change requests.
 - Dec 13, about 23:00Z: HQ closed Philip's posts: the price footer stays on Jan 4, 5 and 8; Jan 4 keeps "From August to October 2026" (founder.ts:82's words, no paraphrase).
 - Dec 13, about 23:05Z: HQ reworked Philip's three Buffer posts under his new ruling; library synced (LI-27of39 to Jan 4, new texts, tags), playbook §5 and memory updated; Jan 4 to 8 line check sent to HQ.
 - Dec 13, about 23:00Z (HQ's 4:30 PM update): Philip's three Buffer changes recorded (LI-planpipe edit, LI-27of39 Dec 21, LI-lastcall-phil Jan 8; our LI-lastcall replaced); no-repeats check added to the checker and playbook; it caught IG-thanks-r2 (cut to one card) and IG-resume-r2 (moved to Jan 22).
