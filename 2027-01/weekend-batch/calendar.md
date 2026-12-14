@@ -22,7 +22,7 @@ For HQ's weekend batch (item 1). Status: **DRAFT for HQ**. Checked Dec 13: uncha
 | Thu Jan 7 | H | 🆕 LIP-noreply | Find the hiring manager for one job |
 | Fri Jan 8 | ✅ LI-lastcall-phil, 8:37 AM (Philip's own, in Buffer; replaces LI-lastcall) | — | Start before Jan 11 |
 | Sun Jan 10 | ✅ LI-newlist (P), 11:38 AM | — | — |
-| **Mon Jan 11** (launch) | H | 🆕 LIP-launch | Pick one job and paste its link |
+| **Mon Jan 11** | H | — (LIP-launch retired, Dec 14 pricing rule) | — |
 | **Tue Jan 12** | Ads & Launch's approved post (LI-charging retired, Dec 14 pricing rule) | — | (in the post) |
 | **Wed Jan 13** | ✅ LI-daybefore (P, humor), 10:14 AM | 🆕 LIP-firsthour | Do the first two steps for one job |
 | **Thu Jan 14** | H | 🆕 LIP-notyet | Fix the one reason a send is waiting |
