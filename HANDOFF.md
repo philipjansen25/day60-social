@@ -58,6 +58,7 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 
 ### Run log (newest first; full detail in git log and `reddit/days/`)
 
+- Dec 14, 1:15 PM: Reddit, 1 reply (Dec 14 at 3), 3 new alerts skipped (limit; one needs the resume), fetch tried on the thread itself and refused; no change requests.
 - Dec 14, 6:15 AM: Reddit, 2 replies (Dec 14 at 2, one slot for 1:15 PM), 4 new Dec 13 alerts skipped (that day was full), fetch refused; Brain read (1 new, nothing new for Social); no change requests.
 - Dec 13, about 23:00Z: HQ closed Philip's posts: the price footer stays on Jan 4, 5 and 8; Jan 4 keeps "From August to October 2026" (founder.ts:82's words, no paraphrase).
 - Dec 13, about 23:05Z: HQ reworked Philip's three Buffer posts under his new ruling; library synced (LI-27of39 to Jan 4, new texts, tags), playbook §5 and memory updated; Jan 4 to 8 line check sent to HQ.
