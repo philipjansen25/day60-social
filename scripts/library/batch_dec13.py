@@ -245,7 +245,7 @@ FILL_KEEP = {"2026-w46-IG5-r2": [1, 2, 3, 4, 5], "2026-w47-IG-firstjob-r2": [1, 
 JAN12 = ("2027-w02", "LI-jan12", "2027-01-12", "09:21", "Try it free on one job")
 NOTES_D13[f"{JAN12[0]}-{JAN12[1]}"] = LI_N + [
     "Ads & Launch's post (day60 repo 17bd417), passed on by HQ Dec 14. DRAFT, pending Philip's review on Dec 16: HQ says when he approves or sends edits.",
-    "No link in the body and no hashtags; Ads & Launch's first comment (Philip by hand) is in posts.md. Buffer can't post a LinkedIn first comment.",
+    "Final text (day60 253a179, HQ Dec 14): link as the body's last line, no first comment, no hashtags.",
     "Replaces LI-charging (retired Dec 14). Lookups-off wording in paragraph 3; HQ picks the lookups-on line on Fri Jan 8 if lookups are on."]
 LATER |= {f"{JAN12[0]}-{JAN12[1]}"}
 

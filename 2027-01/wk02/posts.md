@@ -134,8 +134,8 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 
 From the day60 repo (Ads & Launch, commit 17bd417), passed on by HQ on Dec 14. It replaces LI-charging (retired under Philip's Dec 14 pricing rule).
 
-### LI-jan12 · Tue Jan 12 · 9:21 AM · DRAFT (Ads & Launch v2; pending Philip's review, Dec 16) · TRY IT FREE ON ONE JOB
-- No link and no hashtags in the body. Ads & Launch's plan puts the link in a first comment that Philip posts by hand: "Try it free on one job: https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=launch-post". Buffer can't post a LinkedIn first comment (HQ, Nov 19), so it stays in these notes, not in the post.
+### LI-jan12 · Tue Jan 12 · 9:21 AM · DRAFT (Ads & Launch final, day60 253a179; pending Philip's review, Dec 16) · FREE TO TRY ON ONE JOB
+- Final text from Ads & Launch (day60 commit 253a179, HQ Dec 14): the link is the body's last line, no first comment, no hashtags.
 - The third paragraph is the lookups-off wording. If work-email lookups are on by Jan 11, HQ picks the lookups-on line on Fri Jan 8.
 - Names no company: nothing to tag. One "under $3 a day", on Jan 12 (fits the Dec 14 pricing rule).
 
@@ -146,5 +146,7 @@ What works better is one short note to a person close to the hire. Find one thin
 
 Day60 helps you identify the four people closest to the hire for a job you want: the hiring manager, their boss, an internal champion and the recruiter. It drafts a short note to each in your voice, and you send every message.
 
-You can try it free on one job, no card. The full 60-day sprint is under $3 a day.
+Day60 is free to try on one job, no card. The full 60-day sprint is under $3 a day.
+
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=launch-post
 ```
