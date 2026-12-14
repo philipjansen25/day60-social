@@ -34,8 +34,6 @@ Then I read each draft and changed what didn't sound like me. That part stays yo
 
 Today, pick one job you'd say yes to and write down those four names before you apply.
 
-Which of the four is hardest to find?
-
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w51-LI-fourpeople
 
 #jobsearch #networking #careeradvice
@@ -73,8 +71,6 @@ Day60 drafts first lines like this for each of the 4 people closest to the hire,
 
 Today, rewrite the first line of one message you haven't sent yet.
 
-What's the best first line anyone ever sent you?
-
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w51-LI-firstline
 
 #jobsearch #coldemail #careeradvice
@@ -105,8 +101,6 @@ If you can't answer the second one yet, that's your homework before you write a 
 
 It's the idea I built Day60 around.
 
-Who do you write to first: the company, or the person?
-
 #jobsearch #sales #careeradvice
 ```
 
@@ -134,8 +128,6 @@ The keyword list is the part I'd read twice. It isn't a list of words to slip in
 It's part of Day60.
 
 Today, run one job you actually want through it and read that list.
-
-What's on yours?
 
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w51-LI-resume
 
@@ -166,8 +158,6 @@ Three touches is persistence. Ten is spam. And when you know when the next one i
 Day60 drafts the first message, the hiring manager's day-2 connection note and the day-7 follow-up when each is due. You send every one.
 
 Today, find one message with no reply and write its day-2 note.
-
-Which stage are you in right now?
 
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w51-LI-stages
 
@@ -549,8 +539,6 @@ Follow up once.
 
 The 4 people are the ones closest to the hire: the hiring manager, their boss, an internal champion and the recruiter. The portal isn't going away, so apply. Then do the part it can't do, and reach the people who decide. That's the part I built Day60 around.
 
-Which list looks most like your search this week?
-
 Free sprints end January 11. Start yours now and keep all 60 days.
 From January 11, a sprint is $179. Under $3 a day.
 
@@ -614,8 +602,6 @@ Write: nothing. Cut it.
 
 Every line on the left is about you. Every line on the right is about them.
 
-Which line on the left did you send this week?
-
 #salesdevelopment #prospecting #coldemail
 ```
 
@@ -637,8 +623,6 @@ What changed:
 The script looks for the field where it used to be, finds nothing, and the item goes to the exception queue. The agent "sees a 'Financials' tab, opens it, and finds the amount."
 
 The piece also says: "It doesn't mean every bot should be replaced." And the agent "starts read-only, in a sandbox."
-
-Which screen in your stack changes most often?
 
 #automation #RPA #AIagents
 

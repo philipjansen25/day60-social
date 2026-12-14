@@ -344,6 +344,19 @@ for (const p of toPost) {
 // The Day60 LinkedIn page channel is locked on Buffer's free plan (3 channels): its posts stay drafts (HQ, Dec 11).
 for (const p of toPost) if (p.channel === 'linkedin-page' && p.status !== 'draft') err(p.id, 'linkedin-page is locked in Buffer: page posts stay drafts (HQ, Dec 11)');
 for (const [k, ids] of perDay) if (ids.length > 1) err(ids.join(', '), `two posts on ${k}: one post a day on each platform (Philip, Nov 27)`);
+// No closing question on LinkedIn (Philip, Mon Dec 14, 2026, via HQ: "stop asking questions at the end of every LinkedIn
+// post. ending with a strong statement or pure value is better."). The sentence that closes the body is a statement or a
+// piece of value; the link line, the dated price lines and the hashtags after it don't count. Posts dated after Dec 14.
+const TAILLINE = /^(https?:\/\/|#|Free sprints end|From January 11|Start yours before|The full |The guide:|The resume builder:|Try it|Then see)/;
+const bodyEnd = (t) => {
+  const paras = (t ?? '').split('\n\n');
+  while (paras.length && paras[paras.length - 1].split('\n').every((l) => !l.trim() || TAILLINE.test(l.trim()))) paras.pop();
+  return paras.length ? paras[paras.length - 1].trim() : '';
+};
+for (const p of toPost) {
+  if (!['linkedin', 'linkedin-page'].includes(p.channel) || p.date <= '2026-12-14') continue;
+  if (bodyEnd(p.text).endsWith('?')) err(p.id, `LinkedIn body ends on a question: "${bodyEnd(p.text).split('\n').pop().slice(-80)}" (Philip, Dec 14: end on a strong statement or pure value)`);
+}
 // No repeats (HQ, Dec 13, standing): never the same post text, or the same carousel, on the same channel within 60 days.
 // A post counts once it has run or is set to run (posted or approved, or a draft still to post); a replaced one never ran.
 // Same art: the two posts share at least half of the smaller one's files (one shared file for single images).

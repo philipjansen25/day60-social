@@ -127,8 +127,6 @@ The same five steps on Day 1 and on Day 60.
 
 Try it on one job before lunch today.
 
-What part of your search takes the most time right now?
-
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=2027-w02-LI-45min
 
 #jobsearch #jobsearchtips #careertips

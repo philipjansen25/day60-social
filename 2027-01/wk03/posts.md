@@ -87,8 +87,6 @@ Would you send it?
 
 If yes, a sprint is $179 for 60 days. Under $3 a day. If no, close the tab.
 
-Which job would you test it on first?
-
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=2027-w03-LI-onejob
 
 #jobsearch #careeradvice #hiring

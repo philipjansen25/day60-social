@@ -82,8 +82,6 @@ It's why Day60 drafts short notes to the people closest to the hire.
 
 Today, cut one message you've written until it fits on your phone screen, and end it with an easy question.
 
-If you've ever hired at this scale, what made you write back?
-
 #jobsearch #hiring #careeradvice
 ```
 
@@ -112,8 +110,6 @@ Anyone who has worked in sales learns this early: following up gets replies, pes
 Day60 caps it at three touches per person and tells you when each follow-up is due. You send every one.
 
 Today, pick one note that hasn't had a reply and write its two-line nudge.
-
-How many follow-ups do you send before you stop?
 
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w49-LI-3touch
 
@@ -144,8 +140,6 @@ So run your search like a target account list. Fewer jobs. More homework on each
 That's the playbook Day60 runs, one job at a time.
 
 Today, cut your list to five jobs you'd actually take, and find the hiring manager's name for one of them.
-
-How many jobs are on your list right now?
 
 #jobsearch #sales #careeradvice
 ```

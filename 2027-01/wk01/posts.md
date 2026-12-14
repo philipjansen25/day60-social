@@ -130,8 +130,6 @@ If you started a free sprint before January 11, you keep all 60 days.
 
 Not sure yet? Try it on one real job first. That part stays free.
 
-What would one job need to show you before you'd pay for 60 days?
-
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=2027-w01-LI-charging
 
 #jobsearch #careeradvice #hiring
@@ -264,8 +262,6 @@ Every day after that: up to 3 new jobs. Under 45 minutes a day.
 
 $179, one time. No subscription.
 
-Which of those steps do you skip today?
-
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=2027-w01-LI-buys
 
 #jobsearch #careeradvice #networking
@@ -394,7 +390,7 @@ Then you write the notes and send them yourself.
 
 You don't need more emails. You need four, to the right people.
 
-Today, pick one job and write the first note to its hiring manager. Who would you write to first?
+Today, pick one job and write the first note to its hiring manager.
 
 Free sprints end January 11. Start yours now and keep all 60 days.
 From January 11, a sprint is $179. Under $3 a day.
@@ -453,8 +449,6 @@ Four people, four short notes, each in your own words.
 That's the method I used to land jobs at ClickUp, Deel and Google, and it's what we built Day60 to run: it finds the four people for one job and drafts a first note to each. You rewrite it until it sounds like you, then you send it.
 
 Being good at the work still matters most. This just gets the right people to see it.
-
-Who will you write to first?
 
 Free sprints end January 11. Start yours now and keep all 60 days.
 From January 11, a sprint is $179. Under $3 a day.
@@ -532,8 +526,6 @@ Most first meetings show the product. Show the buyer's next quarter instead: the
 
 Before your next first meeting, write that page. Bring it, and ask what's wrong with it.
 
-What's the most useful thing a seller ever brought to a first meeting with you?
-
 #salesdevelopment #prospecting #pipeline
 ```
 
@@ -555,8 +547,6 @@ Before you write anything tomorrow, build the list: 20 accounts, each with one d
 
 Then write 20 first lines, one for each reason.
 
-Which will you change first on Monday: the words or the list?
-
 #salesdevelopment #prospecting #pipeline
 ```
 
@@ -575,8 +565,6 @@ The day before, send two lines:
 No "just confirming." No deck attached.
 
 That turns a maybe into a reason to show up.
-
-What do you send the day before a first meeting?
 
 #salesdevelopment #prospecting #pipeline
 ```
@@ -830,8 +818,6 @@ Day60 runs this method with you, one job at a time. You send every message.
 Free sprints end January 11. Start yours now and keep all 60 days.
 From January 11, a sprint is $179. Under $3 a day.
 
-How many of your applications turned into interviews last year?
-
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0104-27of39
 
 #jobsearch #careeradvice #hiring
@@ -854,8 +840,6 @@ Day 7: one short follow-up to anyone who hasn't answered. Something new. Never "
 Then stop, and pick the next job.
 
 Start yours before Monday and keep all 60 days. From January 11, a sprint is $179. Under $3 a day.
-
-Which job would you start with?
 
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0108-lastcall
 

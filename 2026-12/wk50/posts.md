@@ -34,8 +34,6 @@ So if no one has replied, the likely reason isn't a robot. No person has looked 
 
 That part you can change. Find the hiring manager and send three lines: one problem their team has, one line of proof, one easy question. I built Day60 to find the 4 people closest to the hire, so that note has somewhere to go.
 
-What's the strangest "beat the ATS" tip you've been given?
-
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w50-LI-ats
 
 #jobsearch #hiring #careeradvice
@@ -148,8 +146,6 @@ I built Day60 so the message you send is short, true and yours.
 
 Today, paste one message you're about to send into the checker and fix what Tick flags.
 
-What's the line you always end up cutting?
-
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w50-LI-checker
 
 #jobsearch #networking #careeradvice
@@ -175,8 +171,6 @@ Not sure which of two people leads the team? Ask the recruiter or someone on the
 Rather skip the digging? Day60 finds the 4 people closest to the hire for you.
 
 Today, pick one job and find its hiring manager's name.
-
-Who's the hardest person to find for the roles you want?
 
 The full guide, with an example start to finish:
 https://getday60.com/guides/how-to-find-the-hiring-manager?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w50&utm_content=find-hiring-manager
@@ -212,8 +206,6 @@ I've spent my career building teams that reach the people who decide. The rule I
 That's why every first note Day60 drafts ends on one easy question.
 
 Today, open the last message you sent and rewrite its final line as a real question.
-
-What's your favorite non-question?
 
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w50-LI-asks
 

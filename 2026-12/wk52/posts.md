@@ -62,8 +62,6 @@ It's the note Day60 helps you write, for each of the 4 people closest to the hir
 
 Today, read your last note out loud. If you wouldn't say it that way, rewrite it.
 
-What's one phrase you'd ban from every first note?
-
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w52-LI-plainnote
 
 #jobsearch #networking #careeradvice
@@ -114,8 +112,6 @@ Sales development habits that also work at holiday parties:
 A job search works the same way. A short, specific question to the right person gets further than a long pitch to everyone.
 
 I built Day60 around that idea.
-
-What's the best question anyone asked you at a party this year?
 
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w52-LI-party
 
@@ -514,8 +510,6 @@ The habit is still worth stealing. If you can't make the ask in 50 words, you do
 
 Before your next send, cut the first email to one problem, one line of proof and one question. Then count the words.
 
-How long was the last first email you sent?
-
 #salesdevelopment #coldemail #prospecting
 ```
 
@@ -548,8 +542,6 @@ Then three lines to each: their problem, one line of proof, one question.
 That's the page we built Day60 on. It finds the four people for one job and drafts a first note to each. You make it yours and send it.
 
 Today: write that page for the one job you want most.
-
-What would you put on yours?
 
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-1222-playbook
 

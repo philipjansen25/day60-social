@@ -60,8 +60,6 @@ Same method, new jobs: the four people closest to each hire, a short note to eac
 
 Before you start it, look back at your first sprint. Which notes got answers? Write more like those.
 
-What did your last 60 days teach you?
-
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=2027-w04-LI-resprint
 
 #jobsearch #careeradvice #jobhunting
@@ -91,8 +89,6 @@ At ClickUp, I went on to found the sales development team and help grow it from 
 Day60 is that playbook as a 60-day sprint. It helps you identify the four people for each job and drafts a first note to each. You make it yours and send it.
 
 Today: pick one job and write down who the four people are.
-
-Which of the four do you usually skip?
 
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0126-playbook
 

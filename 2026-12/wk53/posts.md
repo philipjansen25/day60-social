@@ -78,8 +78,6 @@ Both use only the tab's address and title. It never reads the LinkedIn page, nev
 
 Today, open one job you saved on LinkedIn and find it on the company's own careers page.
 
-Which job are you starting with this week?
-
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w53-LI-extension&utm_content=li-1211-extension
 
 #jobsearch #networking #careeradvice
@@ -110,8 +108,6 @@ Holiday week is a good time to draft it. Inboxes are slow, and your nudge will b
 Day60 drafts the first message, the hiring manager's day-2 connection note, and the day-7 follow-up when it's due. You send every one.
 
 Today, pick one message that hasn't had a reply and write its two-line nudge. Save it for next week.
-
-What's the best follow-up line you've ever received?
 
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w53-LI-nudge
 
@@ -171,8 +167,6 @@ Day60's free message checker flags a subject line that runs long, along with the
 
 Today, rewrite the subject line of one email you plan to send next week. Cut it to five words or fewer.
 
-Which subject line got you a reply this year?
-
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w53-LI-subject
 
 #jobsearch #networking #careeradvice
@@ -193,8 +187,6 @@ Thank you for reading, commenting on and sharing my Day60 posts this fall.
 If you're in the middle of a search, take today off. Really off. The postings will still be there on Monday, and so will the people who decide.
 
 Rest well. See you next week.
-
-What's one thing you're glad you did this year?
 
 #newyear #jobsearch #gratitude
 ```
@@ -586,8 +578,6 @@ Their answer will make your note to the hiring manager sharper than anything in 
 That's why Day60 helps you identify four people for every job, not one, and drafts a first note to each. You make it yours and send it.
 
 Today: find one person already on the team you want, and write down the one question you'd ask them.
-
-Who on that team would you ask first?
 
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-1229-partner
 
