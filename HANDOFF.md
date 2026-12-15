@@ -45,6 +45,8 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 
 ### Open items
 
+- Public figures drafts (HQ, Dec 15): 4 drafts in the library, waiting on HQ: LI-podcooley Fri Feb 5, LI-podgrant Tue Apr 6 (the Day60 lane is full Feb 9 to Apr 2; undated, so HQ can pull it forward), FB-podoneyes Fri Jan 15 (text), IG-podclear Mon Jan 11 (new pink card p06). Sources, quotes and read dates in each post's notes and in 2026-12/wk51/posts.md. Not in Buffer.
+- Instagram grid breaks found Dec 15 (any 4 in a row must differ): cobalt Jan 4 (IG-instead) and Jan 5 (IG-varplan, in Buffer); cobalt Jan 9 (IG-stronger, in Buffer) and Jan 10 (IG-wordfile: Social's Dec 14 slot fill, my miss). IG-instead and IG-wordfile aren't in Buffer yet: re-render them on another ground before they load (asked HQ, Dec 15).
 - FB-varplan: scheduled by HQ (Buffer 6b1f1c2ebee0e9daae0936d1, Wed Jan 6, 9:17 AM), recorded. Facebook 7 of 10. LI-lastcall (Jan 8), LI-newlist (Jan 10) and LI-daybefore (Jan 13) are approved but held out of Buffer for the 10-post cap until the rolling window reaches them (Social's pick, told HQ Dec 13).
 - Carousel trims (Dec 10 brief): done Dec 13 for IG4-r2, FB-touches (both applied in Buffer by HQ), IG-thanks-r2 (Dec 21, 5 slides, still a draft for HQ), FB-thanks-holiday (Dec 22, first card; one line cut, HQ to confirm) and FB-firstjob (Jan 4, first card). Still to trim before they load: IG-resume-r2 (Jan 7, 6 slides) and the launch drafts IG/FB-startfree, IG/FB-buys, IG/FB-45min (6 each; Facebook ones to their first card).
 - Weekend batch for HQ (asked Dec 11): all 5 items done in `2027-01/weekend-batch/`. Follow-ups done Dec 12 (HQ, Dec 11): Day60 page channel `linkedin-page` added to the library and checker (drafts only; 9 page posts loaded); LI-google (Feb 2) and LI-oneplaybook (Feb 9) drafted beside LI-deel (Jan 26) in `phil-posts.md` (not in the library: one LinkedIn post a day; the one Philip picks gets loaded); Reel end card for Jan 11 in its own file for Design. Waiting: HQ/Philip on the founder stories and page drafts; QA to cut the Reels. If Philip changes the affiliate card words on Dec 16, re-render the same day. Facebook: cross-posts only until Philip answers HQ's Sunday number (HQ, Dec 11).
@@ -63,6 +65,7 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 
 ### Run log (newest first; full detail in git log and `reddit/days/`)
 
+- Dec 15, about 14:30Z: HQ's public-figures request: playbook, README and memory (0c80bd9); research by a subagent (8 episodes and 4 backups, public pages only, none refused); 4 drafts with every quote rechecked on its page (one fetch each, 14:03Z), new card p06_sixty_days_pink; check-library OK, 233 posts.
 - Dec 15, 6:15 AM: Reddit, 0 new replies (7 new alerts all on Dec 14, which was full; Dec 15 has 3 slots for 1:15 PM), Philip marked all three Dec 14 replies posted; fetch refused; Brain read (1 new, not Social's); no change requests (Philip approved LIP-ghosted).
 - Dec 14, about 20:30Z: Philip's no-closing-question rule for LinkedIn: playbook §4, checker and memory; closing question cut from 37 LinkedIn posts in the library (the 8 in Buffer now match Buffer).
 - Dec 14, 1:15 PM: Reddit, 1 reply (Dec 14 at 3), 3 new alerts skipped (limit; one needs the resume), fetch tried on the thread itself and refused; no change requests.

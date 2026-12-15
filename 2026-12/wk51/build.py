@@ -6,6 +6,7 @@ message craft, about 1 in 4 humor). None says "Link in bio", so Facebook reuses 
 2026-12/wk51/p03_dear_team_ink.png       IG-dearteam  Fri Dec 18  humor: "Dear Hiring Team" reaches no one
 2026-12/wk51/p04_phone_screen_mint.png    IG-phonetest Sat Dec 19  message craft: the phone-screen test
 2026-12/wk51/p05_wishlist_coral.png         IG-wishlist  Sun Dec 20  humor, seasonal: Tick's holiday wish list
+2026-12/wk51/p06_sixty_days_pink.png       IG-podclear  Mon Jan 11  public figures (Dec 15): 60 days, not 60 perfect days
 
 Replaced Nov 27 (main thread) so week 51 doesn't repeat week 50's angles.
 Grid: Mon cream (IG4-r2), Tue coral, Wed cobalt, Thu lime (IG-firstjob-r2), Fri pink, Sat mint, Sun ink:
@@ -110,6 +111,20 @@ out("p05_wishlist_coral", cover_page(
       f'Your next message can tick all three.</div>'
     + at(60, 620, tick("celebrating", 290), right=True)
     + spark(900, 110, 64, WHITE) + spark(990, 230, 36, INK)
+    + foot_g(g), g))
+
+# IG-podclear · pink (Mon Jan 11, 2027; Sat Jan 9 and Sun Jan 10 are cobalt, Wed Jan 13 is mint), added Dec 15 for
+# HQ's public-figures drafts. Day60's own words only: no quote, name or picture of anyone on the card (playbook §4).
+# The lime highlight is the one lime element.
+g = "pink"
+out("p06_sixty_days_pink", cover_page(
+    stk("Job search habits", WHITE, 72, 72)
+    + f'<div class="d" style="position:absolute;left:72px;right:72px;top:200px;font-size:120px">60 days. Not 60 perfect days.</div>'
+    + f'<div class="card" style="position:absolute;left:72px;top:600px;width:620px;padding:32px 38px;'
+      f'font-size:42px;font-weight:700;line-height:1.4">One job.<br>One note to one person.<br>'
+      f'<span class="fill" style="color:{INK}">Even on a slow day.</span></div>'
+    + at(56, 600, tick("running", 290), right=True)
+    + spark(900, 110, 60, WHITE) + spark(990, 220, 34, INK)
     + foot_g(g), g))
 
 if __name__ == "__main__":

@@ -629,6 +629,12 @@
    "checked": "2026-11-27",
    "grid": true
   },
+  "2026-12/wk51/p06_sixty_days_pink.png": {
+   "sha256": "cfaa28923e620bc73cb1e662951c7b1801e884067d930563c563b6883f59a17d",
+   "scale": 0.862,
+   "checked": "2026-12-15",
+   "grid": true
+  },
   "2026-12/wk51/t01_guide_headline.png": {
    "sha256": "ac202bfe10b71600f6564bb2f36dff4e3dc5d83a490fe6cd694a28563d88bd89",
    "scale": 0.99,

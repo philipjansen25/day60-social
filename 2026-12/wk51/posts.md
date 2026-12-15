@@ -802,3 +802,125 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026
 
 #jobsearch #day60 #networking
 ```
+
+## Drafts for HQ, Tue Dec 15 (Social): public figures' published work
+
+HQ, Dec 15, from Philip's ruling (playbook §4, "Public figures and their published work"): four drafts, each built on one career or work episode. Shape: they said it, we agree, here's how it applies to a job search, Day60 is free to try. Every quote below was checked word for word against the page named in its notes, fetched once on Tue Dec 15 (14:03 UTC). No @-tags, no pictures of anyone, nothing says or implies they know or use Day60. Not in Buffer.
+
+### LI-podcooley · Fri Feb 5 · 9:12 AM · DRAFT (Social, Dec 15) · KNOW WHAT YOU WANT (Marina Cooley, The Mel Robbins Podcast)
+- Status: draft for HQ. Takes Fri Feb 5, the one open Day60-lane day on Phil's profile before April.
+- Source: The Mel Robbins Podcast, episode 443, "How Get Hired, Promoted, and Paid More With Top Business School Professor" (the page's own title, missing word included), with Professor Marina Cooley. Page published Oct 10, 2026 (the page's publish-date tag; no date is shown on the page). https://www.melrobbins.com/episode/episode-443/ , read Tue Dec 15.
+- Quote (exact, transcript at 54:00, Cooley): "You need to know what you want before you can ask for what you want." It answers Mel Robbins's question at 53:42 about the one action that matters most.
+- Day60 idea: start with one job. A note that names one role asks for something; "open to opportunities" asks for nothing.
+- Link: `https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w51-LI-podcooley&utm_content=li-0205-cooley`
+
+```
+"You need to know what you want before you can ask for what you want."
+
+Professor Marina Cooley said that on The Mel Robbins Podcast, in an episode about getting hired, promoted and paid more. Mel asked her for the one action that matters most. That was her answer.
+
+It's the first step of a job search too.
+
+"Open to new opportunities" asks for nothing, so nobody can say yes to it.
+
+A note that names one role at one company asks for something. The person who reads it can answer in a line.
+
+So the work starts before the first message:
+Pick one job you'd say yes to tomorrow.
+Write one sentence on why you fit it.
+Then write to the people closest to that hire, with one easy question.
+
+You can't ask for the job until you know which job you're asking for.
+
+Day60 starts the same way, with one job link. It finds the four people closest to that hire and drafts a short note to each. You make it yours and send it.
+
+Day60 is free to try.
+
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w51-LI-podcooley&utm_content=li-0205-cooley
+
+#jobsearch #careeradvice #networking
+```
+
+### LI-podgrant · Tue Apr 6 · 10:38 AM · DRAFT (Social, Dec 15) · OLD TIES, NEW LEADS (Adam Grant, The Mel Robbins Podcast)
+- Status: draft for HQ. The Day60 lane on Phil's profile is full from Feb 9 to Apr 2, so this takes the next open day, Tue Apr 6. Nothing in it is dated, so HQ can pull it into any earlier Day60 day.
+- Source: The Mel Robbins Podcast, episode 448, "How to Unlock Your Full Potential with #1 Professor Adam Grant". Page published Oct 22, 2026 (the page's publish-date tag; no date is shown on the page). https://www.melrobbins.com/episode/episode-448/ , read Tue Dec 15.
+- Quotes (exact, transcript, Grant): "you get better advice and help from your dormant ties than from your current contacts." (between 38:30 and 39:08, excerpt of a longer sentence) and "when we actually have the courage to reach out and reconnect, 90% of the time we enjoy it." (just before 37:25, excerpt). The "His reason" and "hesitate" lines paraphrase his answer at 39:09 ("they can open up a new job lead"; "It's going to be awkward").
+- Day60 idea: two lists. Old contacts first (his research), then the people closest to the hire you've never met (Day60). The post doesn't stretch his 90% to cold notes.
+- Link: `https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w51-LI-podgrant&utm_content=li-0406-grant`
+
+```
+Your next job lead may come from someone you haven't talked to in years.
+
+Adam Grant made the case on The Mel Robbins Podcast, in the episode "How to Unlock Your Full Potential." In his words: "you get better advice and help from your dormant ties than from your current contacts."
+
+Dormant ties are the people you've lost touch with. A manager from two jobs ago. A teammate who moved cities. A classmate you haven't messaged since graduation.
+
+His reason: the people you talk to every week mostly know what you know. The people you've lost touch with have met different people and learned different things. That's where a new job lead can come from.
+
+Most of us hesitate because we think it will be awkward. He says the data point the other way: "when we actually have the courage to reach out and reconnect, 90% of the time we enjoy it."
+
+For a job search, that's a list to write this week. Five people you used to work with. One short note to each: what you're looking for now, and one thing you remember about working together.
+
+Then there's the second list: people you've never met who sit closest to the job you want. Day60 finds the four people closest to the hire for one job and drafts a short note to each. You make it yours and send it.
+
+Old ties first, new ones next. Both beat waiting in the pile.
+
+Day60 is free to try.
+
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w51-LI-podgrant&utm_content=li-0406-grant
+
+#jobsearch #networking #careeradvice
+```
+
+### FB-podoneyes · Fri Jan 15 · 6:13 PM · DRAFT (Social, Dec 15) · ALL YOU NEED IS ONE YES (On Purpose with Jay Shetty, text)
+- Status: draft for HQ. Takes the open Facebook day Fri Jan 15.
+- Source: On Purpose with Jay Shetty, "All You Need is 1 YES (How To Push Through Rejection)", released 3.14.2025 as shown on the page. https://www.jayshetty.me/podcast/all-you-need-is-1-yes-how-to-push-through-rejection , read Tue Dec 15.
+- Quote: the episode title only, exact. The second sentence paraphrases the page's own description (life as a monk, then the corporate world; the friend's move out of law). The friend is not named in the post or here.
+- Day60 idea: one offer is the goal, so make each try count: one job, and a note to the person who decides.
+- Image kind: none. Text only.
+- Link: `https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-podoneyes&utm_content=fb-0115-oneyes`
+
+```
+"All You Need is 1 YES"
+
+That's the title of an episode of On Purpose, Jay Shetty's podcast, about pushing through rejection. Jay and his best friend talk about starting over: Jay going from life as a monk to the corporate world, and his friend leaving a career in law to follow what he cared about.
+
+The title is the part to keep if you're looking for work.
+
+A job search can feel like a long string of no's. You don't need every company to say yes. You need one offer, and each no is part of the search, not a verdict on you.
+
+So give each try a better chance. Pick one job you'd say yes to tomorrow, and write to the person who decides, not the inbox.
+
+Share this with someone who's had a week of no's.
+
+Today: send one short note to the hiring manager for a job you want.
+Day60 is free to try.
+https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-podoneyes&utm_content=fb-0115-oneyes
+
+#jobsearch #careeradvice #day60
+```
+
+### IG-podclear · Mon Jan 11 · 12:08 PM · DRAFT (Social, Dec 15) · 60 DAYS, NOT 60 PERFECT DAYS (James Clear on Huberman Lab)
+- Status: draft for HQ. Takes the open Instagram day Mon Jan 11. A value post, nothing about prices.
+- Source: Huberman Lab, "Best Ways to Build Better Habits & Break Bad Ones | James Clear", released January 5, 2026 as shown on the page. https://www.hubermanlab.com/episode/best-ways-to-build-better-habits-and-break-bad-ones-james-clear , read Tue Dec 15.
+- Quote (exact, transcript, James Clear): "To be consistent means you show up on the days when it's not perfect." The "His point" line paraphrases the sentences right after it ("everybody works out on the easy days"; "that's the only place that you gain an edge").
+- Day60 idea: a 60-day search is won on the slow days; aim small on those days (one job, one note).
+- Image: `2026-12/wk51/p06_sixty_days_pink.png` (Day60's own card; no quote, name or picture of anyone on it)
+- Alt text: 60 days. Not 60 perfect days. One job, one note to one person, even on a slow day.
+- Link: the bio link stays /try. "Link in bio" in the caption.
+
+```
+"To be consistent means you show up on the days when it's not perfect."
+
+James Clear said that on Huberman Lab, in the episode "Best Ways to Build Better Habits & Break Bad Ones." His point: anyone can do the work on the easy days. The edge comes from the days that aren't easy.
+
+A job search has plenty of those. The morning after a rejection. The week nobody writes back.
+
+On those days, don't aim for a big day. Aim for a small one: one job, one short note to one person close to the hire.
+
+Save this for a slow day.
+
+Today: pick one job and send one message, even if today isn't perfect. Free to try, link in bio.
+
+#day60 #jobsearch #careertips #jobsearchtips
+```
