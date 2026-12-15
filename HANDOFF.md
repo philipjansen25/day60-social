@@ -65,6 +65,7 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 
 ### Run log (newest first; full detail in git log and `reddit/days/`)
 
+- Dec 15, 1:15 PM: Reddit, 3 replies (Dec 15 at 3): r/jobs questions to ask, r/jobhunting 9 years no interviews, r/jobsearchhacks rejection replies; 1 skipped at the limit, 1 second copy; one thread fetch returned an 8 KB page, not the thread (excerpt only); card v47; no change requests.
 - Dec 15, about 15:00Z: HQ approved the 4 public-figures posts as drafted and the grid fix; IG-instead and IG-wordfile re-rendered on ink (same words), plus a lime copy of IG-stronger for a Buffer swap; check-library OK, 233 posts.
 - Dec 15, about 14:30Z: HQ's public-figures request: playbook, README and memory (0c80bd9); research by a subagent (8 episodes and 4 backups, public pages only, none refused); 4 drafts with every quote rechecked on its page (one fetch each, 14:03Z), new card p06_sixty_days_pink; check-library OK, 233 posts.
 - Dec 15, 6:15 AM: Reddit, 0 new replies (7 new alerts all on Dec 14, which was full; Dec 15 has 3 slots for 1:15 PM), Philip marked all three Dec 14 replies posted; fetch refused; Brain read (1 new, not Social's); no change requests (Philip approved LIP-ghosted).
