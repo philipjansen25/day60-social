@@ -8,4 +8,4 @@
 | 4 | Image cards for the three affiliate LinkedIn posts | `affiliate-cards/` | 3 cards × 2 sizes (1080x1350, 1200x627), words from Ads & Launch; safe area passed on the portrait ones |
 | 5 | One-page read of the last four weeks | `read-last-4-weeks.md` | Done |
 
-Rules held: no real person's or company's name except Phil and founder.ts employers; "Phil", never his full name; "resume" without an accent; no hype; lime is never text; Instagram handle @getday60 only. Nothing goes to Buffer without HQ's approval.
+Rules held: no private person's name (public figures' published work may be named and quoted, Philip, Dec 15, playbook §4); no company name except Phil's founder.ts employers and, under that ruling, show and episode titles; "Phil", never his full name; "resume" without an accent; no hype; lime is never text; Instagram handle @getday60 only. Nothing goes to Buffer without HQ's approval.
