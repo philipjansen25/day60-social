@@ -76,6 +76,22 @@ out("p06_make_stronger_cobalt", cover_page(
     + spark(900, 110, 60, WHITE) + spark(990, 220, 34, PINK)
     + foot_g(g, right="getday60.com/resume-builder"), g))
 
+# IG-stronger, lime copy (Dec 15): same words, for Instagram's Sat Jan 9 if HQ swaps the card in Buffer. Jan 5
+# (IG-varplan) is cobalt too, so the cobalt card breaks "any four in a row differ". On lime the sticker turns white
+# (lime is never on lime) and the sparks go ink and pink. FB-stronger keeps the cobalt card.
+g = "lime"
+out("p06_make_stronger_lime", cover_page(
+    stk("Free resume builder", WHITE, 72, 72)
+    + f'<div class="d c" style="position:absolute;left:72px;right:72px;top:200px;font-size:120px">Your best results are in your head.</div>'
+    + f'<div class="card" style="position:absolute;left:72px;top:640px;width:620px;padding:32px 38px;'
+      f'font-size:40px;font-weight:700;line-height:1.3">"Have you tracked which accounts might not renew?"'
+      f'<div style="font-size:26px;font-weight:600;margin-top:12px">Example question</div></div>'
+    + f'<div class="c" style="position:absolute;left:74px;top:960px;width:600px;font-size:38px;font-weight:600;line-height:1.3">'
+      f'Answer its questions. Only what\'s true goes in.</div>'
+    + at(56, 620, tick("pointing", 290), right=True)
+    + spark(900, 110, 60, INK) + spark(990, 220, 34, PINK)
+    + foot_g(g, right="getday60.com/resume-builder"), g))
+
 if __name__ == "__main__":
     only = sys.argv[1:]
     if only:

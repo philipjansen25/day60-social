@@ -526,6 +526,12 @@
    "checked": "2026-11-27",
    "grid": true
   },
+  "2026-11/wk49/p06_make_stronger_lime.png": {
+   "sha256": "aea2053b6b40bc56ee651f13e0377218c593d64e7e3d3bb454c81bddb899efa2",
+   "scale": 0.862,
+   "checked": "2026-12-15",
+   "grid": true
+  },
   "2026-11/wk49/p15_checker_7_fb.png": {
    "sha256": "e30885ae276b66a514b2f060e62b98ac77e81d2e5796d610da70f726be38de20",
    "scale": 0.918,
@@ -585,6 +591,12 @@
    "sha256": "a1de8b3610695c1cdd07e257bd58a3e81ceec176794ad6d4509b19020e267acc",
    "scale": 0.862,
    "checked": "2026-11-27",
+   "grid": true
+  },
+  "2026-12/wk51/p02_word_file_ink.png": {
+   "sha256": "76568694a4f27d910acc9803654acca82bbb9e763bb7e3d7f454e282adfe701d",
+   "scale": 0.862,
+   "checked": "2026-12-15",
    "grid": true
   },
   "2026-12/wk51/p03_dear_team_ink.png": {
@@ -971,6 +983,12 @@
    "sha256": "77a77a1b107303aa2c4fd74d16bb58884ca568e28f8265d42be100863e8aed90",
    "scale": 0.929,
    "checked": "2026-12-02",
+   "grid": true
+  },
+  "2027-01/wk01/p06_insteadof_ink.png": {
+   "sha256": "daa7ef55d6df82a1fb89967e82eb58e97e8f8f58994e09a47b2f9f9839d6a326",
+   "scale": 0.929,
+   "checked": "2026-12-15",
    "grid": true
   },
   "2027-01/wk01/t04_variant_plan_cobalt.png": {

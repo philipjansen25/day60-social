@@ -3,6 +3,7 @@ message craft, about 1 in 4 humor). None says "Link in bio", so Facebook reuses 
 
 2026-12/wk51/p01_one_bullet_coral.png     IG-bullet    Tue Dec 15  resume builder: one bullet, one result
 2026-12/wk51/p02_word_file_cobalt.png     IG-wordfile  Wed Dec 16  resume builder: add your email, get a Word file
+2026-12/wk51/p02_word_file_ink.png        IG-wordfile  Sun Jan 10  the same card on ink (Dec 15 grid fix); FB-wordfile keeps cobalt
 2026-12/wk51/p03_dear_team_ink.png       IG-dearteam  Fri Dec 18  humor: "Dear Hiring Team" reaches no one
 2026-12/wk51/p04_phone_screen_mint.png    IG-phonetest Sat Dec 19  message craft: the phone-screen test
 2026-12/wk51/p05_wishlist_coral.png         IG-wishlist  Sun Dec 20  humor, seasonal: Tick's holiday wish list
@@ -60,6 +61,20 @@ out("p01_one_bullet_coral", cover_page(
 # IG-wordfile · cobalt (white text). The lime sticker is the one lime element.
 g = "cobalt"
 out("p02_word_file_cobalt", cover_page(
+    stk("Free resume builder", LIME, 72, 72)
+    + f'<div class="d c" style="position:absolute;left:72px;right:72px;top:200px;font-size:124px">Add your email. Get a Word file.</div>'
+    + f'<div class="card" style="position:absolute;left:72px;top:640px;width:620px;padding:32px 38px;'
+      f'font-size:42px;font-weight:700;line-height:1.3">Free. No account. Your resume isn\'t stored.</div>'
+    + f'<div class="c" style="position:absolute;left:74px;top:900px;width:600px;font-size:38px;font-weight:600;line-height:1.3">'
+      f'One job, one tailored resume, one file you can edit.</div>'
+    + at(56, 620, tick("celebrating", 290), right=True)
+    + spark(900, 110, 60, WHITE) + spark(990, 220, 34, PINK)
+    + foot_g(g, right=RB), g))
+
+# IG-wordfile, ink copy (Dec 15, HQ approved): same words. Sat Jan 9 (IG-stronger) is cobalt, so Instagram's Sun Jan 10
+# can't be (any four in a row differ). FB-wordfile keeps the cobalt copy above. The lime sticker is the one lime element.
+g = "ink"
+out("p02_word_file_ink", cover_page(
     stk("Free resume builder", LIME, 72, 72)
     + f'<div class="d c" style="position:absolute;left:72px;right:72px;top:200px;font-size:124px">Add your email. Get a Word file.</div>'
     + f'<div class="card" style="position:absolute;left:72px;top:640px;width:620px;padding:32px 38px;'

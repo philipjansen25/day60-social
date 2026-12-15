@@ -53,3 +53,28 @@ def specs(entry, one):
         assert "free to try" in e["text"].lower() and "@" not in e["text"], p
         out.append(e)
     return out
+
+
+APPROVED = {f"{W}-{p}" for (p, *_rest) in NEW}  # HQ, Dec 15: all four as drafted, on these dates and times
+
+# HQ, Dec 15: Instagram grid fix (any four in a row differ), same words on a new ground, before they load.
+# Facebook keeps the cobalt copies (FB-instead, FB-wordfile): the grid rule is Instagram's.
+REGROUND = {
+    "2027-w01-IG-instead": ("2027-01/wk01/p06_insteadof_cobalt.png", "2027-01/wk01/p06_insteadof_ink.png",
+                            "Jan 3 mint, Jan 5 cobalt (IG-varplan, in Buffer)"),
+    "2026-w51-IG-wordfile": ("2026-12/wk51/p02_word_file_cobalt.png", "2026-12/wk51/p02_word_file_ink.png",
+                             "Jan 9 cobalt (IG-stronger, in Buffer), Jan 11 pink"),
+}
+
+
+def record(SPECS):
+    by = {e["id"]: e for e in SPECS}
+    for i in APPROVED:
+        by[i]["status"] = "approved"
+        by[i]["notes"] += "\nApproved by HQ as drafted, on this date and time (Dec 15). HQ loads it into Buffer."
+    for i, (old, new, why) in REGROUND.items():
+        e = by[i]
+        assert [f["path"] for f in e["files"]] == [old], (i, e["files"])
+        e["files"] = [{"path": new, "alt": e["files"][0]["alt"]}]
+        e["notes"] += (f"\nCard moved from cobalt to ink (Dec 15, HQ approved): same words; {why}. "
+                       "Any four Instagram posts in a row differ. Facebook keeps the cobalt copy.")

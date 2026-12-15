@@ -265,7 +265,7 @@ Today: rewrite your top bullet as a result. Free to try, link in bio, or getday6
 ### IG-wordfile · Wed Dec 16 · 12:14 PM · APPROVED (HQ, Nov 27) · ADD YOUR EMAIL, GET A WORD FILE (resume tool)
 - Status: draft for HQ (Social, Nov 27). Through Buffer at 1080x1350.
 - Replaces an earlier week 51 draft that repeated week 50's angle (main thread, Nov 27).
-- Image: `2026-12/wk51/p02_word_file_cobalt.png`. Ground: cobalt. Source: `2026-12/wk51/build.py`. Facts as approved in the resume posts (HQ fix Nov 23, #967): add your email, get a Word file, free, no account, resume not stored. Facebook reuses it Thu Dec 17 (FB-wordfile).
+- Image: `2026-12/wk51/p02_word_file_ink.png` from Dec 15 (same words on ink: Sat Jan 9 is cobalt, HQ approved the grid fix; it was `p02_word_file_cobalt.png`, which FB-wordfile keeps). Source: `2026-12/wk51/build.py`. Facts as approved in the resume posts (HQ fix Nov 23, #967): add your email, get a Word file, free, no account, resume not stored. Facebook reuses it Thu Dec 17 (FB-wordfile).
 - Alt text: Free resume builder: add your email, get a Word file. Free, no account, and your resume isn't stored.
 
 ```
@@ -807,8 +807,8 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026
 
 HQ, Dec 15, from Philip's ruling (playbook §4, "Public figures and their published work"): four drafts, each built on one career or work episode. Shape: they said it, we agree, here's how it applies to a job search, Day60 is free to try. Every quote below was checked word for word against the page named in its notes, fetched once on Tue Dec 15 (14:03 UTC). No @-tags, no pictures of anyone, nothing says or implies they know or use Day60. Not in Buffer.
 
-### LI-podcooley · Fri Feb 5 · 9:12 AM · DRAFT (Social, Dec 15) · KNOW WHAT YOU WANT (Marina Cooley, The Mel Robbins Podcast)
-- Status: draft for HQ. Takes Fri Feb 5, the one open Day60-lane day on Phil's profile before April.
+### LI-podcooley · Fri Feb 5 · 9:12 AM · APPROVED (HQ, Dec 15) · KNOW WHAT YOU WANT (Marina Cooley, The Mel Robbins Podcast)
+- Status: approved by HQ as drafted (Dec 15); HQ loads it into Buffer. Takes Fri Feb 5, the one open Day60-lane day on Phil's profile before April.
 - Source: The Mel Robbins Podcast, episode 443, "How Get Hired, Promoted, and Paid More With Top Business School Professor" (the page's own title, missing word included), with Professor Marina Cooley. Page published Oct 10, 2026 (the page's publish-date tag; no date is shown on the page). https://www.melrobbins.com/episode/episode-443/ , read Tue Dec 15.
 - Quote (exact, transcript at 54:00, Cooley): "You need to know what you want before you can ask for what you want." It answers Mel Robbins's question at 53:42 about the one action that matters most.
 - Day60 idea: start with one job. A note that names one role asks for something; "open to opportunities" asks for nothing.
@@ -841,8 +841,8 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026
 #jobsearch #careeradvice #networking
 ```
 
-### LI-podgrant · Tue Apr 6 · 10:38 AM · DRAFT (Social, Dec 15) · OLD TIES, NEW LEADS (Adam Grant, The Mel Robbins Podcast)
-- Status: draft for HQ. The Day60 lane on Phil's profile is full from Feb 9 to Apr 2, so this takes the next open day, Tue Apr 6. Nothing in it is dated, so HQ can pull it into any earlier Day60 day.
+### LI-podgrant · Tue Apr 6 · 10:38 AM · APPROVED (HQ, Dec 15) · OLD TIES, NEW LEADS (Adam Grant, The Mel Robbins Podcast)
+- Status: approved by HQ as drafted (Dec 15); HQ loads it into Buffer. The Day60 lane on Phil's profile is full from Feb 9 to Apr 2, so this takes the next open day, Tue Apr 6. Nothing in it is dated, so HQ can pull it into any earlier Day60 day.
 - Source: The Mel Robbins Podcast, episode 448, "How to Unlock Your Full Potential with #1 Professor Adam Grant". Page published Oct 22, 2026 (the page's publish-date tag; no date is shown on the page). https://www.melrobbins.com/episode/episode-448/ , read Tue Dec 15.
 - Quotes (exact, transcript, Grant): "you get better advice and help from your dormant ties than from your current contacts." (between 38:30 and 39:08, excerpt of a longer sentence) and "when we actually have the courage to reach out and reconnect, 90% of the time we enjoy it." (just before 37:25, excerpt). The "His reason" and "hesitate" lines paraphrase his answer at 39:09 ("they can open up a new job lead"; "It's going to be awkward").
 - Day60 idea: two lists. Old contacts first (his research), then the people closest to the hire you've never met (Day60). The post doesn't stretch his 90% to cold notes.
@@ -872,8 +872,8 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026
 #jobsearch #networking #careeradvice
 ```
 
-### FB-podoneyes · Fri Jan 15 · 6:13 PM · DRAFT (Social, Dec 15) · ALL YOU NEED IS ONE YES (On Purpose with Jay Shetty, text)
-- Status: draft for HQ. Takes the open Facebook day Fri Jan 15.
+### FB-podoneyes · Fri Jan 15 · 6:13 PM · APPROVED (HQ, Dec 15) · ALL YOU NEED IS ONE YES (On Purpose with Jay Shetty, text)
+- Status: approved by HQ as drafted (Dec 15); HQ loads it into Buffer. Takes the open Facebook day Fri Jan 15.
 - Source: On Purpose with Jay Shetty, "All You Need is 1 YES (How To Push Through Rejection)", released 3.14.2025 as shown on the page. https://www.jayshetty.me/podcast/all-you-need-is-1-yes-how-to-push-through-rejection , read Tue Dec 15.
 - Quote: the episode title only, exact. The second sentence paraphrases the page's own description (life as a monk, then the corporate world; the friend's move out of law). The friend is not named in the post or here.
 - Day60 idea: one offer is the goal, so make each try count: one job, and a note to the person who decides.
@@ -900,8 +900,8 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026
 #jobsearch #careeradvice #day60
 ```
 
-### IG-podclear · Mon Jan 11 · 12:08 PM · DRAFT (Social, Dec 15) · 60 DAYS, NOT 60 PERFECT DAYS (James Clear on Huberman Lab)
-- Status: draft for HQ. Takes the open Instagram day Mon Jan 11. A value post, nothing about prices.
+### IG-podclear · Mon Jan 11 · 12:08 PM · APPROVED (HQ, Dec 15) · 60 DAYS, NOT 60 PERFECT DAYS (James Clear on Huberman Lab)
+- Status: approved by HQ as drafted (Dec 15); HQ loads it into Buffer. Takes the open Instagram day Mon Jan 11. A value post, nothing about prices.
 - Source: Huberman Lab, "Best Ways to Build Better Habits & Break Bad Ones | James Clear", released January 5, 2026 as shown on the page. https://www.hubermanlab.com/episode/best-ways-to-build-better-habits-and-break-bad-ones-james-clear , read Tue Dec 15.
 - Quote (exact, transcript, James Clear): "To be consistent means you show up on the days when it's not perfect." The "His point" line paraphrases the sentences right after it ("everybody works out on the easy days"; "that's the only place that you gain an edge").
 - Day60 idea: a 60-day search is won on the slow days; aim small on those days (one job, one note).

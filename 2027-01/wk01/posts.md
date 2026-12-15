@@ -326,7 +326,7 @@ All four name the launch date. HQ confirmed Mon Jan 11 (Dec 2, Philip's pick), s
 
 ### IG-instead · Mon Jan 4 · 6:47 PM · APPROVED (HQ, Dec 2) · INSTEAD OF / WRITE
 - Status: DRAFT for HQ (Social, Dec 2). Notes say "instead-of" (HQ compares its saves and shares).
-- Image: `2027-01/wk01/p06_insteadof_cobalt.png` (1080x1350, safe-area check passed at render). Grid: Jan 1 pink, Jan 2 lime, Jan 3 mint, Jan 4 cobalt.
+- Image: `2027-01/wk01/p06_insteadof_ink.png` from Dec 15 (1080x1350, safe-area check passed at render). Grid: Jan 1 pink, Jan 2 lime, Jan 3 mint, Jan 4 ink, Jan 5 cobalt (HQ approved the grid fix, Dec 15; it was `p06_insteadof_cobalt.png`, which FB-instead keeps).
 - Alt text: Instead of / Write: six weak lines struck out, each with what to write instead. Save this for your next note.
 - Rows from HQ's Dec 2 examples. The right column is what to write; it never promises replies. "Sorry to bother you" is just cut: the card doesn't say Tick flags it.
 - Link: the bio link stays /try. "Link in bio" in the caption.
