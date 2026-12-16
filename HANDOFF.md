@@ -17,7 +17,7 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 - **Escalate to HQ:** every post or edit before Buffer; an edit that breaks a rule; an empty H day or empty posting day; any Buffer write, post, comment, vote or message.
 - **Schedule:** top-up Sun and Wed at 4:17 PM CT (`trig_01NBwYS4gtKSrg8XFyeJpyDY`); Reddit and change requests daily at 6:15 AM and 1:15 PM CT (`trig_018wi3VCZezxtnenMCk17Xvd`).
 - **Run shape (Dec 9; Agent Builder's start line, cleared by HQ, in both task prompts):** every run starts by reading this section; the first run of each Central-time day also reads the Operating Brain's Ruling lines added since the last read. Save the doc to a file and pull the lines holding "| Ruling" with a script; never read the doc into context. Its ID is in both task prompts, never in this public repo. Reddit runs message HQ only when their prompt says to; the top-up's result line stays its BUFFER line.
-- **Operating Brain, last read:** Tue Dec 15, 12:16Z (6:15 AM run). 111 Ruling lines; 1 new (Philip's keyword-research prompts, not Social's), the newest hashes to 3f31ff4705b4. Next read: `python3 -I scripts/brain_rulings.py <saved read_doc file> --since 3f31ff4705b4` (the old 2026-11-12 "Rulings" line always prints first, ignore it; names in ruling text never come into this repo).
+- **Operating Brain, last read:** Wed Dec 16, 12:16Z (6:15 AM run). 112 Ruling lines; 1 new (Affiliates, Philip Dec 15: terms doc, invitations v2, Phil's review is not Day60 with Phil; Ads & Launch's and the Operator's lane, nothing for Social), the newest hashes to ed56fd4a5769. Next read: `python3 -I scripts/brain_rulings.py <saved read_doc file> --since ed56fd4a5769` (the old 2026-11-12 "Rulings" line always prints first, ignore it; names in ruling text never come into this repo).
 
 ### Rules learned lately (date, who decided; detail in the playbook)
 
@@ -45,6 +45,7 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 
 ### Open items
 
+- Philip approved in the Post Library (Dec 15, 22:57Z): LI-jan12 (the Jan 12 launch post, pending his Dec 16 review) and the Day60 page drafts LIP-noreply, -firsthour, -switch, -askonce, -finalround, -notyet and -noshow (LIP-ghosted on Dec 14). Told HQ Dec 16; library status changes when HQ confirms (HQ approves drafts). The page channel is still locked in Buffer.
 - Public figures posts (HQ approved all four as drafted, Dec 15; HQ loads them into Buffer): IG-podclear Mon Jan 11 12:08, FB-podoneyes Fri Jan 15 18:13, LI-podcooley Fri Feb 5 9:12, LI-podgrant Tue Apr 6 10:38. Record their Buffer IDs when HQ sends them. If a Day60-lane day opens on Phil's profile before April, move LI-podgrant up and tell HQ (HQ, Dec 15).
 - Instagram grid fix: DONE. IG-instead (Jan 4) and IG-wordfile (Jan 10) on ink in the library (they load later); IG-stronger (Jan 9) swapped to lime in Buffer by HQ (Dec 16) and recorded. Facebook keeps the cobalt cards.
 - FB-varplan: scheduled by HQ (Buffer 6b1f1c2ebee0e9daae0936d1, Wed Jan 6, 9:17 AM), recorded. Facebook 7 of 10. LI-lastcall (Jan 8), LI-newlist (Jan 10) and LI-daybefore (Jan 13) are approved but held out of Buffer for the 10-post cap until the rolling window reaches them (Social's pick, told HQ Dec 13).
@@ -63,6 +64,7 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 
 ### Run log (newest first; full detail in git log and `reddit/days/`)
 
+- Dec 16, 6:15 AM: Reddit, 1 reply (Dec 16 at 1, 2 slots for 1:15 PM), 9 skipped (8 Dec 15 evening alerts over that day's limit, 1 title-only twin); Philip marked all three Dec 15 replies posted; one thread fetch returned an 8 KB page with no thread text; Brain read (1 new, not Social's); no change requests; card v48.
 - Dec 16, about 05:15Z: recorded HQ's Dec 16 top-up (11 Buffer IDs, read back from Buffer) and IG-stronger's lime card (b67621e); founder JPEGs now serve; check-library OK, 233 posts.
 - Dec 15, 1:15 PM: Reddit, 3 replies (Dec 15 at 3): r/jobs questions to ask, r/jobhunting 9 years no interviews, r/jobsearchhacks rejection replies; 1 skipped at the limit, 1 second copy; one thread fetch returned an 8 KB page, not the thread (excerpt only); card v47; no change requests.
 - Dec 15, about 15:00Z: HQ approved the 4 public-figures posts as drafted and the grid fix; IG-instead and IG-wordfile re-rendered on ink (same words), plus a lime copy of IG-stronger for a Buffer swap; check-library OK, 233 posts.
