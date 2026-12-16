@@ -78,3 +78,29 @@ def record(SPECS):
         e["files"] = [{"path": new, "alt": e["files"][0]["alt"]}]
         e["notes"] += (f"\nCard moved from cobalt to ink (Dec 15, HQ approved): same words; {why}. "
                        "Any four Instagram posts in a row differ. Facebook keeps the cobalt copy.")
+
+
+# HQ's Buffer top-up, Wed Dec 16 (about 05:05Z), text and alt as in the library at b518634. Social read Buffer back
+# (list_posts, Dec 16): all 11 scheduled at these times, texts and alt text match.
+BUFFER_D16 = {
+    "2026-w51-FB-wishlist": "6b221c0615fab30c3c58a9c7", "2026-w52-LI-party": "6b221c0815fab30c3c58ac3d",
+    "2026-w51-IG-dearteam": "6b221c097015302f331ca201", "2026-w51-IG-phonetest": "6b221c0b3bd148c2c9acdc3d",
+    "2026-w52-LI-length": "6b221c0dff6a6920646e3a57", "2026-w51-FB-phonetest": "6b221c0e7015302f331ca3a5",
+    "2026-w51-IG-wishlist": "6b221c1015fab30c3c58b5b1", "2026-w48-IG-thanks-r2": "6b221c113926306790424adc",
+    "2026-w52-FB-postingwords": "6b221c1215fab30c3c58b5ef", "2026-w52-FB-thanks-holiday": "6b221c143926306790424ee3",
+    "2026-w52-IG-postingwords": "6b221c1615fab30c3c58b5f9",
+}
+TAGGED = {"2026-w52-LI-party": "Day60 page tagged", "2026-w52-LI-length": "Smartlead tagged"}
+
+
+def record_buffer(SPECS):
+    by = {e["id"]: e for e in SPECS}
+    for i, bid in BUFFER_D16.items():
+        e = by[i]
+        e["postedVia"] = "buffer"
+        e["notes"] += f"\nIn Buffer: scheduled by HQ in the Dec 16 top-up, post {bid}" + (f" ({TAGGED[i]})." if i in TAGGED else ".")
+    e = by["2026-w49-IG-stronger"]
+    assert [f["path"] for f in e["files"]] == ["2026-11/wk49/p06_make_stronger_cobalt.png"], e["files"]
+    e["files"] = [{"path": "2026-11/wk49/p06_make_stronger_lime.png", "alt": e["files"][0]["alt"]}]
+    e["notes"] += ("\nCard moved from cobalt to lime (Dec 15, HQ approved; HQ swapped it in Buffer Dec 16, same words and alt text): "
+                   "Jan 5 (IG-varplan) is cobalt too. Any four Instagram posts in a row differ. FB-stronger keeps the cobalt card.")

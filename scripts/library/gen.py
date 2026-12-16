@@ -658,6 +658,8 @@ from batch_dec13 import record_fills as _dec14_fill  # noqa: E402  slot fills fo
 _dec14_fill(SPECS)
 from batch_dec15 import record as _dec15_ok  # noqa: E402  public figures approved; IG grid fix (HQ, Dec 15)
 _dec15_ok(SPECS)
+from batch_dec15 import record_buffer as _dec16_ids  # noqa: E402  Buffer IDs from HQ's Dec 16 top-up; IG-stronger's lime card
+_dec16_ids(SPECS)
 
 # Philip via HQ, Dec 2: every LinkedIn post tags every company it names (linkedin-company-ids.md).
 from tags import annotate as _annotate  # noqa: E402
