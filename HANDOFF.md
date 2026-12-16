@@ -64,6 +64,7 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 
 ### Run log (newest first; full detail in git log and `reddit/days/`)
 
+- Dec 16, 1:15 PM: Reddit, no new alerts (F5Bot paused "hiring manager" for 24 h at its daily limit, 03:09Z); Dec 15 items dropped at 24 h; Philip posted the Dec 16 reply; no change requests; card v49. Dec 16 has 2 slots left (Dec 16 alerts that arrive later are judged tomorrow at 6:15 AM).
 - Dec 16, 6:15 AM: Reddit, 1 reply (Dec 16 at 1, 2 slots for 1:15 PM), 9 skipped (8 Dec 15 evening alerts over that day's limit, 1 title-only twin); Philip marked all three Dec 15 replies posted; one thread fetch returned an 8 KB page with no thread text; Brain read (1 new, not Social's); no change requests; card v48.
 - Dec 16, about 05:15Z: recorded HQ's Dec 16 top-up (11 Buffer IDs, read back from Buffer) and IG-stronger's lime card (b67621e); founder JPEGs now serve; check-library OK, 233 posts.
 - Dec 15, 1:15 PM: Reddit, 3 replies (Dec 15 at 3): r/jobs questions to ask, r/jobhunting 9 years no interviews, r/jobsearchhacks rejection replies; 1 skipped at the limit, 1 second copy; one thread fetch returned an 8 KB page, not the thread (excerpt only); card v47; no change requests.
