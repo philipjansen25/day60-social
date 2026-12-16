@@ -604,6 +604,7 @@ from batch_dec9 import specs as _bd9, LATER as _D9_LATER; SPECS += _bd9(entry, _
 from batch_dec11 import specs as _bd11, LATER as _D11_LATER; SPECS += _bd11(entry, _one)  # noqa: E402  HQ weekend batch: Day60 LinkedIn page drafts
 from batch_dec13 import specs as _bd13, LATER as _D13_LATER; SPECS += _bd13(entry, _one)  # noqa: E402  paid-launch part b: Jan 10 and Jan 13 pipeline drafts
 from batch_dec15 import specs as _bd15, LATER as _D15_LATER; SPECS += _bd15(entry, _one)  # noqa: E402  public figures' published work: four drafts (HQ, Dec 15)
+from batch_dec16 import specs as _bd16, LATER as _D16_LATER; SPECS += _bd16(entry, _one)  # noqa: E402  Wed Dec 16 top-up: pipeline draft for Dec 23
 from notes import NOTES  # noqa: E402
 _missing = [e["id"] for e in SPECS if e["id"] not in NOTES]
 assert not _missing, _missing
@@ -613,7 +614,7 @@ for e in SPECS:
 # HQ, Nov 27: the Dec 7 to Jan 3 batch is approved in one pass, except three "I tried it" posts held
 # until Philip says he did them (HQ puts them to him on Monday's list).
 from batch_w50lanes import NOTES_L as _w50l  # noqa: E402
-_LATER_DRAFTS = set(_w50l) | {"2026-w50-IG-thennow", "2026-w51-LI-thennow"} | _D2_LATER | _D6_LATER | _D8_LATER | _D9_LATER | _D11_LATER | _D13_LATER | _D15_LATER  # Dec 1 drafts: HQ approves those separately
+_LATER_DRAFTS = set(_w50l) | {"2026-w50-IG-thennow", "2026-w51-LI-thennow"} | _D2_LATER | _D6_LATER | _D8_LATER | _D9_LATER | _D11_LATER | _D13_LATER | _D15_LATER | _D16_LATER  # Dec 1 drafts: HQ approves those separately
 _HELD_NOV27 = {"2026-w50-LI-checker", "2026-w51-LI-fourpeople", "2026-w53-LI-extension"}
 for e in SPECS:
     if e["id"] in _LATER_DRAFTS:  # drafted after the Nov 27 one-pass approval; HQ approves these separately

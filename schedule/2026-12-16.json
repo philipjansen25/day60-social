@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-16",
+ "commit": "df498813a0bdc73f6a73869153fa1f5e877b9530",
+ "schedule_now": [
+  {
+   "id": "2026-w52-FB-table",
+   "status": "approved",
+   "channelId": "6ae3d3f92f1f5ed64816d5b5",
+   "channel": "facebook",
+   "dueAt": "2026-12-23T09:11:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "Heading to a family gathering this week?\n\nIf someone at the table is looking for work, skip \"Any luck yet?\" It's kindly meant, and it's hard to answer.\n\nTry this instead: \"Which job would you most like?\" Then think of one person you know who works near that job, and offer to introduce them.\n\nOne introduction is a gift they can actually use.\n\nShare this with someone who's looking.\n\nToday: think of one person you could introduce someone to in January.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w52-FB-table\n\n#jobsearch #day60 #holidays",
+   "metadata": {
+    "facebook": {
+     "type": "post"
+    }
+   },
+   "assets": [
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/df498813a0bdc73f6a73869153fa1f5e877b9530/2026-12/wk52/p04_holiday_table_coral.png",
+     "alt": "For the holiday table: skip \"Any luck yet?\" Ask which job they'd most like, then think of one person to introduce them to."
+    }
+   ]
+  },
+  {
+   "id": "2026-w52-IG-recipe",
+   "status": "approved",
+   "channelId": "6ae3d20f2f1f5ed648169e9a",
+   "channel": "instagram",
+   "dueAt": "2026-12-23T16:12:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "A holiday recipe that doesn't need an oven.\n\nA reply, from scratch:\n3 short lines\n1 problem their team has\n1 line of proof\n1 easy question\n0 attachments\n\nSend to the person who decides and let it rest over the holidays. Serves one hiring manager.\n\nToday: write the three lines for one job you want in January.\n\nDay60 drafts a short first note to each of the 4 people closest to the hire. You send it. Free to try, link in bio.\n\n#day60 #jobsearch #jobsearchtips #careertips #networking",
+   "metadata": {
+    "instagram": {
+     "type": "post",
+     "shouldShareToFeed": true
+    }
+   },
+   "assets": [
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/df498813a0bdc73f6a73869153fa1f5e877b9530/2026-12/wk52/p03_reply_recipe_mint.png",
+     "alt": "Holiday recipe for a reply: 3 short lines, 1 problem their team has, 1 line of proof, 1 easy question, 0 attachments."
+    }
+   ]
+  },
+  {
+   "id": "2026-w52-IG-table",
+   "status": "approved",
+   "channelId": "6ae3d20f2f1f5ed648169e9a",
+   "channel": "instagram",
+   "dueAt": "2026-12-24T07:16:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "Someone at the holiday table is looking for work? Skip \"Any luck yet?\"\n\nIt's kindly meant, and it's hard to answer.\n\nTry this instead: \"Which job would you most like?\" Then think of one person you know who works near that job, and offer to introduce them.\n\nOne introduction is a gift they can actually use.\n\nToday: think of one person you could introduce someone to in January.\n\nSend this to someone who's helping a friend look. Free to try, link in bio.\n\n#day60 #jobsearch #careertips #networking #holidays",
+   "metadata": {
+    "instagram": {
+     "type": "post",
+     "shouldShareToFeed": true
+    }
+   },
+   "assets": [
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/df498813a0bdc73f6a73869153fa1f5e877b9530/2026-12/wk52/p04_holiday_table_coral.png",
+     "alt": "For the holiday table: skip \"Any luck yet?\" Ask which job they'd most like, then think of one person to introduce them to."
+    }
+   ]
+  },
+  {
+   "id": "2026-w52-FB-recipe",
+   "status": "approved",
+   "channelId": "6ae3d3f92f1f5ed64816d5b5",
+   "channel": "facebook",
+   "dueAt": "2026-12-24T10:11:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "A holiday recipe that doesn't need an oven.\n\nA reply, from scratch:\n3 short lines\n1 problem their team has\n1 line of proof\n1 easy question\n0 attachments\n\nIf you're looking, or helping someone who is, send it to the person who decides and let it rest over the holidays. Serves one hiring manager.\n\nShare this with someone who's looking.\n\nToday: write the three lines for one job you want in January.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w52-FB-recipe\n\n#jobsearch #day60 #holidays",
+   "metadata": {
+    "facebook": {
+     "type": "post"
+    }
+   },
+   "assets": [
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/df498813a0bdc73f6a73869153fa1f5e877b9530/2026-12/wk52/p03_reply_recipe_mint.png",
+     "alt": "Holiday recipe for a reply: 3 short lines, 1 problem their team has, 1 line of proof, 1 easy question, 0 attachments."
+    }
+   ]
+  }
+ ],
+ "drafts_for_approval": [
+  {
+   "id": "2026-w52-LI-holidaylist",
+   "status": "draft",
+   "channelId": "6ae3d4262f1f5ed64816d784",
+   "channel": "linkedin",
+   "dueAt": "2026-12-23T10:43:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "Holiday week is the best week to build January's list.\n\nMost buyers are out. A cold email sent today lands at the bottom of a full inbox on January 4.\n\nSo don't send. Build.\n\nPick 20 accounts for January. For each one, write down one thing that changed there this quarter: a new leader, a new product, a job posting, an expansion. Then write the first line of the note you'll send.\n\nOn the first Tuesday back, you're not starting from a blank page. You're sending 20 notes that each open with something true about them.\n\nThe reps who win January do the work in December.\n\n#salesdevelopment #prospecting #pipeline",
+   "metadata": {},
+   "assets": []
+  }
+ ],
+ "empty": {
+  "linkedin": [
+   "2026-12-21 (H, newsroom has nothing new)",
+   "2026-12-24 (H, same)"
+  ]
+ }
+}

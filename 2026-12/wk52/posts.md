@@ -555,3 +555,27 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 
 #jobsearch #networking #careeradvice
 ```
+
+## Draft for HQ, Wed Dec 16 top-up (Social): pipeline
+
+H's newsroom has nothing new since Nov 16 (already posted), so Mon Dec 21 and Thu Dec 24 stay empty on LinkedIn. Wed Dec 23 is a pipeline day with nothing approved, so here is one.
+
+### LI-holidaylist · Wed Dec 23 · 10:43 AM · DRAFT (Social, Dec 16) · BUILD JANUARY'S LIST IN DECEMBER (pipeline)
+- Status: draft for HQ. Pipeline lane: no link and no Day60. No company named, so no tags. Ends on a statement (Philip, Dec 14).
+- Every example in it is generic: no number about anyone's inbox, no stat.
+
+```
+Holiday week is the best week to build January's list.
+
+Most buyers are out. A cold email sent today lands at the bottom of a full inbox on January 4.
+
+So don't send. Build.
+
+Pick 20 accounts for January. For each one, write down one thing that changed there this quarter: a new leader, a new product, a job posting, an expansion. Then write the first line of the note you'll send.
+
+On the first Tuesday back, you're not starting from a blank page. You're sending 20 notes that each open with something true about them.
+
+The reps who win January do the work in December.
+
+#salesdevelopment #prospecting #pipeline
+```
