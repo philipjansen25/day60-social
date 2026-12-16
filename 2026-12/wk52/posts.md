@@ -560,8 +560,8 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 
 H's newsroom has nothing new since Nov 16 (already posted), so Mon Dec 21 and Thu Dec 24 stay empty on LinkedIn. Wed Dec 23 is a pipeline day with nothing approved, so here is one.
 
-### LI-holidaylist · Wed Dec 23 · 10:43 AM · DRAFT (Social, Dec 16) · BUILD JANUARY'S LIST IN DECEMBER (pipeline)
-- Status: draft for HQ. Pipeline lane: no link and no Day60. No company named, so no tags. Ends on a statement (Philip, Dec 14).
+### LI-holidaylist · Wed Dec 23 · 10:43 AM · APPROVED (HQ, Dec 16) · BUILD JANUARY'S LIST IN DECEMBER (pipeline)
+- Status: approved by HQ (Dec 16), in Buffer as 6b230fd15124c03760e65179. Pipeline lane: no link and no Day60. No company named, so no tags. Ends on a statement (Philip, Dec 14).
 - Every example in it is generic: no number about anyone's inbox, no stat.
 
 ```

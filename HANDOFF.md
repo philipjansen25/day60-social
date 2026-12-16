@@ -64,6 +64,7 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 
 ### Run log (newest first; full detail in git log and `reddit/days/`)
 
+- Dec 16, about 22:30Z: HQ scheduled the Dec 16 SCHEDULE (5 posts, incl. LI-holidaylist, approved); IDs recorded after reading Buffer back. Buffer: LinkedIn 9, Facebook 10, Instagram 10.
 - Dec 16, 4:17 PM: Wednesday top-up. Buffer 8/8/8 (LinkedIn/Facebook/Instagram), covered through Dec 22 except LinkedIn Mon Dec 21 (H: newsroom has nothing new since Nov 16, already posted; Thu Dec 24 too). SCHEDULE to HQ: FB-table, IG-recipe (Dec 23), IG-table, FB-recipe (Dec 24); draft LI-holidaylist (pipeline, Wed Dec 23) for approval. No change requests. schedule/2026-12-16.json.
 - Dec 16, 1:15 PM: Reddit, no new alerts (F5Bot paused "hiring manager" for 24 h at its daily limit, 03:09Z); Dec 15 items dropped at 24 h; Philip posted the Dec 16 reply; no change requests; card v49. Dec 16 has 2 slots left (Dec 16 alerts that arrive later are judged tomorrow at 6:15 AM).
 - Dec 16, 6:15 AM: Reddit, 1 reply (Dec 16 at 1, 2 slots for 1:15 PM), 9 skipped (8 Dec 15 evening alerts over that day's limit, 1 title-only twin); Philip marked all three Dec 15 replies posted; one thread fetch returned an 8 KB page with no thread text; Brain read (1 new, not Social's); no change requests; card v48.
