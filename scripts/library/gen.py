@@ -660,6 +660,8 @@ from batch_dec15 import record as _dec15_ok  # noqa: E402  public figures approv
 _dec15_ok(SPECS)
 from batch_dec15 import record_buffer as _dec16_ids  # noqa: E402  Buffer IDs from HQ's Dec 16 top-up; IG-stronger's lime card
 _dec16_ids(SPECS)
+from batch_dec15 import record_phil_ok as _dec16_phil  # noqa: E402  Philip's Post Library approvals, confirmed by HQ (Dec 16)
+_dec16_phil(SPECS)
 
 # Philip via HQ, Dec 2: every LinkedIn post tags every company it names (linkedin-company-ids.md).
 from tags import annotate as _annotate  # noqa: E402

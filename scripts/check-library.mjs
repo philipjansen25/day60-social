@@ -342,7 +342,9 @@ for (const p of toPost) {
   else if (p.channel !== 'instagram' && !p.text.includes(p.link)) err(p.id, `link field is not the URL in the text: ${p.link.slice(0, 70)}`);
 }
 // The Day60 LinkedIn page channel is locked on Buffer's free plan (3 channels): its posts stay drafts (HQ, Dec 11).
-for (const p of toPost) if (p.channel === 'linkedin-page' && p.status !== 'draft') err(p.id, 'linkedin-page is locked in Buffer: page posts stay drafts (HQ, Dec 11)');
+// linkedin-page is locked in Buffer (HQ, Dec 11): page posts never load. Philip may approve one (HQ confirms; HQ, Dec 16),
+// so approved is allowed, but nothing on the page goes through Buffer.
+for (const p of toPost) if (p.channel === 'linkedin-page' && (!['draft', 'approved'].includes(p.status) || p.postedVia)) err(p.id, 'linkedin-page is locked in Buffer: page posts stay out of Buffer, as drafts or approved (HQ, Dec 11 and 16)');
 for (const [k, ids] of perDay) if (ids.length > 1) err(ids.join(', '), `two posts on ${k}: one post a day on each platform (Philip, Nov 27)`);
 // No closing question on LinkedIn (Philip, Mon Dec 14, 2026, via HQ: "stop asking questions at the end of every LinkedIn
 // post. ending with a strong statement or pure value is better."). The sentence that closes the body is a statement or a

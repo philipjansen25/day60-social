@@ -104,3 +104,24 @@ def record_buffer(SPECS):
     e["files"] = [{"path": "2026-11/wk49/p06_make_stronger_lime.png", "alt": e["files"][0]["alt"]}]
     e["notes"] += ("\nCard moved from cobalt to lime (Dec 15, HQ approved; HQ swapped it in Buffer Dec 16, same words and alt text): "
                    "Jan 5 (IG-varplan) is cobalt too. Any four Instagram posts in a row differ. FB-stronger keeps the cobalt card.")
+
+
+# Philip approved these in the Post Library (Tue Dec 15, 22:57:10Z to 22:57:37Z); HQ confirmed against the log and said
+# to mark them approved (Dec 16). Texts unchanged since. LIP-ghosted stays a draft: Philip approved it before the Dec 14
+# pricing edit, so he still needs to see the edited text (HQ's follow-up).
+PHIL_OK = ["2027-w01-LIP-noreply", "2027-w01-LIP-firsthour", "2027-w01-LIP-switch", "2027-w01-LIP-askonce",
+           "2027-w01-LIP-finalround", "2027-w01-LIP-notyet", "2027-w01-LIP-noshow", "2027-w02-LI-jan12"]
+
+
+def record_phil_ok(SPECS):
+    by = {e["id"]: e for e in SPECS}
+    for i in PHIL_OK:
+        e = by[i]
+        assert e["status"] == "draft", (i, e["status"])
+        e["status"] = "approved"
+        if e["channel"] == "linkedin-page":
+            e["notes"] += ("\nApproved by Philip in the Post Library (Dec 15, 22:57Z); HQ confirmed (Dec 16). Stays out of Buffer: "
+                           "the Day60 page channel is locked.")
+        else:
+            e["notes"] += ("\nApproved by Philip in the Post Library (Dec 15, 22:57Z); HQ confirmed (Dec 16). HQ schedules it in a "
+                           "regular top-up nearer the date.")
