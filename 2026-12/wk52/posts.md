@@ -584,8 +584,8 @@ The reps who win January do the work in December.
 
 Sun Dec 27 is a pipeline day with nothing approved. H's newsroom still has nothing new since Nov 16, so Mon Dec 21, Thu Dec 24, Mon Dec 28 and Thu Dec 31 stay empty on LinkedIn.
 
-### LI-secondtouch · Sun Dec 27 · 11:14 AM · DRAFT (Social, Dec 20) · WRITE THE FOLLOW-UP FIRST (pipeline)
-- Status: draft for HQ. Pipeline lane: no link and no Day60. No company named, so no tags. Ends on a statement (Philip, Dec 14). No stat.
+### LI-secondtouch · Sun Dec 27 · 11:14 AM · APPROVED (HQ, Dec 20) · WRITE THE FOLLOW-UP FIRST (pipeline)
+- Status: approved by HQ (Dec 20), in Buffer as 6b28572b0a2e7b2b42a0238c. Pipeline lane: no link and no Day60. No company named, so no tags. Ends on a statement (Philip, Dec 14). No stat.
 - The quoted weak line is illustrative.
 
 ```

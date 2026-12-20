@@ -666,6 +666,8 @@ from batch_dec15 import record_phil_ok as _dec16_phil  # noqa: E402  Philip's Po
 _dec16_phil(SPECS)
 from batch_dec16 import record as _dec16_top  # noqa: E402  Buffer IDs for the Dec 16 SCHEDULE; LI-holidaylist approved (HQ, Dec 16)
 _dec16_top(SPECS)
+from batch_dec20 import record as _dec20_top  # noqa: E402  Buffer IDs for the Dec 20 SCHEDULE; LI-secondtouch approved (HQ, Dec 20)
+_dec20_top(SPECS)
 
 # Philip via HQ, Dec 2: every LinkedIn post tags every company it names (linkedin-company-ids.md).
 from tags import annotate as _annotate  # noqa: E402
