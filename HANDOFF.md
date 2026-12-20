@@ -65,6 +65,7 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 
 ### Run log (newest first; full detail in git log and `reddit/days/`)
 
+- Dec 20, 4:17 PM: Sunday top-up. Buffer 6/6/7 (LinkedIn/Facebook/Instagram), covered through Dec 24 (H days Dec 21 and 24 empty: newsroom nothing new). SCHEDULE to HQ: 10 approved (Dec 25 to Jan 1: LinkedIn 3, Facebook 4, Instagram 3), each channel to the cap; draft LI-secondtouch (pipeline, Sun Dec 27). No change requests. schedule/2026-12-20.json.
 - Dec 20, 1:15 PM: first run since Dec 16 (Philip's usage pause, Dec 17 to 20). Reddit, 3 replies (Dec 19 at 1, Dec 20 at 2; kept to 3 in all so Philip doesn't post 6 in one day), 9 skipped; Dec 16 items dropped; fetch returned an 8 KB page with no thread text; Brain read (12 new; jobs-count rule into playbook §1); brain_rulings.py now uses a seen-hash file; no change requests; card v50.
 - Dec 16, about 22:30Z: HQ scheduled the Dec 16 SCHEDULE (5 posts, incl. LI-holidaylist, approved); IDs recorded after reading Buffer back. Buffer: LinkedIn 9, Facebook 10, Instagram 10.
 - Dec 16, 4:17 PM: Wednesday top-up. Buffer 8/8/8 (LinkedIn/Facebook/Instagram), covered through Dec 22 except LinkedIn Mon Dec 21 (H: newsroom has nothing new since Nov 16, already posted; Thu Dec 24 too). SCHEDULE to HQ: FB-table, IG-recipe (Dec 23), IG-table, FB-recipe (Dec 24); draft LI-holidaylist (pipeline, Wed Dec 23) for approval. No change requests. schedule/2026-12-16.json.

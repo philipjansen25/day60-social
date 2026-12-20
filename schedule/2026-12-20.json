@@ -1,0 +1,252 @@
+{
+ "date": "2026-12-20",
+ "commit": "6f320b6db945307acab414f7c540248f18511c70",
+ "schedule_now": [
+  {
+   "id": "2026-w52-FB-christmas",
+   "status": "approved",
+   "channelId": "6ae3d3f92f1f5ed64816d5b5",
+   "channel": "facebook",
+   "dueAt": "2026-12-25T06:59:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "Merry Christmas from Tick and Phil at Day60.\n\nWhatever this year looked like for you and your family, we hope today is a good one. Today's only task: rest.\n\nDay60 is free to try when you're ready in January:\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w52-FB-christmas\n\n#jobsearch #day60 #merrychristmas",
+   "metadata": {
+    "facebook": {
+     "type": "post"
+    }
+   },
+   "assets": []
+  },
+  {
+   "id": "2026-w52-LI-christmas",
+   "status": "approved",
+   "channelId": "6ae3d4262f1f5ed64816d784",
+   "channel": "linkedin",
+   "dueAt": "2026-12-25T08:01:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "Merry Christmas.\n\nWhatever this year looked like for you, I hope today is a good one.\n\nThank you for reading along. Tick and I at Day60 will see you next week.\n\nPhil\n\n#christmas #gratitude #jobsearch",
+   "metadata": {
+    "linkedin": {
+     "annotations": [
+      {
+       "id": "144030699",
+       "entity": "urn:li:organization:144030699",
+       "vanityName": "day60",
+       "localizedName": "Day60",
+       "link": "https://www.linkedin.com/company/144030699",
+       "start": 130,
+       "length": 5
+      }
+     ]
+    }
+   },
+   "assets": []
+  },
+  {
+   "id": "2026-w52-IG-christmas",
+   "status": "approved",
+   "channelId": "6ae3d20f2f1f5ed648169e9a",
+   "channel": "instagram",
+   "dueAt": "2026-12-25T21:24:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "Merry Christmas from Tick and Phil at Day60.\n\nToday's only task: rest. The notes can wait until next week. When you're ready: Free to try, link in bio.\n\n#day60 #merrychristmas #jobsearch #careertips #networking",
+   "metadata": {
+    "instagram": {
+     "type": "post",
+     "shouldShareToFeed": true
+    }
+   },
+   "assets": [
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/6f320b6db945307acab414f7c540248f18511c70/2026-12/wk52/p05_merry_christmas_ink.png",
+     "alt": "Merry Christmas from Tick and Phil at Day60. Today's only task: rest."
+    }
+   ]
+  },
+  {
+   "id": "2026-w52-IG-returns",
+   "status": "approved",
+   "channelId": "6ae3d20f2f1f5ed648169e9a",
+   "channel": "instagram",
+   "dueAt": "2026-12-26T21:23:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "Returns desk is open.\n\nReturning: 40 applications, unopened.\nExchanging for: one short note to the person who decides.\n\nThree lines. One problem their team has, one line of proof, one easy question. No receipt needed.\n\nToday: pick one job you applied to and find the hiring manager's name.\n\nPaste a job link. Get your 4 people. Free to try, link in bio.\n\n#day60 #jobsearch #jobsearchtips #careertips #networking",
+   "metadata": {
+    "instagram": {
+     "type": "post",
+     "shouldShareToFeed": true
+    }
+   },
+   "assets": [
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/6f320b6db945307acab414f7c540248f18511c70/2026-12/wk52/p06_returns_desk_lime.png",
+     "alt": "Returns desk: return 40 unopened applications, exchange them for one short note to the person who decides."
+    }
+   ]
+  },
+  {
+   "id": "2026-w52-FB-threejobs",
+   "status": "approved",
+   "channelId": "6ae3d3f92f1f5ed64816d5b5",
+   "channel": "facebook",
+   "dueAt": "2026-12-26T22:24:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "Three jobs. Not thirty.\n\nIf you or someone you love is planning a January job search, here's a plan you can start this week:\n1. Pick three jobs you'd say yes to.\n2. Find each hiring manager's name.\n3. Write one short note for Monday.\n\nThree notes to the people who decide is a strong first week.\n\nShare this with someone who's looking.\n\nDay60 is free to try.\nFind the 4 people for one job:\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w52-FB-threejobs\n\n#jobsearch #day60 #newyear",
+   "metadata": {
+    "facebook": {
+     "type": "post"
+    }
+   },
+   "assets": [
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/6f320b6db945307acab414f7c540248f18511c70/2026-12/wk52/p07_three_jobs_pink.png",
+     "alt": "Plan for January: three jobs, not thirty. Pick three, find each hiring manager's name, write one note for Monday."
+    }
+   ]
+  },
+  {
+   "id": "2026-w52-FB-returns",
+   "status": "approved",
+   "channelId": "6ae3d3f92f1f5ed64816d5b5",
+   "channel": "facebook",
+   "dueAt": "2026-12-27T09:51:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "Returns desk is open.\n\nReturning: 40 applications, unopened.\nExchanging for: one short note to the person who decides.\n\nIf you're looking, or helping someone who is, that's the swap worth making in January. Three lines: one problem their team has, one line of proof, one easy question. No receipt needed.\n\nShare this with someone who's looking.\n\nToday: pick one job you applied to and find the hiring manager's name.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w52-FB-returns\n\n#jobsearch #day60 #jobhunting",
+   "metadata": {
+    "facebook": {
+     "type": "post"
+    }
+   },
+   "assets": [
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/6f320b6db945307acab414f7c540248f18511c70/2026-12/wk52/p06_returns_desk_lime.png",
+     "alt": "Returns desk: return 40 unopened applications, exchange them for one short note to the person who decides."
+    }
+   ]
+  },
+  {
+   "id": "2026-w52-IG-threejobs",
+   "status": "approved",
+   "channelId": "6ae3d20f2f1f5ed648169e9a",
+   "channel": "instagram",
+   "dueAt": "2026-12-27T21:26:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "Three jobs. Not thirty.\n\nA January plan you can start this week:\n1. Pick three jobs you'd say yes to.\n2. Find each hiring manager's name.\n3. Write one short note for Monday.\n\nThree notes to the people who decide is a strong first week.\n\nToday: write down your three jobs.\n\nPaste a job link. Get your 4 people. Free to try, link in bio.\n\n#day60 #jobsearch #jobsearchtips #careertips #newyear",
+   "metadata": {
+    "instagram": {
+     "type": "post",
+     "shouldShareToFeed": true
+    }
+   },
+   "assets": [
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/6f320b6db945307acab414f7c540248f18511c70/2026-12/wk52/p07_three_jobs_pink.png",
+     "alt": "Plan for January: three jobs, not thirty. Pick three, find each hiring manager's name, write one note for Monday."
+    }
+   ]
+  },
+  {
+   "id": "2026-w53-FB-yearlist",
+   "status": "approved",
+   "channelId": "6ae3d3f92f1f5ed64816d5b5",
+   "channel": "facebook",
+   "dueAt": "2026-12-28T19:07:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "Before the year ends, here's a ten-minute job for anyone who's looking, or helping someone who is.\n\nWrite down three things you did at work this year. For each one: the problem, what you did, and what changed because of it. Rough is fine. Numbers only if you know them.\n\nThose three notes become the strongest resume bullets and the best interview stories. Memory fades fast in January, so this week is a good week.\n\nShare this with someone who's looking.\n\nToday: write the first one.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w53-FB-yearlist\n\n#jobsearch #day60 #resumetips",
+   "metadata": {
+    "facebook": {
+     "type": "post"
+    }
+   },
+   "assets": [
+    {
+     "url": "https://raw.githubusercontent.com/philipjansen25/day60-social/6f320b6db945307acab414f7c540248f18511c70/2026-12/wk53/p03_year_list_coral.png",
+     "alt": "Before the year ends, write down 3 things you did this year: the problem, what you did, what changed."
+    }
+   ]
+  },
+  {
+   "id": "2026-w53-LI-google",
+   "status": "approved",
+   "channelId": "6ae3d4262f1f5ed64816d784",
+   "channel": "linkedin",
+   "dueAt": "2026-12-29T09:03:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "At Google, I designed the Partner Lead Development Program.\n\nA partner program rests on one simple idea: the fastest way to a customer is often through someone they already trust.\n\nA job search works the same way, and most people skip that person.\n\nOf the four people closest to the hire, three are obvious: the hiring manager, their boss and the recruiter. The fourth is someone already on the team. They know what the job really needs, and the hiring manager listens to them.\n\nWrite to that person differently. Not for a referral, and not yet. Ask one real question about the work, like what a good first month looks like on their team.\n\nTheir answer will make your note to the hiring manager sharper than anything in the posting.\n\nThat's why Day60 helps you identify four people for every job, not one, and drafts a first note to each. You make it yours and send it.\n\nToday: find one person already on the team you want, and write down the one question you'd ask them.\n\nDay60 is free to try.\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-1229-partner\n\n#jobsearch #networking #careeradvice",
+   "metadata": {
+    "linkedin": {
+     "annotations": [
+      {
+       "id": "144030699",
+       "entity": "urn:li:organization:144030699",
+       "vanityName": "day60",
+       "localizedName": "Day60",
+       "link": "https://www.linkedin.com/company/144030699",
+       "start": 745,
+       "length": 5
+      }
+     ]
+    }
+   },
+   "assets": []
+  },
+  {
+   "id": "2026-w53-LI-newyear",
+   "status": "approved",
+   "channelId": "6ae3d4262f1f5ed64816d784",
+   "channel": "linkedin",
+   "dueAt": "2027-01-01T12:09:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "Happy New Year.\n\nThank you for reading, commenting on and sharing my Day60 posts this fall.\n\nIf you're in the middle of a search, take today off. Really off. The postings will still be there on Monday, and so will the people who decide.\n\nRest well. See you next week.\n\n#newyear #jobsearch #gratitude",
+   "metadata": {
+    "linkedin": {
+     "annotations": [
+      {
+       "id": "144030699",
+       "entity": "urn:li:organization:144030699",
+       "vanityName": "day60",
+       "localizedName": "Day60",
+       "link": "https://www.linkedin.com/company/144030699",
+       "start": 69,
+       "length": 5
+      }
+     ]
+    }
+   },
+   "assets": []
+  }
+ ],
+ "drafts_for_approval": [
+  {
+   "id": "2026-w52-LI-secondtouch",
+   "status": "draft",
+   "channelId": "6ae3d4262f1f5ed64816d784",
+   "channel": "linkedin",
+   "dueAt": "2026-12-27T11:14:00-06:00",
+   "mode": "customScheduled",
+   "schedulingType": "automatic",
+   "text": "Write the follow-up before you send the first email.\n\nMost follow-ups are weak because they're written in a hurry, a week later, with nothing new to say. That's how you end up with \"just bumping this to the top of your inbox.\"\n\nSo plan the second touch now, while the account research is fresh. For each account on your January list, note one thing you can add in week two: a short customer example, a sharper question, or something that changed at their company since your first note.\n\nIf you can't find a second reason to write, the account isn't ready for the first one.\n\n#salesdevelopment #prospecting #pipeline",
+   "metadata": {},
+   "assets": []
+  }
+ ],
+ "empty": {
+  "linkedin": [
+   "2026-12-21 H",
+   "2026-12-24 H",
+   "2026-12-28 H",
+   "2026-12-31 H (newsroom: nothing new since Nov 16)",
+   "2026-12-30 pipeline (nothing approved; Wednesday's run)"
+  ]
+ }
+}

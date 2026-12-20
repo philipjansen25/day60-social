@@ -579,3 +579,23 @@ The reps who win January do the work in December.
 
 #salesdevelopment #prospecting #pipeline
 ```
+
+## Draft for HQ, Sun Dec 20 top-up (Social): pipeline
+
+Sun Dec 27 is a pipeline day with nothing approved. H's newsroom still has nothing new since Nov 16, so Mon Dec 21, Thu Dec 24, Mon Dec 28 and Thu Dec 31 stay empty on LinkedIn.
+
+### LI-secondtouch · Sun Dec 27 · 11:14 AM · DRAFT (Social, Dec 20) · WRITE THE FOLLOW-UP FIRST (pipeline)
+- Status: draft for HQ. Pipeline lane: no link and no Day60. No company named, so no tags. Ends on a statement (Philip, Dec 14). No stat.
+- The quoted weak line is illustrative.
+
+```
+Write the follow-up before you send the first email.
+
+Most follow-ups are weak because they're written in a hurry, a week later, with nothing new to say. That's how you end up with "just bumping this to the top of your inbox."
+
+So plan the second touch now, while the account research is fresh. For each account on your January list, note one thing you can add in week two: a short customer example, a sharper question, or something that changed at their company since your first note.
+
+If you can't find a second reason to write, the account isn't ready for the first one.
+
+#salesdevelopment #prospecting #pipeline
+```
