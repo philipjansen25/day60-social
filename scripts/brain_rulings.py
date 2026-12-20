@@ -1,8 +1,10 @@
 """Pull the "| Ruling" lines out of a saved Operating Brain read (read_doc's JSON, saved to a file by the tool).
 
-Usage: python3 -I scripts/brain_rulings.py <saved read_doc json> [--since <sha256 prefix>]
-Prints each Ruling line with the first 12 hex of its sha256, newest first, stopping at the line whose hash starts
-with the given prefix (the last one read). Never paste ruling text into this public repo: it names people.
+Usage: python3 -I scripts/brain_rulings.py <saved read_doc json> --seen scripts/brain_seen.txt [--save-seen]
+Prints each Ruling line whose hash (first 12 hex of its sha256) is not in the seen file, in document order; with
+--save-seen it then writes every current hash to that file. Use --seen, not --since: on Dec 20 twelve new lines sat
+below the old stop marker, so --since <prefix> (stop at the last line read) printed none of them.
+Never paste ruling text into this public repo: it names people. The seen file holds hashes only.
 """
 import hashlib, json, sys
 
@@ -35,6 +37,20 @@ def main():
             if "| Ruling" in ln:
                 lines.append(ln.strip())
     print(f"{len(lines)} Ruling lines")
+    if "--seen" in sys.argv:
+        path = sys.argv[sys.argv.index("--seen") + 1]
+        try:
+            seen = set(open(path).read().split())
+        except FileNotFoundError:
+            seen = set()
+        hs = [hashlib.sha256(ln.encode()).hexdigest()[:12] for ln in lines]
+        new = [(h, ln) for h, ln in zip(hs, lines) if h not in seen]
+        print(f"{len(new)} new since the seen file")
+        for h, ln in new:
+            print(h, ln)
+        if "--save-seen" in sys.argv:
+            open(path, "w").write("\n".join(sorted(set(hs))) + "\n")
+        return
     for ln in lines:
         h = hashlib.sha256(ln.encode()).hexdigest()[:12]
         if since and h.startswith(since):
