@@ -471,6 +471,7 @@ const firstHit = (text, row) => {
   return best;
 };
 const tagWarnings = [];
+const TRIAL_TAGS = { '2026-w53-LI-google': ['1441'] };  // drop once linkedin-company-ids.md marks Google VERIFIED
 for (const p of toPost.filter((x) => x.channel === 'linkedin')) {
   const anns = Array.isArray(p.annotations) ? p.annotations : [];
   if (!Array.isArray(p.annotations)) err(p.id, 'LinkedIn post without an annotations list (run gen.py)');
@@ -489,6 +490,8 @@ for (const p of toPost.filter((x) => x.channel === 'linkedin')) {
   }
   for (const a of anns) {
     const row = tagRows.find((r) => r.id === a.id);
+    // HQ, Dec 20: one Buffer-accepted trial tag ahead of verification (Google 1441 on LI-google only; HQ checks the live post Dec 29).
+    if (!row && (TRIAL_TAGS[p.id] ?? []).includes(a.id)) { tagWarnings.push(`${p.id}: trial tag ${a.id} (${a.localizedName}), Buffer-accepted, confirm on publish`); continue; }
     if (!row) { err(p.id, `tag ${a.id} isn't in linkedin-company-ids.md`); continue; }
     if (p.text.slice(a.start, a.start + a.length) !== row.localizedName) err(p.id, `${row.company} tag text isn't its exact LinkedIn name "${row.localizedName}": "${p.text.slice(a.start, a.start + a.length)}"`);
   }
