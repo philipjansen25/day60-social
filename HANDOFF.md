@@ -46,7 +46,7 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 
 ### Open items
 
-- Google LinkedIn tag (HQ, Dec 20, before Mon Dec 28; LI-google Dec 29 and LI-oneplaybook Jan 26): vanity google proven; numeric ID unverified (candidate 1441). HQ to test through Buffer's name check; record the result in linkedin-company-ids.md.
+- Google LinkedIn tag: HQ added 1441 to LI-google in Buffer (Dec 20, 22:52Z; Buffer accepted it); the library matches (tags.py ONLY). HQ checks the live post on Dec 29; if "Google" links to Google's page, mark the row VERIFIED (1441) and drop ONLY, which tags LI-varemail (Jan 5, in Buffer: HQ edits it) and LI-oneplaybook (Jan 26). HQ says when.
 - Philip's Post Library approvals (Dec 15, 22:57Z), confirmed by HQ Dec 16 and marked approved: LI-jan12 (HQ schedules it in a top-up nearer Jan 12) and LIP-noreply, -firsthour, -switch, -askonce, -finalround, -notyet, -noshow (stay out of Buffer: the page channel is locked; the checker now allows draft or approved page posts, never postedVia). LIP-ghosted stays a draft until Philip sees its post-pricing-edit text (HQ's follow-up).
 - Public figures posts (HQ approved all four as drafted, Dec 15; HQ loads them into Buffer): IG-podclear Mon Jan 11 12:08, FB-podoneyes Fri Jan 15 18:13, LI-podcooley Fri Feb 5 9:12, LI-podgrant Tue Apr 6 10:38. Record their Buffer IDs when HQ sends them. If a Day60-lane day opens on Phil's profile before April, move LI-podgrant up and tell HQ (HQ, Dec 15).
 - Instagram grid fix: DONE. IG-instead (Jan 4) and IG-wordfile (Jan 10) on ink in the library (they load later); IG-stronger (Jan 9) swapped to lime in Buffer by HQ (Dec 16) and recorded. Facebook keeps the cobalt cards.

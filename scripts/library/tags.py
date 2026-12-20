@@ -52,5 +52,15 @@ def annotate(entries):
                 anns.append({"id": r["id"], "entity": f"urn:li:organization:{r['id']}", "vanityName": r["vanityName"],
                              "localizedName": r["localizedName"], "link": f"https://www.linkedin.com/company/{r['id']}",
                              "start": mo.start(), "length": len(r["localizedName"])})
+        for x in ONLY.get(e["id"], []):  # a tag HQ put on one post in Buffer before the row is verified
+            mo = pattern(x["localizedName"]).search(e["text"])
+            assert mo and mo.start() == x["start"], (e["id"], x)
+            anns.append(dict(x))
         anns.sort(key=lambda a: a["start"])
         e["annotations"] = anns
+
+
+# HQ, Dec 20, 22:52Z: Google tagged on LI-google only (Buffer accepted 1441 on "Google" at 3 to 9). The row stays pending
+# until the live post on Dec 29 links "Google" to Google's page; LI-varemail and LI-oneplaybook wait for that check.
+ONLY = {"2026-w53-LI-google": [{"id": "1441", "entity": "urn:li:organization:1441", "vanityName": "google", "localizedName": "Google",
+                                "link": "https://www.linkedin.com/company/google", "start": 3, "length": 6}]}

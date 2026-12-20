@@ -3988,6 +3988,15 @@
     "utm_content": "li-1229-partner",
     "annotations": [
       {
+        "id": "1441",
+        "entity": "urn:li:organization:1441",
+        "vanityName": "google",
+        "localizedName": "Google",
+        "link": "https://www.linkedin.com/company/google",
+        "start": 3,
+        "length": 6
+      },
+      {
         "id": "144030699",
         "entity": "urn:li:organization:144030699",
         "vanityName": "day60",
