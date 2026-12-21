@@ -10,11 +10,13 @@
 ## Account phase
 Until Philip's account has about 50 comment karma (weeks 1–2): **comments only, no Day60 mention or link, no posts.** After that: at most one value post a week. Status lives in `subreddits.md`. The daily run's replies never mention Day60 or link, in any phase (HQ, Nov 19).
 
-## Daily run (every day, 6:15 AM and 1:15 PM CT; at most 3 replies a day from Nov 27, Philip via HQ)
+## Daily run (every day at 6:15 AM CT from Dec 22; at most 3 replies a day from Nov 27, Philip via HQ)
+
+- **Once a day, 6:15 AM CT (Philip, Mon Dec 21, 2026, his word: "yes", to HQ's Dec 20 approval of Agent Builder's proposal 4).** The Reddit run is daily at 6:15 AM CT only; the 1:15 PM run is retired (trig_018wi3VCZezxtnenMCk17Xvd updated Dec 21). The 3-a-day cap and the three banned subreddits are unchanged.
 
 **Reddit limits (Philip, Nov 27: "Yes", via HQ; permanent).** At most 3 replies a day, for the best 3 alerts, replaces his Nov 19 and 20 "comment on all alerts" ruling. Philip's Reddit account was banned at 9:40 AM CT Nov 27 by BotBouncer, an automated bot classifier, in r/GetEmployed, r/recruitinghell and r/resumes ("bots and bot-like accounts"). Philip is appealing the ban.
 - Write no replies for alerts from r/GetEmployed, r/recruitinghell or r/resumes. List them under `skipped` ("account banned in r/<sub>").
-- At most 3 replies a day in all (CT day, both runs together), for the best 3 alerts: the clearest questions, where a specific answer helps most. Once a day has 3, later alerts that day go under `skipped` ("daily limit of 3"). Keep a reply already on the card.
+- At most 3 replies a day in all (CT day), for the best 3 alerts: the clearest questions, where a specific answer helps most. Once a day has 3, later alerts that day go under `skipped` ("daily limit of 3"). Keep a reply already on the card.
 - Each reply is specific to its thread: no link, no "Day60" and no product mention unless the person asks what he uses.
 - Never suggest posting from another account. Reddit treats that as ban evasion.
 
