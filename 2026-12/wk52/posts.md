@@ -599,3 +599,294 @@ If you can't find a second reason to write, the account isn't ready for the firs
 
 #salesdevelopment #prospecting #pipeline
 ```
+
+## Duet January picks, Mon Dec 21 (Social; from Philip's Claude Duet drafts, reviewed in 2027-01/duet-review/review.md)
+
+Philip said yes (Dec 21, via HQ): while a lane has nothing new, a Day60 post can fill an empty Monday or Thursday (H) day; once H publishes something new, it takes its day back. Free mode (HQ, Dec 21): "Day60 is free to try.", no price or date lines. Drafts for HQ; HQ shows Philip the final set before anything goes into Buffer.
+
+### LI-neversends · Thu Jan 7 · 10:19 AM · DRAFT (Social, Dec 21) · DAY60 WILL NEVER SEND FOR YOU (DAY60 FILL ON AN EMPTY H DAY)
+- Lane: Day60 fill on an empty H day (Philip, Dec 21, via HQ). From Duet #2.
+- Cut "against your rules" from the Tick line (not an approved claim).
+
+```
+Day60 will never send a message for you.
+
+People ask why. Auto-apply tools send hundreds of applications while you sleep. Wouldn't that be faster?
+
+Faster, yes. Better, no. A hiring manager can tell when nobody wrote the note. And once a bad note goes out under your name, you can't take it back.
+
+So Day60 never logs in to LinkedIn, never applies for you and never sends a message.
+
+Here's what it does. It finds the four people closest to the hire and drafts a short note to each in your voice. Tick checks every draft. Then you read it, change it and send it.
+
+Your name is on every note, so you should be the one who presses send.
+
+Day60 is free to try.
+
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w52-LI-neversends&utm_content=li-0107-neversends
+
+#jobsearch #careeradvice #AI
+```
+
+### LI-threejobs · Mon Jan 11 · 11:47 AM · DRAFT (Social, Dec 21) · THREE JOBS THIS WEEK (DAY60 FILL ON AN EMPTY H DAY)
+- Lane: Day60 fill on an empty H day (Philip, Dec 21, via HQ). From Duet #1.
+- Closing question cut (Philip, Dec 14). Pace line in the approved wording ("about 3 new jobs a week"). Moved from Sun Jan 3 (a pipeline day).
+
+```
+Three jobs this week. That's enough.
+
+January searches often start with a burst. Thirty applications on Monday. Nothing left by Thursday.
+
+Three is enough to do each one properly:
+1. Find the people closest to the hire.
+2. Write each one a short note about their team's problem.
+3. Follow up once, a week later, with something new.
+
+That's the pace Day60 is built around: about 3 new jobs a week.
+
+Three jobs done well beat thirty done fast.
+
+Today, pick your three and write them down before you open a job board.
+
+Day60 is free to try.
+
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w52-LI-threejobs&utm_content=li-0111-threejobs
+
+#jobsearch #careeradvice #networking
+```
+
+### LI-200chars · Thu Jan 14 · 9:38 AM · DRAFT (Social, Dec 21) · A CONNECTION NOTE IN 200 CHARACTERS (DAY60 FILL ON AN EMPTY H DAY)
+- Lane: Day60 fill on an empty H day (Philip, Dec 21, via HQ). From Duet #4.
+- Verified by HQ on main (Dec 21): the checker's limits are 300 characters and 200 for the short note. Free-to-try line added.
+
+```
+Write your LinkedIn connection note in 200 characters.
+
+Short feels like a limit. It's a gift. It forces you to say one thing.
+
+A note that works:
+"Hi Dana, saw your team is hiring two support leads after the launch. I've built support teams through two launches. Open to connecting?"
+(Illustrative. 135 characters.)
+
+Three parts: their team, one line of proof, one easy question.
+
+Day60 drafts each connection note in two lengths: under 300 characters, and a short one under 200. You pick one and send it yourself.
+
+Today, write one connection note and count the characters.
+
+Day60 is free to try.
+
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w52-LI-200chars&utm_content=li-0114-200chars
+
+#jobsearch #linkedintips #networking
+```
+
+### LI-scoreboard · Sun Jan 17 · 11:31 AM · DRAFT (Social, Dec 21) · COUNT CONVERSATIONS, NOT ACTIVITY (PIPELINE)
+- Lane: pipeline (no Day60, no link). From Duet #5, rewritten for the pipeline lane.
+- Pipeline lane: no Day60, no link. The job-search version moves to a later Day60 day if wanted.
+
+```
+Count conversations, not activity.
+
+On every sales team I've led, the scoreboard had an order. Qualified meetings held came first. Pipeline came second. Activity, the calls and emails, was a diagnostic. It told us where to look when the score was low.
+
+If a rep's activity is high and meetings are zero, more activity won't fix it. Change who they call, or what they say.
+
+This week, put meetings held at the top of your team's dashboard and move dials to the bottom.
+
+#salesdevelopment #pipeline #salesleadership
+```
+
+### LI-earlycareer · Mon Jan 18 · 10:52 AM · DRAFT (Social, Dec 21) · EARLY CAREER: SKIP THE POSTING (DAY60 FILL ON AN EMPTY H DAY)
+- Lane: Day60 fill on an empty H day (Philip, Dec 21, via HQ). From Duet #16.
+- Free-to-try line added. Moved from the Feb spares.
+
+```
+If you're early in your career, don't stop at the posting.
+
+A posting is a wish list, written for everyone. The hiring manager is one person with one problem.
+
+Apply. Then write to them:
+1. What you built, with one number. A project counts.
+2. Why their team, in one line.
+3. One question about the work.
+
+Day60 finds the hiring manager and the three others closest to the hire, so you're not guessing who to write to.
+
+Today, pick one posting that asks for more than you have, and write to the hiring manager anyway.
+
+Day60 is free to try.
+
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w52-LI-earlycareer&utm_content=li-0118-earlycareer
+
+#entryleveljobs #jobsearch #careeradvice
+```
+
+### LI-filters · Wed Jan 20 · 10:37 AM · DRAFT (Social, Dec 21) · THREE FILTERS BEFORE THE FIRST TOUCH (PIPELINE)
+- Lane: pipeline (no Day60, no link). From Duet #6, rewritten for the pipeline lane.
+- The list of four startups is out (not in founder.ts; no verified IDs). Pipeline lane.
+
+```
+Before anyone writes a word, pick the right account.
+
+Three filters before the first touch:
+1. Room to buy: is the account growing, or cutting?
+2. A reason now: a new leader, a new product, a fresh funding round or job posting.
+3. Ready: is the person who owns the problem in the seat?
+
+Three yeses, then write. Fewer than three, pick another account.
+
+#salesdevelopment #prospecting #pipeline
+```
+
+### LI-nopremium · Thu Jan 21 · 11:16 AM · DRAFT (Social, Dec 21) · NO PREMIUM NEEDED (DAY60 FILL ON AN EMPTY H DAY)
+- Lane: Day60 fill on an empty H day (Philip, Dec 21, via HQ). From Duet #8.
+- "works without LinkedIn at all" replaced with the approved "never logs in to LinkedIn"; "without paying LinkedIn anything" became "from a free account" (keeps pay words out). LinkedIn is named untagged (ID pending).
+
+```
+You don't need LinkedIn Premium to reach a hiring manager.
+
+Premium can help. It isn't the step that gets you the job. The step is a short note to the right person, and you can send that from a free account.
+
+Three free routes:
+1. A connection note under 200 characters.
+2. A work email, when you can find one.
+3. Someone already on the team, who can tell you what the job really needs.
+
+Day60 never logs in to LinkedIn. It finds the four people closest to the hire, with a verified work email when it can find one, and drafts a short note to each.
+
+Today, pick one job and find one free way to reach its hiring manager.
+
+Day60 is free to try.
+
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w52-LI-nopremium&utm_content=li-0121-nopremium
+
+#jobsearch #linkedintips #careeradvice
+```
+
+### LI-fourdrafts · Sun Jan 24 · 11:06 AM · DRAFT (Social, Dec 21) · FOUR DRAFTS OF A COLD EMAIL (PIPELINE)
+- Lane: pipeline (no Day60, no link). From Duet #9, rewritten for the pipeline lane (humor).
+- Humor on the process, never a person. Closing question cut. Pipeline lane.
+
+```
+The four drafts of every cold email:
+
+Draft 1: 412 words. The company history, starting with the founding year.
+Draft 2: 260 words. You cut the founding year. It hurt.
+Draft 3: 140 words. Still opens with "I hope this finds you well."
+Draft 4: three lines. Their problem, one line of proof, one question.
+
+Send draft 4.
+
+Everyone writes draft 1. The skill is not sending it.
+
+This week, find your team's longest live template and cut it to three lines.
+
+#salesdevelopment #coldemail #prospecting
+```
+
+### LI-translate · Mon Jan 25 · 9:44 AM · DRAFT (Social, Dec 21) · TRANSLATE YOUR MILITARY EXPERIENCE (DAY60 FILL ON AN EMPTY H DAY)
+- Lane: Day60 fill on an empty H day (Philip, Dec 21, via HQ). From Duet #20.
+- The illustrative "$4M of equipment" became "every vehicle in the platoon" (no dollar figures in free mode). Free-to-try line added.
+
+```
+Leaving the military? Your hardest writing job is translation.
+
+A hiring manager may not know what your rank or unit means. They do know their own problem.
+
+So write the proof line in their words.
+
+Not "Platoon sergeant, 3 years."
+Try "Led 30 people and kept every vehicle in the platoon ready, every day, for three years."
+(Illustrative.)
+
+Then point it at their team: one problem from the posting, your one line, one question.
+
+Day60 finds the four people closest to the hire and drafts a first note to each. You read it, fix the translation and send it.
+
+Today, rewrite one line of your service the way a civilian hiring manager would say it.
+
+Day60 is free to try.
+
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w52-LI-translate&utm_content=li-0125-translate
+
+#veterans #militarytransition #jobsearch
+```
+
+### LI-answerno · Thu Jan 28 · 10:09 AM · DRAFT (Social, Dec 21) · ANSWER THE NO (DAY60 FILL ON AN EMPTY H DAY)
+- Lane: Day60 fill on an empty H day (Philip, Dec 21, via HQ). From Duet #17.
+- A Day60 post now, so it gets the free-to-try line and the link (it had neither).
+
+```
+Got a no this week? Answer it.
+
+Most people read the rejection and close the tab.
+
+Two lines instead:
+"Thanks for letting me know, and for the time your team spent. If a role like this opens again, I'd like to hear about it."
+
+That's it. Don't ask why. Don't ask them to reconsider.
+
+A kind reply is rare, and people remember rare. The next opening on that team may not stay posted for long.
+
+Today, answer one no from last week.
+
+Day60 is free to try.
+
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w52-LI-answerno&utm_content=li-0128-answerno
+
+#jobsearch #careeradvice #rejection
+```
+
+### LI-thankyou · Fri Jan 29 · 12:21 PM · DRAFT (Social, Dec 21) · ONE SPECIFIC THANK-YOU LINE (DAY60)
+- Lane: Day60 day. From Duet #19.
+- "Day60 drafts the thank-you note for each interview" replaced with the approved product line (the thank-you feature isn't confirmed here).
+
+```
+Send the thank-you note within a day. Make one line specific.
+
+"Thanks for your time" is polite. It's also the note everyone sends.
+
+Add one line only you could write:
+"You said the team spends Fridays fixing last week's reports. I'd start by looking at why."
+(Illustrative.)
+
+That line shows you listened. It also gives the hiring manager something to repeat to the next person in the loop.
+
+Three lines in all: thanks, the specific line, one next step.
+
+Today, write the specific line for your last interview.
+
+Day60 finds the four people closest to the hire and drafts a short note to each. You make it yours and send it.
+
+Day60 is free to try.
+
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w52-LI-thankyou&utm_content=li-0129-thankyou
+
+#interviewtips #jobsearch #careeradvice
+```
+
+### LI-prep · Tue Feb 2 · 12:43 PM · DRAFT (Social, Dec 21) · INTERVIEW PREP ON ONE PAGE (DAY60)
+- Lane: Day60 day. From Duet #13.
+- The [VERIFY] prep-sheet claim is out; the approved product line is in.
+
+```
+Got an interview this week? Use the research you already did.
+
+The note that got you the interview named one problem their team has. That's your prep.
+
+One page, three parts:
+1. Their problem, in their words. From the posting, the team page or what the hiring manager told you.
+2. Your proof. Two stories, each with a number, that show you've solved something like it.
+3. Your questions. Three about the work, not the perks.
+
+Tonight, write the page for your next interview.
+
+Day60 finds the four people closest to the hire and drafts a short note to each, so the research starts before the interview.
+
+Day60 is free to try.
+
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w52-LI-prep&utm_content=li-0202-prep
+
+#interviewtips #jobsearch #careeradvice
+```

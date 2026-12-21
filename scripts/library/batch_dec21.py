@@ -15,3 +15,43 @@ def record(SPECS):
     for i in HELD:
         assert by[i]["status"] == "draft", i
         by[i]["notes"] += "\n" + HELD_NOTE
+
+
+# Duet January picks (Social, Dec 21; review in 2027-01/duet-review/review.md). Philip said yes (Dec 21, via HQ): while a
+# lane has nothing new, a Day60 post can fill an empty H day; H takes its day back once it publishes something new.
+import notes
+from batch_dec6 import LI_N
+
+W = "2026-w52"
+PICKS = [("LI-neversends", "2027-01-07", "10:19", "Day60 will never send for you", "fill"),
+         ("LI-threejobs", "2027-01-11", "11:47", "Three jobs this week", "fill"),
+         ("LI-200chars", "2027-01-14", "09:38", "A connection note in 200 characters", "fill"),
+         ("LI-scoreboard", "2027-01-17", "11:31", "Count conversations, not activity", "pipeline"),
+         ("LI-earlycareer", "2027-01-18", "10:52", "Early career: skip the posting", "fill"),
+         ("LI-filters", "2027-01-20", "10:37", "Three filters before the first touch", "pipeline"),
+         ("LI-nopremium", "2027-01-21", "11:16", "No Premium needed", "fill"),
+         ("LI-fourdrafts", "2027-01-24", "11:06", "Four drafts of a cold email", "pipeline"),
+         ("LI-translate", "2027-01-25", "09:44", "Translate your military experience", "fill"),
+         ("LI-answerno", "2027-01-28", "10:09", "Answer the no", "fill"),
+         ("LI-thankyou", "2027-01-29", "12:21", "One specific thank-you line", "day60"),
+         ("LI-prep", "2027-02-02", "12:43", "Interview prep on one page", "day60")]
+SRC = "From Philip's Claude Duet January drafts (HQ, Dec 21), reviewed and rewritten by Social; final set goes to Philip before Buffer."
+LANE_N = {"fill": "Day60 fill (H lane empty): Philip, Dec 21, via HQ. H takes the day back if its newsroom publishes something new.",
+          "pipeline": "Pipeline best practices day. No link and no Day60 (playbook §4).",
+          "day60": "Day60 day."}
+NOTES_PICKS = {f"{W}-{p}": LI_N + [LANE_N[k], SRC, "Draft for HQ (Social, Dec 21)."] for (p, d, t, ti, k) in PICKS}
+LATER = set(NOTES_PICKS)
+
+
+def specs(entry, one):
+    notes.NOTES.update(NOTES_PICKS)
+    out = []
+    for (p, d, t, ti, k) in PICKS:
+        e = entry(W, p, channel="linkedin", date=d, time=t, title=ti, format="text", status="draft")
+        e["topic"] = "pipeline" if k == "pipeline" else "day60"
+        if k == "pipeline":
+            assert "http" not in e["text"] and "Day60" not in e["text"], p
+        else:
+            assert "Day60 is free to try." in e["text"], p
+        out.append(e)
+    return out

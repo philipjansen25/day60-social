@@ -316,11 +316,12 @@ const LANE = { 0: 'pipeline', 1: 'h', 2: 'day60', 3: 'pipeline', 4: 'h', 5: 'day
 const perDay = new Map();
 for (const p of toPost) {
   const k = `${p.channel} ${p.date}`;
-  perDay.set(k, [...(perDay.get(k) ?? []), p.id]);
+  if (!/HELD until the launch date/.test(p.notes ?? '')) perDay.set(k, [...(perDay.get(k) ?? []), p.id]);  // held posts don't load (HQ, Dec 21)
   if (p.channel === 'linkedin' && !/Philip's own post/.test(p.notes ?? '')) {  // Philip's own posts are his (HQ, Dec 13)
     const want = LANE[new Date(`${p.date}T12:00:00Z`).getUTCDay()];
     if (want === null) err(p.id, `LinkedIn on a Saturday (${p.date}): no LinkedIn post on Saturday (playbook §4)`);
-    else if (p.topic !== want) err(p.id, `LinkedIn ${p.date} is a "${want}" day, but the post's topic is "${p.topic}" (Philip, Nov 27; playbook §4)`);
+    // Philip, Dec 21 (via HQ): while a lane has nothing new, a Day60 post can fill an empty H day; H takes it back with news.
+    else if (p.topic !== want && !(want === 'h' && p.topic === 'day60' && /Day60 fill \(H lane empty\)/.test(p.notes ?? ''))) err(p.id, `LinkedIn ${p.date} is a "${want}" day, but the post's topic is "${p.topic}" (Philip, Nov 27; playbook §4)`);
   }
 }
 // Link rule (HQ, Nov 30): every Day60 Instagram caption says "Link in bio" (a typed address may sit beside it, never

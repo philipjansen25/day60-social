@@ -21,6 +21,7 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 
 ### Rules learned lately (date, who decided; detail in the playbook)
 
+- Dec 21, Philip via HQ (his "yes" to Q1 of the Duet review): a Day60 post may fill an empty H day (Mon/Thu) while H's newsroom has nothing new; once H publishes something new, it takes its day back. Notes start "Day60 fill (H lane empty)"; HQ shows Philip the final set before fills go into Buffer. Playbook §4; checker allows it.
 - Dec 21, HQ: FREE MODE. Paid mode isn't set for Jan 11 (Philip picks the date). No price words in any public post until then; "Day60 is free to try." stays; price posts HELD, not retired. Playbook §1; checker enforces it.
 - Dec 21, Philip, his word: "yes" (to HQ's Dec 20 approval of Agent Builder's proposal 4): Reddit runs once a day at 6:15 AM CT; the 1:15 PM run is retired. Cap of 3 a day and the banned subs unchanged. Task trig_018wi3VCZezxtnenMCk17Xvd updated Dec 21 (next run Tue Dec 22, 6:15 AM CT). Playbook §4, reddit/README.md.
 - Dec 20, Agent Builder's brief (cleared by HQ), as rules: LinkedIn posts end on a strong statement or pure value, not a question (Philip, Dec 14). Phil's job-search result only as founder.ts:82 states it (Philip, Dec 13); no other career numbers. Jobs number: the live site's number when the post is written, never hardcoded; the combined figure only once day60 #1934 publishes (HQ says when); the partner feed is never named; replaces "more than 147,000" (Philip, Dec 17). Desktop first (Philip, Dec 17): phones catch attention, the work happens on a computer. Usage (Dec 16): when weekly usage runs high, HQ pauses non-essential tasks until the Sunday reset.
@@ -48,7 +49,7 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 
 ### Open items
 
-- Duet January LinkedIn drafts (HQ, Dec 21): review in 2027-01/duet-review/review.md; 12 picks in the scratchpad file duet_picks.json and the review. HQ answered: keep "Day60 is free to try."; free mode (no prices); #4 verified (300/200). Waiting only on Philip's Q1 (Day60 posts on empty H days). Then load the picks as library drafts and send HQ the schedule; LI-thankyou and LI-prep take Jan 29 and Feb 2, so the HELD LI-onejob and LI-resprint move off those days.
+- Duet January LinkedIn drafts (HQ, Dec 21): 12 picks LOADED as drafts (Dec 21) in 2026-12/wk52/posts.md and batch_dec21.py: 7 Day60 fills on H days (Jan 7, 11, 14, 18, 21, 25, 28), 3 pipeline (Jan 17, 20, 24), 2 Day60-lane (Jan 29, Feb 2). Schedule sent to HQ; HQ shows Philip the final set before Buffer. Record Buffer IDs when HQ schedules them. Review: 2027-01/duet-review/review.md. Cut #3, #10, #14, #15, #18; held #7, #11 (A&L), #12 (VERIFY).
 - Google LinkedIn tag: HQ added 1441 to LI-google in Buffer (Dec 20, 22:52Z; Buffer accepted it); the library matches (tags.py ONLY). HQ checks the live post on Dec 29; if "Google" links to Google's page, mark the row VERIFIED (1441) and drop ONLY, which tags LI-varemail (Jan 5, in Buffer: HQ edits it) and LI-oneplaybook (Jan 26). HQ says when.
 - Philip's Post Library approvals (Dec 15, 22:57Z), confirmed by HQ Dec 16 and marked approved: LI-jan12 (HQ schedules it in a top-up nearer Jan 12) and LIP-noreply, -firsthour, -switch, -askonce, -finalround, -notyet, -noshow (stay out of Buffer: the page channel is locked; the checker now allows draft or approved page posts, never postedVia). LIP-ghosted stays a draft until Philip sees its post-pricing-edit text (HQ's follow-up).
 - Public figures posts (HQ approved all four as drafted, Dec 15; HQ loads them into Buffer): IG-podclear Mon Jan 11 12:08, FB-podoneyes Fri Jan 15 18:13, LI-podcooley Fri Feb 5 9:12, LI-podgrant Tue Apr 6 10:38. Record their Buffer IDs when HQ sends them. If a Day60-lane day opens on Phil's profile before April, move LI-podgrant up and tell HQ (HQ, Dec 15).
@@ -69,6 +70,7 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 
 ### Run log (newest first; full detail in git log and `reddit/days/`)
 
+- Dec 21, about 20:30Z: 12 Duet January picks loaded as LinkedIn drafts (7 Day60 fills on H days, 3 pipeline, 2 Day60-lane); checker allows H-day fills and skips HELD posts in the one-a-day count; 3 titles cut to 6 words or fewer; schedule sent to HQ.
 - Dec 21, about 19:30Z: free mode fixes (HQ approved): price lines out of LI-jan12, FB-PH, IG-PH, LI-moltsets and LI-PH (the fifth missed in the first scan; the new check caught it); LI-onejob and LI-resprint HELD; check-library fails any price outside held posts.
 - Dec 21, 18:22Z: Philip said yes; Reddit task moved to 6:15 AM CT only (cron 15 6, name and prompt updated); playbook §4, reddit/README.md and memory updated; HQ told.
 - Dec 21, 6:15 AM: Reddit, 2 replies (Dec 20 at 3, Dec 21 at 1), 10 skipped; Dec 20's salary and career-rut replies dropped at 24 h, unposted; fetch returned an 8 KB page; Brain read (0 new); no change requests; card v51.
