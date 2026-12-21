@@ -370,6 +370,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3ada
 ```
 
 ### LI-moltsets · Tue Jan 5 · 10:38 AM · APPROVED (HQ, Dec 2) · THE OPPOSITE OF A SALES SEQUENCE (MoltSets)
+- Free mode (HQ, Dec 21): paid mode isn't set for Jan 11 (Philip picks the launch date), so no price words anywhere public. The price line came out (HQ approved Social's fix, Dec 21). Both dated lines became "Day60 is free to try."
 - Status: DRAFT for HQ (Social, Dec 2), as HQ asked (Philip's yes, Dec 2). The first open Day60 slot from Dec 15. Text only.
 - Angle (HQ): the opposite of a long cold email list. Day60 finds the four people closest to one hire and, with MoltSets, a verified work email when it can find one; the person writes a few real notes and sends them. No promise of an email for every person. No numbers about MoltSets.
 - Tags: MoltSets (113232052) and Day60 (144030699), first mentions, exact names. "Day60" appears once.
@@ -388,8 +389,7 @@ You don't need more emails. You need four, to the right people.
 
 Today, pick one job and write the first note to its hiring manager.
 
-Free sprints end January 11. Start yours now and keep all 60 days.
-From January 11, a sprint is $179. Under $3 a day.
+Day60 is free to try.
 
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=2027-w01-LI-moltsets
 

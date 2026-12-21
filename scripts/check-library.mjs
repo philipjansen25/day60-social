@@ -379,6 +379,13 @@ for (const p of toPost) {
   if (p.date < '2027-01-11' && (per || /\$179/.test(t))) err(p.id, 'price before Jan 11 (Philip, Dec 14: no "$3 a day" or "$179" in free mode)');
   if (per > 1) err(p.id, '"$3 a day" more than once: one passing mention at most (Philip, Dec 14)');
 }
+// Free mode (HQ, Mon Dec 21): paid mode isn't set (freeSprintsEndOn cleared Dec 16; Philip picks the launch date), so no
+// public post names a price, on any date. Posts HELD until the launch date are exempt: they stay drafts and don't load.
+for (const p of toPost) {
+  if (/HELD until the launch date/.test(p.notes ?? '')) continue;
+  const words = [p.text, p.firstComment, ...(p.files ?? []).map((f) => f.alt)].filter(Boolean).join('\n').replace(/https?:\/\/\S+/g, '');
+  if (/\$\s?\d/.test(words) || /free sprints end/i.test(words)) err(p.id, `names a price in free mode (HQ, Dec 21): ${(words.match(/[^\n]*(\$\s?\d|free sprints end)[^\n]*/i) ?? [''])[0].slice(0, 80)}`);
+}
 if (priceWarnings.length) { console.warn(`Free to try: ${priceWarnings.length} draft(s) to fix:`); for (const w of priceWarnings) console.warn('  ' + w); }
 // No repeats (HQ, Dec 13, standing): never the same post text, or the same carousel, on the same channel within 60 days.
 // A post counts once it has run or is set to run (posted or approved, or a draft still to post); a replaced one never ran.

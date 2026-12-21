@@ -19,6 +19,7 @@ They keep the library ids they had in week 49 (`2026-w49-LI-PH`, `2026-w49-IG-PH
 **When the launch link comes:** HQ asks Social to replace `<Product Hunt launch link>` in LI-PH's last line and FB-PH's text. Product Hunt gives the link once the launch is scheduled. Nothing with the placeholder goes into Buffer.
 
 ### LI-PH · Tue Jan 19 · 8:21 AM · DRAFT (rewritten Nov 19; approved Nov 11 before that) · PRODUCT HUNT LAUNCH · MOVED FROM TUE DEC 1 (Philip, Nov 11)
+- Free mode (HQ, Dec 21): the price line came out (same fix as FB-PH and IG-PH; Social missed it in the first scan, caught by the new check).
 - **New price (HQ, Nov 30):** "A 60-day sprint is $179, one time: under $3 a day." added after "You send every message." HQ said yes (Nov 30).
 - Paid launch (HQ, Nov 27): the experienced-reader paragraph approved; still a draft until the launch link exists.
 - Status: draft. Approved by Philip on Nov 11; rewritten Nov 19 for HQ's LinkedIn rules, and HQ approved the structure that day. The same day, it got a new opening from Phil's own founder.ts line ("Your resume goes into a pile..."; HQ: keep it), the Day60 line followed, and the hashtags now start with #jobsearch. It stays a draft until the launch link exists; then Social sends HQ the final line.
@@ -36,7 +37,7 @@ If you're a few years into your career and applying online to silence, you've se
 
 I've spent my career building teams that reach the people who decide. At ClickUp I founded the sales development team, which grew from 0 to 32 reps. At Deel I wrote the Enterprise SDR Target Account Playbook. At Google I designed the Partner Lead Development Program.
 
-Day60 is that playbook, rebuilt for your job search. Paste a job link, and it finds the four people closest to the hire and drafts a short note to each in your voice. You send every message. It's free to try on one job, then less than $3 a day.
+Day60 is that playbook, rebuilt for your job search. Paste a job link, and it finds the four people closest to the hire and drafts a short note to each in your voice. You send every message. It's free to try on one job.
 
 It's on Product Hunt today. I'd rather hear what's wrong with it than collect compliments. Try it on one real job and tell me where it picked the wrong people, or where the note didn't sound like you.
 
@@ -48,6 +49,7 @@ The launch: <Product Hunt launch link>
 Checks: hook is 29 characters. "Day60" appears once. One link, the launch, in the last line. Founder facts are Phil's two founder.ts lines (the first word for word, the second plainly paraphrased) and the ClickUp, Deel and Google roles, with no numbers but the team size; no personal results. Asks for feedback, not upvotes. No em-dashes, no banned phrases, no competitor names.
 
 ### IG-PH · Tue Jan 19 · 7:53 AM · APPROVED (Philip, Nov 11, Post Library) · PRODUCT HUNT LAUNCH · MOVED FROM TUE DEC 1 (Philip, Nov 11)
+- Free mode (HQ, Dec 21): paid mode isn't set for Jan 11 (Philip picks the launch date), so no price words anywhere public. The price line came out (HQ approved Social's fix, Dec 21).
 - **New price (HQ, Nov 30):** "$79" became "$179, one time. Under $3 a day" (Philip's new prices; the line "60 days. Under $3 a day.").
 - Paid launch (HQ, Nov 27): rewritten for paid mode and the experienced reader, approved: $179, under $3 a day (Prices: Philip, Nov 30, via HQ; was $79), one job free to try, "a verified work email for each when it can find one".
 - Safe-area fix (Philip via HQ, Nov 16: Instagram may show a feed post as its middle square; every word, sticker, button, Tick, wordmark and slide marker now sits inside y 150 to 1200): `product-hunt/ig_launch_day_safe.png` replaces the image, a new file. FB-PH uses it too. Same words and alt text. The old file stays in the repo.
@@ -61,7 +63,7 @@ We're on Product Hunt today.
 
 Applying online and hearing nothing? Day60 is the part after you find the job. Paste a job link and it finds the four people closest to the hire: the hiring manager, their boss, an internal champion and the recruiter, and a verified work email for each when it can find one. It drafts a short note to each in your voice, and Tick checks every draft. You send every message.
 
-Day60 is free to try on one job, then less than $3 a day. We want the honest version: try it on one real job, then tell us where it picked the wrong people or where the note didn't sound like you. Search Day60 on Product Hunt, or tell us in the comments here.
+Day60 is free to try on one job. We want the honest version: try it on one real job, then tell us where it picked the wrong people or where the note didn't sound like you. Search Day60 on Product Hunt, or tell us in the comments here.
 
 (The names on the cards are invented.)
 
@@ -71,6 +73,7 @@ Link in bio.
 ```
 
 ### FB-PH · Tue Jan 19 · 7:28 AM · APPROVED (Philip, Nov 11, Post Library) · PRODUCT HUNT LAUNCH · MOVED FROM TUE DEC 1 (Philip, Nov 11)
+- Free mode (HQ, Dec 21): paid mode isn't set for Jan 11 (Philip picks the launch date), so no price words anywhere public. The price line came out (HQ approved Social's fix, Dec 21).
 - **New price (HQ, Nov 30):** "$79" became "$179, one time. Under $3 a day"; the try link carries utm_campaign=3aday with the post id as utm_content.
 - Paid launch (HQ, Nov 27): rewritten and approved: $179, under $3 a day (Prices: Philip, Nov 30, via HQ; was $79), the launch link in the body, the try link last under "Try it free on one job:" (campaign = post id).
 - Cut Nov 19 and restored the same day (Philip: Facebook 3 a week). It goes into Buffer once the Product Hunt launch link exists.
@@ -85,7 +88,7 @@ Day60 launched on Product Hunt today, and we'd like your honest take.
 
 If you or someone you know is a few years into a career and applying online to silence, this is for you. Paste a job link, and Day60 finds the four people closest to the hire, and a verified work email for each when it can find one. It drafts a short note to each in your voice. Tick checks every draft. You send every message. It never applies for you and never logs in to your LinkedIn.
 
-It's free to try on one job, then less than $3 a day. Try it on one real job, then tell us where it got the people or the note wrong. You can comment on the launch here: <Product Hunt launch link>
+It's free to try on one job. Try it on one real job, then tell us where it got the people or the note wrong. You can comment on the launch here: <Product Hunt launch link>
 
 (The names on the image are invented.)
 
@@ -135,6 +138,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 From the day60 repo (Ads & Launch, commit 17bd417), passed on by HQ on Dec 14. It replaces LI-charging (retired under Philip's Dec 14 pricing rule).
 
 ### LI-jan12 · Tue Jan 12 · 9:21 AM · DRAFT (Ads & Launch final, day60 253a179; pending Philip's review, Dec 16) · FREE TO TRY ON ONE JOB
+- Free mode (HQ, Dec 21): paid mode isn't set for Jan 11 (Philip picks the launch date), so no price words anywhere public. The price line came out (HQ approved Social's fix, Dec 21).
 - Final text from Ads & Launch (day60 commit 253a179, HQ Dec 14): the link is the body's last line, no first comment, no hashtags.
 - The third paragraph is the lookups-off wording. If work-email lookups are on by Jan 11, HQ picks the lookups-on line on Fri Jan 8.
 - Names no company: nothing to tag. One "under $3 a day", on Jan 12 (fits the Dec 14 pricing rule).
@@ -146,7 +150,7 @@ What works better is one short note to a person close to the hire. Find one thin
 
 Day60 helps you identify the four people closest to the hire for a job you want: the hiring manager, their boss, an internal champion and the recruiter. It drafts a short note to each in your voice, and you send every message.
 
-Day60 is free to try on one job, no card. The full 60-day sprint is under $3 a day.
+Day60 is free to try on one job, no card.
 
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=launch-post
 ```

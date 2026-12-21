@@ -668,6 +668,8 @@ from batch_dec16 import record as _dec16_top  # noqa: E402  Buffer IDs for the D
 _dec16_top(SPECS)
 from batch_dec20 import record as _dec20_top  # noqa: E402  Buffer IDs for the Dec 20 SCHEDULE; LI-secondtouch approved (HQ, Dec 20)
 _dec20_top(SPECS)
+from batch_dec21 import record as _dec21_free  # noqa: E402  free mode: price lines out, two price posts held (HQ, Dec 21)
+_dec21_free(SPECS)
 
 # Philip via HQ, Dec 2: every LinkedIn post tags every company it names (linkedin-company-ids.md).
 from tags import annotate as _annotate  # noqa: E402

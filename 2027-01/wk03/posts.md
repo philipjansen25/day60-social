@@ -68,6 +68,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 ```
 
 ### LI-onejob · Fri Jan 29 · 12:37 PM · DRAFT (Social, Nov 30) · $3-A-DAY PUSH: MAKE IT PROVE ITSELF ON ONE JOB
+- HELD until the launch date (HQ, Dec 21): paid mode isn't set, and Philip picks the date. Not retired: it may fit once paid mode is on. Stays a draft and doesn't load.
 - Status: DRAFT for HQ (Social, Nov 30). Library only, not Buffer, until HQ approves.
 - Lane: Day60 (Tue and Fri, Philip, Nov 27). Text only.
 - Tags: Day60, the first "Day60" (page 144030699).

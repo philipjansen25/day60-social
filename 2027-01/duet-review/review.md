@@ -5,8 +5,8 @@ Source: Philip's Claude Duet doc "Day60 January LinkedIn posts" (HQ passed it on
 ## Needs a decision (Philip, via HQ)
 
 1. **The 13 open January days are H days and pipeline days.** Philip's lane rule (Nov 27): H on Monday and Thursday, Day60 on Tuesday and Friday, pipeline on Wednesday and Sunday. Every Day60 day in January is already taken. The open days are 7 H days (Jan 7, 11, 14, 18, 21, 25, 28), empty because H's newsroom has had nothing new since Nov 16, and 6 pipeline days (Jan 3, 17, 20, 24, 27, 31). So the drafts, all Day60 posts, can't take those days as written. **Ask: while H's newsroom has nothing new, may a Day60 post fill an empty H day?** Social's pick: yes, until H publishes again; the pipeline days stay pipeline.
-2. **"Free to try" stays, unless Philip changes his own words.** His Dec 14 rule: "always mention that Day60 is free to try"; HQ set "Day60 is free to try." as the line, and check-library requires it through Jan 31. HQ's Dec 21 note asks for "free sprint" wording instead. Two older rules point the other way: HQ, Nov 27, "from Jan 11 ... never 'free sprint' for the 60-day sprint"; and "free to try" isn't "trial". Social's pick: keep "Day60 is free to try."
-3. **Is paid mode still switching on Mon Jan 11?** The site says "Day60 is free. No card needed." HQ's note says free mode allows no price words anywhere public. Philip's Dec 14 rule allowed one passing "less than $3 a day" from Jan 11. [VERIFY] which holds. The price fixes below are ready either way.
+2. **Answered (HQ, Dec 21): keep "Day60 is free to try."** "Free to try" stays, unless Philip changes his own words. His Dec 14 rule: "always mention that Day60 is free to try"; HQ set "Day60 is free to try." as the line, and check-library requires it through Jan 31. HQ's Dec 21 note asks for "free sprint" wording instead. Two older rules point the other way: HQ, Nov 27, "from Jan 11 ... never 'free sprint' for the 60-day sprint"; and "free to try" isn't "trial". Social's pick: keep "Day60 is free to try."
+3. **Answered (HQ, Dec 21): paid mode is not set for Jan 11; Philip picks the date. No price words anywhere public until then.** Was: is paid mode still switching on Mon Jan 11? The site says "Day60 is free. No card needed." HQ's note says free mode allows no price words anywhere public. Philip's Dec 14 rule allowed one passing "less than $3 a day" from Jan 11. [VERIFY] which holds. The price fixes below are ready either way.
 
 ## Price words in queued posts (searched "$3", "a day", "price", "pay", "paid", plus "$179", "$59", "trial", "free sprint", "re-sprint")
 
@@ -106,7 +106,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026
 ```
 
 ### LI-200chars · Thu Jan 14 · 09:38 · H day (needs Philip's OK) · from Duet #4
-- [VERIFY] the two-length connection note is live in the app (HQ checks the day60 repo). Free-to-try line added.
+- Verified by HQ on main (Dec 21): the checker's limits are 300 characters and 200 for the short note. Free-to-try line added.
 
 ```
 Write your LinkedIn connection note in 200 characters.
@@ -119,7 +119,7 @@ A note that works:
 
 Three parts: their team, one line of proof, one easy question.
 
-Day60 drafts each connection note in two lengths: under 300 characters, and under 200 for free LinkedIn accounts. You pick one and send it yourself.
+Day60 drafts each connection note in two lengths: under 300 characters, and a short one under 200. You pick one and send it yourself.
 
 Today, write one connection note and count the characters.
 
