@@ -19,6 +19,8 @@ They keep the library ids they had in week 49 (`2026-w49-LI-PH`, `2026-w49-IG-PH
 **When the launch link comes:** HQ asks Social to replace `<Product Hunt launch link>` in LI-PH's last line and FB-PH's text. Product Hunt gives the link once the launch is scheduled. Nothing with the placeholder goes into Buffer.
 
 ### LI-PH · Tue Jan 19 · 8:21 AM · DRAFT (rewritten Nov 19; approved Nov 11 before that) · PRODUCT HUNT LAUNCH · MOVED FROM TUE DEC 1 (Philip, Nov 11)
+
+- HELD until the Product Hunt date (HQ, Dec 21): no date is set, and Philip picks it. Jan 19 is a placeholder. Doesn\'t load.
 - Free mode (HQ, Dec 21): the price line came out (same fix as FB-PH and IG-PH; Social missed it in the first scan, caught by the new check).
 - **New price (HQ, Nov 30):** "A 60-day sprint is $179, one time: under $3 a day." added after "You send every message." HQ said yes (Nov 30).
 - Paid launch (HQ, Nov 27): the experienced-reader paragraph approved; still a draft until the launch link exists.
@@ -49,6 +51,8 @@ The launch: <Product Hunt launch link>
 Checks: hook is 29 characters. "Day60" appears once. One link, the launch, in the last line. Founder facts are Phil's two founder.ts lines (the first word for word, the second plainly paraphrased) and the ClickUp, Deel and Google roles, with no numbers but the team size; no personal results. Asks for feedback, not upvotes. No em-dashes, no banned phrases, no competitor names.
 
 ### IG-PH · Tue Jan 19 · 7:53 AM · APPROVED (Philip, Nov 11, Post Library) · PRODUCT HUNT LAUNCH · MOVED FROM TUE DEC 1 (Philip, Nov 11)
+
+- HELD until the Product Hunt date (HQ, Dec 21): no date is set, and Philip picks it. Jan 19 is a placeholder. Doesn\'t load.
 - Free mode (HQ, Dec 21): paid mode isn't set for Jan 11 (Philip picks the launch date), so no price words anywhere public. The price line came out (HQ approved Social's fix, Dec 21).
 - **New price (HQ, Nov 30):** "$79" became "$179, one time. Under $3 a day" (Philip's new prices; the line "60 days. Under $3 a day.").
 - Paid launch (HQ, Nov 27): rewritten for paid mode and the experienced reader, approved: $179, under $3 a day (Prices: Philip, Nov 30, via HQ; was $79), one job free to try, "a verified work email for each when it can find one".
@@ -73,6 +77,8 @@ Link in bio.
 ```
 
 ### FB-PH · Tue Jan 19 · 7:28 AM · APPROVED (Philip, Nov 11, Post Library) · PRODUCT HUNT LAUNCH · MOVED FROM TUE DEC 1 (Philip, Nov 11)
+
+- HELD until the Product Hunt date (HQ, Dec 21): no date is set, and Philip picks it. Jan 19 is a placeholder. Doesn\'t load.
 - Free mode (HQ, Dec 21): paid mode isn't set for Jan 11 (Philip picks the launch date), so no price words anywhere public. The price line came out (HQ approved Social's fix, Dec 21).
 - **New price (HQ, Nov 30):** "$79" became "$179, one time. Under $3 a day"; the try link carries utm_campaign=3aday with the post id as utm_content.
 - Paid launch (HQ, Nov 27): rewritten and approved: $179, under $3 a day (Prices: Philip, Nov 30, via HQ; was $79), the launch link in the body, the try link last under "Try it free on one job:" (campaign = post id).

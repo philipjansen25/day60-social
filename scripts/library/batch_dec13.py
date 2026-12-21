@@ -69,7 +69,7 @@ OWN = ("Philip's own post: he scheduled it himself in Buffer (Dec 13). HQ rework
 PHIL = [  # week, pid, date, time, title, Buffer ID, extra notes
     ("2027-w01", "LI-27of39", "2027-01-04", "08:47", "27 of 39 into interviews", "6b1ee852cc218f1d97c1492e",
      ["Moved by HQ from Mon Dec 21 to Mon Jan 4 (Dec 13) and reworked: result in founder.ts:82's words (Philip, Dec 13: \"yes 27\"). On a Monday (an H day) as his own post."]),
-    ("2027-w01", "LI-lastcall-phil", "2027-01-08", "08:37", "Free sprints end Monday", "6b1ee72f576400542894b6a4",
+    ("2027-w01", "LI-lastcall-phil", "2027-01-08", "08:37", "Your first week, one job", "6b1ee72f576400542894b6a4",
      ["Takes Fri Jan 8 from LI-lastcall, which is replaced."]),
 ]
 for (w, p, d, t, ti, bid, n) in PHIL:

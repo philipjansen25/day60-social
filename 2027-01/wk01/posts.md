@@ -823,7 +823,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 #jobsearch #careeradvice #hiring
 ```
 
-### LI-lastcall-phil · Fri Jan 8 · 8:37 AM · PHILIP'S OWN, REWORKED BY HQ (Buffer 6b1ee72f576400542894b6a4) · FREE SPRINTS END MONDAY
+### LI-lastcall-phil · Fri Jan 8 · 8:37 AM · PHILIP'S OWN, REWORKED BY HQ (Buffer 6b1ee72f576400542894b6a4) · YOUR FIRST WEEK, ONE JOB
 - Takes Jan 8 from LI-lastcall, which is replaced. HQ cut the four-roles list and the doubled "Day 0"; Day 2 is connecting with the hiring manager on LinkedIn and Day 7 one follow-up, then stop (as the app's outreach rules say). Day60 tagged.
 
 ```

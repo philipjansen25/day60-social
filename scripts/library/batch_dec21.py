@@ -6,6 +6,9 @@ FIXED = ["2027-w02-LI-jan12", "2026-w49-FB-PH", "2026-w49-IG-PH", "2027-w01-LI-m
 HELD = ["2027-w03-LI-onejob", "2027-w04-LI-resprint"]
 HELD_NOTE = "HELD until the launch date (HQ, Dec 21): paid mode isn't set; Philip picks the date. Not retired. Doesn't load."
 
+PH_HELD = ["2026-w49-LI-PH", "2026-w49-IG-PH", "2026-w49-FB-PH"]
+PH_NOTE = "HELD until the Product Hunt date (HQ, Dec 21): no date is set; Philip picks it. Jan 19 is a placeholder. Doesn't load."
+
 
 def record(SPECS):
     by = {e["id"]: e for e in SPECS}
@@ -15,6 +18,8 @@ def record(SPECS):
     for i in HELD:
         assert by[i]["status"] == "draft", i
         by[i]["notes"] += "\n" + HELD_NOTE
+    for i in PH_HELD:
+        by[i]["notes"] += "\n" + PH_NOTE
 
 
 # Duet January picks (Social, Dec 21; review in 2027-01/duet-review/review.md). Philip said yes (Dec 21, via HQ): while a
