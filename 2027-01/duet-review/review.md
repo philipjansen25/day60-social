@@ -10,7 +10,7 @@ Source: Philip's Claude Duet doc "Day60 January LinkedIn posts" (HQ passed it on
 
 ## Price words in queued posts (searched "$3", "a day", "price", "pay", "paid", plus "$179", "$59", "trial", "free sprint", "re-sprint")
 
-- **Buffer:** none. All 30 scheduled posts, from Dec 21 to Jan 9, are clean (read Dec 20 and 21).
+- **Buffer:** none. Every scheduled post (30 when read on Dec 20, the last due Jan 9) is clean.
 - **Library, not yet in Buffer:**
   - LI-jan12 (Tue Jan 12, approved by Philip): "The full 60-day sprint is under $3 a day." Fix: cut that sentence. The line before it stays: "Day60 is free to try on one job, no card."
   - FB-PH and IG-PH (Tue Jan 19, Product Hunt): "free to try on one job, then less than $3 a day." Fix: "It's free to try on one job." (FB) and "Day60 is free to try on one job." (IG); the rest unchanged.
