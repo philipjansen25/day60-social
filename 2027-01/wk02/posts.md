@@ -144,6 +144,8 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 From the day60 repo (Ads & Launch, commit 17bd417), passed on by HQ on Dec 14. It replaces LI-charging (retired under Philip's Dec 14 pricing rule).
 
 ### LI-jan12 · Tue Jan 12 · 9:21 AM · DRAFT (Ads & Launch final, day60 253a179; pending Philip's review, Dec 16) · FREE TO TRY ON ONE JOB
+
+- HELD until the launch date (HQ, Dec 21): waits for the paid switch. Doesn't load.
 - Free mode (HQ, Dec 21): paid mode isn't set for Jan 11 (Philip picks the launch date), so no price words anywhere public. The price line came out (HQ approved Social's fix, Dec 21).
 - Final text from Ads & Launch (day60 commit 253a179, HQ Dec 14): the link is the body's last line, no first comment, no hashtags.
 - The third paragraph is the lookups-off wording. If work-email lookups are on by Jan 11, HQ picks the lookups-on line on Fri Jan 8.

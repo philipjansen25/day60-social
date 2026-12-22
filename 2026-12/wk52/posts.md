@@ -602,9 +602,9 @@ If you can't find a second reason to write, the account isn't ready for the firs
 
 ## Duet January picks, Mon Dec 21 (Social; from Philip's Claude Duet drafts, reviewed in 2027-01/duet-review/review.md)
 
-Philip said yes (Dec 21, via HQ): while a lane has nothing new, a Day60 post can fill an empty Monday or Thursday (H) day; once H publishes something new, it takes its day back. Free mode (HQ, Dec 21): "Day60 is free to try.", no price or date lines. Drafts for HQ; HQ shows Philip the final set before anything goes into Buffer.
+Philip said yes (Dec 21, via HQ): while a lane has nothing new, a Day60 post can fill an empty Monday or Thursday (H) day; once H publishes something new, it takes its day back. Free mode (HQ, Dec 21): "Day60 is free to try.", no price or date lines. Philip approved all 12 (Dec 21, via HQ). HQ loads them into Buffer in date order as slots free.
 
-### LI-neversends · Thu Jan 7 · 10:19 AM · DRAFT (Social, Dec 21) · DAY60 WILL NEVER SEND FOR YOU (DAY60 FILL ON AN EMPTY H DAY)
+### LI-neversends · Thu Jan 7 · 10:19 AM · APPROVED (Philip, Dec 21, via HQ) · DAY60 WILL NEVER SEND FOR YOU (DAY60 FILL ON AN EMPTY H DAY)
 - Lane: Day60 fill on an empty H day (Philip, Dec 21, via HQ). From Duet #2.
 - Cut "against your rules" from the Tick line (not an approved claim).
 
@@ -628,12 +628,12 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026
 #jobsearch #careeradvice #AI
 ```
 
-### LI-threejobs · Mon Jan 11 · 11:47 AM · DRAFT (Social, Dec 21) · THREE JOBS THIS WEEK (DAY60 FILL ON AN EMPTY H DAY)
+### LI-threejobs · Mon Jan 11 · 11:47 AM · APPROVED (Philip, Dec 21, via HQ) · THREE JOBS TODAY (DAY60 FILL ON AN EMPTY H DAY)
 - Lane: Day60 fill on an empty H day (Philip, Dec 21, via HQ). From Duet #1.
-- Closing question cut (Philip, Dec 14). Pace line in the approved wording ("about 3 new jobs a week"). Moved from Sun Jan 3 (a pipeline day).
+- Closing question cut (Philip, Dec 14). Pace line and opening changed by Philip (Post Library, Dec 21): "Day60 allows 3 new jobs a day. not a week". Moved from Sun Jan 3 (a pipeline day).
 
 ```
-Three jobs this week. That's enough.
+Three jobs today. That's enough.
 
 January searches often start with a burst. Thirty applications on Monday. Nothing left by Thursday.
 
@@ -642,7 +642,7 @@ Three is enough to do each one properly:
 2. Write each one a short note about their team's problem.
 3. Follow up once, a week later, with something new.
 
-That's the pace Day60 is built around: about 3 new jobs a week.
+That's why Day60 stops at 3 new jobs a day.
 
 Three jobs done well beat thirty done fast.
 
@@ -655,7 +655,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026
 #jobsearch #careeradvice #networking
 ```
 
-### LI-200chars · Thu Jan 14 · 9:38 AM · DRAFT (Social, Dec 21) · A CONNECTION NOTE IN 200 CHARACTERS (DAY60 FILL ON AN EMPTY H DAY)
+### LI-200chars · Thu Jan 14 · 9:38 AM · APPROVED (Philip, Dec 21, via HQ) · A CONNECTION NOTE IN 200 CHARACTERS (DAY60 FILL ON AN EMPTY H DAY)
 - Lane: Day60 fill on an empty H day (Philip, Dec 21, via HQ). From Duet #4.
 - Verified by HQ on main (Dec 21): the checker's limits are 300 characters and 200 for the short note. Free-to-try line added.
 
@@ -681,7 +681,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026
 #jobsearch #linkedintips #networking
 ```
 
-### LI-scoreboard · Sun Jan 17 · 11:31 AM · DRAFT (Social, Dec 21) · COUNT CONVERSATIONS, NOT ACTIVITY (PIPELINE)
+### LI-scoreboard · Sun Jan 17 · 11:31 AM · APPROVED (Philip, Dec 21, via HQ) · COUNT CONVERSATIONS, NOT ACTIVITY (PIPELINE)
 - Lane: pipeline (no Day60, no link). From Duet #5, rewritten for the pipeline lane.
 - Pipeline lane: no Day60, no link. The job-search version moves to a later Day60 day if wanted.
 
@@ -697,7 +697,7 @@ This week, put meetings held at the top of your team's dashboard and move dials 
 #salesdevelopment #pipeline #salesleadership
 ```
 
-### LI-earlycareer · Mon Jan 18 · 10:52 AM · DRAFT (Social, Dec 21) · EARLY CAREER: SKIP THE POSTING (DAY60 FILL ON AN EMPTY H DAY)
+### LI-earlycareer · Mon Jan 18 · 10:52 AM · APPROVED (Philip, Dec 21, via HQ) · EARLY CAREER: SKIP THE POSTING (DAY60 FILL ON AN EMPTY H DAY)
 - Lane: Day60 fill on an empty H day (Philip, Dec 21, via HQ). From Duet #16.
 - Free-to-try line added. Moved from the Feb spares.
 
@@ -722,7 +722,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026
 #entryleveljobs #jobsearch #careeradvice
 ```
 
-### LI-filters · Wed Jan 20 · 10:37 AM · DRAFT (Social, Dec 21) · THREE FILTERS BEFORE THE FIRST TOUCH (PIPELINE)
+### LI-filters · Wed Jan 20 · 10:37 AM · APPROVED (Philip, Dec 21, via HQ) · THREE FILTERS BEFORE THE FIRST TOUCH (PIPELINE)
 - Lane: pipeline (no Day60, no link). From Duet #6, rewritten for the pipeline lane.
 - The list of four startups is out (not in founder.ts; no verified IDs). Pipeline lane.
 
@@ -739,7 +739,7 @@ Three yeses, then write. Fewer than three, pick another account.
 #salesdevelopment #prospecting #pipeline
 ```
 
-### LI-nopremium · Thu Jan 21 · 11:16 AM · DRAFT (Social, Dec 21) · NO PREMIUM NEEDED (DAY60 FILL ON AN EMPTY H DAY)
+### LI-nopremium · Thu Jan 21 · 11:16 AM · APPROVED (Philip, Dec 21, via HQ) · NO PREMIUM NEEDED (DAY60 FILL ON AN EMPTY H DAY)
 - Lane: Day60 fill on an empty H day (Philip, Dec 21, via HQ). From Duet #8.
 - "works without LinkedIn at all" replaced with the approved "never logs in to LinkedIn"; "without paying LinkedIn anything" became "from a free account" (keeps pay words out). LinkedIn is named untagged (ID pending).
 
@@ -764,7 +764,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026
 #jobsearch #linkedintips #careeradvice
 ```
 
-### LI-fourdrafts · Sun Jan 24 · 11:06 AM · DRAFT (Social, Dec 21) · FOUR DRAFTS OF A COLD EMAIL (PIPELINE)
+### LI-fourdrafts · Sun Jan 24 · 11:06 AM · APPROVED (Philip, Dec 21, via HQ) · FOUR DRAFTS OF A COLD EMAIL (PIPELINE)
 - Lane: pipeline (no Day60, no link). From Duet #9, rewritten for the pipeline lane (humor).
 - Humor on the process, never a person. Closing question cut. Pipeline lane.
 
@@ -785,7 +785,7 @@ This week, find your team's longest live template and cut it to three lines.
 #salesdevelopment #coldemail #prospecting
 ```
 
-### LI-translate · Mon Jan 25 · 9:44 AM · DRAFT (Social, Dec 21) · TRANSLATE YOUR MILITARY EXPERIENCE (DAY60 FILL ON AN EMPTY H DAY)
+### LI-translate · Mon Jan 25 · 9:44 AM · APPROVED (Philip, Dec 21, via HQ) · TRANSLATE YOUR MILITARY EXPERIENCE (DAY60 FILL ON AN EMPTY H DAY)
 - Lane: Day60 fill on an empty H day (Philip, Dec 21, via HQ). From Duet #20.
 - The illustrative "$4M of equipment" became "every vehicle in the platoon" (no dollar figures in free mode). Free-to-try line added.
 
@@ -813,7 +813,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026
 #veterans #militarytransition #jobsearch
 ```
 
-### LI-answerno · Thu Jan 28 · 10:09 AM · DRAFT (Social, Dec 21) · ANSWER THE NO (DAY60 FILL ON AN EMPTY H DAY)
+### LI-answerno · Thu Jan 28 · 10:09 AM · APPROVED (Philip, Dec 21, via HQ) · ANSWER THE NO (DAY60 FILL ON AN EMPTY H DAY)
 - Lane: Day60 fill on an empty H day (Philip, Dec 21, via HQ). From Duet #17.
 - A Day60 post now, so it gets the free-to-try line and the link (it had neither).
 
@@ -838,7 +838,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026
 #jobsearch #careeradvice #rejection
 ```
 
-### LI-thankyou · Fri Jan 29 · 12:21 PM · DRAFT (Social, Dec 21) · ONE SPECIFIC THANK-YOU LINE (DAY60)
+### LI-thankyou · Fri Jan 29 · 12:21 PM · APPROVED (Philip, Dec 21, via HQ) · ONE SPECIFIC THANK-YOU LINE (DAY60)
 - Lane: Day60 day. From Duet #19.
 - "Day60 drafts the thank-you note for each interview" replaced with the approved product line (the thank-you feature isn't confirmed here).
 
@@ -866,7 +866,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026
 #interviewtips #jobsearch #careeradvice
 ```
 
-### LI-prep · Tue Feb 2 · 12:43 PM · DRAFT (Social, Dec 21) · INTERVIEW PREP ON ONE PAGE (DAY60)
+### LI-prep · Tue Feb 2 · 12:43 PM · APPROVED (Philip, Dec 21, via HQ) · INTERVIEW PREP ON ONE PAGE (DAY60)
 - Lane: Day60 day. From Duet #13.
 - The [VERIFY] prep-sheet claim is out; the approved product line is in.
 

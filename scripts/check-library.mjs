@@ -387,6 +387,11 @@ for (const p of toPost) {
   const words = [p.text, p.firstComment, ...(p.files ?? []).map((f) => f.alt)].filter(Boolean).join('\n').replace(/https?:\/\/\S+/g, '');
   if (/\$\s?\d/.test(words) || /free sprints end/i.test(words)) err(p.id, `names a price in free mode (HQ, Dec 21): ${(words.match(/[^\n]*(\$\s?\d|free sprints end)[^\n]*/i) ?? [''])[0].slice(0, 80)}`);
 }
+// Pace (Philip, Dec 21, via HQ: "Day60 allows 3 new jobs a day. not a week"): never 3 a week as Day60's limit or pace.
+for (const p of toPost) {
+  const m = [p.title, p.text, p.firstComment, ...(p.files ?? []).map((f) => f.alt)].filter(Boolean).join('\n').match(/\b(3|three) (new |target )?jobs (a|per|this|each) week\b/i);
+  if (m) err(p.id, `"${m[0]}": Day60 allows 3 new jobs a day, not a week (Philip, Dec 21)`);
+}
 if (priceWarnings.length) { console.warn(`Free to try: ${priceWarnings.length} draft(s) to fix:`); for (const w of priceWarnings) console.warn('  ' + w); }
 // No repeats (HQ, Dec 13, standing): never the same post text, or the same carousel, on the same channel within 60 days.
 // A post counts once it has run or is set to run (posted or approved, or a draft still to post); a replaced one never ran.

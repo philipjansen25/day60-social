@@ -18,6 +18,7 @@ def record(SPECS):
     for i in HELD:
         assert by[i]["status"] == "draft", i
         by[i]["notes"] += "\n" + HELD_NOTE
+    by["2027-w02-LI-jan12"]["notes"] += "\nHELD until the launch date (HQ, Dec 21): waits for the paid switch. Doesn't load."
     for i in PH_HELD:
         by[i]["notes"] += "\n" + PH_NOTE
 
@@ -29,7 +30,7 @@ from batch_dec6 import LI_N
 
 W = "2026-w52"
 PICKS = [("LI-neversends", "2027-01-07", "10:19", "Day60 will never send for you", "fill"),
-         ("LI-threejobs", "2027-01-11", "11:47", "Three jobs this week", "fill"),
+         ("LI-threejobs", "2027-01-11", "11:47", "Three jobs today", "fill"),
          ("LI-200chars", "2027-01-14", "09:38", "A connection note in 200 characters", "fill"),
          ("LI-scoreboard", "2027-01-17", "11:31", "Count conversations, not activity", "pipeline"),
          ("LI-earlycareer", "2027-01-18", "10:52", "Early career: skip the posting", "fill"),
@@ -44,7 +45,8 @@ SRC = "From Philip's Claude Duet January drafts (HQ, Dec 21), reviewed and rewri
 LANE_N = {"fill": "Day60 fill (H lane empty): Philip, Dec 21, via HQ. H takes the day back if its newsroom publishes something new.",
           "pipeline": "Pipeline best practices day. No link and no Day60 (playbook §4).",
           "day60": "Day60 day."}
-NOTES_PICKS = {f"{W}-{p}": LI_N + [LANE_N[k], SRC, "Draft for HQ (Social, Dec 21)."] for (p, d, t, ti, k) in PICKS}
+NOTES_PICKS = {f"{W}-{p}": LI_N + [LANE_N[k], SRC, "Draft for HQ (Social, Dec 21).",
+                          "Approved by Philip (Dec 21, via HQ). HQ loads it into Buffer in date order as LinkedIn slots free."] for (p, d, t, ti, k) in PICKS}
 LATER = set(NOTES_PICKS)
 
 
@@ -52,7 +54,7 @@ def specs(entry, one):
     notes.NOTES.update(NOTES_PICKS)
     out = []
     for (p, d, t, ti, k) in PICKS:
-        e = entry(W, p, channel="linkedin", date=d, time=t, title=ti, format="text", status="draft")
+        e = entry(W, p, channel="linkedin", date=d, time=t, title=ti, format="text", status="approved")
         e["topic"] = "pipeline" if k == "pipeline" else "day60"
         if k == "pipeline":
             assert "http" not in e["text"] and "Day60" not in e["text"], p
