@@ -4558,8 +4558,8 @@
     "firstComment": "",
     "link": "",
     "files": [],
-    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nDay60 fill (H lane empty): Philip, Dec 21, via HQ. H takes the day back if its newsroom publishes something new.\nFrom Philip's Claude Duet January drafts (HQ, Dec 21), reviewed and rewritten by Social; final set goes to Philip before Buffer.\nDraft for HQ (Social, Dec 21).\nApproved by Philip (Dec 21, via HQ). HQ loads it into Buffer in date order as LinkedIn slots free.",
-    "postedVia": "",
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nDay60 fill (H lane empty): Philip, Dec 21, via HQ. H takes the day back if its newsroom publishes something new.\nFrom Philip's Claude Duet January drafts (HQ, Dec 21), reviewed and rewritten by Social; final set goes to Philip before Buffer.\nDraft for HQ (Social, Dec 21).\nApproved by Philip (Dec 21, via HQ). HQ loads it into Buffer in date order as LinkedIn slots free.\nIn Buffer: scheduled by HQ, post 6b2a96f8b3666b0b01a3e892.",
+    "postedVia": "buffer",
     "annotations": [
       {
         "id": "144030699",

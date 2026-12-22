@@ -10,6 +10,10 @@ PH_HELD = ["2026-w49-LI-PH", "2026-w49-IG-PH", "2026-w49-FB-PH"]
 PH_NOTE = "HELD until the Product Hunt date (HQ, Dec 21): no date is set; Philip picks it. Jan 19 is a placeholder. Doesn't load."
 
 
+# Buffer IDs of the 12 approved January posts; HQ loads them in date order as LinkedIn slots free. Add each as HQ sends it.
+BUFFER = {"2026-w52-LI-neversends": "6b2a96f8b3666b0b01a3e892"}
+
+
 def record(SPECS):
     by = {e["id"]: e for e in SPECS}
     for i in FIXED:
@@ -19,6 +23,9 @@ def record(SPECS):
         assert by[i]["status"] == "draft", i
         by[i]["notes"] += "\n" + HELD_NOTE
     by["2027-w02-LI-jan12"]["notes"] += "\nHELD until the launch date (HQ, Dec 21): waits for the paid switch. Doesn't load."
+    for i, bid in BUFFER.items():
+        by[i]["postedVia"] = "buffer"
+        by[i]["notes"] += f"\nIn Buffer: scheduled by HQ, post {bid}."
     for i in PH_HELD:
         by[i]["notes"] += "\n" + PH_NOTE
 
