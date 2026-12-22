@@ -70,6 +70,7 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 
 ### Run log (newest first; full detail in git log and `reddit/days/`)
 
+- Dec 22, 6:15 AM: Reddit, 3 replies (kept to 3 in all), 11 skipped; Philip marked all 3 of Dec 21's replies posted; fetch returned an 8 KB page; Operating Core read; no open change requests; card v52.
 - Dec 21, about 20:30Z: 12 Duet January picks loaded as LinkedIn drafts (7 Day60 fills on H days, 3 pipeline, 2 Day60-lane); checker allows H-day fills and skips HELD posts in the one-a-day count; 3 titles cut to 6 words or fewer; schedule sent to HQ.
 - Dec 21, about 19:30Z: free mode fixes (HQ approved): price lines out of LI-jan12, FB-PH, IG-PH, LI-moltsets and LI-PH (the fifth missed in the first scan; the new check caught it); LI-onejob and LI-resprint HELD; check-library fails any price outside held posts.
 - Dec 21, 18:22Z: Philip said yes; Reddit task moved to 6:15 AM CT only (cron 15 6, name and prompt updated); playbook §4, reddit/README.md and memory updated; HQ told.
