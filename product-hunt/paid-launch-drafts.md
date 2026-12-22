@@ -51,7 +51,7 @@ Day60 drafts the first message, the hiring manager's day-2 connection note, and 
 
 What it isn't: an auto-apply bot. It never applies, never sends anything for you, and never logs in to your LinkedIn.
 
-It runs as a 60-day sprint. Start with three target jobs a week, and add up to 3 a day when you find more good ones. You work a short list properly instead of feeding a pile.
+It runs as a 60-day sprint, up to 3 new jobs a day, so you work a short list properly instead of feeding a pile.
 
 The sprint is $79 for 60 days. A re-sprint is $39.
 
