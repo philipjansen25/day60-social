@@ -392,6 +392,12 @@ for (const p of toPost) {
   const m = [p.title, p.text, p.firstComment, ...(p.files ?? []).map((f) => f.alt)].filter(Boolean).join('\n').match(/\b(3|three) (new |target )?jobs (a|per|this|each) week\b/i);
   if (m) err(p.id, `"${m[0]}": Day60 allows 3 new jobs a day, not a week (Philip, Dec 21)`);
 }
+// No people totals (Philip, Dec 23, via HQ): never multiply jobs by people, never give a people total for a sprint.
+const PEOPLE_TOTAL = /\b(240|360)\b[^.\n]{0,20}\b(people|contacts|names)\b|\b\d+ (target |new )?jobs?,? (and|with|times|[x×]) \d{2,} (people|contacts|names)\b|\b\d{2,} (people|contacts|names) (in 60 days|(in|per|a|each|every) (a )?(60-day )?sprint)\b/i;
+for (const p of toPost) {
+  const m = [p.title, p.text, p.firstComment, ...(p.files ?? []).map((f) => f.alt)].filter(Boolean).join('\n').match(PEOPLE_TOTAL);
+  if (m) err(p.id, `"${m[0]}": no people total for a sprint; say "Up to 60 target jobs in 60 days, and the four people closest to each hire." (Philip, Dec 23)`);
+}
 if (priceWarnings.length) { console.warn(`Free to try: ${priceWarnings.length} draft(s) to fix:`); for (const w of priceWarnings) console.warn('  ' + w); }
 // No repeats (HQ, Dec 13, standing): never the same post text, or the same carousel, on the same channel within 60 days.
 // A post counts once it has run or is set to run (posted or approved, or a draft still to post); a replaced one never ran.

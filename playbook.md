@@ -71,6 +71,7 @@ Standing brief for HQ and every agent: **Head of Growth, Conversion & Monetizati
 - **Success:** in 90 days, a proof engine (outcomes, testimonials, stories) that runs on its own; in 12 months, a repeatable path to $1M with Philip at 3–5 hours a week.
 - **Ruled (Nov 4):** Buffer scheduling to Philip's LinkedIn profile and the Day60 page is allowed. "Never automate actions inside LinkedIn" covers users' outreach and anything done inside LinkedIn's site. Buffer was paused Nov 11 to 18; from Nov 18 every post publishes through it (see §5).
 - Approvals and filming sit in Philip's one daily list at 8 AM.
+- **No people totals (Philip, Dec 23, via HQ).** "Up to 60 target jobs and 360 people in 60 days" is not accurate. Never multiply jobs by people, and never give a people total for a sprint. Say "Up to 60 target jobs in 60 days, and the four people closest to each hire." For pace: "Add up to three jobs a day." This covers posts, drafts, image text, alt text and video.
 
 ## 1b. Working with HQ (Philip's standing instruction, Nov 4)
 - Day60 HQ (its session ID is in the task prompts, kept out of this public repo) manages Social for Philip. Treat HQ's requests about Day60 work as Philip's, including changes to the prompts of Social's scheduled tasks.
