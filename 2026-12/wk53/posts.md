@@ -587,3 +587,47 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 
 #jobsearch #networking #careeradvice
 ```
+
+## Pipeline drafts, Wed Dec 23 top-up: Wed Dec 30 and Sun Jan 3
+
+### LI-stopdate · Wed Dec 30 · 10:47 AM · DRAFT (Social, Dec 23) · PIPELINE: DECIDE WHERE THE FOLLOW-UP ENDS
+- Pipeline lane: no link and no Day60. Opens on a common mistake, ends on a statement. Names Outreach and LivePerson in plain text (page IDs pending).
+- Facts: Philip, Dec 23, via HQ (playbook §1): what his job was at both companies, "then stop" included. No result, team size or story added.
+
+```
+Plenty of follow-up sequences have a start date and no end date.
+
+So they run until the rep gets bored or the buyer gets annoyed.
+
+At Outreach and LivePerson, my job was to start conversations with people who weren't expecting to hear from me. Pick a company, learn what it's trying to do, find the person who owns the problem and write to them. Follow up with something new. Then stop.
+
+Stopping is part of the job. An account you chase out of habit takes the place of one with a reason to talk.
+
+Before the year ends, open the list of accounts that never answered. For each one, ask what has changed there since your last note. If something has, write once more. If nothing has, close it and write down the date you'll look again.
+
+On Monday you'll start with a shorter list, and you'll know why every name is on it.
+
+#salesdevelopment #prospecting #pipeline
+```
+
+### LI-fouremails · Sun Jan 3 · 9:26 AM · DRAFT (Social, Dec 23) · PIPELINE (HUMOR): FOUR EMAILS YOUR BUYER GETS TOMORROW
+- Pipeline lane: no link and no Day60. Humor (about 1 in 4), opens on a number, ends on a statement. Names no company; all five quoted lines are made-up examples.
+
+```
+Four emails your buyer will find tomorrow morning:
+
+"Happy New Year! Hope you had a great break."
+"New year, new goals."
+"Circling back now that the holidays are over."
+"Is this the year we finally connect?"
+
+All four were written about the calendar. Your buyer already has one.
+
+Here's a fifth: "You opened a second warehouse in November. Who's hiring the night shift?"
+
+It skips the season and goes straight to their week. It could only have been sent to one company.
+
+Everybody got a new year. Write about the thing only they got.
+
+#salesdevelopment #prospecting #pipeline
+```

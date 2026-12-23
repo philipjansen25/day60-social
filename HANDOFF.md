@@ -76,6 +76,7 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 
 ### Run log (newest first; full detail in git log and `reddit/days/`)
 
+- Dec 23, 4:17 PM: Wednesday top-up. Buffer 10/7/6 (LinkedIn/Facebook/Instagram), no failed posts, no open change requests, H newsroom nothing new (newest Nov 16). SCHEDULE to HQ: 7 approved (Facebook Dec 29 to 31, Instagram Dec 28 to 31), which takes Facebook and Instagram to 10 each and through Dec 31. Two pipeline drafts to HQ: LI-stopdate (Dec 30) and LI-fouremails (Jan 3, humor); they load as the Dec 25 and Dec 27 posts go out. No Friday run needed.
 - Dec 23, about 18:10Z: HQ scheduled LI-newlist (Buffer 6b2c0db028a704705db9da8d, Sun Jan 10, 11:38 AM); read back, text and time match, ID recorded. LinkedIn 10 of 10; the next slot opens when the Dec 25 post goes out.
 - Dec 23, about 19:35Z: LI-personfirst approved by Philip via HQ for Fri Jan 22, 12:43 PM; not in Buffer yet (HQ loads it and sends the ID). Dates of 2027-w02-LI-45min and 2026-w51-LI-person are old here on purpose; the Post Library is right.
 - Dec 23, about 19:20Z: LI-sdr (founder story, Outreach) approved by Philip via HQ and in Buffer for Fri Jan 8, 8:37 AM, in LI-lastcall-phil's old Buffer post; LI-lastcall-phil is an unscheduled draft. The emcee story is dropped (playbook §1).

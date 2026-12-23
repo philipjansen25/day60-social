@@ -4069,6 +4069,24 @@
     "postedVia": ""
   },
   {
+    "id": "2026-w53-LI-stopdate",
+    "week": "2026-w53",
+    "channel": "linkedin",
+    "topic": "pipeline",
+    "date": "2026-12-30",
+    "time": "10:47",
+    "status": "draft",
+    "title": "Decide where the follow-up ends",
+    "format": "text",
+    "text": "Plenty of follow-up sequences have a start date and no end date.\n\nSo they run until the rep gets bored or the buyer gets annoyed.\n\nAt Outreach and LivePerson, my job was to start conversations with people who weren't expecting to hear from me. Pick a company, learn what it's trying to do, find the person who owns the problem and write to them. Follow up with something new. Then stop.\n\nStopping is part of the job. An account you chase out of habit takes the place of one with a reason to talk.\n\nBefore the year ends, open the list of accounts that never answered. For each one, ask what has changed there since your last note. If something has, write once more. If nothing has, close it and write down the date you'll look again.\n\nOn Monday you'll start with a shorter list, and you'll know why every name is on it.\n\n#salesdevelopment #prospecting #pipeline",
+    "firstComment": "",
+    "link": "",
+    "files": [],
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nPipeline best practices day. No link and no Day60 (playbook §4).\nFacts: Philip, Dec 23, via HQ (playbook §1).\nOutreach and LivePerson run as plain text: no page IDs yet.\nDrafted by Social (Wed Dec 23 top-up), for HQ's approval.",
+    "postedVia": "",
+    "annotations": []
+  },
+  {
     "id": "2026-w53-IG-yearlist",
     "week": "2026-w53",
     "channel": "instagram",
@@ -4266,6 +4284,24 @@
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag the first \"Day60\" with the page annotation in linkedin-company-ids.md (page 144030699; Philip, Nov 26).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nDraft for HQ (Nov 27 batch).\nEnds with the try link on its own last line before the hashtags (HQ, Nov 22).\nSunday lane: plan-your-week for the first full week of January.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nPhilip's weekday rule (Nov 27): LinkedIn is H on Mon and Thu, Day60 on Tue and Fri, pipeline on Wed and Sun. RETIRED (Nov 27): Sunday plan post; Sunday is now pipeline.",
     "postedVia": ""
+  },
+  {
+    "id": "2026-w53-LI-fouremails",
+    "week": "2026-w53",
+    "channel": "linkedin",
+    "topic": "pipeline",
+    "date": "2027-01-03",
+    "time": "09:26",
+    "status": "draft",
+    "title": "Four emails your buyer gets tomorrow",
+    "format": "text",
+    "text": "Four emails your buyer will find tomorrow morning:\n\n\"Happy New Year! Hope you had a great break.\"\n\"New year, new goals.\"\n\"Circling back now that the holidays are over.\"\n\"Is this the year we finally connect?\"\n\nAll four were written about the calendar. Your buyer already has one.\n\nHere's a fifth: \"You opened a second warehouse in November. Who's hiring the night shift?\"\n\nIt skips the season and goes straight to their week. It could only have been sent to one company.\n\nEverybody got a new year. Write about the thing only they got.\n\n#salesdevelopment #prospecting #pipeline",
+    "firstComment": "",
+    "link": "",
+    "files": [],
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nPipeline best practices day. No link and no Day60 (playbook §4).\nhumor.\nNo company named, so no tags. The quoted lines are illustrative.\nDrafted by Social (Wed Dec 23 top-up), for HQ's approval.",
+    "postedVia": "",
+    "annotations": []
   },
   {
     "id": "2026-w53-FB-question",
