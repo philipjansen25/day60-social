@@ -8,7 +8,7 @@ SDR = f"{W}-LI-sdr"
 NOTES_D23 = {SDR: LI_N + ["Founder story. Facts from founder.ts (Outreach), confirmed by Philip (Dec 23, via HQ).",
                           "Approved by Philip with HQ's plainer opening (Dec 23, via HQ).",
                           f"In Buffer: scheduled by HQ, post {BID} (it replaced LI-lastcall-phil's text in the same post).",
-                          "Buffer's copy has no company tags (read back Dec 23). Outreach's page ID is pending.",
+                          "Day60 tagged in Buffer (HQ, Dec 23). Outreach runs as plain text: its page ID is pending.",
                           "Measured on /try visitors 7 days after it posts."]}
 LATER = set(NOTES_D23)
 
