@@ -254,7 +254,7 @@ Day60 tells you when each follow-up is due. You send it. Free to try, link in bi
 - Status: draft for HQ. Replaces IG-keywords (week 50 has the keywords card). Interview prep for January; the example questions are general advice, no claims.
 - Image: `2026-12/wk53/p02_question_mint.png`. Ground: mint.
 - Alt text: Bring one question you really want answered. Something about the work, like what would make the first 90 days a success.
-- Last line changed by HQ in Buffer, Dec 23 (the "finds the 4 people" wording is paused).
+- Last line changed by HQ in Buffer, Dec 23 (while the "finds" wording was in question; Philip kept "finds" the same day).
 - Link: the bio link stays /try. No link in the caption.
 
 ```

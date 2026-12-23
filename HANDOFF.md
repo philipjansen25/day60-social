@@ -20,7 +20,7 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 
 ### Rules learned lately (date, who decided; detail in the playbook)
 
-- Dec 23, HQ: until HQ gives Philip's answer, no new post says Day60 "finds the four people" (or "finds the 4 people"). Philip was asked whether it becomes "helps you find". Posts already scheduled stay as they are. Say "Day60 starts with one job link" meanwhile.
+- Dec 23, Philip, his word: "finds" (asked in this session whether posts should say Day60 "helps you find" the four people instead of "finds" them). Posts may say Day60 "finds the four people" (or "finds the 4 people"). The pause is over and no post changes. Playbook §1.
 - Dec 21, Philip via HQ (his "yes" to Q1 of the Duet review): a Day60 post may fill an empty H day (Mon/Thu) while H's newsroom has nothing new; once H publishes something new, it takes its day back. Notes start "Day60 fill (H lane empty)"; HQ shows Philip the final set before fills go into Buffer. Playbook §4; checker allows it.
 - Dec 21, HQ: the three Product Hunt posts (LI, IG, FB-PH) are HELD until Philip sets the date; no SCHEDULE. Jobs line is "nearly 3 million", combined (playbook §1).
 - Dec 21, HQ: FREE MODE. Paid mode isn't set for Jan 11 (Philip picks the date). No price words in any public post until then; "Day60 is free to try." stays; price posts HELD, not retired. Playbook §1; checker enforces it.
