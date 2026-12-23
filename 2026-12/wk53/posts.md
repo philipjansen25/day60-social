@@ -254,6 +254,7 @@ Day60 tells you when each follow-up is due. You send it. Free to try, link in bi
 - Status: draft for HQ. Replaces IG-keywords (week 50 has the keywords card). Interview prep for January; the example questions are general advice, no claims.
 - Image: `2026-12/wk53/p02_question_mint.png`. Ground: mint.
 - Alt text: Bring one question you really want answered. Something about the work, like what would make the first 90 days a success.
+- Last line changed by HQ in Buffer, Dec 23 (the "finds the 4 people" wording is paused).
 - Link: the bio link stays /try. No link in the caption.
 
 ```
@@ -270,7 +271,7 @@ Write the answer down. It's the best material you'll have for your thank-you not
 
 Today: write one question for your next interview, or the next one you hope to get.
 
-Day60 finds the 4 people closest to the hire for one job. Free to try, link in bio.
+Day60 starts with one job link. Free to try, link in bio.
 
 #day60 #jobsearch #interviewtips #careertips #jobsearchtips
 ```
@@ -590,7 +591,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 
 ## Pipeline drafts, Wed Dec 23 top-up: Wed Dec 30 and Sun Jan 3
 
-### LI-stopdate · Wed Dec 30 · 10:47 AM · DRAFT (Social, Dec 23) · PIPELINE: DECIDE WHERE THE FOLLOW-UP ENDS
+### LI-stopdate · Wed Dec 30 · 10:47 AM · APPROVED (HQ, Dec 23) · PIPELINE: DECIDE WHERE THE FOLLOW-UP ENDS
 - Pipeline lane: no link and no Day60. Opens on a common mistake, ends on a statement. Names Outreach and LivePerson in plain text (page IDs pending).
 - Facts: Philip, Dec 23, via HQ (playbook §1): what his job was at both companies, "then stop" included. No result, team size or story added.
 
@@ -610,7 +611,7 @@ On Monday you'll start with a shorter list, and you'll know why every name is on
 #salesdevelopment #prospecting #pipeline
 ```
 
-### LI-fouremails · Sun Jan 3 · 9:26 AM · DRAFT (Social, Dec 23) · PIPELINE (HUMOR): FOUR EMAILS YOUR BUYER GETS TOMORROW
+### LI-fouremails · Sun Jan 3 · 9:26 AM · APPROVED (HQ, Dec 23) · PIPELINE (HUMOR): FOUR EMAILS YOUR BUYER GETS TOMORROW
 - Pipeline lane: no link and no Day60. Humor (about 1 in 4), opens on a number, ends on a statement. Names no company; all five quoted lines are made-up examples.
 
 ```

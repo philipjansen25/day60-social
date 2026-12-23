@@ -675,6 +675,8 @@ from batch_dec21 import record as _dec21_free  # noqa: E402  free mode: price li
 _dec21_free(SPECS)
 from batch_dec23 import record as _dec23_sdr  # noqa: E402  LI-lastcall-phil unscheduled; LI-sdr took its slot (Dec 23)
 _dec23_sdr(SPECS)
+from batch_dec23b import record as _dec23b_ids  # noqa: E402  Buffer IDs for the Dec 23 SCHEDULE; two pipeline posts approved (HQ, Dec 23)
+_dec23b_ids(SPECS)
 
 # Philip via HQ, Dec 2: every LinkedIn post tags every company it names (linkedin-company-ids.md).
 from tags import annotate as _annotate  # noqa: E402

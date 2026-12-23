@@ -20,6 +20,7 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 
 ### Rules learned lately (date, who decided; detail in the playbook)
 
+- Dec 23, HQ: until HQ gives Philip's answer, no new post says Day60 "finds the four people" (or "finds the 4 people"). Philip was asked whether it becomes "helps you find". Posts already scheduled stay as they are. Say "Day60 starts with one job link" meanwhile.
 - Dec 21, Philip via HQ (his "yes" to Q1 of the Duet review): a Day60 post may fill an empty H day (Mon/Thu) while H's newsroom has nothing new; once H publishes something new, it takes its day back. Notes start "Day60 fill (H lane empty)"; HQ shows Philip the final set before fills go into Buffer. Playbook §4; checker allows it.
 - Dec 21, HQ: the three Product Hunt posts (LI, IG, FB-PH) are HELD until Philip sets the date; no SCHEDULE. Jobs line is "nearly 3 million", combined (playbook §1).
 - Dec 21, HQ: FREE MODE. Paid mode isn't set for Jan 11 (Philip picks the date). No price words in any public post until then; "Day60 is free to try." stays; price posts HELD, not retired. Playbook §1; checker enforces it.
@@ -76,6 +77,7 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 
 ### Run log (newest first; full detail in git log and `reddit/days/`)
 
+- Dec 23, about 22:45Z: HQ scheduled all 7 posts from the Dec 23 SCHEDULE; read back, all match, IDs recorded. Buffer 10/10/10. LI-stopdate and LI-fouremails approved as written; HQ loads them after the Dec 25 and Dec 27 posts go out.
 - Dec 23, 4:17 PM: Wednesday top-up. Buffer 10/7/6 (LinkedIn/Facebook/Instagram), no failed posts, no open change requests, H newsroom nothing new (newest Nov 16). SCHEDULE to HQ: 7 approved (Facebook Dec 29 to 31, Instagram Dec 28 to 31), which takes Facebook and Instagram to 10 each and through Dec 31. Two pipeline drafts to HQ: LI-stopdate (Dec 30) and LI-fouremails (Jan 3, humor); they load as the Dec 25 and Dec 27 posts go out. No Friday run needed.
 - Dec 23, about 18:10Z: HQ scheduled LI-newlist (Buffer 6b2c0db028a704705db9da8d, Sun Jan 10, 11:38 AM); read back, text and time match, ID recorded. LinkedIn 10 of 10; the next slot opens when the Dec 25 post goes out.
 - Dec 23, about 19:35Z: LI-personfirst approved by Philip via HQ for Fri Jan 22, 12:43 PM; not in Buffer yet (HQ loads it and sends the ID). Dates of 2027-w02-LI-45min and 2026-w51-LI-person are old here on purpose; the Post Library is right.
