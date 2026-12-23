@@ -316,7 +316,8 @@ const LANE = { 0: 'pipeline', 1: 'h', 2: 'day60', 3: 'pipeline', 4: 'h', 5: 'day
 const perDay = new Map();
 for (const p of toPost) {
   const k = `${p.channel} ${p.date}`;
-  if (!/HELD until the (launch|Product Hunt) date/.test(p.notes ?? '')) perDay.set(k, [...(perDay.get(k) ?? []), p.id]);  // held posts don't load (HQ, Dec 21)
+  const unscheduled = p.status === 'draft' && /^UNSCHEDULED /m.test(p.notes ?? '');  // lost its slot, keeps its old date until it gets a new one (Dec 23)
+  if (!unscheduled && !/HELD until the (launch|Product Hunt) date/.test(p.notes ?? '')) perDay.set(k, [...(perDay.get(k) ?? []), p.id]);  // held posts don't load (HQ, Dec 21)
   if (p.channel === 'linkedin' && !/Philip's own post/.test(p.notes ?? '')) {  // Philip's own posts are his (HQ, Dec 13)
     const want = LANE[new Date(`${p.date}T12:00:00Z`).getUTCDay()];
     if (want === null) err(p.id, `LinkedIn on a Saturday (${p.date}): no LinkedIn post on Saturday (playbook §4)`);

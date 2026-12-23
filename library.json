@@ -4641,15 +4641,15 @@
     "topic": "day60",
     "date": "2027-01-08",
     "time": "08:37",
-    "status": "approved",
+    "status": "draft",
     "title": "Your first week, one job",
     "format": "text",
     "text": "Your first week in Day60, one job at a time.\n\nDay 0: pick one job you'd say yes to. Day60 finds the four people closest to the hire and drafts a short note to each. Tick checks every draft. You send every message.\n\nDay 2: connect with the hiring manager on LinkedIn.\n\nDay 7: one short follow-up to anyone who hasn't answered. Something new. Never \"just following up.\"\n\nThen stop, and pick the next job.\n\nDay60 is free to try.\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0108-lastcall\n\n#jobsearch #careeradvice #hiring",
     "firstComment": "",
     "link": "",
     "files": [],
-    "notes": "Philip's own post: he scheduled it himself in Buffer (Dec 13). HQ reworked it on Dec 13 under his ruling that HQ may rework, reschedule or delete his Buffer posts; it stays his until HQ says otherwise.\nTakes Fri Jan 8 from LI-lastcall, which is replaced.\nBuffer post 6b1ee72f576400542894b6a4.\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nBuffer's copy lost its Day60 tag when HQ moved the word on Dec 14 (HQ: fine as plain text).",
-    "postedVia": "buffer",
+    "notes": "Philip's own post: he scheduled it himself in Buffer (Dec 13). HQ reworked it on Dec 13 under his ruling that HQ may rework, reschedule or delete his Buffer posts; it stays his until HQ says otherwise.\nTakes Fri Jan 8 from LI-lastcall, which is replaced.\nBuffer post 6b1ee72f576400542894b6a4.\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nBuffer's copy lost its Day60 tag when HQ moved the word on Dec 14 (HQ: fine as plain text).\nUNSCHEDULED Dec 23: LI-sdr took its slot and its Buffer post (6b1ee72f576400542894b6a4) (Philip, via HQ). Text kept. Jan 8 is only its old date; it needs a new one before it loads.",
+    "postedVia": "",
     "utm_content": "li-0108-lastcall",
     "annotations": [
       {
@@ -4659,6 +4659,35 @@
         "localizedName": "Day60",
         "link": "https://www.linkedin.com/company/144030699",
         "start": 19,
+        "length": 5
+      }
+    ]
+  },
+  {
+    "id": "2027-w01-LI-sdr",
+    "week": "2027-w01",
+    "channel": "linkedin",
+    "topic": "day60",
+    "date": "2027-01-08",
+    "time": "08:37",
+    "status": "approved",
+    "title": "My old job, for an hour",
+    "format": "text",
+    "text": "At Outreach, I worked in sales. My job was to start conversations with people who weren't expecting to hear from me.\n\nNobody gives a salesperson a form to fill in. You pick a company, learn what it's trying to do, find the person who owns that problem and write to them.\n\nIf they don't answer, you follow up with something new. Then you stop and pick the next one.\n\nJob seekers are told to do the opposite. Fill in the form, wait, and take the silence as a no.\n\nSo borrow my old job for an hour:\nPick one job you'd say yes to tomorrow.\nFind the four people closest to the hire.\nWrite each of them three lines: their problem, one line of proof, one easy question.\n\nThat's the hour I built Day60 to help with. It helps you identify the four people and drafts a first note to each. You make it yours and send it.\n\nFill in the form. Then write to a person.\n\nDay60 is free to try.\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2027-w01-li-sdr&utm_content=li-0108-sdr\n\n#jobsearch #careeradvice #networking",
+    "firstComment": "",
+    "link": "",
+    "files": [],
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nFounder story. Facts from founder.ts (Outreach), confirmed by Philip (Dec 23, via HQ).\nApproved by Philip with HQ's plainer opening (Dec 23, via HQ).\nIn Buffer: scheduled by HQ, post 6b1ee72f576400542894b6a4 (it replaced LI-lastcall-phil's text in the same post).\nBuffer's copy has no company tags (read back Dec 23). Outreach's page ID is pending.\nMeasured on /try visitors 7 days after it posts.",
+    "postedVia": "buffer",
+    "utm_content": "li-0108-sdr",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 688,
         "length": 5
       }
     ]

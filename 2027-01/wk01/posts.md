@@ -823,7 +823,8 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 #jobsearch #careeradvice #hiring
 ```
 
-### LI-lastcall-phil · Fri Jan 8 · 8:37 AM · PHILIP'S OWN, REWORKED BY HQ (Buffer 6b1ee72f576400542894b6a4) · YOUR FIRST WEEK, ONE JOB
+### LI-lastcall-phil · Fri Jan 8 · 8:37 AM · UNSCHEDULED (Dec 23: LI-sdr took its slot) · YOUR FIRST WEEK, ONE JOB
+- Unscheduled Dec 23: Philip approved LI-sdr for this slot (via HQ). Text kept for a later open day; needs a new date.
 - Takes Jan 8 from LI-lastcall, which is replaced. HQ cut the four-roles list and the doubled "Day 0"; Day 2 is connecting with the hiring manager on LinkedIn and Day 7 one follow-up, then stop (as the app's outreach rules say). Day60 tagged.
 
 ```
@@ -842,4 +843,32 @@ Day60 is free to try.
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0108-lastcall
 
 #jobsearch #careeradvice #hiring
+```
+
+### LI-sdr · Fri Jan 8 · 8:37 AM · APPROVED (Philip, Dec 23, via HQ) · MY OLD JOB, FOR AN HOUR
+- Founder story. Facts from founder.ts (Outreach) and confirmed by Philip (Dec 23, via HQ). In Buffer: post `6b1ee72f576400542894b6a4`, where it replaced LI-lastcall-phil's text.
+
+```
+At Outreach, I worked in sales. My job was to start conversations with people who weren't expecting to hear from me.
+
+Nobody gives a salesperson a form to fill in. You pick a company, learn what it's trying to do, find the person who owns that problem and write to them.
+
+If they don't answer, you follow up with something new. Then you stop and pick the next one.
+
+Job seekers are told to do the opposite. Fill in the form, wait, and take the silence as a no.
+
+So borrow my old job for an hour:
+Pick one job you'd say yes to tomorrow.
+Find the four people closest to the hire.
+Write each of them three lines: their problem, one line of proof, one easy question.
+
+That's the hour I built Day60 to help with. It helps you identify the four people and drafts a first note to each. You make it yours and send it.
+
+Fill in the form. Then write to a person.
+
+Day60 is free to try.
+
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2027-w01-li-sdr&utm_content=li-0108-sdr
+
+#jobsearch #careeradvice #networking
 ```
