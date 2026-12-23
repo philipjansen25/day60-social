@@ -11,7 +11,8 @@ PH_NOTE = "HELD until the Product Hunt date (HQ, Dec 21): no date is set; Philip
 
 
 # Buffer IDs of the 12 approved January posts; HQ loads them in date order as LinkedIn slots free. Add each as HQ sends it.
-BUFFER = {"2026-w52-LI-neversends": "6b2a96f8b3666b0b01a3e892"}
+BUFFER = {"2026-w52-LI-neversends": "6b2a96f8b3666b0b01a3e892",
+          "2027-w01-LI-newlist": "6b2c0db028a704705db9da8d"}
 
 
 def record(SPECS):

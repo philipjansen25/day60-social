@@ -76,6 +76,7 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 
 ### Run log (newest first; full detail in git log and `reddit/days/`)
 
+- Dec 23, about 18:10Z: HQ scheduled LI-newlist (Buffer 6b2c0db028a704705db9da8d, Sun Jan 10, 11:38 AM); read back, text and time match, ID recorded. LinkedIn 10 of 10; the next slot opens when the Dec 25 post goes out.
 - Dec 23, about 15:20Z: people-total search for HQ: none in 254 Post Library rows, Buffer's scheduled posts and drafts, or the text on 294 images and 26 videos; rule and check added.
 - Dec 23, 6:15 AM: Reddit, 3 replies, 2 skipped; all 3 of Dec 22's replies marked posted; fetch returned an 8 KB page with no thread text; Operating Core read; no open change requests; no failed Buffer posts; card v53.
 - Dec 22, 6:15 AM: Reddit, 3 replies (kept to 3 in all), 11 skipped; Philip marked all 3 of Dec 21's replies posted; fetch returned an 8 KB page; Operating Core read; no open change requests; card v52.
