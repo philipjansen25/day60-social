@@ -92,3 +92,32 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 
 #jobsearch #careeradvice #hiring
 ```
+
+### LI-personfirst · Fri Jan 22 · 12:43 PM · APPROVED (Philip, Dec 23, via HQ) · PICK THE PERSON FIRST
+- Founder story from Philip's own facts (playbook §1, Dec 23). Not in Buffer yet: HQ loads it when a LinkedIn slot frees. Takes the day from LI-45min.
+
+```
+In sales, I picked the person before I wrote a word.
+
+That was the order at Outreach and at LivePerson. Choose the company. Learn what it's trying to do. Find the person who owns the problem. Then write.
+
+It's tempting to do a job search the other way around: polish one good note, then look for people to send it to. A note written for anyone gives nobody a reason to answer.
+
+So put a name at the top of the page first. Then answer three questions about that person:
+
+What are they responsible for?
+What does the posting say they need fixed?
+What can you ask that only they could answer?
+
+Now write. Three lines will do, because you already know what they're about.
+
+Day60 starts in the same place. It helps you identify the four people closest to the hire, then drafts a first note to each. You make it yours and send it.
+
+Today: pick one job and write down one name. Leave the note until tomorrow.
+
+Day60 is free to try.
+
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2027-w03-li-person-first&utm_content=li-0122-person
+
+#jobsearch #careeradvice #networking
+```

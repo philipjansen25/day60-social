@@ -5780,7 +5780,7 @@
     "firstComment": "",
     "link": "",
     "files": [],
-    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag Day60: the first \"Day60\" in the text, page 144030699 (Philip, Nov 26; linkedin-company-ids.md).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24). Day60 lane: Tue and Fri (Philip, Nov 27).\nDraft for HQ (Social, Nov 30): the $3-a-day push. HQ reviews by Fri Dec 11. Library only, not Buffer, until HQ approves.\nThe line: \"60 days. Under $3 a day.\" Every getday60.com link carries utm_campaign=3aday, with the post id as utm_content (HQ, Nov 30). No price comparisons and no coffee lines.\n\"Under 45 minutes a day\" is the site's own line (paid launch plan).\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).",
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag Day60: the first \"Day60\" in the text, page 144030699 (Philip, Nov 26; linkedin-company-ids.md).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24). Day60 lane: Tue and Fri (Philip, Nov 27).\nDraft for HQ (Social, Nov 30): the $3-a-day push. HQ reviews by Fri Dec 11. Library only, not Buffer, until HQ approves.\nThe line: \"60 days. Under $3 a day.\" Every getday60.com link carries utm_campaign=3aday, with the post id as utm_content (HQ, Nov 30). No price comparisons and no coffee lines.\n\"Under 45 minutes a day\" is the site's own line (paid launch plan).\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nUNSCHEDULED Dec 23: LI-personfirst took Fri Jan 22 (HQ). Jan 22 is only its old date; the Post Library has its current one.",
     "postedVia": "",
     "annotations": [
       {
@@ -5790,6 +5790,35 @@
         "localizedName": "Day60",
         "link": "https://www.linkedin.com/company/144030699",
         "start": 34,
+        "length": 5
+      }
+    ]
+  },
+  {
+    "id": "2027-w03-LI-personfirst",
+    "week": "2027-w03",
+    "channel": "linkedin",
+    "topic": "day60",
+    "date": "2027-01-22",
+    "time": "12:43",
+    "status": "approved",
+    "title": "Pick the person first",
+    "format": "text",
+    "text": "In sales, I picked the person before I wrote a word.\n\nThat was the order at Outreach and at LivePerson. Choose the company. Learn what it's trying to do. Find the person who owns the problem. Then write.\n\nIt's tempting to do a job search the other way around: polish one good note, then look for people to send it to. A note written for anyone gives nobody a reason to answer.\n\nSo put a name at the top of the page first. Then answer three questions about that person:\n\nWhat are they responsible for?\nWhat does the posting say they need fixed?\nWhat can you ask that only they could answer?\n\nNow write. Three lines will do, because you already know what they're about.\n\nDay60 starts in the same place. It helps you identify the four people closest to the hire, then drafts a first note to each. You make it yours and send it.\n\nToday: pick one job and write down one name. Leave the note until tomorrow.\n\nDay60 is free to try.\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2027-w03-li-person-first&utm_content=li-0122-person\n\n#jobsearch #careeradvice #networking",
+    "firstComment": "",
+    "link": "",
+    "files": [],
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nFounder story. Facts: Philip, Dec 23, via HQ (playbook §1).\nApproved by Philip for Fri Jan 22, 12:43 PM CT, text exactly as drafted (Dec 23, via HQ).\nNot in Buffer yet: HQ loads it when a LinkedIn slot frees.\nDay60 tagged. Outreach and LivePerson run as plain text: no page IDs yet.",
+    "postedVia": "",
+    "utm_content": "li-0122-person",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 669,
         "length": 5
       }
     ]
