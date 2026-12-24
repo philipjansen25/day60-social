@@ -78,9 +78,9 @@ def sheet(job, prob, people, bring):
 R = ["Hiring manager", "Their boss", "On the team", "Recruiter"]
 B = ["Their team:", "My result:", "My question:"]
 out("process_onepage_1", cover_page(
-    sticker("Print it or copy it", WHITE) + head(200, 190, "One page for one job.")
+    sticker("Print it or copy it", WHITE) + head(200, 190, "One page for one job.", WHITE)
     + box(850, "Phil ran this process on<br>his own job search.", 640) + tk("pointing", 800, 260)
-    + spark(930, 90, 60, WHITE) + spark(1000, 190, 34, INK) + foot_g("mint"), "mint"))
+    + spark(930, 90, 60, WHITE) + spark(1000, 190, 34, INK) + foot_g("cobalt"), "cobalt"))
 out("process_onepage_2", page(text(76, 44, "Fill this in, by hand") + n(2, 3)
     + sheet("", "", [(r, "", (0, 0, 0)) for r in R], [(k, "") for k in B]) + foot()))
 out("process_onepage_3", page(text(76, 44, "An invented example") + n(3, 3)

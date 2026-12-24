@@ -225,3 +225,28 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027
 
 #jobsearch #careerchange #day60
 ```
+
+### IG-process-google · Tue Jan 12 · 4:46 PM CT · APPROVED (HQ, Dec 24) · FOUR APPLICATIONS TO GOOGLE
+- Series: a proven process you run yourself (playbook §3).
+
+```
+It took Phil four applications to get hired at Google.
+
+The one that worked ran on the playbook Day60 is built on. Here's that process today:
+
+1. Pick the job.
+2. Find the 4 people closest to the hire.
+3. Write each one a short note.
+4. Follow up on day 2 and day 7.
+5. Prepare for the conversation.
+
+It's a proven process: Phil ran it on his own job search. Yours will look different. The method is the same.
+
+It's real work, and a no is part of it. After a no, you still know what comes next.
+
+Today: think of one company that said no. Is there a new job open there you'd take?
+
+You send every message. Free to try, link in bio.
+
+#day60 #jobsearch #jobsearchtips #careertips #networking
+```

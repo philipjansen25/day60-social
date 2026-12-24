@@ -2,7 +2,7 @@
 
 p08_one_job_2..5.png    IG-five     Sat Jan 2: slide 1 is the approved lime tile (2026-12/wk53/p06_one_job_lime.png),
                         then one slide for each of the caption's four steps.
-p09_six_lines_1..5.png  IG-instead  Mon Jan 4: ink cover, two swaps a slide, then the approved table to save.
+p09_six_lines_1..5.png  IG-instead  Mon Jan 4: cobalt cover, two swaps a slide, then the approved table to save.
 
 Run from repo root: python3 2027-01/wk01/build_carousels.py
 """
@@ -69,9 +69,9 @@ R = io6.ROWS
 strike = f"text-decoration:line-through;text-decoration-color:{CORAL_TEXT};text-decoration-thickness:6px;color:{MUTED_TEXT}"
 out("p09_six_lines_1", cover_page(
     f'<div style="position:absolute;left:72px;top:72px"><span class="sticker" style="background:{PINK};font-size:30px">Message craft</span></div>'
-    f'<div class="d" style="position:absolute;left:72px;right:72px;top:200px;font-size:140px;color:{CREAM}">Six lines to swap before your next note.</div>'
+    f'<div class="d" style="position:absolute;left:72px;right:72px;top:200px;font-size:140px;color:{WHITE}">Six lines to swap before your next note.</div>'
     + box(850, f'<span style="{strike}">{R[0][0]}</span>', 600)
-    + tk("pointing", 800) + spark(930, 90, 60, PINK) + spark(1000, 190, 34, MINT) + foot_g("ink"), "ink"))
+    + tk("pointing", 800) + spark(930, 90, 60, PINK) + spark(1000, 190, 34, MINT) + foot_g("cobalt"), "cobalt"))
 
 
 def swap(top, left, right):

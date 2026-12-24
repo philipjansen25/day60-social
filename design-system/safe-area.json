@@ -1094,7 +1094,7 @@
    "grid": true
   },
   "2027-01/wk01/p09_six_lines_1.png": {
-   "sha256": "31a00a6e0a0dc240fc122a0436bbaddee6a4e83cba82f908af9b6dfd340c9ec3",
+   "sha256": "200d351fa917c1617b68e6322ed37325c03fcc8a403c59f17f1cc52d2a21f73d",
    "scale": 0.862,
    "checked": "2026-12-24",
    "grid": true
@@ -1279,8 +1279,44 @@
    "checked": "2026-12-24",
    "grid": true
   },
+  "evergreen/process_board_pink.png": {
+   "sha256": "dc2288a775f4471dbb77c45aacd9dd3c03ece77439e5f9398cda1d562e43ecec",
+   "scale": 0.862,
+   "checked": "2026-12-24",
+   "grid": true
+  },
+  "evergreen/process_celebrate_mint.png": {
+   "sha256": "ba47b3f85a5c18e06cd7203cd34524d168f0606badae67f31e2aec8389f96e9d",
+   "scale": 0.862,
+   "checked": "2026-12-24",
+   "grid": true
+  },
+  "evergreen/process_changeone_mint.png": {
+   "sha256": "aaae68612eef071a6905d9f092184c473dce89aa621994415f88017d6bf361c8",
+   "scale": 0.862,
+   "checked": "2026-12-24",
+   "grid": true
+  },
+  "evergreen/process_closeit_pink.png": {
+   "sha256": "f0fc56df12fb8bec86a663b7fd03b6dd7eafa305b1f91f4f37dfb62288377110",
+   "scale": 0.862,
+   "checked": "2026-12-24",
+   "grid": true
+  },
   "evergreen/process_coach_cobalt.png": {
    "sha256": "f5068228ca46e05947a4211972271960b58c39a814f7a151f29d06a0e7169a4c",
+   "scale": 0.862,
+   "checked": "2026-12-24",
+   "grid": true
+  },
+  "evergreen/process_day2_coral.png": {
+   "sha256": "d32c442e0cf230cff111877f58553864c7c7155dfb6135c76364758964cdd652",
+   "scale": 0.862,
+   "checked": "2026-12-24",
+   "grid": true
+  },
+  "evergreen/process_dayafter_mint.png": {
+   "sha256": "88cb89cb871136962b8f9f2a7fa3b9606338e55ad85001ece65c0d871deaed75",
    "scale": 0.862,
    "checked": "2026-12-24",
    "grid": true
@@ -1309,8 +1345,26 @@
    "checked": "2026-12-24",
    "grid": true
   },
+  "evergreen/process_keepname_pink.png": {
+   "sha256": "a24dbc3eb3d52bf7568c2df3478c2d3317962d06e7a1d3793fb61897982c844f",
+   "scale": 0.862,
+   "checked": "2026-12-24",
+   "grid": true
+  },
+  "evergreen/process_keepnotes_coral.png": {
+   "sha256": "81d14ed0b18e11bbbaca8945afd39540f44aada12e9a847d71d7b04ad7306e87",
+   "scale": 0.862,
+   "checked": "2026-12-24",
+   "grid": true
+  },
+  "evergreen/process_missing_ink.png": {
+   "sha256": "b53be0832c90d8c025b30c5c1960d0362a99e6dc17e3ebb4638106844c441adc",
+   "scale": 0.862,
+   "checked": "2026-12-24",
+   "grid": true
+  },
   "evergreen/process_onepage_1.png": {
-   "sha256": "0dcec22e56c1ad6a65f32e1d0d092a094a8672f5b9f9eedffad444d61967b7f5",
+   "sha256": "f91c990c8c83fee028238fc27f2fa4929464c4c9156d85f4fd0d678de4dafb25",
    "scale": 0.862,
    "checked": "2026-12-24",
    "grid": true
@@ -1327,8 +1381,26 @@
    "checked": "2026-12-24",
    "grid": true
   },
+  "evergreen/process_place_coral.png": {
+   "sha256": "aa089946567a5823cc0de636f8f1f84de212bb9d792dbf7fc434652b4c8b0b2d",
+   "scale": 0.862,
+   "checked": "2026-12-24",
+   "grid": true
+  },
+  "evergreen/process_restart_lime.png": {
+   "sha256": "eec913ea2c9335e92ae05a947e10a9e7861f551974d7d29b3951df271ecce06b",
+   "scale": 0.862,
+   "checked": "2026-12-24",
+   "grid": true
+  },
   "evergreen/process_salesperson_lime.png": {
    "sha256": "b9f8cf7f4835029c18be0abdf869bec4a705b3f759df57d53af99d5cad80ffa5",
+   "scale": 0.862,
+   "checked": "2026-12-24",
+   "grid": true
+  },
+  "evergreen/process_secondreader_cobalt.png": {
+   "sha256": "10dd8a8bd538986c9e762ccad8a1bea0278fdc59a9e7bbfccd5af262219b3668",
    "scale": 0.862,
    "checked": "2026-12-24",
    "grid": true

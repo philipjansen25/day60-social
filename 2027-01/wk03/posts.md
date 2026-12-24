@@ -480,7 +480,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027
 #jobsearch #careeradvice #day60
 ```
 
-### LI-process · Tue Jan 19 · 9:39 AM · APPROVED (Philip, Dec 24, via HQ) · THE PROCESS SHOULD BE YOURS
+### LI-process · Tue Jan 5 · 10:38 AM · APPROVED (Philip, Dec 24, via HQ) · THE PROCESS SHOULD BE YOURS
 
 ```
 A good coach can help your job search. The process should still be yours.
