@@ -1147,8 +1147,8 @@
    "checked": "2026-12-24",
    "grid": true
   },
-  "evergreen/five_titles_coral.png": {
-   "sha256": "b416b92855ab0dcf9a9412a5512dd3df453625d14e2f53122d24301621d19b09",
+  "evergreen/groundhog_early_mint.png": {
+   "sha256": "84e652b2ca67f76951934c1945a2bb79fcd170ee2cae817320e34f815536316c",
    "scale": 0.862,
    "checked": "2026-12-24",
    "grid": true
@@ -1225,6 +1225,12 @@
    "checked": "2026-12-24",
    "grid": true
   },
+  "evergreen/three_titles_coral.png": {
+   "sha256": "6160a22176b214c05ee67df98450e7061c2633ab249087a9d71eeb05d6876427",
+   "scale": 0.862,
+   "checked": "2026-12-24",
+   "grid": true
+  },
   "evergreen/urgently_hiring_cobalt.png": {
    "sha256": "0671350699fb4190b52e4af3facc9ac09ec52811ddea6924dd3a5423d944fd83",
    "scale": 0.862,
@@ -1232,7 +1238,7 @@
    "grid": true
   },
   "evergreen/which_part_coral.png": {
-   "sha256": "cb0b88d3e78e85660f74882d578375cd401c3c7a8ea19c9912d0d866c68eb640",
+   "sha256": "8690307fd6a51c0f5db5925c8cc1a63279dc15e8e090f17a0eb86f951cd012d7",
    "scale": 0.862,
    "checked": "2026-12-24",
    "grid": true

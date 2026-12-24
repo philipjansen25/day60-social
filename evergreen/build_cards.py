@@ -18,8 +18,8 @@ def sp(g):
     return spark(900, 110, 60, a) + spark(990, 220, 34, c)
 
 
-def c(name, g, sticker, head, size, sub, sub_top, box, box_top, pose, tick_top):
-    card(f"{name}_{g}", g, sticker, PINK if g == "ink" else WHITE, head, size, sub, sub_top, box, box_top, pose, tick_top, sp(g))
+def c(name, g, sticker, head, size, sub, sub_top, box, box_top, pose, tick_top, sparks=None):
+    card(f"{name}_{g}", g, sticker, PINK if g == "ink" else WHITE, head, size, sub, sub_top, box, box_top, pose, tick_top, sparks or sp(g))
 
 
 c("recruiter_call", "pink", "Recruiter call", "Ask the recruiter one thing.", 116,
@@ -37,6 +37,9 @@ c("references", "pink", "References", "Tell them before the phone rings.", 112,
 c("groundhog", "mint", "Groundhog Day", "Six more weeks of &ldquo;under review.&rdquo;", 112,
   "He saw his shadow. He also saw the portal.", 520,
   f"Don&rsquo;t wait for spring. {F('Write to a person.')}", 780, "waiting", 650)
+c("groundhog_early", "mint", "Groundhog Day", "Spring is early.<br>The portal isn&rsquo;t.", 112,
+  "No shadow. No reply, either.", 520,
+  f"Don&rsquo;t wait for a thaw. {F('Write to a person.')}", 780, "waiting", 650)
 c("count_the_is", "lime", "Message craft", "Count the I&rsquo;s.", 140,
   "If every line starts with &ldquo;I,&rdquo; the note is about you.", 440,
   "Turn one of them into a line about their team.", 720, "thinking", 600)
@@ -51,15 +54,16 @@ c("after_the_no", "ink", "After a final round", "They said no. Ask one question.
   f"&ldquo;What would have {F('made it a yes?')}&rdquo;", 740, "thinking", 650)
 c("which_part", "coral", "Valentine&rsquo;s Day", "&ldquo;I love your company.&rdquo; Which part?", 104,
   "Love is nice. Specific is better.", 600,
-  f"Name one thing {F('they did lately.')}", 780, "celebrating", 640)
+  f"Name one thing {F('they did lately.')}", 780, "celebrating", 640,
+  sparks=spark(900, 90, 60, WHITE) + spark(800, 160, 34, INK))
 c("holiday_monday", "mint", "Holiday Monday", "Their office is closed. Your draft isn&rsquo;t.", 100,
   "A quiet day is a good day to write.", 560,
   f"Write it today. {F('Send it Tuesday.')}", 760, "running", 640)
 c("overqualified", "pink", "&ldquo;Overqualified&rdquo;", "Answer it before they wonder.", 112,
   "They&rsquo;re asking one thing: will you stay?", 510,
   f"Say {F('why this job')} in your first note.", 740, "pointing", 640)
-c("five_titles", "coral", "Search tip", "One job. Five titles.", 132,
-  "Search for the work, not only the name.", 480,
+c("three_titles", "coral", "Search tip", "One job.<br>Three titles.", 132,
+  "Search for the work, not only the name.", 500,
   EX + "Support lead<br>Customer care manager<br>" + F("Client experience lead"), 660, "pointing", 640)
 c("not_a_question", "cobalt", "Message craft", "&ldquo;Thoughts?&rdquo; isn&rsquo;t a question.", 116,
   "It&rsquo;s homework.", 510,
