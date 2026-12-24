@@ -290,7 +290,7 @@ Today: write your three sentences. Need the interview first? Day60 drafts notes 
 
 ## DRAFTS, NOT APPROVED: a process you can run again (HQ, Dec 24; Phil sees them before anything is scheduled)
 
-Not in library.json until approved. Limits: name no program or coach; never "you don't need a coach"; no "proven", no success rate, no guarantee; simple and repeatable, never quick.
+HQ is fine with all three and the slots (Dec 24); waiting for Phil's answer. Step 5 is true: every job page has "Prep for this interview" (HQ). Not in library.json until approved. Limits: name no program or coach; never "you don't need a coach"; no "proven", no success rate, no guarantee; simple and repeatable, never quick.
 Proposed swaps: IG-process takes Sun Jan 10, 12:14 PM (IG-wordfile out); FB-process takes Tue Jan 12, 7:02 AM (FB-nonumbers out); LI-process takes Tue Jan 19, 9:39 AM, LI-stages moves to Thu Jan 21, 8:07 AM (LI-nopremium out).
 
 ### LI-process · DRAFT
@@ -298,7 +298,7 @@ Proposed swaps: IG-process takes Sun Jan 10, 12:14 PM (IG-wordfile out); FB-proc
 ```
 A good coach can help your job search. The process should still be yours.
 
-Many job-search programs depend on the coach. The sessions help. It's the days in between where a search loses its shape.
+Many job-search programs depend on the coach. The sessions help. The days in between are up to you.
 
 Sales taught me to look at it another way. A good manager coaches, but the salesperson runs the process: pick the account, find who decides, write to them, follow up, prepare for the meeting. Then the next account. I led teams doing that work for 5.5 years.
 
