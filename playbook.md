@@ -135,6 +135,16 @@ Every post belongs to one pillar. Aim for a mix each week; no pillar more than 4
 4. **Receipts** (proof). Philip's own search (IG, FB, TikTok only, never LinkedIn), spots-left counts (once HQ verifies them), user wins shared with written permission. Goal: signups.
 5. **Inside the Sprint** (product + personality). Screen recordings of /try, Tick being Tick, Philip building in public. Goal: signups and follows.
 
+### A proven process you run yourself (Phil, Thu Dec 24, 2026, via HQ): a running series
+
+His words: "I am the proof that this system is 'proven'. You can use this terminology. Schedule several posts on social for this campaign. It should be recurring once every other week at least."
+- **Rhythm:** at least one post every other week from the week of Jan 10, no end date; rotate Instagram, Facebook and LinkedIn. Each one replaces a weaker approved post; the cadence stays the same.
+- **Tag:** every id in the series contains `-process` (LI-process, IG-process-<angle>), and so does its utm_campaign, so the numbers can be compared.
+- **"Proven" is allowed only when the same post says where the proof comes from: Phil's own search.** "A proven process. I ran it on my own job search." It never stands alone, on a slide either, as if members' results prove it. This replaces the earlier "never say proven".
+- **Facts:** only those on getday60.com/story: jobs at ClickUp, Deel and Google; the 13-page plan for ClickUp; four applications to Google, and the one that worked ran on this playbook; the 27 of 39 line word for word, always with "That was my search, for sales leadership roles. Yours will look different. The method is the same." For Deel, only that Phil was hired. Instagram and Facebook say "Phil" and "his".
+- **Never:** "guaranteed", a success rate for members, "proven to get you hired", quick or easy, a competitor or program (named or recognizable), price or launch words.
+- **Coaches:** never knock them. "A good coach helps, and the process should still be yours", never "you don't need a coach".
+
 ### Source: the Day60 hiring list (from week 46)
 `GET https://getday60.com/api/hiring-list` is public JSON, rebuilt hourly. It returns up to 30 open postings from the last 14 days in four categories (Entry-level, Remote, Customer-facing, Operations), each with company, title, location, remote, postedOn and url.
 - Hand-pick every posting. The categories come from title keywords and some are wrong (e.g. "Associate General Counsel" under Entry-level, "Sales Recruiter" under Customer-facing). Open each link before using it, and check that it's still open and fits the category.

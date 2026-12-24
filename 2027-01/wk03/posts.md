@@ -407,7 +407,7 @@ Then send one short note about it. Day60 is free to try, link in bio.
 #day60 #careerchange #jobsearch #resumetips #jobsearchtips
 ```
 
-### FB-nonumbers · Tue Jan 12 · 7:02 AM · APPROVED (HQ, Dec 24) · PROOF WITHOUT ANY NUMBERS
+### FB-nonumbers · REPLACED by FB-process (HQ, Dec 24) · PROOF WITHOUT ANY NUMBERS
 - Moved from Sat Jan 23 (HQ, Dec 24).
 - Status: approved (HQ, Dec 24).
 - Image: `2027-01/wk02/p07_no_numbers_ink.png`
@@ -478,4 +478,34 @@ Day60 is free to try.
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w03-FB-whattosay
 
 #jobsearch #careeradvice #day60
+```
+
+### LI-process · Tue Jan 19 · 9:39 AM · APPROVED (Philip, Dec 24, via HQ) · THE PROCESS SHOULD BE YOURS
+
+```
+A good coach can help your job search. The process should still be yours.
+
+Many job-search programs depend on the coach. The sessions help. The days in between are up to you.
+
+Sales taught me to look at it another way. A good manager coaches, but the salesperson runs the process: pick the account, find who decides, write to them, follow up, prepare for the meeting. Then the next account. I led teams doing that work for 5.5 years.
+
+A job search can run on the same five steps:
+
+1. Pick one job you'd take.
+2. Find the four people closest to the hire.
+3. Write each of them a short note.
+4. Follow up on day 2 and day 7, then stop.
+5. Prepare for the conversation.
+
+It's real work, and it doesn't guarantee an offer. But you always know what to do next. When one job says no, you go back to step 1 instead of starting from nothing.
+
+Day60 is built around those steps. If you have a coach you trust, bring them your list and your drafts. They'll have something real to work on.
+
+A coach can make you better at the process. You should own it.
+
+Day60 is free to try.
+
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2027-w03-LI-process
+
+#jobsearch #careeradvice #sales
 ```

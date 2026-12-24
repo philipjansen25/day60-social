@@ -738,7 +738,7 @@ Three yeses, then write. Fewer than three, pick another account.
 #salesdevelopment #prospecting #pipeline
 ```
 
-### LI-nopremium · Thu Jan 21 · 11:16 AM · APPROVED (Philip, Dec 21, via HQ) · NO PREMIUM NEEDED (DAY60 FILL ON AN EMPTY H DAY)
+### LI-nopremium · UNDATED (LI-stages takes Jan 21; HQ, Dec 24) · APPROVED (Philip, Dec 21, via HQ) · NO PREMIUM NEEDED (DAY60 FILL ON AN EMPTY H DAY)
 - Lane: Day60 fill on an empty H day (Philip, Dec 21, via HQ). From Duet #8.
 - "works without LinkedIn at all" replaced with the approved "never logs in to LinkedIn"; "without paying LinkedIn anything" became "from a free account" (keeps pay words out). LinkedIn is named untagged (ID pending).
 

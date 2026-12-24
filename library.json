@@ -89,6 +89,34 @@
     ]
   },
   {
+    "id": "2026-w52-LI-nopremium",
+    "week": "2026-w52",
+    "channel": "linkedin",
+    "topic": "day60",
+    "date": "",
+    "time": "11:16",
+    "status": "approved",
+    "title": "No Premium needed",
+    "format": "text",
+    "text": "You don't need LinkedIn Premium to reach a hiring manager.\n\nPremium can help. It isn't the step that gets you the job. The step is a short note to the right person, and you can send that from a free account.\n\nThree free routes:\n1. A connection note under 200 characters.\n2. A work email, when you can find one.\n3. Someone already on the team, who can tell you what the job really needs.\n\nDay60 never logs in to LinkedIn. It finds the four people closest to the hire, with a verified work email when it can find one, and drafts a short note to each.\n\nToday, pick one job and find one free way to reach its hiring manager.\n\nDay60 is free to try.\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w52-LI-nopremium&utm_content=li-0121-nopremium\n\n#jobsearch #linkedintips #careeradvice",
+    "firstComment": "",
+    "link": "",
+    "files": [],
+    "notes": "UNDATED (HQ, Dec 24): LI-stages takes Jan 21. Still approved; Social sends HQ the new slot.\nPublishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nDay60 fill (H lane empty): Philip, Dec 21, via HQ. H takes the day back if its newsroom publishes something new.\nFrom Philip's Claude Duet January drafts (HQ, Dec 21), reviewed and rewritten by Social; final set goes to Philip before Buffer.\nDraft for HQ (Social, Dec 21).\nApproved by Philip (Dec 21, via HQ). HQ loads it into Buffer in date order as LinkedIn slots free.",
+    "postedVia": "",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 388,
+        "length": 5
+      }
+    ]
+  },
+  {
     "id": "2026-w45-LI-3in100",
     "week": "2026-w45",
     "channel": "linkedin",
@@ -5017,7 +5045,7 @@
     "topic": "day60",
     "date": "2027-01-10",
     "time": "12:14",
-    "status": "approved",
+    "status": "replaced",
     "title": "Email in, Word file out",
     "format": "image",
     "text": "Add your email. Get a Word file.\n\nThat's the last step in our free resume builder: your resume, tailored to one job, as a Word file you can edit and send. It's free, there's no account, and your resume isn't stored.\n\nToday: pick one job you want and make its version of your resume. Free to try, link in bio.\n\n#day60 #jobsearch #resume #resumetips #careertips",
@@ -5029,7 +5057,45 @@
         "alt": "Free resume builder: add your email, get a Word file. Free, no account, and your resume isn't stored."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nDraft for HQ's one-pass approval (Social, Nov 27).\nFacebook reuses this card Thu Dec 17.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nBENCHED Dec 6: IG-varemail (variant of the best post) takes Wed Dec 16.\nMoved 2027-02-04 -> 2027-01-10 (Dec 14, HQ approved): fills a slot freed by Philip's pricing rule; now says free to try.\nCard moved from cobalt to ink (Dec 15, HQ approved): same words; Jan 9 cobalt (IG-stronger, in Buffer), Jan 11 pink. Any four Instagram posts in a row differ. Facebook keeps the cobalt copy.",
+    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nDraft for HQ's one-pass approval (Social, Nov 27).\nFacebook reuses this card Thu Dec 17.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nBENCHED Dec 6: IG-varemail (variant of the best post) takes Wed Dec 16.\nMoved 2027-02-04 -> 2027-01-10 (Dec 14, HQ approved): fills a slot freed by Philip's pricing rule; now says free to try.\nCard moved from cobalt to ink (Dec 15, HQ approved): same words; Jan 9 cobalt (IG-stronger, in Buffer), Jan 11 pink. Any four Instagram posts in a row differ. Facebook keeps the cobalt copy.\nReplaced by IG-process (Philip, Dec 24, via HQ).",
+    "postedVia": ""
+  },
+  {
+    "id": "2027-w02-IG-process",
+    "week": "2027-w02",
+    "channel": "instagram",
+    "topic": "day60",
+    "date": "2027-01-10",
+    "time": "12:14",
+    "status": "approved",
+    "title": "Five steps you can run again",
+    "format": "carousel",
+    "text": "Five steps you can run again.\n\nA job search is easier to keep going when you know what comes next. So here's the order, for this job and the one after it:\n\n1. Pick a job you'd take.\n2. Find the 4 people closest to the hire.\n3. Write each one a short note.\n4. Follow up on day 2 and day 7. Then stop.\n5. Prepare for the conversation.\n\nIt takes real effort, and some jobs will still say no. When one does, you don't need a new plan. Go back to step 1.\n\nWorking with a coach? Bring them your notes. A good coach helps. The process is still yours.\n\nToday: do step 1 for one job.\n\nDay60 walks you through each step. You send every message. Free to try, link in bio.\n\n#day60 #jobsearch #jobsearchtips #careertips #networking",
+    "firstComment": "",
+    "link": "https://getday60.com/try?utm_source=instagram&utm_medium=social&utm_campaign=bio",
+    "files": [
+      {
+        "path": "2027-01/wk02/p12_process_1.png",
+        "alt": "Your job search: five steps you can run again. Once for this job. Again for the next one."
+      },
+      {
+        "path": "2027-01/wk02/p12_process_2.png",
+        "alt": "Step 1: pick a job you'd take, note one problem that team has. Step 2: find the 4 people closest to the hire."
+      },
+      {
+        "path": "2027-01/wk02/p12_process_3.png",
+        "alt": "Step 3: write each one a short note. Step 4: follow up with something new on day 2 and day 7. Then stop."
+      },
+      {
+        "path": "2027-01/wk02/p12_process_4.png",
+        "alt": "Step 5: prepare. Bring what their team is working on, a result you can explain, a question about the work."
+      },
+      {
+        "path": "2027-01/wk02/p12_process_5.png",
+        "alt": "Next job? Back to step 1. The five steps in one list. A good coach helps. The process is still yours."
+      }
+    ],
+    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nApproved by Philip (Dec 24, via HQ). Series: a proven process you run yourself (playbook §3).\nBuffer ID: 6b2d7a857d6a8c0c228f8c3a (HQ, Dec 24; read back by Social). Don't load again.",
     "postedVia": ""
   },
   {
@@ -5291,13 +5357,30 @@
     "postedVia": ""
   },
   {
+    "id": "2027-w02-FB-process",
+    "week": "2027-w02",
+    "channel": "facebook",
+    "topic": "day60",
+    "date": "2027-01-12",
+    "time": "07:02",
+    "status": "approved",
+    "title": "Five lines for the fridge",
+    "format": "text",
+    "text": "You can't do someone's job search for them. You can help them set one up that they can keep running.\n\nSit down together and write these five lines on a piece of paper:\n\nPick a job.\nFind the people closest to the hire.\nWrite each of them a short note.\nFollow up.\nPrepare for the conversation.\n\nThen put it on the fridge. When a job says no, and some will, the paper still says what to do next. Back to the first line.\n\nIf they have a coach, that's great. A good coach helps. The list is for all the days between the sessions, and it belongs to them.\n\nShare this with someone who's helping someone look.\n\nToday: ask which of the five lines they're on.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w02-FB-process\n\n#jobsearch #careeradvice #day60",
+    "firstComment": "",
+    "link": "",
+    "files": [],
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nApproved by Philip (Dec 24, via HQ). Series: a proven process you run yourself (playbook §3).\nText only.\nBuffer ID: 6b2d7a7861e424a9f8b5f65f (HQ, Dec 24; read back by Social). Don't load again.",
+    "postedVia": ""
+  },
+  {
     "id": "2027-w03-FB-nonumbers",
     "week": "2027-w03",
     "channel": "facebook",
     "topic": "day60",
     "date": "2027-01-12",
     "time": "07:02",
-    "status": "approved",
+    "status": "replaced",
     "title": "Proof without any numbers",
     "format": "image",
     "text": "Lots of good people think they have nothing to put on a resume, because nobody ever gave them a number.\n\nIf that's you, or someone you know, ask two questions. What was it like when you started? What was it like when you left?\n\n\"New hires learned by watching. I wrote the training guide the team still uses.\" That's proof, and there isn't a number in it. (Illustrative example.)\n\nSometimes a friend remembers it better than you do. Ask one.\n\nShare this with someone who says \"I just did my job.\"\n\nToday: write one before and one after.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w03-FB-nonumbers\n\n#jobsearch #day60 #resumetips",
@@ -5309,7 +5392,7 @@
         "alt": "No numbers? Use before and after: what it was like when you started, and when you left."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDrafted by Social (Dec 24), for HQ's approval.\nApproved by HQ as written (Dec 24).\nMoved from Sat Jan 23 to an empty day (HQ, Dec 24).",
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDrafted by Social (Dec 24), for HQ's approval.\nApproved by HQ as written (Dec 24).\nMoved from Sat Jan 23 to an empty day (HQ, Dec 24).\nReplaced by FB-process (Philip, Dec 24, via HQ).",
     "postedVia": ""
   },
   {
@@ -5999,20 +6082,20 @@
     "postedVia": ""
   },
   {
-    "id": "2026-w51-LI-stages",
-    "week": "2026-w51",
+    "id": "2027-w03-LI-process",
+    "week": "2027-w03",
     "channel": "linkedin",
     "topic": "day60",
     "date": "2027-01-19",
     "time": "09:39",
     "status": "approved",
-    "title": "Five stages of waiting",
+    "title": "The process should be yours",
     "format": "text",
-    "text": "The five stages of waiting for a reply:\n\n1. Refresh.\n2. Refresh again, just in case.\n3. Draft a follow-up. Delete it. Too soon.\n4. Wonder if the email ever arrived.\n5. Refresh.\n\nAnyone who has worked in sales has lived all five.\n\nWhat fixes it isn't patience. It's a plan you set before you hit send: on day 2, a short note with something new. On day 7, a kind last word. Then stop.\n\nThree touches is persistence. Ten is spam. And when you know when the next one is due, you can stop refreshing.\n\nDay60 drafts the first message, the hiring manager's day-2 connection note and the day-7 follow-up when each is due. You send every one.\n\nToday, find one message with no reply and write its day-2 note.\n\nDay60 is free to try.\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w51-LI-stages\n\n#jobsearch #sales #networking",
+    "text": "A good coach can help your job search. The process should still be yours.\n\nMany job-search programs depend on the coach. The sessions help. The days in between are up to you.\n\nSales taught me to look at it another way. A good manager coaches, but the salesperson runs the process: pick the account, find who decides, write to them, follow up, prepare for the meeting. Then the next account. I led teams doing that work for 5.5 years.\n\nA job search can run on the same five steps:\n\n1. Pick one job you'd take.\n2. Find the four people closest to the hire.\n3. Write each of them a short note.\n4. Follow up on day 2 and day 7, then stop.\n5. Prepare for the conversation.\n\nIt's real work, and it doesn't guarantee an offer. But you always know what to do next. When one job says no, you go back to step 1 instead of starting from nothing.\n\nDay60 is built around those steps. If you have a coach you trust, bring them your list and your drafts. They'll have something real to work on.\n\nA coach can make you better at the process. You should own it.\n\nDay60 is free to try.\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2027-w03-LI-process\n\n#jobsearch #careeradvice #sales",
     "firstComment": "",
     "link": "",
     "files": [],
-    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag Day60: the first \"Day60\" in the text, page 144030699 (Philip, Nov 26; linkedin-company-ids.md).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nDraft for HQ's one-pass approval (Social, Nov 27).\nhumor\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nMoved to this date, with \"Day60 is free to try.\" above the link (HQ, Dec 24).",
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag Day60: the first \"Day60\" in the text, page 144030699 (Philip, Nov 26; linkedin-company-ids.md).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nApproved by Philip (Dec 24, via HQ). Series: a proven process you run yourself (playbook §3).\nHQ loads it as a LinkedIn slot frees.",
     "postedVia": "",
     "annotations": [
       {
@@ -6021,7 +6104,7 @@
         "vanityName": "day60",
         "localizedName": "Day60",
         "link": "https://www.linkedin.com/company/144030699",
-        "start": 497,
+        "start": 835,
         "length": 5
       }
     ]
@@ -6171,6 +6254,34 @@
     "postedVia": ""
   },
   {
+    "id": "2026-w51-LI-stages",
+    "week": "2026-w51",
+    "channel": "linkedin",
+    "topic": "day60",
+    "date": "2027-01-21",
+    "time": "08:07",
+    "status": "approved",
+    "title": "Five stages of waiting",
+    "format": "text",
+    "text": "The five stages of waiting for a reply:\n\n1. Refresh.\n2. Refresh again, just in case.\n3. Draft a follow-up. Delete it. Too soon.\n4. Wonder if the email ever arrived.\n5. Refresh.\n\nAnyone who has worked in sales has lived all five.\n\nWhat fixes it isn't patience. It's a plan you set before you hit send: on day 2, a short note with something new. On day 7, a kind last word. Then stop.\n\nThree touches is persistence. Ten is spam. And when you know when the next one is due, you can stop refreshing.\n\nDay60 drafts the first message, the hiring manager's day-2 connection note and the day-7 follow-up when each is due. You send every one.\n\nToday, find one message with no reply and write its day-2 note.\n\nDay60 is free to try.\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w51-LI-stages\n\n#jobsearch #sales #networking",
+    "firstComment": "",
+    "link": "",
+    "files": [],
+    "notes": "Day60 fill (H lane empty)\nPublishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nTag Day60: the first \"Day60\" in the text, page 144030699 (Philip, Nov 26; linkedin-company-ids.md).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nDraft for HQ's one-pass approval (Social, Nov 27).\nhumor\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nMoved to this date, with \"Day60 is free to try.\" above the link (HQ, Dec 24).\nMoved from Jan 19 to Thu Jan 21, 8:07 AM CT: LI-process takes Jan 19 (HQ, Dec 24).",
+    "postedVia": "",
+    "annotations": [
+      {
+        "id": "144030699",
+        "entity": "urn:li:organization:144030699",
+        "vanityName": "day60",
+        "localizedName": "Day60",
+        "link": "https://www.linkedin.com/company/144030699",
+        "start": 497,
+        "length": 5
+      }
+    ]
+  },
+  {
     "id": "2027-w03-FB-four-r2",
     "week": "2027-w03",
     "channel": "facebook",
@@ -6209,34 +6320,6 @@
     "notes": "Day60 LinkedIn page (not Phil's profile), as a text post. Locked in Buffer on the free plan, so it stays a draft (HQ, Dec 11).\nInside 8 AM to 12:59 PM CT, never on a multiple of 5, never in Phil's minute that day.\nNo company tags: the post names no company.\nBuilt from a common problem in the Reddit alerts (about 1 in 15 threads); no usernames, no quotes.\nDrafted by Social (HQ's weekend batch, Dec 11), for HQ's approval.\nutm_content slug (HQ, Dec 4): li-0121-askonce.\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nApproved by Philip in the Post Library (Dec 15, 22:57Z); HQ confirmed (Dec 16). Stays out of Buffer: the Day60 page channel is locked.",
     "postedVia": "",
     "utm_content": "li-0121-askonce"
-  },
-  {
-    "id": "2026-w52-LI-nopremium",
-    "week": "2026-w52",
-    "channel": "linkedin",
-    "topic": "day60",
-    "date": "2027-01-21",
-    "time": "11:16",
-    "status": "approved",
-    "title": "No Premium needed",
-    "format": "text",
-    "text": "You don't need LinkedIn Premium to reach a hiring manager.\n\nPremium can help. It isn't the step that gets you the job. The step is a short note to the right person, and you can send that from a free account.\n\nThree free routes:\n1. A connection note under 200 characters.\n2. A work email, when you can find one.\n3. Someone already on the team, who can tell you what the job really needs.\n\nDay60 never logs in to LinkedIn. It finds the four people closest to the hire, with a verified work email when it can find one, and drafts a short note to each.\n\nToday, pick one job and find one free way to reach its hiring manager.\n\nDay60 is free to try.\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w52-LI-nopremium&utm_content=li-0121-nopremium\n\n#jobsearch #linkedintips #careeradvice",
-    "firstComment": "",
-    "link": "",
-    "files": [],
-    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nDay60 fill (H lane empty): Philip, Dec 21, via HQ. H takes the day back if its newsroom publishes something new.\nFrom Philip's Claude Duet January drafts (HQ, Dec 21), reviewed and rewritten by Social; final set goes to Philip before Buffer.\nDraft for HQ (Social, Dec 21).\nApproved by Philip (Dec 21, via HQ). HQ loads it into Buffer in date order as LinkedIn slots free.",
-    "postedVia": "",
-    "annotations": [
-      {
-        "id": "144030699",
-        "entity": "urn:li:organization:144030699",
-        "vanityName": "day60",
-        "localizedName": "Day60",
-        "link": "https://www.linkedin.com/company/144030699",
-        "start": 388,
-        "length": 5
-      }
-    ]
   },
   {
     "id": "2027-w03-FB-email-r2",

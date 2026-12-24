@@ -136,7 +136,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026
 #jobsearch #resume #careeradvice
 ```
 
-### LI-stages · Tue Jan 19 · 9:39 AM · APPROVED (HQ, Nov 27; new date and free line, HQ Dec 24) · THE FIVE STAGES OF WAITING FOR A REPLY (founder lane, humor)
+### LI-stages · Thu Jan 21 · 8:07 AM · APPROVED (HQ, Nov 27; free line and new date, HQ Dec 24) · THE FIVE STAGES OF WAITING FOR A REPLY (founder lane, humor)
 - Status: draft for HQ (Social, Nov 27). Text only, through Buffer.
 - Tag: Day60 (first "Day60", page 144030699, annotation from linkedin-company-ids.md). Other company names stay plain text, no "@".
 - Format: deadpan text post (humor, playbook §4: the joke is on the process). Follow-up wording as approved in §1.

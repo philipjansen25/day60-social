@@ -1279,6 +1279,60 @@
    "checked": "2026-12-24",
    "grid": true
   },
+  "evergreen/process_coach_cobalt.png": {
+   "sha256": "f5068228ca46e05947a4211972271960b58c39a814f7a151f29d06a0e7169a4c",
+   "scale": 0.862,
+   "checked": "2026-12-24",
+   "grid": true
+  },
+  "evergreen/process_google_1.png": {
+   "sha256": "4eb9ed81372baa771b1c528db98ba1cdaf4a45b1e30611c8ed8bc2ebd916c1cf",
+   "scale": 0.862,
+   "checked": "2026-12-24",
+   "grid": true
+  },
+  "evergreen/process_google_2.png": {
+   "sha256": "7c14e6092aea1ff3715f9e3bd0fab5333365404906d8b99993c76b81e60646d6",
+   "scale": 0.871,
+   "checked": "2026-12-24",
+   "grid": true
+  },
+  "evergreen/process_google_3.png": {
+   "sha256": "006d3c7e5fab0e0cf7ab53f0a84975500c2c1db83582628ca51c7468a54d1f98",
+   "scale": 0.871,
+   "checked": "2026-12-24",
+   "grid": true
+  },
+  "evergreen/process_google_4.png": {
+   "sha256": "fdc46902035c712ba8b1e84cc45efb02b1e3fb5ade3e6d69b49c9c9d406c143a",
+   "scale": 0.871,
+   "checked": "2026-12-24",
+   "grid": true
+  },
+  "evergreen/process_onepage_1.png": {
+   "sha256": "0dcec22e56c1ad6a65f32e1d0d092a094a8672f5b9f9eedffad444d61967b7f5",
+   "scale": 0.862,
+   "checked": "2026-12-24",
+   "grid": true
+  },
+  "evergreen/process_onepage_2.png": {
+   "sha256": "32b1456148fbce9b727bb143d57371a12ee1b7863ab8d2043ed04bb9896a6d26",
+   "scale": 0.865,
+   "checked": "2026-12-24",
+   "grid": true
+  },
+  "evergreen/process_onepage_3.png": {
+   "sha256": "d1e5bedd63f7843c0d2caccb0a1dd8fef2da01f0b08b3890e7f082f63fb6626d",
+   "scale": 0.865,
+   "checked": "2026-12-24",
+   "grid": true
+  },
+  "evergreen/process_salesperson_lime.png": {
+   "sha256": "b9f8cf7f4835029c18be0abdf869bec4a705b3f759df57d53af99d5cad80ffa5",
+   "scale": 0.862,
+   "checked": "2026-12-24",
+   "grid": true
+  },
   "evergreen/recruiter_call_pink.png": {
    "sha256": "097ec90c44e6e42cb0b6d2cc2b85da8c2bff54702c36e7f2e5af8b1f50dbdde0",
    "scale": 0.862,
