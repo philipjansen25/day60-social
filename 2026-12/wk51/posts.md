@@ -136,7 +136,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026
 #jobsearch #resume #careeradvice
 ```
 
-### LI-stages · Tue Feb 9 · 9:39 AM · APPROVED (HQ, Nov 27) · BENCHED Nov 27 (weekday rule; check paid-mode wording before it loads) · THE FIVE STAGES OF WAITING FOR A REPLY (founder lane, humor)
+### LI-stages · Tue Jan 19 · 9:39 AM · APPROVED (HQ, Nov 27; new date and free line, HQ Dec 24) · THE FIVE STAGES OF WAITING FOR A REPLY (founder lane, humor)
 - Status: draft for HQ (Social, Nov 27). Text only, through Buffer.
 - Tag: Day60 (first "Day60", page 144030699, annotation from linkedin-company-ids.md). Other company names stay plain text, no "@".
 - Format: deadpan text post (humor, playbook §4: the joke is on the process). Follow-up wording as approved in §1.
@@ -160,6 +160,8 @@ Three touches is persistence. Ten is spam. And when you know when the next one i
 Day60 drafts the first message, the hiring manager's day-2 connection note and the day-7 follow-up when each is due. You send every one.
 
 Today, find one message with no reply and write its day-2 note.
+
+Day60 is free to try.
 
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w51-LI-stages
 

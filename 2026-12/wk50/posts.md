@@ -11,7 +11,7 @@
 ## LinkedIn (Philip's profile)
 
 
-### LI-ats · Tue Jan 26 · 11:17 AM · APPROVED (HQ, Nov 24) · BENCHED Nov 27 (weekday rule; check paid-mode wording before it loads) · THE ATS PROBABLY DIDN'T REJECT YOU (HQ idea, Nov 24)
+### LI-ats · Tue Jan 12 · 11:17 AM · APPROVED (HQ, Nov 24; new date and free line, HQ Dec 24) · THE ATS PROBABLY DIDN'T REJECT YOU (HQ idea, Nov 24)
 - Status: approved (HQ, Nov 24), as written; goes into Buffer with Wednesday's run. HQ's idea (Nov 24): a myth-busting post for a general audience. Light humor (the "robot rejected me" image).
 - Lane: Phil's founder lane (Mon), as his view. If HQ has an H post for Mon Dec 7, this moves to the next open LinkedIn day.
 - Facts: only HQ's three (Nov 24): most ATS store and organize applications and recruiters search them by keyword; knockout questions on the form can screen someone out, not the resume's layout; "ATS-friendly" and "beat the ATS" are mostly sales language. No outside source named, no percentage.
@@ -33,6 +33,8 @@ What can screen you out early is the form itself: knockout questions about work 
 So if no one has replied, the likely reason isn't a robot. No person has looked yet.
 
 That part you can change. Find the hiring manager and send three lines: one problem their team has, one line of proof, one easy question. I built Day60 to find the 4 people closest to the hire, so that note has somewhere to go.
+
+Day60 is free to try.
 
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w50-LI-ats
 

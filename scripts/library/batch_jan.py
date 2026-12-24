@@ -39,5 +39,23 @@ def specs(entry, one):
 def record(SPECS):
     e = {x["id"]: x for x in SPECS}["2026-w47-IG-resume-r2"]
     e["date"] = "2027-01-16"
-    e["notes"] += ("\nMoved from Fri Jan 22 to Sat Jan 16 (Social, Dec 24, for HQ to match): two lime covers sat two days apart "
+    e["notes"] += ("\nMoved from Fri Jan 22 to Sat Jan 16 (Social, Dec 24, HQ agreed): two lime covers sat two days apart "
                    "in the Instagram grid.")
+
+    # HQ, Dec 24: batches 1 and 2 approved as written; LI-ats and LI-stages take January Tuesdays.
+    by = {x["id"]: x for x in SPECS}
+    for i in NOTES_JAN:
+        by[i]["status"] = "approved"
+        by[i]["notes"] += "\nApproved by HQ as written (Dec 24)."
+    for i, day in (("2026-w50-LI-ats", "2027-01-12"), ("2026-w51-LI-stages", "2027-01-19")):
+        by[i]["date"] = day
+        by[i]["notes"] = "\n".join(l for l in by[i]["notes"].split("\n") if "BENCHED" not in l) + (
+            "\nMoved to this date, with \"Day60 is free to try.\" above the link (HQ, Dec 24).")
+    # HQ, Dec 24: LI-PH is retired; these three left their old dates and have no new one in this repo.
+    ph = by["2026-w49-LI-PH"]
+    ph["status"], ph["date"] = "replaced", ""
+    ph["notes"] = "Retired (HQ, Dec 24). Never posted."
+    for i in ("2026-w49-IG-PH", "2026-w49-FB-PH", "2027-w02-LI-jan12"):
+        by[i]["date"] = ""
+        by[i]["notes"] = "\n".join(l for l in by[i]["notes"].split("\n") if "Jan 19" not in l and "HELD until" not in l) + (
+            "\nUNDATED (HQ, Dec 24): no date in this repo. Doesn't load from here.")

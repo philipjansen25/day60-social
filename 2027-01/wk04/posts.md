@@ -104,8 +104,8 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 
 Written early (Philip, Dec 24, via HQ); the post dates stay as they are. Art: `2027-01/wk02/build_jan.py`. Facebook reuses Instagram's cards, never on the same day.
 
-### IG-piles · Sun Jan 24 · 8:27 PM · DRAFT (Social, Dec 24) · SORT YOUR JOBS INTO PILES
-- Status: draft for HQ.
+### IG-piles · Sun Jan 24 · 8:27 PM · APPROVED (HQ, Dec 24) · SORT YOUR JOBS INTO PILES
+- Status: approved (HQ, Dec 24).
 - Image: `2027-01/wk02/p09_three_piles_cobalt.png`
 - Alt text: Sort your jobs into three piles: write this week, wait for a reply, let go. The third pile makes room.
 - Link: the bio link stays /try. No link in the caption.
@@ -128,8 +128,8 @@ Up to 3 new jobs a day, 4 people for each, and Day60 tells you when a follow-up 
 #day60 #jobsearch #jobsearchtips #careertips #sundayreset
 ```
 
-### FB-newname · Sun Jan 24 · 8:29 AM · DRAFT (Social, Dec 24) · YOUR OLD JOB, THEIR WORDS
-- Status: draft for HQ.
+### FB-newname · Sun Jan 24 · 8:29 AM · APPROVED (HQ, Dec 24) · YOUR OLD JOB, THEIR WORDS
+- Status: approved (HQ, Dec 24).
 - Image: `2027-01/wk02/p08_new_name_pink.png`
 - Alt text: Your old job has a new name here. Illustrative example: trained the new hires becomes onboarding.
 - Link: https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w04-FB-newname
@@ -152,8 +152,8 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027
 #careerchange #day60 #jobsearch
 ```
 
-### FB-piles · Mon Jan 25 · 9:23 PM · DRAFT (Social, Dec 24) · SORT YOUR JOBS INTO PILES
-- Status: draft for HQ.
+### FB-piles · Mon Jan 25 · 9:23 PM · APPROVED (HQ, Dec 24) · SORT YOUR JOBS INTO PILES
+- Status: approved (HQ, Dec 24).
 - Image: `2027-01/wk02/p09_three_piles_cobalt.png`
 - Alt text: Sort your jobs into three piles: write this week, wait for a reply, let go. The third pile makes room.
 - Link: https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w04-FB-piles

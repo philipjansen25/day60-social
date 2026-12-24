@@ -4,7 +4,7 @@ Prices: Philip, Nov 30, via HQ: a sprint is $179 (under $3 a day) and a re-sprin
 
 **Status: IG-PH and FB-PH are approved (Philip, Nov 11, Post Library) and not scheduled. LI-PH was rewritten Nov 19 for HQ's LinkedIn rules (link in the last line, text only); HQ approved its structure that day. Its new opening (Phil's "pile" line) is approved by HQ to keep, and it stays a draft until the launch link exists.** Social puts all three into Buffer once the Product Hunt launch link exists. The rest of the week comes after HQ's brief for week 2.
 
-## Product Hunt launch day · Tue Jan 19, 2027 (moved from Tue Jan 12 by Philip via HQ, Dec 1; from Tue Dec 1 on Nov 11, on HQ's recommendation; Philip approved the kit's words on Nov 7)
+## Product Hunt launch day · no date here (Dec 24; was Tue Jan 19, moved from Tue Jan 12 by Philip via HQ, Dec 1; from Tue Dec 1 on Nov 11, on HQ's recommendation; Philip approved the kit's words on Nov 7)
 
 Philip launches on Product Hunt himself at 12:01 AM Pacific (2:01 AM Central). These three posts use one week-2 slot on each platform and ask for honest feedback, never upvotes. Gallery, thumbnail and Philip's copy file: `product-hunt/` (see its README).
 
@@ -12,15 +12,15 @@ They keep the library ids they had in week 49 (`2026-w49-LI-PH`, `2026-w49-IG-PH
 
 | Platform | Weekly cap | Week 2 so far |
 | --- | --- | --- |
-| LinkedIn | 5 (Mon to Fri, 8:30 AM CT; Philip, Nov 19). Mon, Wed, Fri: Phil's founder lane, or an HQ post from the Post Library. Tue, Thu: the Day60 method and product (HQ, Nov 19) | LI-PH (Tue Jan 19); Mon, Wed, Thu and Fri to plan |
-| Instagram | 5 | IG-PH (Tue Jan 19); 4 to plan |
-| Facebook | 3 (Philip, Nov 19) | FB-PH (Tue Jan 19, reuses IG-PH's image); 2 to plan |
+| LinkedIn | 5 (Mon to Fri, 8:30 AM CT; Philip, Nov 19). Mon, Wed, Fri: Phil's founder lane, or an HQ post from the Post Library. Tue, Thu: the Day60 method and product (HQ, Nov 19) | LI-ats (Tue Jan 12). LI-PH is retired (Dec 24) |
+| Instagram | 5 | IG-PH has no date yet |
+| Facebook | 3 (Philip, Nov 19) | FB-PH (reuses IG-PH's image) has no date yet |
 
 **When the launch link comes:** HQ asks Social to replace `<Product Hunt launch link>` in LI-PH's last line and FB-PH's text. Product Hunt gives the link once the launch is scheduled. Nothing with the placeholder goes into Buffer.
 
-### LI-PH · Tue Jan 19 · 8:21 AM · DRAFT (rewritten Nov 19; approved Nov 11 before that) · PRODUCT HUNT LAUNCH · MOVED FROM TUE DEC 1 (Philip, Nov 11)
+### LI-PH · No date · RETIRED (HQ, Dec 24) · PRODUCT HUNT LAUNCH · MOVED FROM TUE DEC 1 (Philip, Nov 11)
 
-- HELD until the Product Hunt date (HQ, Dec 21): no date is set, and Philip picks it. Jan 19 is a placeholder. Doesn\'t load.
+- HELD until the Product Hunt date (HQ, Dec 21): no date in this repo. Doesn't load.
 - Free mode (HQ, Dec 21): the price line came out (same fix as FB-PH and IG-PH; Social missed it in the first scan, caught by the new check).
 - **New price (HQ, Nov 30):** "A 60-day sprint is $179, one time: under $3 a day." added after "You send every message." HQ said yes (Nov 30).
 - Paid launch (HQ, Nov 27): the experienced-reader paragraph approved; still a draft until the launch link exists.
@@ -50,9 +50,9 @@ The launch: <Product Hunt launch link>
 
 Checks: hook is 29 characters. "Day60" appears once. One link, the launch, in the last line. Founder facts are Phil's two founder.ts lines (the first word for word, the second plainly paraphrased) and the ClickUp, Deel and Google roles, with no numbers but the team size; no personal results. Asks for feedback, not upvotes. No em-dashes, no banned phrases, no competitor names.
 
-### IG-PH · Tue Jan 19 · 7:53 AM · APPROVED (Philip, Nov 11, Post Library) · PRODUCT HUNT LAUNCH · MOVED FROM TUE DEC 1 (Philip, Nov 11)
+### IG-PH · No date yet · APPROVED (Philip, Nov 11, Post Library) · PRODUCT HUNT LAUNCH · MOVED FROM TUE DEC 1 (Philip, Nov 11)
 
-- HELD until the Product Hunt date (HQ, Dec 21): no date is set, and Philip picks it. Jan 19 is a placeholder. Doesn\'t load.
+- HELD until the Product Hunt date (HQ, Dec 21): no date in this repo. Doesn't load.
 - Free mode (HQ, Dec 21): paid mode isn't set for Jan 11 (Philip picks the launch date), so no price words anywhere public. The price line came out (HQ approved Social's fix, Dec 21).
 - **New price (HQ, Nov 30):** "$79" became "$179, one time. Under $3 a day" (Philip's new prices; the line "60 days. Under $3 a day.").
 - Paid launch (HQ, Nov 27): rewritten for paid mode and the experienced reader, approved: $179, under $3 a day (Prices: Philip, Nov 30, via HQ; was $79), one job free to try, "a verified work email for each when it can find one".
@@ -76,9 +76,9 @@ Link in bio.
 #day60 #producthunt #jobsearch #jobsearchtips #careertips
 ```
 
-### FB-PH · Tue Jan 19 · 7:28 AM · APPROVED (Philip, Nov 11, Post Library) · PRODUCT HUNT LAUNCH · MOVED FROM TUE DEC 1 (Philip, Nov 11)
+### FB-PH · No date yet · APPROVED (Philip, Nov 11, Post Library) · PRODUCT HUNT LAUNCH · MOVED FROM TUE DEC 1 (Philip, Nov 11)
 
-- HELD until the Product Hunt date (HQ, Dec 21): no date is set, and Philip picks it. Jan 19 is a placeholder. Doesn\'t load.
+- HELD until the Product Hunt date (HQ, Dec 21): no date in this repo. Doesn't load.
 - Free mode (HQ, Dec 21): paid mode isn't set for Jan 11 (Philip picks the launch date), so no price words anywhere public. The price line came out (HQ approved Social's fix, Dec 21).
 - **New price (HQ, Nov 30):** "$79" became "$179, one time. Under $3 a day"; the try link carries utm_campaign=3aday with the post id as utm_content.
 - Paid launch (HQ, Nov 27): rewritten and approved: $179, under $3 a day (Prices: Philip, Nov 30, via HQ; was $79), the launch link in the body, the try link last under "Try it free on one job:" (campaign = post id).
@@ -143,7 +143,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 
 From the day60 repo (Ads & Launch, commit 17bd417), passed on by HQ on Dec 14. It replaces LI-charging (retired under Philip's Dec 14 pricing rule).
 
-### LI-jan12 · Tue Jan 12 · 9:21 AM · DRAFT (Ads & Launch final, day60 253a179; pending Philip's review, Dec 16) · FREE TO TRY ON ONE JOB
+### LI-jan12 · No date yet · APPROVED (Philip, Dec 15; left Jan 12 on Dec 24, HQ) · FREE TO TRY ON ONE JOB
 
 - HELD until the launch date (HQ, Dec 21): waits for the paid switch. Doesn't load.
 - Free mode (HQ, Dec 21): paid mode isn't set for Jan 11 (Philip picks the launch date), so no price words anywhere public. The price line came out (HQ approved Social's fix, Dec 21).
@@ -169,8 +169,8 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 
 Written early (Philip, Dec 24, via HQ); the post dates stay as they are. Art: `2027-01/wk02/build_jan.py`. Facebook reuses Instagram's cards, never on the same day.
 
-### IG-problems · Tue Jan 12 · 4:46 PM · DRAFT (Social, Dec 24) · A POSTING LISTS THE TEAM'S PROBLEMS
-- Status: draft for HQ.
+### IG-problems · Tue Jan 12 · 4:46 PM · APPROVED (HQ, Dec 24) · A POSTING LISTS THE TEAM'S PROBLEMS
+- Status: approved (HQ, Dec 24).
 - Image: `2027-01/wk02/p01_problem_list_coral.png`
 - Alt text: A posting is a list of problems. Look at the first three duties, pick one, and write about that.
 - Link: the bio link stays /try. No link in the caption.
@@ -192,8 +192,8 @@ Day60 drafts a first note to each of the 4 people closest to the hire. You make 
 #day60 #jobsearch #jobsearchtips #careertips #coverletter
 ```
 
-### FB-problems · Thu Jan 14 · 10:34 AM · DRAFT (Social, Dec 24) · A POSTING LISTS THE TEAM'S PROBLEMS
-- Status: draft for HQ.
+### FB-problems · Thu Jan 14 · 10:34 AM · APPROVED (HQ, Dec 24) · A POSTING LISTS THE TEAM'S PROBLEMS
+- Status: approved (HQ, Dec 24).
 - Image: `2027-01/wk02/p01_problem_list_coral.png`
 - Alt text: A posting is a list of problems. Look at the first three duties, pick one, and write about that.
 - Link: https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w02-FB-problems
@@ -216,7 +216,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027
 #jobsearch #day60 #careeradvice
 ```
 
-### IG-entrylevel · Thu Jan 14 · 7:22 AM · DRAFT (Social, Dec 24) · ENTRY LEVEL, 5 YEARS REQUIRED
+### IG-entrylevel · Thu Jan 14 · 7:22 AM · APPROVED (HQ, Dec 24) · ENTRY LEVEL, 5 YEARS REQUIRED
 - Status: draft for HQ. Humor.
 - Image: `2027-01/wk02/p02_entry_level_cobalt.png`
 - Alt text: Entry level. 5 years required. Can you do the first three duties? Write to the manager.
@@ -239,7 +239,7 @@ Free to try, link in bio: paste a job link and Day60 finds the 4 people closest 
 #day60 #jobsearch #entrylevel #firstjob #jobsearchtips
 ```
 
-### FB-entrylevel · Sat Jan 16 · 10:22 PM · DRAFT (Social, Dec 24) · ENTRY LEVEL, 5 YEARS REQUIRED
+### FB-entrylevel · Sat Jan 16 · 10:22 PM · APPROVED (HQ, Dec 24) · ENTRY LEVEL, 5 YEARS REQUIRED
 - Status: draft for HQ. Humor.
 - Image: `2027-01/wk02/p02_entry_level_cobalt.png`
 - Alt text: Entry level. 5 years required. Can you do the first three duties? Write to the manager.
@@ -261,8 +261,8 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027
 #jobsearch #day60 #firstjob
 ```
 
-### IG-yourself · Fri Jan 15 · 10:08 PM · DRAFT (Social, Dec 24) · THREE SENTENCES ABOUT YOURSELF
-- Status: draft for HQ.
+### IG-yourself · Fri Jan 15 · 10:08 PM · APPROVED (HQ, Dec 24) · THREE SENTENCES ABOUT YOURSELF
+- Status: approved (HQ, Dec 24).
 - Image: `2027-01/wk02/p03_about_yourself_ink.png`
 - Alt text: Tell me about yourself, in three sentences: what you do now, one thing you fixed, why this job.
 - Link: the bio link stays /try. No link in the caption.

@@ -211,7 +211,8 @@ for (const p of lib) {
   seen.add(id);
   for (const [k, vals] of Object.entries(ENUMS)) if (!vals.includes(p[k])) err(id, `bad ${k} "${p[k]}"`);
   if (!/^\d{4}-w\d{2}$/.test(p.week)) err(id, `bad week "${p.week}"`);
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(p.date)) err(id, `bad date "${p.date}"`);
+  const undated = p.date === '' && (p.status === 'replaced' || /^UNDATED /m.test(p.notes ?? ''));  // no date in this repo (HQ, Dec 24)
+  if (!undated && !/^\d{4}-\d{2}-\d{2}$/.test(p.date)) err(id, `bad date "${p.date}"`);
   if (!/^\d{2}:\d{2}$/.test(p.time)) err(id, `bad time "${p.time}"`);
   if (p.status === 'posted' && !p.postedVia) err(id, 'posted but postedVia is empty');
   if (p.notes.split('\n').some((l) => /^\s*(\d+[.)]|[-*•])\s/.test(l))) err(id, 'notes: one instruction per line, no numbering or bullets');
@@ -415,7 +416,7 @@ const REPEAT_OK = {
   '2026-w46-IG4-r2': 'HQ, Dec 13: already queued, too close to swap; leave it',
   '2026-w51-FB-touches': 'HQ, Dec 13: already queued, too close to swap; leave it',
 };
-const ran = lib.filter((p) => p && p.status !== 'replaced' && typeof p.date === 'string' && (p.status !== 'draft' || toPost.includes(p)));
+const ran = lib.filter((p) => p && p.status !== 'replaced' && typeof p.date === 'string' && p.date !== '' && (p.status !== 'draft' || toPost.includes(p)));
 const norm = (t) => (t ?? '').replace(/\s+/g, ' ').trim();
 const art = (p) => (p.files ?? []).map((f) => f.path);
 const dayNo = (d) => Date.parse(`${d}T12:00:00Z`) / 86400000;

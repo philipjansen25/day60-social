@@ -1,4 +1,4 @@
-# Product Hunt launch, Tue Jan 19, 2027
+# Product Hunt launch (no date here; it was Tue Jan 19, 2027)
 
 Philip approved the kit's words on Nov 7 and moved the launch from Tue Nov 17 to Tue Dec 1, then to Tue Jan 12, 2027, on Nov 11 (kit doc, via HQ), then to Tue Jan 19 on Dec 1 (Philip via HQ; the paid launch is Tue Jan 12). **Philip posts on Product Hunt himself. No agent posts there.** He schedules the launch for 12:01 AM Pacific (2:01 AM Central).
 
