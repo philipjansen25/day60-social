@@ -46,7 +46,7 @@ out("process_google_2", page(n(2, 4) + head(170, 120, "One. Two. Three.<br>Then 
 rows = "".join(f'<div style="margin-top:{0 if i == 1 else 16}px">{i}. {t}</div>' for i, t in enumerate(
     ["Pick the job", "Find the 4 people closest to the hire", "Write each one a short note", "Follow up on day 2 and day 7",
      "Prepare for the conversation"], 1))
-out("process_google_3", page(n(3, 4) + head(170, 112, f"What the fourth one {F('ran on.')}")
+out("process_google_3", page(n(3, 4) + head(170, 112, f"The process,<br>{F('step by step.')}")
     + box(500, rows, 936) + tk("pointing", 960, 210) + foot()))
 out("process_google_4", page(n(4, 4) + head(170, 104, "A proven process.<br>Phil ran it on his<br>own job search.")
     + text(660, 46, "Yours will look different.<br>The method is the same.")
