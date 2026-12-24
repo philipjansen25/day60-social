@@ -25,7 +25,7 @@ ROWS = [('2027-w04',
   'Bring your coach one page',
   'image',
   [('evergreen/process_coach_cobalt.png', 'Bring your coach one page: the job you want, the 4 people, the note you sent, what came back.')]),
- ('2027-w08', 'LI-process-nextjob', 'linkedin', '2027-01-14', '09:38', 'draft', 'What carries to the next job', 'text', []),
+ ('2027-w08', 'LI-process-nextjob', 'linkedin', '2027-01-14', '09:38', 'approved', 'What carries to the next job', 'text', []),
  ('2027-w10',
   'IG-process-onepage',
   'instagram',
@@ -49,7 +49,7 @@ ROWS = [('2027-w04',
 BASE = {"linkedin": LI_N, "instagram": IG_N, "facebook": FB_N}
 for w, p, ch, d, t, st, ti, fo, fs in ROWS:
     notes.NOTES[f"{w}-{p}"] = BASE[ch] + [S, "Words approved by HQ (Dec 24)." if st == "approved" else "Words approved by HQ (Dec 24). DRAFT until Philip reads it; HQ shows it to him."]
-notes.NOTES["2027-w08-LI-process-nextjob"].insert(0, "Day60 fill (H lane empty)")
+notes.NOTES["2027-w08-LI-process-nextjob"] = ["Day60 fill (H lane empty)"] + notes.NOTES["2027-w08-LI-process-nextjob"][:-1] + ["APPROVED as written (Philip, Dec 24, via HQ). HQ loads it as a LinkedIn slot frees."]
 LATER = {f"{r[0]}-{r[1]}" for r in ROWS}
 MOVES = {  # id: (date, time, what the note says)
     "2027-w03-LI-process": ("2027-01-05", "10:38", "Moved up from Jan 19. Buffer ID: 6b19d735c48a849739601b47 (HQ, Dec 24; read back by Social). Don't load again."),

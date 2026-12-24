@@ -2,7 +2,7 @@
 
 The id keeps its first week number; the date is the one in the heading (Philip, Dec 24, via HQ: the series runs weekly).
 
-### LI-process-nextjob · Thu Jan 14 · 9:38 AM CT · DRAFT (words approved by HQ, Dec 24; Philip reads it before it loads) · WHAT CARRIES FROM ONE JOB TO THE NEXT
+### LI-process-nextjob · Thu Jan 14 · 9:38 AM CT · APPROVED (Philip, Dec 24, via HQ) · WHAT CARRIES FROM ONE JOB TO THE NEXT
 - Series: a proven process you run yourself (playbook §3).
 
 ```
