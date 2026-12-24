@@ -13,15 +13,15 @@ Today: pick one job and find its hiring manager.
 
 #day60 #jobsearch #jobsearchtips #careertips #networking"""),
  dict(orig="2026-w46-IG5", pid="IG5-r2", week="2026-w50", dir="2026-12/wk50", date="2026-12-10", time="07:04", day="Thu Dec 10", t="7:04 AM",
-      title="The extension in three steps", ground="mint", status="approved", cap="""One click on a careers page, and the job opens in Day60.
+      title="The extension in three steps", ground="mint", status="approved", cap="""Found a job on a company's careers page? Open it in Day60 from there.
 
-On a company's careers page? Click the Day60 icon, press "Find the 4 people with Day60", and you see the 4 people closest to the hire, with a short note to each in your voice. You send it.
+Click the Day60 icon, press "Find the 4 people with Day60", and you see the 4 people closest to the hire, with a short note to each in your voice. You send it.
 
 It only runs when you click it, and it never reads LinkedIn.
 
 Free: search "Day60" in the Chrome Web Store.
 
-Today: open one job on a company's own careers page and give it one click. Free to try, link in bio.
+Today: open one job on a company's own careers page and send it to Day60. Then read each note and make it yours. Free to try, link in bio.
 
 #day60 #jobsearch #jobsearchtips #careertips #networking"""),
  dict(orig="2026-w46-IG4", pid="IG4-r2", week="2026-w51", dir="2026-12/wk51", date="2026-12-14", time="20:21", day="Mon Dec 14", t="8:21 PM",

@@ -141,7 +141,7 @@ Then check the company's own pages: the team page, announcements, the blog. Sear
 
 Not sure which of two people leads the team? Ask the recruiter or someone on the team first. A short question costs less than a message to the wrong person.
 
-Rather skip the digging? Day60 finds the 4 people closest to the hire for you.
+Day60 finds the 4 people closest to the hire. You still read up on each one before you write.
 
 Today, pick one job and find its hiring manager's name.
 

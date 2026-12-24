@@ -102,19 +102,20 @@ Today: pick one job and find its hiring manager.
 - Publishes through Buffer only, at the sizes in playbook §9b. Nothing for Philip to do.
 - Carousel (6): `2026-11/wk46/p14_ext_steps_1_mint_safe.png`, `2026-11/wk46/p14_ext_steps_2_safe.png`, `2026-11/wk46/p14_ext_steps_3_safe.png`, `2026-11/wk46/p14_ext_steps_4_safe.png`, `2026-11/wk46/p14_ext_steps_5_safe.png`, `2026-11/wk46/p14_ext_steps_6_v2_safe.png`. Each 1080x1350 (4:5), every word inside the 3:4 grid (x 34 to 1046, y 150 to 1200).
 - Alt text (per slide): 1 "From a careers page to your sprint in one click: how the free Day60 Chrome extension works, in 3 steps." · 2 "Step 1: Open a job on the company's careers page." · 3 Step 2: Click the Day60 icon and press "Find the 4 people with Day60". It runs only when you click it. · 4 "Step 3: The job opens in Day60 with its link filled in, ready to find the 4 people closest to the hire." · 5 "What it never does: read your LinkedIn pages, fill in forms, apply or send messages. It runs only when you click it." · 6 "Free in the Chrome Web Store: getday60.com/chrome-extension"
+- **Changed Dec 24 (HQ):** new caption (simple, never quick), and the five slides are renumbered 1/5 to 5/5: `2026-11/wk46/p14_ext_steps_1_mint_of5_safe.png`, `_2_of5_safe`, `_3_of5_safe`, `_4_of5_safe`, `_5_of5_safe` (`2026-11/wk46/build_ext5.py`). These replace the list above; slide 6 stays out. Runs Wed Jan 13.
 - Ground: mint. The week's other Instagram slots are still to plan; with them, any 4 in a row stay different and cream stays at most one in five.
 - Link: the bio link stays /try. No link in the caption.
 
 ```
-One click on a careers page, and the job opens in Day60.
+Found a job on a company's careers page? Open it in Day60 from there.
 
-On a company's careers page? Click the Day60 icon, press "Find the 4 people with Day60", and you see the 4 people closest to the hire, with a short note to each in your voice. You send it.
+Click the Day60 icon, press "Find the 4 people with Day60", and you see the 4 people closest to the hire, with a short note to each in your voice. You send it.
 
 It only runs when you click it, and it never reads LinkedIn.
 
 Free: search "Day60" in the Chrome Web Store.
 
-Today: open one job on a company's own careers page and give it one click. Free to try, link in bio.
+Today: open one job on a company's own careers page and send it to Day60. Then read each note and make it yours. Free to try, link in bio.
 
 #day60 #jobsearch #jobsearchtips #careertips #networking
 ```
@@ -168,7 +169,7 @@ Then check the company's own pages: the team page, announcements, the blog. Sear
 
 Not sure which of two people leads the team? Ask the recruiter or someone on the team first. A short question costs less than a message to the wrong person.
 
-Rather skip the digging? Day60 finds the 4 people closest to the hire for you.
+Day60 finds the 4 people closest to the hire. You still read up on each one before you write.
 
 Today, pick one job and find its hiring manager's name.
 

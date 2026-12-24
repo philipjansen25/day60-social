@@ -42,12 +42,24 @@
    "grid": true,
    "gridCheck": "2026-11-22, by eye: only sparkles and background art cross x 34 to 1046 or y 150 to 1200; every word, button, Tick, wordmark and slide marker is inside"
   },
+  "2026-11/wk46/p14_ext_steps_1_mint_of5_safe.png": {
+   "sha256": "e09111f7eda4e8a919296249c3424f5ce22e8e597013d78b308f303225435815",
+   "scale": 0.876,
+   "checked": "2026-12-24",
+   "grid": true
+  },
   "2026-11/wk46/p14_ext_steps_1_mint_safe.png": {
    "sha256": "c4f2c39062d20a345951201ab820185578f666649f62ea69b1dd08e2b37384d5",
    "scale": 0.876,
    "checked": "2026-11-22",
    "grid": true,
    "gridCheck": "2026-11-22, by eye: only sparkles and background art cross x 34 to 1046 or y 150 to 1200; every word, button, Tick, wordmark and slide marker is inside"
+  },
+  "2026-11/wk46/p14_ext_steps_2_of5_safe.png": {
+   "sha256": "6a09b51140587009fbd0168b0921dc512efb44c0694f02ae3d570cd11cd5aa59",
+   "scale": 0.879,
+   "checked": "2026-12-24",
+   "grid": true
   },
   "2026-11/wk46/p14_ext_steps_2_safe.png": {
    "sha256": "b52d51a5ead162e9c55e785e63cac210b1111633d33fe77e3c7558473fa824a4",
@@ -56,6 +68,12 @@
    "grid": true,
    "gridCheck": "2026-11-22, pixels: nothing outside x 34 to 1046, y 150 to 1200"
   },
+  "2026-11/wk46/p14_ext_steps_3_of5_safe.png": {
+   "sha256": "0dce8adb8a8fd39c04fec3efac2f4e658489a4c2fcdc4cbd94b14d6b60dd59c1",
+   "scale": 0.879,
+   "checked": "2026-12-24",
+   "grid": true
+  },
   "2026-11/wk46/p14_ext_steps_3_safe.png": {
    "sha256": "f42fec70ce24ed7d675b9ab21b38740aadf199a7901945053106f370cf6eda47",
    "scale": 0.879,
@@ -63,12 +81,24 @@
    "grid": true,
    "gridCheck": "2026-11-22, pixels: nothing outside x 34 to 1046, y 150 to 1200"
   },
+  "2026-11/wk46/p14_ext_steps_4_of5_safe.png": {
+   "sha256": "3ad1be79c236e3919038a40cffe5950b573c076b1ad1202ae6783a2e393ffb98",
+   "scale": 0.879,
+   "checked": "2026-12-24",
+   "grid": true
+  },
   "2026-11/wk46/p14_ext_steps_4_safe.png": {
    "sha256": "9dc87ed63a1f1130d877ec30f4827a5aee30c4394f5719bd0106e47e49931c82",
    "scale": 0.879,
    "checked": "2026-11-22",
    "grid": true,
    "gridCheck": "2026-11-22, pixels: nothing outside x 34 to 1046, y 150 to 1200"
+  },
+  "2026-11/wk46/p14_ext_steps_5_of5_safe.png": {
+   "sha256": "a9045b6de0ae25168a0474ab7e94fd58a12b6c6588962b2db8d03f1a51c08f18",
+   "scale": 0.876,
+   "checked": "2026-12-24",
+   "grid": true
   },
   "2026-11/wk46/p14_ext_steps_5_safe.png": {
    "sha256": "0cf9857c8535b79ad7ddda51ef1550389aaa16e84fd887826ed5e9e8ef20ee2b",
@@ -276,12 +306,24 @@
    "grid": true,
    "gridCheck": "2026-11-22, by eye: only sparkles and background art cross x 34 to 1046 or y 150 to 1200; every word, button, Tick, wordmark and slide marker is inside"
   },
+  "2026-11/wk47/p05_first_job_2_of5_safe.png": {
+   "sha256": "33fde6e3b9c3b339861904302659f3208ea65685c62bdb4921cca6d1ce2aa2eb",
+   "scale": 0.862,
+   "checked": "2026-12-24",
+   "grid": true
+  },
   "2026-11/wk47/p05_first_job_2_safe.png": {
    "sha256": "7b516b3feba36b69b863c030185305e177d88f060065bd200cfda5eac47b5c44",
    "scale": 0.862,
    "checked": "2026-11-17",
    "grid": true,
    "gridCheck": "2026-11-22, pixels: nothing outside x 34 to 1046, y 150 to 1200"
+  },
+  "2026-11/wk47/p05_first_job_3_of5_safe.png": {
+   "sha256": "c297b48cec6957178b8e22760fa7d283794dd7471fc09e891dcf2ec200ee56e5",
+   "scale": 0.848,
+   "checked": "2026-12-24",
+   "grid": true
   },
   "2026-11/wk47/p05_first_job_3_safe.png": {
    "sha256": "f4502553b89409df91a1ea81b9cd2ae839ff6d2c9c12a66bd36fe6acad3e00c3",
@@ -296,6 +338,12 @@
    "checked": "2026-11-30",
    "grid": true
   },
+  "2026-11/wk47/p05_first_job_4_of5_safe.png": {
+   "sha256": "92ae8bf3244d31eed20cc3e5e8c6af388a84122042a8a075e65ce732bd2a45c6",
+   "scale": 0.862,
+   "checked": "2026-12-24",
+   "grid": true
+  },
   "2026-11/wk47/p05_first_job_4_safe.png": {
    "sha256": "ca5e23cd723b9c48edc8e7a184d9e2e72d457851f0a7038b185cde4b0e6b76c1",
    "scale": 0.862,
@@ -307,6 +355,12 @@
    "sha256": "87690cd8b854ccf5b0dec33f3ef8d73eef5532b3069abdbdda3f05d3ad00be85",
    "scale": 0.862,
    "checked": "2026-11-30",
+   "grid": true
+  },
+  "2026-11/wk47/p05_first_job_5_of5_safe.png": {
+   "sha256": "5eb13d7f999661ea75d466678a5e0e920b9269f65e621d670cadafd622fc4eef",
+   "scale": 0.848,
+   "checked": "2026-12-24",
    "grid": true
   },
   "2026-11/wk47/p05_first_job_5_safe.png": {

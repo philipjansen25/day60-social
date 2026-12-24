@@ -219,6 +219,7 @@ Today: find one message that got no reply and send the two-line nudge. Save this
 ```
 
 ### IG-firstjob-r2 · Thu Dec 17 · 7:23 AM · APPROVED (recycled, HQ Nov 22) · YOUR FIRST JOB, STEP BY STEP
+- **Changed Dec 24:** runs Wed Jan 20 with five slides, renumbered 2 / 5 to 5 / 5: `2026-11/wk47/p05_first_job_2_of5_safe.png` to `_5_of5_safe.png` (`2026-11/wk47/build_first5.py`). Slide 1 is the same file. Words and art unchanged.
 - Free-sprint line (HQ, Nov 27): "Free sprints end January 5. Start yours now." added, as approved in product-hunt/paid-launch-drafts.md part c.
 - **Recycled (HQ, Nov 22):** a new copy of `2026-w47-IG-firstjob` (Your first job, step by step, 2026-11/wk47), which was cropped to a square when it was scheduled in the Instagram app. Library id: `2026-w47-IG-firstjob-r2`. The caption is lightly refreshed so it isn't a word-for-word repeat.
 - Status: approved. The recycled copy keeps the original's approval: the words and images were approved before (HQ, Nov 22).

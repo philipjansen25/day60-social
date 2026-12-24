@@ -159,7 +159,7 @@ Keep it to a few words.
 Make it about them: their team, their role, their problem.
 Skip the pitch.
 
-"Quick question about the support team" beats "Experienced professional seeking new opportunities".
+"Question about the support team" beats "Experienced professional seeking new opportunities".
 
 Then make sure the email delivers what the subject promised: one line about their team, one line of proof, one easy question.
 

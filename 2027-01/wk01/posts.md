@@ -467,7 +467,7 @@ ClickUp had an opening for a Sales Development Manager. Phil, who built Day60, s
 
 The plan wasn't magic. It showed the people who decide what his first 90 days would look like.
 
-You don't need 13 pages. Three lines about their team will do: one thing they're working on, one line of proof, one easy question.
+You don't need 13 pages. You do need the homework. Then write three lines about their team: one thing they're working on, one line of proof, one easy question.
 
 Today: pick one job you want and write down one problem that team is probably trying to solve.
 
@@ -491,7 +491,7 @@ ClickUp had an opening for a Sales Development Manager. Phil, who built Day60, s
 
 The plan wasn't magic. It showed the people who decide what his first 90 days would look like.
 
-You don't need 13 pages. Three lines about their team will do: one thing they're working on, one line of proof, one easy question.
+You don't need 13 pages. You do need the homework. Then write three lines about their team: one thing they're working on, one line of proof, one easy question.
 
 Share this with someone who's looking.
 
@@ -845,7 +845,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 #jobsearch #careeradvice #hiring
 ```
 
-### LI-sdr · Fri Jan 8 · 8:37 AM · APPROVED (Philip, Dec 23, via HQ) · BORROW MY OLD JOB
+### LI-sdr · Fri Jan 8 · 8:37 AM · APPROVED (Philip, Dec 23, via HQ) · MY OLD JOB
 - Founder story. Facts from founder.ts (Outreach) and confirmed by Philip (Dec 23, via HQ). In Buffer: post `6b1ee72f576400542894b6a4`, where it replaced LI-lastcall-phil's text.
 
 ```
