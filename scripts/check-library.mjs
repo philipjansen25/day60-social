@@ -180,7 +180,8 @@ function checkSizes(p) {
   }
   return out;
 }
-const QUICK = /\b45[ -]min|minutes? a day|\b(ten|five|fifteen|\d+)-minute (job|task|habit|routine)|\bin (just )?(\d+ )?(seconds|minutes)\b|effortless|in no time|saves? you (the most |so much )?time|skip the digging|for an hour\b|first hour/i;
+const QUICK = /\b45[ -]min|minutes? a day|\b(ten|five|fifteen|\d+)-minute (job|task|habit|routine)|\bin (just )?(\d+ )?(seconds|minutes)\b|effortless|quick fix|shortcut|in no time|skip the digging|for an hour\b|first hour/i;
+// "saves you time" is fine when it's true (Philip, Dec 24, via HQ)
 // "one click" may say how the button works (HQ, Dec 24); new copy doesn't lean on it
 const NATIVE_UNTIL = '2026-11-28'; // posts through this date were scheduled natively (Philip, Nov 11 to 16) and stay as they are
 
