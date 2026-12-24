@@ -77,6 +77,7 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 
 ### Run log (newest first; full detail in git log and `reddit/days/`)
 
+- Dec 24, 6:15 AM: Reddit, 3 replies, 12 skipped; all 3 of Dec 23's replies marked posted; fetch returned an 8 KB page with no thread text; Operating Core read; no open change requests; no failed Buffer posts; card v54.
 - Dec 23, about 22:45Z: HQ scheduled all 7 posts from the Dec 23 SCHEDULE; read back, all match, IDs recorded. Buffer 10/10/10. LI-stopdate and LI-fouremails approved as written; HQ loads them after the Dec 25 and Dec 27 posts go out.
 - Dec 23, 4:17 PM: Wednesday top-up. Buffer 10/7/6 (LinkedIn/Facebook/Instagram), no failed posts, no open change requests, H newsroom nothing new (newest Nov 16). SCHEDULE to HQ: 7 approved (Facebook Dec 29 to 31, Instagram Dec 28 to 31), which takes Facebook and Instagram to 10 each and through Dec 31. Two pipeline drafts to HQ: LI-stopdate (Dec 30) and LI-fouremails (Jan 3, humor); they load as the Dec 25 and Dec 27 posts go out. No Friday run needed.
 - Dec 23, about 18:10Z: HQ scheduled LI-newlist (Buffer 6b2c0db028a704705db9da8d, Sun Jan 10, 11:38 AM); read back, text and time match, ID recorded. LinkedIn 10 of 10; the next slot opens when the Dec 25 post goes out.
