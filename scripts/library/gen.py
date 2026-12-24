@@ -609,6 +609,7 @@ from batch_dec20 import specs as _bd20, LATER as _D20_LATER; SPECS += _bd20(entr
 from batch_dec21 import specs as _bd21, LATER as _D21_LATER; SPECS += _bd21(entry, _one)  # noqa: E402  Duet January picks (Dec 21)
 from batch_dec23 import specs as _bd23, LATER as _D23_LATER; SPECS += _bd23(entry, _one)  # noqa: E402  LI-sdr founder story (Dec 23)
 from batch_dec23b import specs as _bd23b, LATER as _D23B_LATER; SPECS += _bd23b(entry, _one)  # noqa: E402  Wed Dec 23 top-up: pipeline drafts for Dec 30 and Jan 3
+from batch_jan import specs as _bjan, LATER as _JAN_LATER; SPECS += _bjan(entry, _one)  # noqa: E402  January drafts, written early (Dec 24)
 from notes import NOTES  # noqa: E402
 _missing = [e["id"] for e in SPECS if e["id"] not in NOTES]
 assert not _missing, _missing
@@ -618,7 +619,7 @@ for e in SPECS:
 # HQ, Nov 27: the Dec 7 to Jan 3 batch is approved in one pass, except three "I tried it" posts held
 # until Philip says he did them (HQ puts them to him on Monday's list).
 from batch_w50lanes import NOTES_L as _w50l  # noqa: E402
-_LATER_DRAFTS = set(_w50l) | {"2026-w50-IG-thennow", "2026-w51-LI-thennow"} | _D2_LATER | _D6_LATER | _D8_LATER | _D9_LATER | _D11_LATER | _D13_LATER | _D15_LATER | _D16_LATER | _D20_LATER | _D21_LATER | _D23_LATER | _D23B_LATER  # Dec 1 drafts: HQ approves those separately
+_LATER_DRAFTS = set(_w50l) | {"2026-w50-IG-thennow", "2026-w51-LI-thennow"} | _D2_LATER | _D6_LATER | _D8_LATER | _D9_LATER | _D11_LATER | _D13_LATER | _D15_LATER | _D16_LATER | _D20_LATER | _D21_LATER | _D23_LATER | _D23B_LATER | _JAN_LATER  # Dec 1 drafts: HQ approves those separately
 _HELD_NOV27 = {"2026-w50-LI-checker", "2026-w51-LI-fourpeople", "2026-w53-LI-extension"}
 for e in SPECS:
     if e["id"] in _LATER_DRAFTS:  # drafted after the Nov 27 one-pass approval; HQ approves these separately
@@ -679,6 +680,8 @@ from batch_dec23b import record as _dec23b_ids  # noqa: E402  Buffer IDs for the
 _dec23b_ids(SPECS)
 from batch_dec24 import record as _dec24_time  # noqa: E402  no time claims (Philip, Dec 24, via HQ)
 _dec24_time(SPECS)
+from batch_jan import record as _jan_move  # noqa: E402  IG-resume-r2 to Jan 16 (Social, Dec 24)
+_jan_move(SPECS)
 
 # Philip via HQ, Dec 2: every LinkedIn post tags every company it names (linkedin-company-ids.md).
 from tags import annotate as _annotate  # noqa: E402

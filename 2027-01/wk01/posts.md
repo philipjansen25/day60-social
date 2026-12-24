@@ -37,7 +37,8 @@ Today: open one job you saved on LinkedIn and press the button.
 #day60 #jobsearch #jobsearchtips #careertips #networking
 ```
 
-### IG-resume-r2 · Fri Jan 22 · 9:32 AM (moved from Thu Jan 7, Dec 13: no repeats within 60 days) · APPROVED (HQ fix Nov 23, #967 email step; approved by HQ Nov 23) · ONE RESUME, TAILORED TO ONE JOB
+### IG-resume-r2 · Sat Jan 16 · 9:32 AM (moved from Thu Jan 7, Dec 13: no repeats within 60 days) · APPROVED (HQ fix Nov 23, #967 email step; approved by HQ Nov 23) · ONE RESUME, TAILORED TO ONE JOB
+- **Moved Dec 24:** from Fri Jan 22 to Sat Jan 16, so two lime covers don't sit two days apart in the grid.
 - **Changed Dec 24:** five slides, renumbered 2 / 5 to 5 / 5: `2026-11/wk47/p02_resume_builder_2_of5_safe.png` to `_5_of5_safe.png` (`2026-11/wk47/build_resume5.py`). Slide 1 is the same file; slide 6 is dropped and the caption carries it. This replaces the slide list below.
 - **Recycled (HQ, Nov 22):** a new copy of `2026-w47-IG-resume` (One resume, tailored to one job, 2026-11/wk47), which was cropped to a square when it was scheduled in the Instagram app. Library id: `2026-w47-IG-resume-r2`. The caption is lightly refreshed so it isn't a word-for-word repeat.
 - **HQ fix Nov 23 (night), #967 email step:** the builder asks for an email before the Word file and doesn't store the resume. Caption line and slide 6 changed (slide 6 is now `2026-11/wk47/p02_resume_builder_6_v3.png`: "Read every line. Add your email, get a Word file." / "Free. No account. Your resume isn't stored."). Approved by HQ (Nov 23, night) as written; it goes into Buffer with the run that reaches Jan 7.

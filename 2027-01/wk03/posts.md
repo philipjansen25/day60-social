@@ -121,3 +121,311 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2027
 
 #jobsearch #careeradvice #networking
 ```
+
+---
+
+## Instagram and Facebook drafts (Social, Dec 24)
+
+Written early (Philip, Dec 24, via HQ); the post dates stay as they are. Art: `2027-01/wk02/build_jan.py`. Facebook reuses Instagram's cards, never on the same day.
+
+### FB-yourself · Sun Jan 17 · 8:11 PM · DRAFT (Social, Dec 24) · THREE SENTENCES ABOUT YOURSELF
+- Status: draft for HQ.
+- Image: `2027-01/wk02/p03_about_yourself_ink.png`
+- Alt text: Tell me about yourself, in three sentences: what you do now, one thing you fixed, why this job.
+- Link: https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w03-FB-yourself
+
+```
+If someone you love has an interview this week, ask them this tonight: "So, tell me about yourself."
+
+It's often the first question, and it's easy to answer for too long. Three sentences are enough:
+What you do now, or did last.
+One thing you fixed, and what changed.
+Why this job, at this company.
+
+Then stop talking. The next question will come.
+
+Being the person who listens to the first try is real help. The second try is always better.
+
+Share this with someone who has an interview coming up.
+
+Today: ask one person, and listen.
+Day60 is free to try.
+https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w03-FB-yourself
+
+#jobsearch #day60 #interviewtips
+```
+
+### IG-oneask · Sun Jan 17 · 4:44 PM · DRAFT (Social, Dec 24) · MAKE ONE CLEAR ASK
+- Status: draft for HQ.
+- Image: `2027-01/wk02/p04_one_ask_pink.png`
+- Alt text: When a friend says let me know if I can help, make one clear ask: do you know anyone who works on this team?
+- Link: the bio link stays /try. No link in the caption.
+
+```
+"Let me know if I can help."
+
+People mean it. Then they never hear what would help, so nothing happens.
+
+Give them one clear ask:
+"Do you know anyone who works on the support team at this company?"
+"Could you read this note and tell me what's unclear?"
+"Would you introduce me to your old manager?"
+
+One ask, one person, easy to say yes or no to. "Keep an eye out for me" isn't one of those.
+
+Today: find the last person who offered, and send them one ask.
+
+Day60 finds the 4 people closest to the hire, so you know which names to ask about. Free to try, link in bio.
+
+#day60 #jobsearch #networking #careeradvice #jobsearchtips
+```
+
+### FB-oneask · Mon Jan 18 · 8:52 AM · DRAFT (Social, Dec 24) · MAKE ONE CLEAR ASK
+- Status: draft for HQ.
+- Image: `2027-01/wk02/p04_one_ask_pink.png`
+- Alt text: When a friend says let me know if I can help, make one clear ask: do you know anyone who works on this team?
+- Link: https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w03-FB-oneask
+
+```
+Has someone told you they're looking for work, and you said "Let me know if I can help"?
+
+You meant it. They may not know what to ask for. So offer one thing:
+
+"Send me the job you want most. I'll check if I know anyone there."
+"Send me your note. I'll tell you what's unclear."
+"I'll introduce you to my old manager this week."
+
+And if you're the one looking, turn it around: one person, one clear ask, easy to answer.
+
+Share this with a friend who keeps offering to help.
+
+Today: make one offer, or one ask.
+Day60 is free to try.
+https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w03-FB-oneask
+
+#jobsearch #day60 #networking
+```
+
+### IG-outloud · Mon Jan 18 · 7:07 PM · DRAFT (Social, Dec 24) · SAY IT OUT LOUD FIRST
+- Status: draft for HQ.
+- Image: `2027-01/wk02/p05_out_loud_mint.png`
+- Alt text: Say it out loud first. An answer that reads well can still trip you up. Practice your first answer twice.
+- Link: the bio link stays /try. No link in the caption.
+
+```
+You know the answer. You've written it down. Then you say it in the interview and it comes out sideways.
+
+Reading and speaking are different skills, so practice the one you'll use:
+1. Pick the question you dread.
+2. Say your answer out loud, to a wall or a friend.
+3. Notice where you stumble. That sentence is too long. Cut it.
+4. Say it again.
+
+You're not learning a script. You're finding the parts that don't sound like you.
+
+Today: one question, out loud, twice.
+
+Day60 does the same for your messages: Tick checks every draft, you make it yours. Free to try, link in bio.
+
+#day60 #jobsearch #interviewtips #interviewprep #careertips
+```
+
+### FB-outloud · Tue Jan 19 · 9:34 PM · DRAFT (Social, Dec 24) · SAY IT OUT LOUD FIRST
+- Status: draft for HQ.
+- Image: `2027-01/wk02/p05_out_loud_mint.png`
+- Alt text: Say it out loud first. An answer that reads well can still trip you up. Practice your first answer twice.
+- Link: https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w03-FB-outloud
+
+```
+The first time you say an answer out loud shouldn't be in the interview.
+
+If you or someone you know has one coming up, try this at the kitchen table. Pick the question you dread. Answer it out loud. Where you stumble, the sentence is too long. Cut it and say it again.
+
+The same trick works on a message. If you wouldn't say it to someone's face, don't send it.
+
+Share this with someone who has an interview coming up.
+
+Today: one hard question, out loud, twice.
+Day60 is free to try.
+https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w03-FB-outloud
+
+#jobsearch #day60 #interviewtips
+```
+
+### IG-onfile · Tue Jan 19 · 8:13 AM · DRAFT (Social, Dec 24) · YOUR RESUME IS ON FILE
+- Status: draft for HQ. Humor.
+- Image: `2027-01/wk02/p06_on_file_cobalt.png`
+- Alt text: We'll keep your resume on file. It has never been opened. Write back in a month with something new.
+- Link: the bio link stays /try. No link in the caption.
+
+```
+"We'll keep your resume on file."
+
+The file is well. It has a drawer, a view of the parking lot and no visitors.
+
+Don't wait on the drawer. If you liked the company, write back to a person:
+1. Wait about a month.
+2. Look for one new thing: a new posting, a new team, news they shared.
+3. Send three lines to the hiring manager. What you saw, one line of proof, one easy question.
+
+A no for one job isn't a no from the company.
+
+Today: put one company you liked on your calendar for next month.
+
+Day60 finds the 4 people closest to the hire for the next job there. Free to try, link in bio.
+
+#day60 #jobsearch #careertips #jobsearchtips #jobhunt
+```
+
+### FB-onfile · Wed Jan 20 · 6:56 PM · DRAFT (Social, Dec 24) · YOUR RESUME IS ON FILE
+- Status: draft for HQ. Humor.
+- Image: `2027-01/wk02/p06_on_file_cobalt.png`
+- Alt text: We'll keep your resume on file. It has never been opened. Write back in a month with something new.
+- Link: https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w03-FB-onfile
+
+```
+"We'll keep your resume on file."
+
+It's a lovely file. Nobody has ever met it.
+
+If you or someone you know got that email from a company you really liked, the story isn't over. Wait about a month. Look for something new there: a new posting, a new team, a bit of news. Then write three lines to the hiring manager, not to the file.
+
+They said no to one application. They didn't say no to you.
+
+Share this with someone who's in a drawer somewhere.
+
+Today: pick one company worth a second try.
+Day60 is free to try.
+https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w03-FB-onfile
+
+#jobsearch #day60 #careeradvice
+```
+
+### FB-four-r2 · Thu Jan 21 · 8:39 AM · DRAFT (Social, Dec 24) · FOUR PEOPLE WHO DECIDE
+- Status: draft for HQ.
+- Image: `2026-11/wk47/p01_four_people_1_ink_safe.png`
+- Alt text: Every job has 4 people who decide if you get it. An application reaches one of them. Maybe.
+- Link: https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w03-FB-four-r2
+
+```
+An application usually reaches one person. The decision often involves four.
+
+If someone you care about keeps applying and hearing nothing, these are the other names to look for:
+The hiring manager, who feels the empty seat.
+Their boss, who approved the role.
+Someone on the team, who knows what the job really needs.
+The recruiter, who runs the process.
+
+A short note to the hiring manager is the place to start: one thing about their team, one line of proof, one clear question.
+
+Share this with someone who's looking.
+
+Today: find the name of one hiring manager.
+Day60 finds all four for one job. It's free to try.
+https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w03-FB-four-r2
+
+#jobsearch #day60 #careeradvice
+```
+
+### IG-nonumbers · Fri Jan 22 · 9:32 AM · DRAFT (Social, Dec 24) · PROOF WITHOUT ANY NUMBERS
+- Status: draft for HQ.
+- Image: `2027-01/wk02/p07_no_numbers_ink.png`
+- Alt text: No numbers? Use before and after: what it was like when you started, and when you left.
+- Link: the bio link stays /try. No link in the caption.
+
+```
+"Add numbers to your resume." Fine. What if you never had any?
+
+Use before and after.
+
+Before: how things were when you started.
+After: how things were when you left.
+
+"New hires learned by watching. I wrote the training guide the team still uses." No number, and it's still proof. (Illustrative example.)
+
+A few places to look:
+What did people stop complaining about?
+What do they still do your way?
+What did someone thank you for?
+
+Only write what's true, and what you could talk about in an interview.
+
+Today: write one before and one after. Then use it in your next note. Day60 is free to try, link in bio.
+
+#day60 #jobsearch #resumetips #careertips #jobsearchtips
+```
+
+### FB-email-r2 · Fri Jan 22 · 8:27 PM · DRAFT (Social, Dec 24) · EMAIL THE PERSON: WHICH ONE?
+- Status: draft for HQ.
+- Image: `2026-11/wk49/p01_which_person_1_ink.png`
+- Alt text: Email the person, but which one? Every job has 4 people who decide if you get it, and what to say to each.
+- Link: https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w03-FB-email-r2
+
+```
+"Just email someone at the company" is good advice with a piece missing. Which someone?
+
+Start with these, and say something different to each:
+The hiring manager: one problem their team has, and one easy question.
+Their boss: why their team's goal is one you'd want to work on.
+Someone on the team: one real question about the work.
+The recruiter: that you applied, and why.
+
+Never the same note to all four. They sit near each other.
+
+Share this with someone who's about to press Apply again.
+
+Today: pick one of the four and write to them.
+Day60 is free to try.
+https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w03-FB-email-r2
+
+#jobsearch #day60 #careeradvice
+```
+
+### IG-newname · Sat Jan 23 · 11:47 AM · DRAFT (Social, Dec 24) · YOUR OLD JOB, THEIR WORDS
+- Status: draft for HQ.
+- Image: `2027-01/wk02/p08_new_name_pink.png`
+- Alt text: Your old job has a new name here. Illustrative example: trained the new hires becomes onboarding.
+- Link: the bio link stays /try. No link in the caption.
+
+```
+Changing careers? You may already do the work. It just has a different name over there.
+
+How to find it:
+1. Open three postings for the job you want.
+2. Underline the words that show up in all three.
+3. Next to each one, write where you've done that.
+
+"Trained the new hires" becomes "onboarding." "Kept the regulars happy" becomes "account management," if that's truly what you did. (Illustrative examples.)
+
+Where you find a match, use their word. Where you don't, leave it off. That's a skill to learn, not a line to stretch.
+
+Today: three postings, one list of shared words.
+
+Then send one short note about it. Day60 is free to try, link in bio.
+
+#day60 #careerchange #jobsearch #resumetips #jobsearchtips
+```
+
+### FB-nonumbers · Sat Jan 23 · 10:14 AM · DRAFT (Social, Dec 24) · PROOF WITHOUT ANY NUMBERS
+- Status: draft for HQ.
+- Image: `2027-01/wk02/p07_no_numbers_ink.png`
+- Alt text: No numbers? Use before and after: what it was like when you started, and when you left.
+- Link: https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w03-FB-nonumbers
+
+```
+Lots of good people think they have nothing to put on a resume, because nobody ever gave them a number.
+
+If that's you, or someone you know, ask two questions. What was it like when you started? What was it like when you left?
+
+"New hires learned by watching. I wrote the training guide the team still uses." That's proof, and there isn't a number in it. (Illustrative example.)
+
+Sometimes a friend remembers it better than you do. Ask one.
+
+Share this with someone who says "I just did my job."
+
+Today: write one before and one after.
+Day60 is free to try.
+https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w03-FB-nonumbers
+
+#jobsearch #day60 #resumetips
+```

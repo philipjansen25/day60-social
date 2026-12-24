@@ -1075,6 +1075,60 @@
    "checked": "2026-12-09",
    "grid": true
   },
+  "2027-01/wk02/p01_problem_list_coral.png": {
+   "sha256": "2bebfb80840015da67df324d8d0471ff4d3a3dd34c371c158da8ced0fb73271c",
+   "scale": 0.862,
+   "checked": "2026-12-24",
+   "grid": true
+  },
+  "2027-01/wk02/p02_entry_level_cobalt.png": {
+   "sha256": "bce71edc6a7bf400be8d1bcab4db77251768adb7b8ca62ba3e25ddb8c68eb794",
+   "scale": 0.862,
+   "checked": "2026-12-24",
+   "grid": true
+  },
+  "2027-01/wk02/p03_about_yourself_ink.png": {
+   "sha256": "b5463931087dc0d3359513fbb8321257a2a912f0bca7136f6672305aba9e2925",
+   "scale": 0.862,
+   "checked": "2026-12-24",
+   "grid": true
+  },
+  "2027-01/wk02/p04_one_ask_pink.png": {
+   "sha256": "e10cedb5943591d1786b1a141fb87ac14a11c2e128c01b2778c9d71586d8e819",
+   "scale": 0.862,
+   "checked": "2026-12-24",
+   "grid": true
+  },
+  "2027-01/wk02/p05_out_loud_mint.png": {
+   "sha256": "b63f48ef3969180fedb2b78512d6f2bb74aec0042767587db8b85cd41c75ea82",
+   "scale": 0.862,
+   "checked": "2026-12-24",
+   "grid": true
+  },
+  "2027-01/wk02/p06_on_file_cobalt.png": {
+   "sha256": "cc07e0fe1467180f1b42c92521abe9542839c0923c68592e34d4878a87767720",
+   "scale": 0.862,
+   "checked": "2026-12-24",
+   "grid": true
+  },
+  "2027-01/wk02/p07_no_numbers_ink.png": {
+   "sha256": "3edc89da028605938070d8399e28ad8df8f43e595edc0d9120fcd4a825e8c196",
+   "scale": 0.862,
+   "checked": "2026-12-24",
+   "grid": true
+  },
+  "2027-01/wk02/p08_new_name_pink.png": {
+   "sha256": "95475874d1ca27d97c9b9196b48cef963f22dae14322280a1c23bc5a5445f90e",
+   "scale": 0.862,
+   "checked": "2026-12-24",
+   "grid": true
+  },
+  "2027-01/wk02/p09_three_piles_cobalt.png": {
+   "sha256": "11f6b5c7b0ba0bffbe1a0aeb4bc0cfc10d56745ff0e0df6ede1d96a780d983da",
+   "scale": 0.862,
+   "checked": "2026-12-24",
+   "grid": true
+  },
   "product-hunt/ig_launch_day_safe.png": {
    "sha256": "312dfd267f97ccc7f60fe36a9d02d63d28bddde4351fab8e97df8b1e9348cbe6",
    "scale": 0.88,

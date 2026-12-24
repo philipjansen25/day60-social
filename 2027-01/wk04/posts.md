@@ -97,3 +97,81 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 
 #jobsearch #networking #careeradvice
 ```
+
+---
+
+## Instagram and Facebook drafts (Social, Dec 24)
+
+Written early (Philip, Dec 24, via HQ); the post dates stay as they are. Art: `2027-01/wk02/build_jan.py`. Facebook reuses Instagram's cards, never on the same day.
+
+### IG-piles · Sun Jan 24 · 5:52 PM · DRAFT (Social, Dec 24) · SORT YOUR JOBS INTO PILES
+- Status: draft for HQ.
+- Image: `2027-01/wk02/p09_three_piles_cobalt.png`
+- Alt text: Sort your jobs into three piles: write this week, wait for a reply, let go. The third pile makes room.
+- Link: the bio link stays /try. No link in the caption.
+
+```
+Sunday sort. Put every job you're chasing into one of three piles.
+
+Write this week: you want it, and you haven't written to a person yet.
+Wait: you've written, and the follow-up date is set.
+Let go: you wouldn't say yes, or you've followed up and it's quiet.
+
+The third pile is the hard one. It's also the one that gives you room to do the first pile properly.
+
+Then take one job from the first pile and start there on Monday.
+
+Today: move one job to "let go." You're allowed.
+
+Up to 3 new jobs a day, 4 people for each, and Day60 tells you when a follow-up is due. Free to try, link in bio.
+
+#day60 #jobsearch #jobsearchtips #careertips #sundayreset
+```
+
+### FB-newname · Sun Jan 24 · 7:43 PM · DRAFT (Social, Dec 24) · YOUR OLD JOB, THEIR WORDS
+- Status: draft for HQ.
+- Image: `2027-01/wk02/p08_new_name_pink.png`
+- Alt text: Your old job has a new name here. Illustrative example: trained the new hires becomes onboarding.
+- Link: https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w04-FB-newname
+
+```
+For anyone changing careers: some of your work already has a name in the new field. You may not know it yet.
+
+Open three postings for the job you want. Underline the words that show up in all three. Then write down where you've done each one.
+
+If you trained the new hires, that's "onboarding." If you never did something on the list, leave it off. (Illustrative example.)
+
+It helps to do this with someone who knows your work. They'll see matches you miss.
+
+Share this with someone who's starting over in a new field.
+
+Today: three postings, one list of shared words.
+Day60 is free to try.
+https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w04-FB-newname
+
+#careerchange #day60 #jobsearch
+```
+
+### FB-piles · Mon Jan 25 · 9:26 AM · DRAFT (Social, Dec 24) · SORT YOUR JOBS INTO PILES
+- Status: draft for HQ.
+- Image: `2027-01/wk02/p09_three_piles_cobalt.png`
+- Alt text: Sort your jobs into three piles: write this week, wait for a reply, let go. The third pile makes room.
+- Link: https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w04-FB-piles
+
+```
+If the job search feels like forty open tabs, sort it into three piles.
+
+Write this week. Jobs you want, where you haven't written to a person yet.
+Wait. You've written, and you know when you'll follow up.
+Let go. You wouldn't take it, or you've followed up and it's gone quiet.
+
+Letting go isn't giving up. It makes room for the ones you want.
+
+Share this with someone who has too many tabs open.
+
+Today: choose one job from the first pile and start there.
+Day60 is free to try.
+https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w04-FB-piles
+
+#jobsearch #day60 #careeradvice
+```

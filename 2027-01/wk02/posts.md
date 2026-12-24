@@ -162,3 +162,126 @@ Day60 is free to try on one job, no card.
 
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=launch-post
 ```
+
+---
+
+## Instagram and Facebook drafts (Social, Dec 24)
+
+Written early (Philip, Dec 24, via HQ); the post dates stay as they are. Art: `2027-01/wk02/build_jan.py`. Facebook reuses Instagram's cards, never on the same day.
+
+### IG-problems · Tue Jan 12 · 6:42 PM · DRAFT (Social, Dec 24) · A POSTING LISTS THE TEAM'S PROBLEMS
+- Status: draft for HQ.
+- Image: `2027-01/wk02/p01_problem_list_coral.png`
+- Alt text: A posting is a list of problems. Look at the first three duties, pick one, and write about that.
+- Link: the bio link stays /try. No link in the caption.
+
+```
+A job posting is a list of problems. Somebody wrote it because work isn't getting done.
+
+Here's how to read one:
+1. Look at the first three duties. They're usually first for a reason.
+2. For each one, ask what goes wrong when nobody is doing it.
+3. Pick the one you've dealt with before.
+
+That's what your note is about. "You're hiring for renewals. Is the harder part the timing or the pricing talk?" is a question a manager can answer. (Illustrative example.)
+
+Today: open one posting and circle the duty you know best.
+
+Day60 drafts a first note to each of the 4 people closest to the hire. You make it yours and send it. Free to try, link in bio.
+
+#day60 #jobsearch #jobsearchtips #careertips #coverletter
+```
+
+### FB-problems · Thu Jan 14 · 7:18 PM · DRAFT (Social, Dec 24) · A POSTING LISTS THE TEAM'S PROBLEMS
+- Status: draft for HQ.
+- Image: `2027-01/wk02/p01_problem_list_coral.png`
+- Alt text: A posting is a list of problems. Look at the first three duties, pick one, and write about that.
+- Link: https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w02-FB-problems
+
+```
+Before you write to anyone about a job, read the posting once more, slowly.
+
+It's a list of problems. The first three duties are usually the ones that hurt most right now. Pick the one you've handled before, and ask the hiring manager about it.
+
+For example: "You're hiring for renewals. Is the harder part the timing or the pricing talk?" (Illustrative example.)
+
+It shows you read the posting, and it's a question about their work, not about you.
+
+Share this with someone who has a posting open in another tab.
+
+Today: find the one duty you know best.
+Day60 is free to try.
+https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w02-FB-problems
+
+#jobsearch #day60 #careeradvice
+```
+
+### IG-entrylevel · Thu Jan 14 · 7:37 AM · DRAFT (Social, Dec 24) · ENTRY LEVEL, 5 YEARS REQUIRED
+- Status: draft for HQ. Humor.
+- Image: `2027-01/wk02/p02_entry_level_cobalt.png`
+- Alt text: Entry level. 5 years required. Can you do the first three duties? Write to the manager.
+- Link: the bio link stays /try. No link in the caption.
+
+```
+Entry level. Five years required. Must have started in middle school.
+
+Postings are often written as wish lists. The person doing the hiring has a shorter one: can you do the work, and will you show up for it?
+
+So check the first three duties, not the years:
+1. Can you do them now?
+2. Can you show one time you did something close?
+3. Can you say both in three lines?
+
+If yes, write to the hiring manager. If no, save your evening for a job where it is.
+
+Free to try, link in bio: paste a job link and Day60 finds the 4 people closest to the hire.
+
+#day60 #jobsearch #entrylevel #firstjob #jobsearchtips
+```
+
+### FB-entrylevel · Sat Jan 16 · 9:33 AM · DRAFT (Social, Dec 24) · ENTRY LEVEL, 5 YEARS REQUIRED
+- Status: draft for HQ. Humor.
+- Image: `2027-01/wk02/p02_entry_level_cobalt.png`
+- Alt text: Entry level. 5 years required. Can you do the first three duties? Write to the manager.
+- Link: https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w02-FB-entrylevel
+
+```
+Entry level. Five years required. We've all read that posting.
+
+If someone you know is looking for a first job, tell them the years are often a wish, and the first three duties are the job.
+
+Can they do those three? Can they point to one time they did something close, at school, at work or as a volunteer? Then it's worth a short note to the hiring manager.
+
+Share this with a new graduate who just closed a tab.
+
+Today: help them pick one posting and check three duties.
+Day60 is free to try.
+https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w02-FB-entrylevel
+
+#jobsearch #day60 #firstjob
+```
+
+### IG-yourself · Fri Jan 15 · 12:26 PM · DRAFT (Social, Dec 24) · THREE SENTENCES ABOUT YOURSELF
+- Status: draft for HQ.
+- Image: `2027-01/wk02/p03_about_yourself_ink.png`
+- Alt text: Tell me about yourself, in three sentences: what you do now, one thing you fixed, why this job.
+- Link: the bio link stays /try. No link in the caption.
+
+```
+"Tell me about yourself" isn't a request for your life story.
+
+Three sentences cover it:
+1. What you do now, or did last.
+2. One thing you fixed, with what changed.
+3. Why this job, at this company.
+
+An illustrative example: "I run support for a small software team. Last year our reply queue was two days long, and I got it under one. You're building a support team from scratch, and that's the part I like."
+
+Then stop, and let them ask.
+
+Save this for your next interview.
+
+Today: write your three sentences. Need the interview first? Day60 drafts notes to the 4 people closest to the hire. Free to try, link in bio.
+
+#day60 #jobsearch #interviewtips #careertips #interviewprep
+```
