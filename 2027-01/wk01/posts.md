@@ -327,6 +327,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3ada
 All four name the launch date. HQ confirmed Mon Jan 11 (Dec 2, Philip's pick), so they go into Buffer in the normal top-ups as the cap allows.
 
 ### IG-instead · Mon Jan 4 · 6:47 PM · APPROVED (HQ, Dec 2) · INSTEAD OF / WRITE
+- **Changed Dec 24 (HQ, format test):** now a 5-slide carousel, `p09_six_lines_1.png` to `_5.png` (`2027-01/wk01/build_carousels.py`). Caption unchanged. This replaces the single image below.
 - Status: DRAFT for HQ (Social, Dec 2). Notes say "instead-of" (HQ compares its saves and shares).
 - Image: `2027-01/wk01/p06_insteadof_ink.png` from Dec 15 (1080x1350, safe-area check passed at render). Grid: Jan 1 pink, Jan 2 lime, Jan 3 mint, Jan 4 ink, Jan 5 cobalt (HQ approved the grid fix, Dec 15; it was `p06_insteadof_cobalt.png`, which FB-instead keeps).
 - Alt text: Instead of / Write: six weak lines struck out, each with what to write instead. Save this for your next note.
@@ -873,4 +874,22 @@ Day60 is free to try.
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2027-w01-li-sdr&utm_content=li-0108-sdr
 
 #jobsearch #careeradvice #networking
+```
+
+---
+
+## Format test (HQ, Dec 24)
+
+### IG-howreel · Fri Jan 8 · 10:04 PM · APPROVED (HQ, Dec 24) · HOW IT WORKS, AS A REEL, AGAIN
+- Reel: `2026-11/wk46/p13_how_it_works_reel.mp4` (18 s, silent). First ran Nov 9.
+- Link: the bio link stays /try.
+
+```
+Paste a job link. Meet the 4 people who decide.
+
+Here's one job, start to finish (an invented company, as an example). Day60 finds the four people closest to the hire: the hiring manager, their boss, an internal champion and the recruiter. It drafts a short note to each, and Tick checks every draft against the rules before you see it. You edit it. You send it.
+
+Free to try, link in bio.
+
+#day60 #jobsearch #jobsearchtips #careertips #jobhunting
 ```

@@ -128,7 +128,8 @@ Up to 3 new jobs a day, 4 people for each, and Day60 tells you when a follow-up 
 #day60 #jobsearch #jobsearchtips #careertips #sundayreset
 ```
 
-### FB-newname · Sun Jan 24 · 8:29 AM · APPROVED (HQ, Dec 24) · YOUR OLD JOB, THEIR WORDS
+### FB-newname · Sat Jan 9 · 10:32 PM · APPROVED (HQ, Dec 24) · YOUR OLD JOB, THEIR WORDS
+- Moved from Sun Jan 24 (HQ, Dec 24).
 - Status: approved (HQ, Dec 24).
 - Image: `2027-01/wk02/p08_new_name_pink.png`
 - Alt text: Your old job has a new name here. Illustrative example: trained the new hires becomes onboarding.
@@ -152,7 +153,8 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027
 #careerchange #day60 #jobsearch
 ```
 
-### FB-piles · Mon Jan 25 · 9:23 PM · APPROVED (HQ, Dec 24) · SORT YOUR JOBS INTO PILES
+### FB-piles · Fri Jan 8 · 8:12 AM · APPROVED (HQ, Dec 24) · SORT YOUR JOBS INTO PILES
+- Moved from Mon Jan 25 (HQ, Dec 24).
 - Status: approved (HQ, Dec 24).
 - Image: `2027-01/wk02/p09_three_piles_cobalt.png`
 - Alt text: Sort your jobs into three piles: write this week, wait for a reply, let go. The third pile makes room.

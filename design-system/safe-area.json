@@ -1069,6 +1069,60 @@
    "checked": "2026-12-15",
    "grid": true
   },
+  "2027-01/wk01/p08_one_job_2.png": {
+   "sha256": "16cad345b3a76462bef276af7c22a3a5898f1d9dcc5e2f86f90d5ad829d51276",
+   "scale": 0.871,
+   "checked": "2026-12-24",
+   "grid": true
+  },
+  "2027-01/wk01/p08_one_job_3.png": {
+   "sha256": "69b6684986109e31cba595e55d6e697baac92ea2186f40e54bafba126bb1518e",
+   "scale": 0.871,
+   "checked": "2026-12-24",
+   "grid": true
+  },
+  "2027-01/wk01/p08_one_job_4.png": {
+   "sha256": "fb274ed87ecfb4696c2795d619eb7470d0346112bf85f7f96f44ffda44fbc167",
+   "scale": 0.871,
+   "checked": "2026-12-24",
+   "grid": true
+  },
+  "2027-01/wk01/p08_one_job_5.png": {
+   "sha256": "f2138b57e865fbb3e5200ad3e2ff8891b2a7bdb7865de1dccbad85ec246c44a2",
+   "scale": 0.871,
+   "checked": "2026-12-24",
+   "grid": true
+  },
+  "2027-01/wk01/p09_six_lines_1.png": {
+   "sha256": "31a00a6e0a0dc240fc122a0436bbaddee6a4e83cba82f908af9b6dfd340c9ec3",
+   "scale": 0.862,
+   "checked": "2026-12-24",
+   "grid": true
+  },
+  "2027-01/wk01/p09_six_lines_2.png": {
+   "sha256": "020ee83d6902cf00c9eee28a80d3bc85ebcc7423219ad999818b0fb91f3d1d63",
+   "scale": 0.871,
+   "checked": "2026-12-24",
+   "grid": true
+  },
+  "2027-01/wk01/p09_six_lines_3.png": {
+   "sha256": "65b4c8be2795995bdc219aeaff3faff6e29e281ed7eb59303e166a8c5a1bd057",
+   "scale": 0.871,
+   "checked": "2026-12-24",
+   "grid": true
+  },
+  "2027-01/wk01/p09_six_lines_4.png": {
+   "sha256": "c483a5f42c42ea04aab838c53fee84acff6211700c55257cf351886b2745c410",
+   "scale": 0.871,
+   "checked": "2026-12-24",
+   "grid": true
+  },
+  "2027-01/wk01/p09_six_lines_5.png": {
+   "sha256": "04633915739b26a3f0f1fc7c77ead412acd328ed4b034a8c25ddfcf3dced6a63",
+   "scale": 0.871,
+   "checked": "2026-12-24",
+   "grid": true
+  },
   "2027-01/wk01/t04_variant_plan_cobalt.png": {
    "sha256": "c59aec726259557313de6afb302476e07a8ca82eb3640a3282686c29521bde75",
    "scale": 0.938,
@@ -1288,6 +1342,16 @@
    "sha256": "0e0cfaa1ee3d491dcf073489a403dec097550a810c5bd3e10a5bb4b232c6e995",
    "checked": "2026-12-08",
    "check": "by eye (Social, Dec 8): wordmark, line, Tick and \"Illustrative: names changed.\" sit inside y 620 to 1310, well inside y 240 to 1680"
+  },
+  "2027-01/wk04/p03_resume_cover_pink_grid.png": {
+   "sha256": "c27ccbf0e3beca2cc2a65f8f9af141aab26b180a6763c10616ab1b219b98a502",
+   "checked": "2026-12-24",
+   "note": "By eye: label, headline, Tick and the Day60 footer inside y 240 to 1680; only background art outside"
+  },
+  "2027-01/wk01/p10_how_it_works_cover_cream.png": {
+   "sha256": "e0a02a6230cdd4602896deda7c5116dec554ac50bf90919a3ea1f3f373409af4",
+   "checked": "2026-12-24",
+   "note": "By eye: a still of the Reel's first frame. Headline, Tick and his bubble inside y 240 to 1680; the small label and the footer sit outside and the grid crops them whole"
   }
  }
 }

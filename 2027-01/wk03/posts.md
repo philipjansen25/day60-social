@@ -381,7 +381,8 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027
 #jobsearch #day60 #careeradvice
 ```
 
-### IG-newname · Sat Jan 23 · 8:04 PM · APPROVED (HQ, Dec 24) · YOUR OLD JOB, THEIR WORDS
+### IG-newname · Wed Jan 6 · 4:14 PM · APPROVED (HQ, Dec 24) · YOUR OLD JOB, THEIR WORDS
+- Moved from Sat Jan 23 (HQ, Dec 24).
 - Status: approved (HQ, Dec 24).
 - Image: `2027-01/wk02/p08_new_name_pink.png`
 - Alt text: Your old job has a new name here. Illustrative example: trained the new hires becomes onboarding.
@@ -406,7 +407,8 @@ Then send one short note about it. Day60 is free to try, link in bio.
 #day60 #careerchange #jobsearch #resumetips #jobsearchtips
 ```
 
-### FB-nonumbers · Sat Jan 23 · 9:02 PM · APPROVED (HQ, Dec 24) · PROOF WITHOUT ANY NUMBERS
+### FB-nonumbers · Tue Jan 12 · 7:02 AM · APPROVED (HQ, Dec 24) · PROOF WITHOUT ANY NUMBERS
+- Moved from Sat Jan 23 (HQ, Dec 24).
 - Status: approved (HQ, Dec 24).
 - Image: `2027-01/wk02/p07_no_numbers_ink.png`
 - Alt text: No numbers? Use before and after: what it was like when you started, and when you left.
@@ -428,4 +430,22 @@ Day60 is free to try.
 https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w03-FB-nonumbers
 
 #jobsearch #day60 #resumetips
+```
+
+---
+
+## Format test (HQ, Dec 24)
+
+### IG-resumereel · Sat Jan 23 · 10:53 PM · APPROVED (HQ, Dec 24) · THE RESUME BUILDER, AS A REEL, AGAIN
+- Reel: `2026-11/wk48/p03_resume_reel_v5_cover.mp4` (21 s, silent; `2027-01/wk04/build_resume_reel.py`). Cover: `2027-01/wk04/p03_resume_cover_pink_grid.png`. First ran Nov 24.
+- Link: the bio link stays /try.
+
+```
+Before you message anyone about a job, make your resume read like it was written for that job.
+
+The free resume builder rewrites your resume for one job using only what's already true. No new skills, numbers or titles. It shows what the job wants, the keywords you can't claim yet, and questions that can make it stronger. You read every line, then give your email and get a Word file.
+
+No account needed, and it doesn't store your resume. It's at getday60.com/resume-builder, or tap the link in bio and choose Free tools. Day60 itself is free to try.
+
+#day60 #jobhunting #jobsearch #newjob #careeradvice
 ```

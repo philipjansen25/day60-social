@@ -342,6 +342,7 @@ From Tick and everyone at Day60. Free to try, link in bio.
 ```
 
 ### IG-five · Sat Jan 2 · 8:32 PM · APPROVED (HQ, Nov 27) · NEW YEAR, ONE JOB AT A TIME
+- **Changed Dec 24 (HQ, format test):** now a 5-slide carousel, the lime tile, then `p08_one_job_2.png` to `_5.png` (`2027-01/wk01/build_carousels.py`). Caption unchanged. This replaces the single image below.
 - Free-sprint line (HQ, Nov 27): "Free sprints end January 5. Start yours now." added, as approved in product-hunt/paid-launch-drafts.md part c.
 - Status: draft for HQ. The gentle restart theme from Sat Jan 2: no resolutions, no pressure.
 - Image: `2026-12/wk53/p06_one_job_lime.png`. Ground: lime (the ground is the one lime element).
@@ -509,6 +510,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026
 ```
 
 ### FB-readline · Sat Jan 2 · 10:57 PM · APPROVED (HQ, Nov 27) · READ EVERY LINE (Facebook, resume tool)
+- **Changed Dec 24 (HQ, format test):** runs as text, without the card, for this post only.
 - Status: draft for HQ. Reuses IG-readline's card (Instagram posts it Sun Jan 3).
 - Image: `2026-12/wk53/p07_read_every_line_mint.png`.
 - Alt text: Read every line. A tailored resume is still your resume. If a line isn't true, cut it.
@@ -531,6 +533,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026
 ```
 
 ### FB-question · Sun Jan 3 · 10:07 AM · APPROVED (HQ, Nov 27) · BRING ONE QUESTION YOU REALLY WANT ANSWERED (Facebook)
+- **Changed Dec 24 (HQ, format test):** runs as text, without the card, for this post only.
 - Free-sprint line (HQ, Nov 27): "Free sprints end January 5. Start yours now." added, as approved in product-hunt/paid-launch-drafts.md part c.
 - Status: draft for HQ. Replaces FB-keywords. Reuses IG-question's card (Instagram posts it Tue Dec 29).
 - Image: `2026-12/wk53/p02_question_mint.png`.

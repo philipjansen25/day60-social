@@ -4322,7 +4322,7 @@
     "time": "20:32",
     "status": "approved",
     "title": "One job at a time",
-    "format": "image",
+    "format": "carousel",
     "text": "New year, one job at a time.\n\nNo need for a big restart. Start with a short list.\n\n1. Write down five jobs you'd actually take.\n2. Pick the one you want most.\n3. Find the person that role reports to.\n4. Send them a short note: one problem their team has, one line of proof, one easy question.\n\nFive good jobs beat fifty applications you don't remember sending.\n\nToday: write the list. Just the list.\n\nPaste one job link and Day60 shows you the 4 people closest to the hire. Free to try, link in bio.\n\n#day60 #jobsearch #jobsearchtips #careertips #networking",
     "firstComment": "",
     "link": "https://getday60.com/try?utm_source=instagram&utm_medium=social&utm_campaign=bio",
@@ -4330,9 +4330,25 @@
       {
         "path": "2026-12/wk53/p06_one_job_lime.png",
         "alt": "New year, one job at a time. Start with a short list of 5 jobs you'd actually take, then one note to the person who decides."
+      },
+      {
+        "path": "2027-01/wk01/p08_one_job_2.png",
+        "alt": "Step 1: write down five jobs you'd actually take. A blank list, numbered 1 to 5."
+      },
+      {
+        "path": "2027-01/wk01/p08_one_job_3.png",
+        "alt": "Step 2: pick the one you want most. One line on the list is marked."
+      },
+      {
+        "path": "2027-01/wk01/p08_one_job_4.png",
+        "alt": "Step 3: find the person that role reports to. Example posting: Account Executive, reports to Head of Sales."
+      },
+      {
+        "path": "2027-01/wk01/p08_one_job_5.png",
+        "alt": "Step 4: send them a short note. One problem their team has, one line of proof, one easy question."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nDraft for HQ (Nov 27 batch).\nGentle new-year restart, no resolutions.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\n$3-a-day push (HQ, Nov 30): the dated line now reads \"Free sprints end January 11. Start yours now and keep all 60 days.\" and adds \"From January 11, a sprint is $179. Under $3 a day.\" (HQ's two lines for Dec 15 to Jan 10; the date moved from January 5 to 12 on Dec 2, then to 11 the same day). The try link carries utm_campaign=3aday, the post id as utm_content. Re-approved as written by HQ (Nov 30).\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).",
+    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nDraft for HQ (Nov 27 batch).\nGentle new-year restart, no resolutions.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\n$3-a-day push (HQ, Nov 30): the dated line now reads \"Free sprints end January 11. Start yours now and keep all 60 days.\" and adds \"From January 11, a sprint is $179. Under $3 a day.\" (HQ's two lines for Dec 15 to Jan 10; the date moved from January 5 to 12 on Dec 2, then to 11 the same day). The try link carries utm_campaign=3aday, the post id as utm_content. Re-approved as written by HQ (Nov 30).\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nFormat test (HQ, Dec 24). Now a 5-slide carousel, slides in the listed order (2027-01/wk01/build_carousels.py); caption unchanged. HQ reviews the slides.",
     "postedVia": ""
   },
   {
@@ -4344,17 +4360,12 @@
     "time": "22:57",
     "status": "approved",
     "title": "Read every line",
-    "format": "image",
+    "format": "text",
     "text": "Read every line before you send it.\n\nA tailored resume is still your resume. If a line isn't true, or you couldn't talk about it for two minutes in an interview, cut it.\n\nOur free resume builder works the same way: it uses only what your resume and notes show, and asks questions to make the true parts stronger. Add your email and you get a Word file. Your resume isn't stored. Free, no account: https://getday60.com/resume-builder?utm_source=facebook&utm_medium=social&utm_campaign=2026-w53-FB-readline&utm_content=resume-builder\n\nShare this with someone who's looking.\n\nToday: read your resume out loud once.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w53-FB-readline\n\n#jobsearch #day60 #resumetips",
     "firstComment": "",
     "link": "https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w53-FB-readline",
-    "files": [
-      {
-        "path": "2026-12/wk53/p07_read_every_line_mint.png",
-        "alt": "Read every line. A tailored resume is still your resume. If a line isn't true, cut it."
-      }
-    ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nReuses an Instagram card from this week, never on the same day (HQ, Nov 26: no Facebook-only creative).\nEnds with the try link on its own last line before the hashtags (HQ, Nov 22; utm_source=facebook).\nDraft for HQ (Nov 27 batch).\nCard: IG-readline (Sun Jan 3). Also links the resume builder with UTMs.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).",
+    "files": [],
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe link stays in the text, as written.\nEnds with the try link on its own last line before the hashtags (HQ, Nov 22; utm_source=facebook).\nDraft for HQ (Nov 27 batch).\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nFormat test (HQ, Dec 24). Runs as text with no card, for this post only. Once live, note whether the link shows its own preview picture.",
     "postedVia": ""
   },
   {
@@ -4401,17 +4412,12 @@
     "time": "10:07",
     "status": "approved",
     "title": "Bring one real question",
-    "format": "image",
+    "format": "text",
     "text": "Bring one question you really want answered.\n\nIf you or someone you know has an interview coming up in January, here's one small thing to prepare: a real question for the end.\n\n\"What's the culture like?\" gets a polished answer. A question about the work gets a real one:\nWhat would make the first 90 days a success?\nWhat's the team stuck on right now?\nWhat did the last person in this role do really well?\n\nWrite the answer down. It's the best material for the thank-you note and the next round.\n\nShare this with someone who's looking.\n\nToday: write one question for the next interview.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w53-FB-question\n\n#jobsearch #day60 #interviewtips",
     "firstComment": "",
     "link": "https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w53-FB-question",
-    "files": [
-      {
-        "path": "2026-12/wk53/p02_question_mint.png",
-        "alt": "Bring one question you really want answered. Something about the work, like what would make the first 90 days a success."
-      }
-    ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nReuses an Instagram card from this week, never on the same day (HQ, Nov 26: no Facebook-only creative).\nEnds with the try link on its own last line before the hashtags (HQ, Nov 22; utm_source=facebook).\nDraft for HQ (Nov 27 batch).\nCard: IG-question (Tue Dec 29). Replaces FB-keywords.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\n$3-a-day push (HQ, Nov 30): the dated line now reads \"Free sprints end January 11. Start yours now and keep all 60 days.\" and adds \"From January 11, a sprint is $179. Under $3 a day.\" (HQ's two lines for Dec 15 to Jan 10; the date moved from January 5 to 12 on Dec 2, then to 11 the same day). The try link carries utm_campaign=3aday, the post id as utm_content. Re-approved as written by HQ (Nov 30).\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).",
+    "files": [],
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe link stays in the text, as written.\nEnds with the try link on its own last line before the hashtags (HQ, Nov 22; utm_source=facebook).\nDraft for HQ (Nov 27 batch).\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\n$3-a-day push (HQ, Nov 30): the dated line now reads \"Free sprints end January 11. Start yours now and keep all 60 days.\" and adds \"From January 11, a sprint is $179. Under $3 a day.\" (HQ's two lines for Dec 15 to Jan 10; the date moved from January 5 to 12 on Dec 2, then to 11 the same day). The try link carries utm_campaign=3aday, the post id as utm_content. Re-approved as written by HQ (Nov 30).\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nFormat test (HQ, Dec 24). Runs as text with no card, for this post only. Once live, note whether the link shows its own preview picture.",
     "postedVia": ""
   },
   {
@@ -4474,17 +4480,33 @@
     "time": "18:47",
     "status": "approved",
     "title": "Six lines to swap",
-    "format": "image",
+    "format": "carousel",
     "text": "Six lines to swap before your next note.\n\nInstead of \"I hope this finds you well,\" write a dated fact about them. Instead of \"Just following up,\" give one new reason to write. And \"Sorry to bother you\" can go.\n\nEvery line on the left is about you. Every line on the right is about them.\n\nSave this, then rewrite one note today.\n\nDay60 finds the 4 people closest to the hire and drafts a short note to each in your voice. Tick checks every draft. You send every message. Free to try, link in bio.\n\n#day60 #jobsearch #jobsearchtips #careertips #networking",
     "firstComment": "",
     "link": "https://getday60.com/try?utm_source=instagram&utm_medium=social&utm_campaign=bio",
     "files": [
       {
-        "path": "2027-01/wk01/p06_insteadof_ink.png",
-        "alt": "Instead of / Write: six weak lines struck out, each with what to write instead. Save this for your next note."
+        "path": "2027-01/wk01/p09_six_lines_1.png",
+        "alt": "Six lines to swap before your next note. \"I hope this finds you well\" is crossed out."
+      },
+      {
+        "path": "2027-01/wk01/p09_six_lines_2.png",
+        "alt": "Be specific. Write a dated fact about them, and offer a time: \"Tue or Wed, 15 minutes?\""
+      },
+      {
+        "path": "2027-01/wk01/p09_six_lines_3.png",
+        "alt": "Instead of \"Just following up,\" one new reason to write. Instead of \"I'm passionate about,\" one result with a number."
+      },
+      {
+        "path": "2027-01/wk01/p09_six_lines_4.png",
+        "alt": "Instead of \"To whom it may concern,\" their first name. \"Sorry to bother you\": cut it."
+      },
+      {
+        "path": "2027-01/wk01/p09_six_lines_5.png",
+        "alt": "All six swaps in one table, to save for your next note."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nDrafted by Social (Wed Dec 2 top-up). Approved by HQ (Dec 2); LI-H-samescreen with HQ's quote fix (single quotes inside).\ninstead-of (HQ, Dec 2: the \"Instead of / Write\" format; HQ compares its saves and shares in the weekly review).\nNames the launch date, Mon Jan 11, which HQ confirmed (Dec 2, Philip's pick): it goes into Buffer in a normal top-up as the cap allows. The two dated lines are HQ's, word for word; utm_campaign=3aday, utm_content = the post id.\nGrid: Jan 1 pink, Jan 2 lime, Jan 3 mint, Jan 4 cobalt.\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nCard moved from cobalt to ink (Dec 15, HQ approved): same words; Jan 3 mint, Jan 5 cobalt (IG-varplan, in Buffer). Any four Instagram posts in a row differ. Facebook keeps the cobalt copy.",
+    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nDrafted by Social (Wed Dec 2 top-up). Approved by HQ (Dec 2); LI-H-samescreen with HQ's quote fix (single quotes inside).\ninstead-of (HQ, Dec 2: the \"Instead of / Write\" format; HQ compares its saves and shares in the weekly review).\nNames the launch date, Mon Jan 11, which HQ confirmed (Dec 2, Philip's pick): it goes into Buffer in a normal top-up as the cap allows. The two dated lines are HQ's, word for word; utm_campaign=3aday, utm_content = the post id.\nGrid: Jan 1 pink, Jan 2 lime, Jan 3 mint, Jan 4 cobalt.\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nCard moved from cobalt to ink (Dec 15, HQ approved): same words; Jan 3 mint, Jan 5 cobalt (IG-varplan, in Buffer). Any four Instagram posts in a row differ. Facebook keeps the cobalt copy.\nFormat test (HQ, Dec 24). Now a 5-slide carousel, slides in the listed order (2027-01/wk01/build_carousels.py); caption unchanged. HQ reviews the slides.",
     "postedVia": ""
   },
   {
@@ -4670,6 +4692,28 @@
     ]
   },
   {
+    "id": "2027-w03-IG-newname",
+    "week": "2027-w03",
+    "channel": "instagram",
+    "topic": "day60",
+    "date": "2027-01-06",
+    "time": "16:14",
+    "status": "approved",
+    "title": "Your old job, their words",
+    "format": "image",
+    "text": "Changing careers? You may already do the work. It just has a different name over there.\n\nHow to find it:\n1. Open three postings for the job you want.\n2. Underline the words that show up in all three.\n3. Next to each one, write where you've done that.\n\n\"Trained the new hires\" becomes \"onboarding.\" \"Kept the regulars happy\" becomes \"account management,\" if that's truly what you did. (Illustrative examples.)\n\nWhere you find a match, use their word. Where you don't, leave it off. That's a skill to learn, not a line to stretch.\n\nToday: three postings, one list of shared words.\n\nThen send one short note about it. Day60 is free to try, link in bio.\n\n#day60 #careerchange #jobsearch #resumetips #jobsearchtips",
+    "firstComment": "",
+    "link": "https://getday60.com/try?utm_source=instagram&utm_medium=social&utm_campaign=bio",
+    "files": [
+      {
+        "path": "2027-01/wk02/p08_new_name_pink.png",
+        "alt": "Your old job has a new name here. Illustrative example: trained the new hires becomes onboarding."
+      }
+    ],
+    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nDrafted by Social (Dec 24), for HQ's approval.\nApproved by HQ as written (Dec 24).\nMoved from Sat Jan 23 to an empty day (HQ, Dec 24).",
+    "postedVia": ""
+  },
+  {
     "id": "2026-w52-LI-neversends",
     "week": "2026-w52",
     "channel": "linkedin",
@@ -4760,6 +4804,28 @@
     "postedVia": "buffer"
   },
   {
+    "id": "2027-w04-FB-piles",
+    "week": "2027-w04",
+    "channel": "facebook",
+    "topic": "day60",
+    "date": "2027-01-08",
+    "time": "08:12",
+    "status": "approved",
+    "title": "Sort your jobs into piles",
+    "format": "image",
+    "text": "If the job search feels like forty open tabs, sort it into three piles.\n\nWrite this week. Jobs you want, where you haven't written to a person yet.\nWait. You've written, and you know when you'll follow up.\nLet go. You wouldn't take it, or you've followed up and it's gone quiet.\n\nLetting go isn't giving up. It makes room for the ones you want.\n\nShare this with someone who has too many tabs open.\n\nToday: choose one job from the first pile and start there.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w04-FB-piles\n\n#jobsearch #day60 #careeradvice",
+    "firstComment": "",
+    "link": "https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w04-FB-piles",
+    "files": [
+      {
+        "path": "2027-01/wk02/p09_three_piles_cobalt.png",
+        "alt": "Sort your jobs into three piles: write this week, wait for a reply, let go. The third pile makes room."
+      }
+    ],
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDrafted by Social (Dec 24), for HQ's approval.\nApproved by HQ as written (Dec 24).\nMoved from Mon Jan 25 to an empty day (HQ, Dec 24).",
+    "postedVia": ""
+  },
+  {
     "id": "2027-w01-LI-lastcall-phil",
     "week": "2027-w01",
     "channel": "linkedin",
@@ -4835,6 +4901,32 @@
     "postedVia": ""
   },
   {
+    "id": "2027-w01-IG-howreel",
+    "week": "2027-w01",
+    "channel": "instagram",
+    "topic": "day60",
+    "date": "2027-01-08",
+    "time": "22:04",
+    "status": "approved",
+    "title": "How it works Reel",
+    "format": "video",
+    "text": "Paste a job link. Meet the 4 people who decide.\n\nHere's one job, start to finish (an invented company, as an example). Day60 finds the four people closest to the hire: the hiring manager, their boss, an internal champion and the recruiter. It drafts a short note to each, and Tick checks every draft against the rules before you see it. You edit it. You send it.\n\nFree to try, link in bio.\n\n#day60 #jobsearch #jobsearchtips #careertips #jobhunting",
+    "firstComment": "",
+    "link": "https://getday60.com/try?utm_source=instagram&utm_medium=social&utm_campaign=bio",
+    "files": [
+      {
+        "path": "2026-11/wk46/p13_how_it_works_reel.mp4",
+        "alt": "Reel: paste a job link, Day60 finds the 4 people, Tick checks the message, you send it. Invented example."
+      },
+      {
+        "path": "2027-01/wk01/p10_how_it_works_cover_cream.png",
+        "alt": "Paste a job link. Meet the 4 people who decide. Tick the stopwatch: here's one job, start to finish."
+      }
+    ],
+    "notes": "Publishes through Buffer, automatically, on Instagram as a Reel (1080x1920).\nNo link in the caption; the bio link stays as it is.\nThe video's first frame is the cover: thumbnailOffset 500.\nRuns again: 2026-w46-IG2 went out Nov 9, exactly 60 days earlier. Same file; the caption's last line is now \"Free to try, link in bio.\"\nFormat test (HQ, Dec 24). Approved by HQ once checked against today's rules; Social checked every scene Dec 24. Silent.",
+    "postedVia": ""
+  },
+  {
     "id": "2026-w49-IG-stronger",
     "week": "2026-w49",
     "channel": "instagram",
@@ -4855,6 +4947,28 @@
     ],
     "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nApproved by HQ (Nov 27); fills an empty slot in the week of Nov 30. Load at Sunday Nov 29 top-up.\nThe question on the card is illustrative, labeled \"Example question\".\nFacebook reuses this card Sat Dec 5.\nIn Buffer: scheduled by HQ Nov 29 (Sunday top-up), post 6b0cb25e3e3c740122f68747.\nMoved Dec 1 (HQ): IG-thennow takes Sun Dec 6; Buffer post 6b0cb25e3e3c740122f68747 moved to Sat Jan 9, 9:04 PM CT (HQ, Dec 1).\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nCard moved from cobalt to lime (Dec 15, HQ approved; HQ swapped it in Buffer Dec 16, same words and alt text): Jan 5 (IG-varplan) is cobalt too. Any four Instagram posts in a row differ. FB-stronger keeps the cobalt card.",
     "postedVia": "buffer"
+  },
+  {
+    "id": "2027-w04-FB-newname",
+    "week": "2027-w04",
+    "channel": "facebook",
+    "topic": "day60",
+    "date": "2027-01-09",
+    "time": "22:32",
+    "status": "approved",
+    "title": "Your old job, their words",
+    "format": "image",
+    "text": "For anyone changing careers: some of your work already has a name in the new field. You may not know it yet.\n\nOpen three postings for the job you want. Underline the words that show up in all three. Then write down where you've done each one.\n\nIf you trained the new hires, that's \"onboarding.\" If you never did something on the list, leave it off. (Illustrative example.)\n\nIt helps to do this with someone who knows your work. They'll see matches you miss.\n\nShare this with someone who's starting over in a new field.\n\nToday: three postings, one list of shared words.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w04-FB-newname\n\n#careerchange #day60 #jobsearch",
+    "firstComment": "",
+    "link": "https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w04-FB-newname",
+    "files": [
+      {
+        "path": "2027-01/wk02/p08_new_name_pink.png",
+        "alt": "Your old job has a new name here. Illustrative example: trained the new hires becomes onboarding."
+      }
+    ],
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDrafted by Social (Dec 24), for HQ's approval.\nApproved by HQ as written (Dec 24).\nMoved from Sun Jan 24 to an empty day (HQ, Dec 24).",
+    "postedVia": ""
   },
   {
     "id": "2026-w51-FB-wordfile",
@@ -5174,6 +5288,28 @@
       }
     ],
     "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDraft for HQ's one-pass approval (Social, Nov 27).\nhumor\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nBENCHED Dec 6: FB-demo (image test b) takes Sat Dec 19.\nMoved 2027-02-05 -> 2027-01-11 (Dec 14, HQ approved): fills a slot freed by Philip's pricing rule; now says free to try.",
+    "postedVia": ""
+  },
+  {
+    "id": "2027-w03-FB-nonumbers",
+    "week": "2027-w03",
+    "channel": "facebook",
+    "topic": "day60",
+    "date": "2027-01-12",
+    "time": "07:02",
+    "status": "approved",
+    "title": "Proof without any numbers",
+    "format": "image",
+    "text": "Lots of good people think they have nothing to put on a resume, because nobody ever gave them a number.\n\nIf that's you, or someone you know, ask two questions. What was it like when you started? What was it like when you left?\n\n\"New hires learned by watching. I wrote the training guide the team still uses.\" That's proof, and there isn't a number in it. (Illustrative example.)\n\nSometimes a friend remembers it better than you do. Ask one.\n\nShare this with someone who says \"I just did my job.\"\n\nToday: write one before and one after.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w03-FB-nonumbers\n\n#jobsearch #day60 #resumetips",
+    "firstComment": "",
+    "link": "https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w03-FB-nonumbers",
+    "files": [
+      {
+        "path": "2027-01/wk02/p07_no_numbers_ink.png",
+        "alt": "No numbers? Use before and after: what it was like when you started, and when you left."
+      }
+    ],
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDrafted by Social (Dec 24), for HQ's approval.\nApproved by HQ as written (Dec 24).\nMoved from Sat Jan 23 to an empty day (HQ, Dec 24).",
     "postedVia": ""
   },
   {
@@ -6193,69 +6329,29 @@
     "postedVia": ""
   },
   {
-    "id": "2027-w03-IG-newname",
+    "id": "2027-w03-IG-resumereel",
     "week": "2027-w03",
     "channel": "instagram",
     "topic": "day60",
     "date": "2027-01-23",
-    "time": "20:04",
+    "time": "22:53",
     "status": "approved",
-    "title": "Your old job, their words",
-    "format": "image",
-    "text": "Changing careers? You may already do the work. It just has a different name over there.\n\nHow to find it:\n1. Open three postings for the job you want.\n2. Underline the words that show up in all three.\n3. Next to each one, write where you've done that.\n\n\"Trained the new hires\" becomes \"onboarding.\" \"Kept the regulars happy\" becomes \"account management,\" if that's truly what you did. (Illustrative examples.)\n\nWhere you find a match, use their word. Where you don't, leave it off. That's a skill to learn, not a line to stretch.\n\nToday: three postings, one list of shared words.\n\nThen send one short note about it. Day60 is free to try, link in bio.\n\n#day60 #careerchange #jobsearch #resumetips #jobsearchtips",
+    "title": "The resume builder, as a Reel",
+    "format": "video",
+    "text": "Before you message anyone about a job, make your resume read like it was written for that job.\n\nThe free resume builder rewrites your resume for one job using only what's already true. No new skills, numbers or titles. It shows what the job wants, the keywords you can't claim yet, and questions that can make it stronger. You read every line, then give your email and get a Word file.\n\nNo account needed, and it doesn't store your resume. It's at getday60.com/resume-builder, or tap the link in bio and choose Free tools. Day60 itself is free to try.\n\n#day60 #jobhunting #jobsearch #newjob #careeradvice",
     "firstComment": "",
     "link": "https://getday60.com/try?utm_source=instagram&utm_medium=social&utm_campaign=bio",
     "files": [
       {
-        "path": "2027-01/wk02/p08_new_name_pink.png",
-        "alt": "Your old job has a new name here. Illustrative example: trained the new hires becomes onboarding."
-      }
-    ],
-    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nDrafted by Social (Dec 24), for HQ's approval.\nApproved by HQ as written (Dec 24).",
-    "postedVia": ""
-  },
-  {
-    "id": "2027-w03-FB-nonumbers",
-    "week": "2027-w03",
-    "channel": "facebook",
-    "topic": "day60",
-    "date": "2027-01-23",
-    "time": "21:02",
-    "status": "approved",
-    "title": "Proof without any numbers",
-    "format": "image",
-    "text": "Lots of good people think they have nothing to put on a resume, because nobody ever gave them a number.\n\nIf that's you, or someone you know, ask two questions. What was it like when you started? What was it like when you left?\n\n\"New hires learned by watching. I wrote the training guide the team still uses.\" That's proof, and there isn't a number in it. (Illustrative example.)\n\nSometimes a friend remembers it better than you do. Ask one.\n\nShare this with someone who says \"I just did my job.\"\n\nToday: write one before and one after.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w03-FB-nonumbers\n\n#jobsearch #day60 #resumetips",
-    "firstComment": "",
-    "link": "https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w03-FB-nonumbers",
-    "files": [
+        "path": "2026-11/wk48/p03_resume_reel_v5_cover.mp4",
+        "alt": ""
+      },
       {
-        "path": "2027-01/wk02/p07_no_numbers_ink.png",
-        "alt": "No numbers? Use before and after: what it was like when you started, and when you left."
+        "path": "2027-01/wk04/p03_resume_cover_pink_grid.png",
+        "alt": "Tailor your resume to one job, with no account: the free resume builder in 4 steps. getday60.com/resume-builder"
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDrafted by Social (Dec 24), for HQ's approval.\nApproved by HQ as written (Dec 24).",
-    "postedVia": ""
-  },
-  {
-    "id": "2027-w04-FB-newname",
-    "week": "2027-w04",
-    "channel": "facebook",
-    "topic": "day60",
-    "date": "2027-01-24",
-    "time": "08:29",
-    "status": "approved",
-    "title": "Your old job, their words",
-    "format": "image",
-    "text": "For anyone changing careers: some of your work already has a name in the new field. You may not know it yet.\n\nOpen three postings for the job you want. Underline the words that show up in all three. Then write down where you've done each one.\n\nIf you trained the new hires, that's \"onboarding.\" If you never did something on the list, leave it off. (Illustrative example.)\n\nIt helps to do this with someone who knows your work. They'll see matches you miss.\n\nShare this with someone who's starting over in a new field.\n\nToday: three postings, one list of shared words.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w04-FB-newname\n\n#careerchange #day60 #jobsearch",
-    "firstComment": "",
-    "link": "https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w04-FB-newname",
-    "files": [
-      {
-        "path": "2027-01/wk02/p08_new_name_pink.png",
-        "alt": "Your old job has a new name here. Illustrative example: trained the new hires becomes onboarding."
-      }
-    ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDrafted by Social (Dec 24), for HQ's approval.\nApproved by HQ as written (Dec 24).",
+    "notes": "Publishes through Buffer, automatically, on Instagram as a Reel (1080x1920).\nNo link in the caption; the bio link stays as it is.\nThe video's first second is the cover (cover-first video): thumbnailOffset 500.\nRuns again: 2026-w48-IG-rb-reel-r2 went out Nov 24, exactly 60 days earlier. Rendered again: resume has no accent; pink cover.\n\"Day60 itself is free to try.\" added to the caption, as in IG-resume-r2.\nFormat test (HQ, Dec 24). Approved by HQ; HQ sees the new file before it loads.",
     "postedVia": ""
   },
   {
@@ -6350,28 +6446,6 @@
       }
     ],
     "notes": "Publishes through Buffer, automatically, on Instagram as a Reel (1080x1920) with its cover.\nNo link in the caption; the bio link stays as it is.\nRecycled from 2026-w47-IG-redpen (HQ, Nov 22): the original was cropped to a square when it was scheduled in the Instagram app. Same images at Instagram's size; the caption is lightly refreshed.\nBefore Buffer: a Reel goes in only once HQ says yes to it, as a cover-first video (the cover held for the first second) with thumbnailOffset 500.\nApproved: it keeps the original's approval (HQ, Nov 22).\nNew art (HQ, Nov 30; approved once rendered and checked): the Reel rendered again from today's source: the example message says \"resume\", not the accented spelling v2 still showed (Philip, Nov 25). The old file stays in the repo.\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).",
-    "postedVia": ""
-  },
-  {
-    "id": "2027-w04-FB-piles",
-    "week": "2027-w04",
-    "channel": "facebook",
-    "topic": "day60",
-    "date": "2027-01-25",
-    "time": "21:23",
-    "status": "approved",
-    "title": "Sort your jobs into piles",
-    "format": "image",
-    "text": "If the job search feels like forty open tabs, sort it into three piles.\n\nWrite this week. Jobs you want, where you haven't written to a person yet.\nWait. You've written, and you know when you'll follow up.\nLet go. You wouldn't take it, or you've followed up and it's gone quiet.\n\nLetting go isn't giving up. It makes room for the ones you want.\n\nShare this with someone who has too many tabs open.\n\nToday: choose one job from the first pile and start there.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w04-FB-piles\n\n#jobsearch #day60 #careeradvice",
-    "firstComment": "",
-    "link": "https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w04-FB-piles",
-    "files": [
-      {
-        "path": "2027-01/wk02/p09_three_piles_cobalt.png",
-        "alt": "Sort your jobs into three piles: write this week, wait for a reply, let go. The third pile makes room."
-      }
-    ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDrafted by Social (Dec 24), for HQ's approval.\nApproved by HQ as written (Dec 24).",
     "postedVia": ""
   },
   {
