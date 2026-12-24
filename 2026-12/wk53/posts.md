@@ -285,7 +285,7 @@ Day60 starts with one job link. Free to try, link in bio.
 ```
 Before the year ends, write down three things you did at work this year.
 
-Memory fades fast in January. Ten minutes now saves an hour of staring at your resume later.
+Memory fades fast in January. Give this a proper sit-down now, while you still remember the details.
 
 For each one:
 1. The problem
@@ -399,11 +399,11 @@ Each post reuses one of this week's Instagram cards (HQ, Nov 26: no Facebook-onl
 - Link: https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w53-FB-yearlist
 
 ```
-Before the year ends, here's a ten-minute job for anyone who's looking, or helping someone who is.
+Before the year ends, here's one job for anyone who's looking, or helping someone who is.
 
 Write down three things you did at work this year. For each one: the problem, what you did, and what changed because of it. Rough is fine. Numbers only if you know them.
 
-Those three notes become the strongest resume bullets and the best interview stories. Memory fades fast in January, so this week is a good week.
+Those three notes become the strongest resume bullets and the best interview stories. They're worth taking your time over, and memory fades fast in January.
 
 Share this with someone who's looking.
 

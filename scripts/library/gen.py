@@ -677,6 +677,8 @@ from batch_dec23 import record as _dec23_sdr  # noqa: E402  LI-lastcall-phil uns
 _dec23_sdr(SPECS)
 from batch_dec23b import record as _dec23b_ids  # noqa: E402  Buffer IDs for the Dec 23 SCHEDULE; two pipeline posts approved (HQ, Dec 23)
 _dec23b_ids(SPECS)
+from batch_dec24 import record as _dec24_time  # noqa: E402  no time claims (Philip, Dec 24, via HQ)
+_dec24_time(SPECS)
 
 # Philip via HQ, Dec 2: every LinkedIn post tags every company it names (linkedin-company-ids.md).
 from tags import annotate as _annotate  # noqa: E402

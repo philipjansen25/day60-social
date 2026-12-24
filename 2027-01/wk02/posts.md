@@ -112,7 +112,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3ada
 
 HQ, Nov 30, from Philip's new prices: a sprint is $179 and a re-sprint $59 from the paid launch, now Mon Jan 11 (Philip via HQ, Dec 2; it was Tue Jan 12, and Jan 5 before that. Product Hunt Tue Jan 19). LinkedIn's launch post stays Tue Jan 12: Monday is an H day. The line is "60 days. Under $3 a day." Drafts for HQ to review by Fri Dec 11, in the library only, not Buffer. Every link carries utm_campaign=3aday, with the post id as utm_content so HQ can still count each post. Plan: "The $3-a-day push" in the paid launch plan doc (HQ has the link). Art: `2027-01/wk01/build_3aday.py`.
 
-### LI-45min · Fri Jan 22 · 12:43 PM · DRAFT, UNSCHEDULED (Dec 23: LI-personfirst took its slot) · $3-A-DAY PUSH: WHERE THE 45 MINUTES GO
+### LI-45min · Fri Jan 22 · 12:43 PM · RETIRED (HQ, Dec 24: no time claims) · $3-A-DAY PUSH: WHERE THE 45 MINUTES GO
 - Status: DRAFT for HQ (Social, Nov 30). Library only, not Buffer, until HQ approves.
 - Lane: Day60 (Tue and Fri, Philip, Nov 27). Text only.
 - Tags: Day60, the first "Day60" (page 144030699).

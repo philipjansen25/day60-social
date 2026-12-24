@@ -644,11 +644,11 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 #jobsearch #careeradvice #networking
 ```
 
-### LIP-firsthour · Wed Jan 13 · 8:47 AM · DRAFT (Social, Dec 11) · LAUNCH WEEK: YOUR FIRST HOUR IN A SPRINT
+### LIP-firsthour · Wed Jan 13 · 8:47 AM · DRAFT (Social, Dec 11) · LAUNCH WEEK: THE FIRST STEPS OF A SPRINT
 - utm_content: li-0113-firsthour
 
 ```
-Your first hour in a sprint.
+The first steps of a sprint.
 
 1. Paste one job link you'd say yes to tomorrow.
 2. Read who Day60 found: the four people closest to the hire.
@@ -845,7 +845,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 #jobsearch #careeradvice #hiring
 ```
 
-### LI-sdr · Fri Jan 8 · 8:37 AM · APPROVED (Philip, Dec 23, via HQ) · MY OLD JOB, FOR AN HOUR
+### LI-sdr · Fri Jan 8 · 8:37 AM · APPROVED (Philip, Dec 23, via HQ) · BORROW MY OLD JOB
 - Founder story. Facts from founder.ts (Outreach) and confirmed by Philip (Dec 23, via HQ). In Buffer: post `6b1ee72f576400542894b6a4`, where it replaced LI-lastcall-phil's text.
 
 ```
@@ -857,12 +857,12 @@ If they don't answer, you follow up with something new. Then you stop and pick t
 
 Job seekers are told to do the opposite. Fill in the form, wait, and take the silence as a no.
 
-So borrow my old job for an hour:
+So borrow my old job:
 Pick one job you'd say yes to tomorrow.
 Find the four people closest to the hire.
 Write each of them three lines: their problem, one line of proof, one easy question.
 
-That's the hour I built Day60 to help with. It helps you identify the four people and drafts a first note to each. You make it yours and send it.
+It takes work, and that's the work I built Day60 around. It helps you identify the four people and drafts a first note to each. You make it yours and send it.
 
 Fill in the form. Then write to a person.
 

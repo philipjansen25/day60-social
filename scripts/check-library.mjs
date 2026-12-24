@@ -180,6 +180,8 @@ function checkSizes(p) {
   }
   return out;
 }
+const QUICK = /\b45[ -]min|minutes? a day|\b(ten|five|fifteen|\d+)-minute (job|task|habit|routine)|\bone click\b|\bin (just )?(\d+ )?(seconds|minutes)\b|effortless|in no time|saves? you (the most |so much )?time|skip the digging|for an hour\b|first hour/i;
+const QUICK_PENDING = new Set(['2026-w46-IG5-r2', '2026-w50-LI-findhm']); // their rewrites wait for HQ (Dec 24)
 const NATIVE_UNTIL = '2026-11-28'; // posts through this date were scheduled natively (Philip, Nov 11 to 16) and stay as they are
 
 let lib;
@@ -249,6 +251,11 @@ for (const p of lib) {
   }
 
   const live = ['draft', 'approved'].includes(p.status);
+  // simple, never quick (Philip, Dec 24, via HQ; playbook section 1): no time claims, nothing that sounds effortless
+  if (live && p.date >= '2026-12-24' && !QUICK_PENDING.has(id)) {
+    const said = [p.title, p.text, ...(p.files ?? []).map((f) => f?.alt ?? '')].join('\n').match(QUICK);
+    if (said) err(id, `sounds quick or timed ("${said[0]}"): playbook section 1, "Simple, never quick"`);
+  }
   const LINK = /https?:\/\/|getday60\.com|<[^>]*link[^>]*>/i;
   if (p.channel === 'linkedin' && live) {
     // a link only as the body's last line before the hashtags (HQ, Nov 19)
