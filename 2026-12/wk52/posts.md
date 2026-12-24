@@ -306,16 +306,16 @@ Paste a job link. Get your 4 people. Free to try, link in bio.
 - Facebook: FB-threejobs uses the same card on Sat Dec 26.
 
 ```
-Three jobs. Not thirty.
+One job, done well.
 
 A January plan you can start this week:
-1. Pick three jobs you'd say yes to.
-2. Find each hiring manager's name.
+1. Pick one job you'd say yes to.
+2. Find the hiring manager's name.
 3. Write one short note for Monday.
 
-Three notes to the people who decide is a strong first week.
+Then do the next job the same way. It takes real effort, and every step is one you can repeat.
 
-Today: write down your three jobs.
+Today: write down the one job.
 
 Paste a job link. Get your 4 people. Free to try, link in bio.
 
@@ -450,14 +450,14 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026
 - Link: `https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w52-FB-threejobs`
 
 ```
-Three jobs. Not thirty.
+One job, done well.
 
-If you or someone you love is planning a January job search, here's a plan you can start this week:
-1. Pick three jobs you'd say yes to.
-2. Find each hiring manager's name.
+If you or someone you love is planning a January job search, here's how to start this week:
+1. Pick one job you'd say yes to.
+2. Find the hiring manager's name.
 3. Write one short note for Monday.
 
-Three notes to the people who decide is a strong first week.
+Then do the next job the same way. It takes real effort, and every step is one you can repeat.
 
 Share this with someone who's looking.
 
@@ -656,7 +656,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026
 #jobsearch #careeradvice #networking
 ```
 
-### LI-200chars · Thu Jan 14 · 9:38 AM · APPROVED (Philip, Dec 21, via HQ) · A CONNECTION NOTE IN 200 CHARACTERS (DAY60 FILL ON AN EMPTY H DAY)
+### LI-200chars · UNDATED, HQ holds the date (HQ, Dec 24) · was Thu Jan 14 · 9:38 AM · APPROVED (Philip, Dec 21, via HQ) · A CONNECTION NOTE IN 200 CHARACTERS (DAY60 FILL ON AN EMPTY H DAY)
 - Lane: Day60 fill on an empty H day (Philip, Dec 21, via HQ). From Duet #4.
 - Verified by HQ on main (Dec 21): the checker's limits are 300 characters and 200 for the short note. Free-to-try line added.
 
@@ -698,7 +698,7 @@ This week, put meetings held at the top of your team's dashboard and move dials 
 #salesdevelopment #pipeline #salesleadership
 ```
 
-### LI-earlycareer · Mon Jan 18 · 10:52 AM · APPROVED (Philip, Dec 21, via HQ) · EARLY CAREER: SKIP THE POSTING (DAY60 FILL ON AN EMPTY H DAY)
+### LI-earlycareer · UNDATED, HQ holds the date (HQ, Dec 24) · was Mon Jan 18 · 10:52 AM · APPROVED (Philip, Dec 21, via HQ) · EARLY CAREER: SKIP THE POSTING (DAY60 FILL ON AN EMPTY H DAY)
 - Lane: Day60 fill on an empty H day (Philip, Dec 21, via HQ). From Duet #16.
 - Free-to-try line added. Moved from the Feb spares.
 
@@ -760,7 +760,7 @@ Today, pick one job and find one free way to reach its hiring manager.
 
 Day60 is free to try.
 
-https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w52-LI-nopremium&utm_content=li-0121-nopremium
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w52-LI-nopremium&utm_content=li-0211-nopremium
 
 #jobsearch #linkedintips #careeradvice
 ```
@@ -814,7 +814,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026
 #veterans #militarytransition #jobsearch
 ```
 
-### LI-answerno · Thu Jan 28 · 10:09 AM · APPROVED (Philip, Dec 21, via HQ) · ANSWER THE NO (DAY60 FILL ON AN EMPTY H DAY)
+### LI-answerno · UNDATED, HQ holds the date (HQ, Dec 24) · was Thu Jan 28 · 10:09 AM · APPROVED (Philip, Dec 21, via HQ) · ANSWER THE NO (DAY60 FILL ON AN EMPTY H DAY)
 - Lane: Day60 fill on an empty H day (Philip, Dec 21, via HQ). From Duet #17.
 - A Day60 post now, so it gets the free-to-try line and the link (it had neither).
 
@@ -839,7 +839,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026
 #jobsearch #careeradvice #rejection
 ```
 
-### LI-thankyou · Fri Jan 29 · 12:21 PM · APPROVED (Philip, Dec 21, via HQ) · ONE SPECIFIC THANK-YOU LINE (DAY60)
+### LI-thankyou · UNDATED, HQ holds the date (HQ, Dec 24) · was Fri Jan 29 · 12:21 PM · APPROVED (Philip, Dec 21, via HQ) · ONE SPECIFIC THANK-YOU LINE (DAY60)
 - Lane: Day60 day. From Duet #19.
 - "Day60 drafts the thank-you note for each interview" replaced with the approved product line (the thank-you feature isn't confirmed here).
 
@@ -867,7 +867,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026
 #interviewtips #jobsearch #careeradvice
 ```
 
-### LI-prep · Tue Feb 2 · 12:43 PM · APPROVED (Philip, Dec 21, via HQ) · INTERVIEW PREP ON ONE PAGE (DAY60)
+### LI-prep · UNDATED, HQ holds the date (HQ, Dec 24) · was Tue Feb 2 · 12:43 PM · APPROVED (Philip, Dec 21, via HQ) · INTERVIEW PREP ON ONE PAGE (DAY60)
 - Lane: Day60 day. From Duet #13.
 - The [VERIFY] prep-sheet claim is out; the approved product line is in.
 

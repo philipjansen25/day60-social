@@ -250,3 +250,87 @@ You send every message. Free to try, link in bio.
 
 #day60 #jobsearch #jobsearchtips #careertips #networking
 ```
+
+### LI-process-pickjob · UNDATED, HQ holds the date · DRAFT (HQ has it; Philip reads it before it loads) · THE STEP THAT DECIDES THE REST
+- Series: a proven process you run yourself (playbook §3).
+
+```
+The first step decides all the others: which job.
+
+Pick the wrong one, and everything after it is good work in the wrong place.
+
+So before you write to anyone, put the job through four questions:
+
+1. Would I say yes to this job tomorrow?
+2. Can I name one problem that team is trying to solve?
+3. Do I have one result that fits that problem?
+4. Can I work out who the role reports to?
+
+Four yeses, start. Two or three, read more. If the first answer is no, let it go, however good the logo looks.
+
+Reading a posting this closely takes real effort. It's also what makes the notes worth sending, because you can't write about a team's problem you never looked for.
+
+It's the start of a proven process: I ran it on my own job search. Yours will look different, and it begins with your own four answers.
+
+When you've picked, Day60 finds the four people closest to that hire and drafts a short note to each. You make it yours and send it.
+
+Today: take the jobs you've saved and ask each one the first question.
+
+Day60 is free to try.
+
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2027-w04-LI-process-pickjob
+
+#jobsearch #careeradvice #networking
+```
+
+### IG-process-closeit · UNDATED, HQ holds the date · APPROVED (HQ, Dec 24) · WHEN A JOB IS DONE
+- Series: a proven process you run yourself (playbook §3).
+- Image: `evergreen/process_closeit_pink.png`
+- Alt text: How to know a job is done: they said no, day 7 passed with no reply, or you don't want it.
+
+```
+A job isn't still open because the tab is.
+
+It's done when one of these is true:
+
+• They said no.
+• You wrote, you followed up on day 2 and day 7, and nobody answered.
+• You read the posting again and you don't want it.
+
+Write "done" next to it, with the date. Keep the names. Then give the next job your full attention.
+
+Closing a job isn't giving up. It's part of a proven process: Phil used it to land jobs at ClickUp, Deel and Google. Yours will look different.
+
+Today: close one job you've been carrying around.
+
+Day60 finds the 4 people for the next one and drafts the notes. You send them. Free to try, link in bio.
+
+#day60 #jobsearch #jobsearchtips #careertips #networking
+```
+
+### FB-process-dayafter · UNDATED, HQ holds the date · APPROVED (HQ, Dec 24) · THE DAY AFTER A NO
+- Series: a proven process you run yourself (playbook §3).
+- Image: `evergreen/process_dayafter_mint.png`
+- Alt text: The day after a no: coffee first, then the next step. "Want to show me the next one?"
+
+```
+Somebody at your kitchen table got a no yesterday.
+
+They don't need a speech before breakfast. Try this instead:
+
+Pour the coffee.
+Agree that it's rotten news.
+Later, when they're ready, ask: "Want to show me the next one?"
+
+That question works because there is a next one. A no closes one job. The rest of the list is still there, with a next step on it.
+
+That's the point of having a process. Phil, who built Day60, ran this one on his own job search, and that's why we call it proven. Theirs will look different, and some days it's hard work.
+
+Share this with someone who lives with a job seeker.
+
+Today: ask to see the next one.
+Day60 is free to try.
+https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w04-FB-process-dayafter
+
+#jobsearch #careeradvice #day60
+```

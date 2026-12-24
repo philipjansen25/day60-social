@@ -185,7 +185,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026
 #jobsearch #hiring #careeradvice
 ```
 
-### LI-asks · Fri Jan 29 · 10:06 AM · APPROVED (HQ, Nov 27) · BENCHED Nov 27 (weekday rule; check paid-mode wording before it loads) · THINGS THAT ARE NOT A QUESTION
+### LI-asks · UNDATED, HQ holds the date (HQ, Dec 24) · was Fri Jan 29 · 10:06 AM · APPROVED (HQ, Nov 27) · BENCHED Nov 27 (weekday rule; check paid-mode wording before it loads) · THINGS THAT ARE NOT A QUESTION
 - Status: draft for HQ's one-pass approval (HQ brief, Nov 27). Nothing in Buffer yet.
 - Humor: yes (about 1 post in 4, playbook §4).
 - Lane: Phil's founder lane (Fri), as his view from his sales development work (founder.ts line: "I've spent my career building teams that reach the people who decide."). A short message-craft lesson (HQ's verdict, Nov 26), deadpan.

@@ -143,7 +143,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 
 From the day60 repo (Ads & Launch, commit 17bd417), passed on by HQ on Dec 14. It replaces LI-charging (retired under Philip's Dec 14 pricing rule).
 
-### LI-jan12 · No date yet · APPROVED (Philip, Dec 15; left Jan 12 on Dec 24, HQ) · FREE TO TRY ON ONE JOB
+### LI-jan12 · UNDATED, HQ holds the date (HQ, Dec 24) · was No date yet · APPROVED (Philip, Dec 15; left Jan 12 on Dec 24, HQ) · FREE TO TRY ON ONE JOB
 
 - HELD until the launch date (HQ, Dec 21): waits for the paid switch. Doesn't load.
 - Free mode (HQ, Dec 21): paid mode isn't set for Jan 11 (Philip picks the launch date), so no price words anywhere public. The price line came out (HQ approved Social's fix, Dec 21).
@@ -169,7 +169,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 
 Written early (Philip, Dec 24, via HQ); the post dates stay as they are. Art: `2027-01/wk02/build_jan.py`. Facebook reuses Instagram's cards, never on the same day.
 
-### IG-problems · Tue Jan 12 · 4:46 PM · APPROVED (HQ, Dec 24) · A POSTING LISTS THE TEAM'S PROBLEMS
+### IG-problems · UNDATED, HQ holds the date (HQ, Dec 24) · was Tue Jan 12 · 4:46 PM · APPROVED (HQ, Dec 24) · A POSTING LISTS THE TEAM'S PROBLEMS
 - Status: approved (HQ, Dec 24).
 - Image: `2027-01/wk02/p01_problem_list_coral.png`
 - Alt text: A posting is a list of problems. Look at the first three duties, pick one, and write about that.
@@ -192,7 +192,7 @@ Day60 drafts a first note to each of the 4 people closest to the hire. You make 
 #day60 #jobsearch #jobsearchtips #careertips #coverletter
 ```
 
-### FB-problems · Thu Jan 14 · 10:34 AM · APPROVED (HQ, Dec 24) · A POSTING LISTS THE TEAM'S PROBLEMS
+### FB-problems · UNDATED, HQ holds the date (HQ, Dec 24) · was Thu Jan 14 · 10:34 AM · APPROVED (HQ, Dec 24) · A POSTING LISTS THE TEAM'S PROBLEMS
 - Status: approved (HQ, Dec 24).
 - Image: `2027-01/wk02/p01_problem_list_coral.png`
 - Alt text: A posting is a list of problems. Look at the first three duties, pick one, and write about that.

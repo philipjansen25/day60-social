@@ -613,6 +613,7 @@ from batch_jan import specs as _bjan, LATER as _JAN_LATER; SPECS += _bjan(entry,
 from batch_dec24b import specs as _bd24b, LATER as _D24B_LATER; SPECS += _bd24b(entry, _one)  # noqa: E402  format test, two Reels again (HQ, Dec 24)
 from batch_dec24c import specs as _bd24c, LATER as _D24C_LATER; SPECS += _bd24c(entry)  # noqa: E402  the process series, first three (Philip, Dec 24)
 from batch_dec24d import specs as _bd24d, LATER as _D24D_LATER; SPECS += _bd24d(entry)  # noqa: E402  the series goes weekly (Philip, Dec 24)
+from batch_dec24e import specs as _bd24e, LATER as _D24E_LATER; SPECS += _bd24e(entry)  # noqa: E402  the series through its first weeks (HQ, Dec 24)
 from notes import NOTES  # noqa: E402
 _missing = [e["id"] for e in SPECS if e["id"] not in NOTES]
 assert not _missing, _missing
@@ -691,6 +692,8 @@ from batch_dec24c import record as _dec24c_swaps  # noqa: E402  what the process
 _dec24c_swaps(SPECS)
 from batch_dec24d import record as _dec24d_moves  # noqa: E402
 _dec24d_moves(SPECS)
+from batch_dec24e import record as _dec24e_held  # noqa: E402
+_dec24e_held(SPECS)
 
 # Philip via HQ, Dec 2: every LinkedIn post tags every company it names (linkedin-company-ids.md).
 from tags import annotate as _annotate  # noqa: E402

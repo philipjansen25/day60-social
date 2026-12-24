@@ -58,7 +58,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026
 
 Checks: hook is 30 characters. "Day60" appears once. Ends with the try link (HQ approved, Nov 25, for the Nov 22 link rule). One quoted line from the original (7 words), source not named. No numbers but the method's four people and the approved founder fact. Ends on one next step for today, then a question. No em-dashes, no banned phrases, no competitor names. It says plainly that Day60 drafts the note and you rewrite it, since the original's advice is not to let AI write it.
 
-### LI-hiringside · Tue Jan 19 · 10:18 AM · APPROVED (HQ, Nov 22, with Philip's edit) · BENCHED Nov 27 (weekday rule; check paid-mode wording before it loads) · THREE THINGS FROM THE HIRING SIDE (founder lane, HQ Nov 19)
+### LI-hiringside · UNDATED, HQ holds the date (HQ, Dec 24) · was Tue Jan 19 · 10:18 AM · APPROVED (HQ, Nov 22, with Philip's edit) · BENCHED Nov 27 (weekday rule; check paid-mode wording before it loads) · THREE THINGS FROM THE HIRING SIDE (founder lane, HQ Nov 19)
 - **LinkedIn window (Philip, Tue Nov 24, via HQ: "All LinkedIn posts should go out between 8am-1pm"):** moved from 4:09 PM to 11:36 AM CT (pick_time.py).
 - Status: approved by HQ on Nov 22, with Philip's own edit.
 - Source: Philip's change request on the Post Library (Nov 19), "This sounds more like me, yet, feel free to tweak a bit". HQ applied it on Nov 22 with two light tweaks ("Hiring at that pace gives you perspective." and "gets read to the end"). The text below is the Post Library's, byte for byte.
@@ -87,7 +87,7 @@ Today, cut one message you've written until it fits on your phone screen, and en
 
 Checks: "Day60" appears once. No link. Ends on one next step for today, then a question. Three hashtags, #jobsearch first. No em dashes, no competitor names. The first line is Philip's and runs past 60 characters; HQ approved it as written.
 
-### LI-3touch · Fri Jan 22 · 11:09 AM · APPROVED (HQ, Nov 19) · BENCHED Nov 27 (weekday rule; check paid-mode wording before it loads) · MOVED FROM WEEK 47 (HQ, Nov 11)
+### LI-3touch · UNDATED, HQ holds the date (HQ, Dec 24) · was Fri Jan 22 · 11:09 AM · APPROVED (HQ, Nov 19) · BENCHED Nov 27 (weekday rule; check paid-mode wording before it loads) · MOVED FROM WEEK 47 (HQ, Nov 11)
 - In Buffer: scheduled Nov 25 by Social (Buffer post `6b075f60b8e2338b8569eaf3`), Thu Dec 3, 12:54 PM CT, as a text post, with the try link HQ approved Nov 25. Nothing for Philip to do.
 - **LinkedIn window (Philip, Tue Nov 24, via HQ: "All LinkedIn posts should go out between 8am-1pm"):** moved from 5:44 PM to 12:54 PM CT (pick_time.py).
 - Document: `2026-11/wk46/p06_three_touches_linkedin_v2.pdf` (HQ, Nov 14: slide 6 now has cream keylines on Tick and the card; slides 1 to 5 are unchanged, and the old PDF and IG4's slides stay in the repo. Source: `2026-11/wk46/build_v2.py`). It moved to week 47 when the Chrome extension post took week 46's Thursday slot, then here when Day60's LinkedIn went to two posts a week (Tue and Thu) from Nov 16.

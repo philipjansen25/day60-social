@@ -67,7 +67,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 #jobsearch #careeradvice #jobsearchtips
 ```
 
-### LI-onejob · Fri Jan 29 · 12:37 PM · DRAFT (Social, Nov 30) · $3-A-DAY PUSH: MAKE IT PROVE ITSELF ON ONE JOB
+### LI-onejob · UNDATED, HQ holds the date (HQ, Dec 24) · was Fri Jan 29 · 12:37 PM · DRAFT (Social, Nov 30) · $3-A-DAY PUSH: MAKE IT PROVE ITSELF ON ONE JOB
 - HELD until the launch date (HQ, Dec 21): paid mode isn't set, and Philip picks the date. Not retired: it may fit once paid mode is on. Stays a draft and doesn't load.
 - Status: DRAFT for HQ (Social, Nov 30). Library only, not Buffer, until HQ approves.
 - Lane: Day60 (Tue and Fri, Philip, Nov 27). Text only.
@@ -252,7 +252,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027
 #jobsearch #day60 #interviewtips
 ```
 
-### IG-onfile · Tue Jan 19 · 5:09 PM · APPROVED (HQ, Dec 24) · YOUR RESUME IS ON FILE
+### IG-onfile · UNDATED, HQ holds the date (HQ, Dec 24) · was Tue Jan 19 · 5:09 PM · APPROVED (HQ, Dec 24) · YOUR RESUME IS ON FILE
 - Status: draft for HQ. Humor.
 - Image: `2027-01/wk02/p06_on_file_cobalt.png`
 - Alt text: We'll keep your resume on file. It has never been opened. Write back in a month with something new.
@@ -301,7 +301,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027
 #jobsearch #day60 #careeradvice
 ```
 
-### FB-four-r2 · Thu Jan 21 · 9:08 AM · APPROVED (HQ, Dec 24) · FOUR PEOPLE WHO DECIDE
+### FB-four-r2 · UNDATED, HQ holds the date (HQ, Dec 24) · was Thu Jan 21 · 9:08 AM · APPROVED (HQ, Dec 24) · FOUR PEOPLE WHO DECIDE
 - Status: approved (HQ, Dec 24).
 - Image: `2026-11/wk47/p01_four_people_1_ink_safe.png`
 - Alt text: Every job has 4 people who decide if you get it. An application reaches one of them. Maybe.
@@ -508,4 +508,35 @@ Day60 is free to try.
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2027-w03-LI-process
 
 #jobsearch #careeradvice #sales
+```
+
+### LI-process-employed · Mon Jan 18 · 10:52 AM CT · DRAFT (HQ has it; Philip reads it before it loads) · TWO JOBS AT ONCE
+- Series: a proven process you run yourself (playbook §3).
+
+```
+Looking for a job while you have one is a second job.
+
+You can't be at it all day, so the search has to survive being put down and picked up again.
+
+Here's what makes that possible:
+
+Keep one page per job. The role, the people, what you sent and when. When you sit down again, the page tells you where you stopped.
+Work on one job at a time. Finish its notes before you open the next posting.
+Put the follow-up dates in your calendar the day you write the first note.
+Use your own laptop and your own email, never your employer's.
+Tell the recruiter early that your search is private.
+
+None of this makes it less work. It means the work is still there, in order, when you come back to it.
+
+It's a proven process: I used it to land jobs at ClickUp, Deel and Google. Yours will look different.
+
+Day60 drafts the first message, the hiring manager's day-2 connection note, and the day-7 follow-up when each is due. You send every one.
+
+Today: open one page for the job you'd leave yours for.
+
+Day60 is free to try.
+
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2027-w03-LI-process-employed
+
+#jobsearch #careeradvice #networking
 ```

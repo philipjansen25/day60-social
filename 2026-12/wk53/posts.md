@@ -273,7 +273,7 @@ Write the answer down. It's the best material you'll have for your thank-you not
 
 Today: write one question for your next interview, or the next one you hope to get.
 
-Day60 starts with one job link. Free to try, link in bio.
+Day60 finds the 4 people closest to the hire for one job. Free to try, link in bio.
 
 #day60 #jobsearch #interviewtips #careertips #jobsearchtips
 ```

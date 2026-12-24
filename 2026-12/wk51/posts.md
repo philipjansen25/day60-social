@@ -78,7 +78,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026
 #jobsearch #coldemail #careeradvice
 ```
 
-### LI-person · Tue Feb 2 · 9:48 AM · APPROVED (HQ, Nov 27) · BENCHED Nov 27 (weekday rule; check paid-mode wording before it loads) · NOBODY CALLS A COMPANY (founder lane)
+### LI-person · UNDATED, HQ holds the date (HQ, Dec 24) · was Tue Feb 2 · 9:48 AM · APPROVED (HQ, Nov 27) · BENCHED Nov 27 (weekday rule; check paid-mode wording before it loads) · NOBODY CALLS A COMPANY (founder lane)
 - Status: draft for HQ (Social, Nov 27). Text only, through Buffer.
 - Tag: Day60 (first "Day60", page 144030699, annotation from linkedin-company-ids.md). Other company names stay plain text, no "@".
 - Format: Phil's view from his sales development work, given as advice, not as events (playbook §4). One founder fact, as written in founder.ts: he founded ClickUp's sales development team.
@@ -106,7 +106,7 @@ It's the idea I built Day60 around.
 #jobsearch #sales #careeradvice
 ```
 
-### LI-resume · Fri Feb 5 · 12:02 PM · APPROVED (HQ, Nov 27) · BENCHED Nov 27 (weekday rule; check paid-mode wording before it loads) · TAILOR YOUR RESUME WITHOUT INVENTING ONE (product)
+### LI-resume · UNDATED, HQ holds the date (HQ, Dec 24) · was Fri Feb 5 · 12:02 PM · APPROVED (HQ, Nov 27) · BENCHED Nov 27 (weekday rule; check paid-mode wording before it loads) · TAILOR YOUR RESUME WITHOUT INVENTING ONE (product)
 - Status: draft for HQ (Social, Nov 27). Text only, through Buffer.
 - Tag: Day60 (first "Day60", page 144030699, annotation from linkedin-company-ids.md). Other company names stay plain text, no "@".
 - Format: product walkthrough of the free resume builder; only facts already approved in the resume posts (weeks 47 and 48): the steps, "No new skill, number or title", keywords you can't claim yet, read every line, add your email, Word file, free, no account, resume not stored.
