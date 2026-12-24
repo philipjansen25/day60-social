@@ -510,7 +510,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2027
 #jobsearch #careeradvice #sales
 ```
 
-### LI-process-employed · Mon Jan 18 · 10:52 AM CT · DRAFT (HQ has it; Philip reads it before it loads) · TWO JOBS AT ONCE
+### LI-process-employed · Mon Jan 18 · 10:52 AM CT · APPROVED (Philip, Dec 24, via HQ) · TWO JOBS AT ONCE
 - Series: a proven process you run yourself (playbook §3).
 
 ```

@@ -5,13 +5,13 @@ from batch_w51 import FB_N, IG_N, LI_N
 
 S = "Series: a proven process you run yourself (playbook \u00a73). Weekly on each channel (Philip, Dec 24, via HQ)."
 U = "UNDATED (HQ, Dec 24): HQ holds the date."
-ROWS = [('2027-w03', 'LI-process-employed', 'linkedin', '2027-01-18', '10:52', 'draft', 'Two jobs at once', 'text', []),
- ('2027-w04', 'LI-process-pickjob', 'linkedin', '', '10:09', 'draft', 'The step that decides the rest', 'text', []),
- ('2027-w05', 'LI-process-quietweek', 'linkedin', '', '09:21', 'draft', 'The week nobody writes back', 'text', []),
- ('2027-w06', 'LI-process-goodweek', 'linkedin', '', '10:18', 'draft', 'The risk in a good week', 'text', []),
- ('2027-w07', 'LI-process-prepare', 'linkedin', '', '12:43', 'draft', 'An interview is a meeting', 'text', []),
- ('2027-w08', 'LI-process-review', 'linkedin', '', '09:38', 'draft', 'Three questions a manager asks', 'text', []),
- ('2027-w09', 'LI-process-keepit', 'linkedin', '', '10:23', 'draft', 'Save the search you finished', 'text', []),
+ROWS = [('2027-w03', 'LI-process-employed', 'linkedin', '2027-01-18', '10:52', 'approved', 'Two jobs at once', 'text', []),
+ ('2027-w04', 'LI-process-pickjob', 'linkedin', '', '10:09', 'approved', 'The step that decides the rest', 'text', []),
+ ('2027-w05', 'LI-process-quietweek', 'linkedin', '', '09:21', 'approved', 'The week nobody writes back', 'text', []),
+ ('2027-w06', 'LI-process-goodweek', 'linkedin', '', '10:18', 'approved', 'The risk in a good week', 'text', []),
+ ('2027-w07', 'LI-process-prepare', 'linkedin', '', '12:43', 'approved', 'An interview is a meeting', 'text', []),
+ ('2027-w08', 'LI-process-review', 'linkedin', '', '09:38', 'approved', 'Three questions a manager asks', 'text', []),
+ ('2027-w09', 'LI-process-keepit', 'linkedin', '', '10:23', 'approved', 'Save the search you finished', 'text', []),
  ('2027-w04',
   'IG-process-closeit',
   'instagram',
@@ -122,10 +122,10 @@ ROWS = [('2027-w03', 'LI-process-employed', 'linkedin', '2027-01-18', '10:52', '
   'Celebrate the step',
   'image',
   [('evergreen/process_celebrate_mint.png', 'Celebrate the step, not just the offer. "You sent it? Good. Dinner\'s on me."')]),
- ('2027-w13', 'LI-process-afterno', 'linkedin', '', '10:46', 'draft', 'After a no, find the step', 'text', [])]
+ ('2027-w13', 'LI-process-afterno', 'linkedin', '', '10:46', 'approved', 'After a no, find the step', 'text', [])]
 BASE = {"linkedin": LI_N, "instagram": IG_N, "facebook": FB_N}
 for w, p, ch, d, t, st, ti, fo, fs in ROWS:
-    n = BASE[ch] + [S, "Approved by HQ (Dec 24)." if st == "approved" else "DRAFT until Philip reads it; HQ shows it to him."]
+    n = BASE[ch] + [S, "APPROVED as written (Philip, Dec 24, via HQ). A new wording needs his yes again." if ch == "linkedin" else "Approved by HQ (Dec 24)."]
     if ch == "linkedin":
         n = ["Day60 fill (H lane empty)"] + n
     if not d:

@@ -2,7 +2,7 @@
 
 The id keeps its first week number. HQ holds the dates.
 
-### LI-process-keepit · UNDATED, HQ holds the date · DRAFT (HQ has it; Philip reads it before it loads) · SAVE THE SEARCH YOU FINISHED
+### LI-process-keepit · UNDATED, HQ holds the date · APPROVED (Philip, Dec 24, via HQ) · SAVE THE SEARCH YOU FINISHED
 - Series: a proven process you run yourself (playbook §3).
 
 ```

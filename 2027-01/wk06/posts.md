@@ -28,7 +28,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027
 #jobsearch #careeradvice #day60
 ```
 
-### LI-process-goodweek · UNDATED, HQ holds the date · DRAFT (HQ has it; Philip reads it before it loads) · THE RISK IN A GOOD WEEK
+### LI-process-goodweek · UNDATED, HQ holds the date · APPROVED (Philip, Dec 24, via HQ) · THE RISK IN A GOOD WEEK
 - Series: a proven process you run yourself (playbook §3).
 
 ```

@@ -33,7 +33,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2027
 #jobsearch #careeradvice #networking
 ```
 
-### LI-process-review · UNDATED, HQ holds the date · DRAFT (HQ has it; Philip reads it before it loads) · THREE QUESTIONS A MANAGER ASKS
+### LI-process-review · UNDATED, HQ holds the date · APPROVED (Philip, Dec 24, via HQ) · THREE QUESTIONS A MANAGER ASKS
 - Series: a proven process you run yourself (playbook §3).
 
 ```

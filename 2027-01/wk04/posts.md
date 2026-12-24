@@ -251,7 +251,7 @@ You send every message. Free to try, link in bio.
 #day60 #jobsearch #jobsearchtips #careertips #networking
 ```
 
-### LI-process-pickjob · UNDATED, HQ holds the date · DRAFT (HQ has it; Philip reads it before it loads) · THE STEP THAT DECIDES THE REST
+### LI-process-pickjob · UNDATED, HQ holds the date · APPROVED (Philip, Dec 24, via HQ) · THE STEP THAT DECIDES THE REST
 - Series: a proven process you run yourself (playbook §3).
 
 ```
