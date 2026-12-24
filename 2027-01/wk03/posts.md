@@ -449,3 +449,33 @@ No account needed, and it doesn't store your resume. It's at getday60.com/resume
 
 #day60 #jobhunting #jobsearch #newjob #careeradvice
 ```
+
+---
+
+## Facebook fills (HQ, Dec 24)
+
+### FB-whattosay · Sat Jan 23 · 9:09 PM · APPROVED (HQ, Dec 24) · WHAT TO SAY TO SOMEONE LOOKING
+- Text only, no card.
+- Link: https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w03-FB-whattosay
+
+```
+Someone you love is looking for work, and you don't know what to say. Here's some help.
+
+Instead of "Any news?", try "Want to tell me about it, or talk about something else?"
+
+Instead of "Something will come up", try "Which job do you want most right now?"
+
+Instead of "Have you tried applying online?", try "Who would you like to meet? I may know someone."
+
+And sometimes just "Do you want to go for a walk?"
+
+Looking for work can get lonely. You don't have to fix it. It helps that you asked.
+
+Share this with someone who's cheering for someone.
+
+Today: send one of these to a person you're thinking of.
+Day60 is free to try.
+https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w03-FB-whattosay
+
+#jobsearch #careeradvice #day60
+```

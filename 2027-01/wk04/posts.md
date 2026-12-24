@@ -177,3 +177,51 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027
 
 #jobsearch #day60 #careeradvice
 ```
+
+---
+
+## Facebook fills (HQ, Dec 24)
+
+### FB-notaquestion · Sun Jan 24 · 9:52 AM · APPROVED (HQ, Dec 24) · ASK SOMETHING THEY CAN ANSWER
+- Image: `evergreen/not_a_question_cobalt.png`
+- Alt text: Thoughts? isn't a question. It's homework. Illustrative example: is the backlog people or process?
+- Link: https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w04-FB-notaquestion
+
+```
+"How was school?" "Fine."
+
+"What made you laugh at lunch?" Now you get a story.
+
+Notes to hiring managers work the same way. "Any thoughts?" gets silence, because it's hard to know where to start. "Is the backlog about people or process?" gets a real answer, because it's easy to pick one. (Illustrative example.)
+
+Small questions are kind. They tell the reader you know they're busy.
+
+Share this with someone who's waiting on a reply.
+
+Today: make one question smaller.
+Day60 is free to try.
+https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w04-FB-notaquestion
+
+#jobsearch #careeradvice #day60
+```
+
+### FB-overqualified · Mon Jan 25 · 8:42 PM · APPROVED (HQ, Dec 24) · ANSWER OVERQUALIFIED BEFORE THEY ASK
+- Image: `evergreen/overqualified_pink.png`
+- Alt text: Overqualified: answer it before they wonder. Say why this job in your first note.
+- Link: https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w04-FB-overqualified
+
+```
+If someone you know keeps hearing "you're overqualified," it can feel like being told off for having worked hard.
+
+Often the employer is worried about one thing: will this person leave?
+
+So say it early, and say it honestly. "I want to do this work again, and I'd like to stay." Then give the real reason. Less travel. Closer to home. Missing the part of the job you were good at.
+
+Share this with someone who has more experience than the posting asks for.
+
+Today: say your reason out loud to someone who knows you. They'll tell you if it sounds true.
+Day60 is free to try.
+https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w04-FB-overqualified
+
+#jobsearch #careerchange #day60
+```

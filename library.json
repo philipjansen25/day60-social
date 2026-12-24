@@ -4348,7 +4348,7 @@
         "alt": "Step 4: send them a short note. One problem their team has, one line of proof, one easy question."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nDraft for HQ (Nov 27 batch).\nGentle new-year restart, no resolutions.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\n$3-a-day push (HQ, Nov 30): the dated line now reads \"Free sprints end January 11. Start yours now and keep all 60 days.\" and adds \"From January 11, a sprint is $179. Under $3 a day.\" (HQ's two lines for Dec 15 to Jan 10; the date moved from January 5 to 12 on Dec 2, then to 11 the same day). The try link carries utm_campaign=3aday, the post id as utm_content. Re-approved as written by HQ (Nov 30).\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nFormat test (HQ, Dec 24). Now a 5-slide carousel, slides in the listed order (2027-01/wk01/build_carousels.py); caption unchanged. HQ reviews the slides.",
+    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nDraft for HQ (Nov 27 batch).\nGentle new-year restart, no resolutions.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\n$3-a-day push (HQ, Nov 30): the dated line now reads \"Free sprints end January 11. Start yours now and keep all 60 days.\" and adds \"From January 11, a sprint is $179. Under $3 a day.\" (HQ's two lines for Dec 15 to Jan 10; the date moved from January 5 to 12 on Dec 2, then to 11 the same day). The try link carries utm_campaign=3aday, the post id as utm_content. Re-approved as written by HQ (Nov 30).\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nFormat test (HQ, Dec 24). Now a 5-slide carousel, slides in the listed order (2027-01/wk01/build_carousels.py); caption unchanged. HQ approved the slides (Dec 24).",
     "postedVia": ""
   },
   {
@@ -4506,7 +4506,7 @@
         "alt": "All six swaps in one table, to save for your next note."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nDrafted by Social (Wed Dec 2 top-up). Approved by HQ (Dec 2); LI-H-samescreen with HQ's quote fix (single quotes inside).\ninstead-of (HQ, Dec 2: the \"Instead of / Write\" format; HQ compares its saves and shares in the weekly review).\nNames the launch date, Mon Jan 11, which HQ confirmed (Dec 2, Philip's pick): it goes into Buffer in a normal top-up as the cap allows. The two dated lines are HQ's, word for word; utm_campaign=3aday, utm_content = the post id.\nGrid: Jan 1 pink, Jan 2 lime, Jan 3 mint, Jan 4 cobalt.\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nCard moved from cobalt to ink (Dec 15, HQ approved): same words; Jan 3 mint, Jan 5 cobalt (IG-varplan, in Buffer). Any four Instagram posts in a row differ. Facebook keeps the cobalt copy.\nFormat test (HQ, Dec 24). Now a 5-slide carousel, slides in the listed order (2027-01/wk01/build_carousels.py); caption unchanged. HQ reviews the slides.",
+    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nDrafted by Social (Wed Dec 2 top-up). Approved by HQ (Dec 2); LI-H-samescreen with HQ's quote fix (single quotes inside).\ninstead-of (HQ, Dec 2: the \"Instead of / Write\" format; HQ compares its saves and shares in the weekly review).\nNames the launch date, Mon Jan 11, which HQ confirmed (Dec 2, Philip's pick): it goes into Buffer in a normal top-up as the cap allows. The two dated lines are HQ's, word for word; utm_campaign=3aday, utm_content = the post id.\nGrid: Jan 1 pink, Jan 2 lime, Jan 3 mint, Jan 4 cobalt.\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nCard moved from cobalt to ink (Dec 15, HQ approved): same words; Jan 3 mint, Jan 5 cobalt (IG-varplan, in Buffer). Any four Instagram posts in a row differ. Facebook keeps the cobalt copy.\nFormat test (HQ, Dec 24). Now a 5-slide carousel, slides in the listed order (2027-01/wk01/build_carousels.py); caption unchanged. HQ approved the slides (Dec 24).",
     "postedVia": ""
   },
   {
@@ -4923,7 +4923,7 @@
         "alt": "Paste a job link. Meet the 4 people who decide. Tick the stopwatch: here's one job, start to finish."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, on Instagram as a Reel (1080x1920).\nNo link in the caption; the bio link stays as it is.\nThe video's first frame is the cover: thumbnailOffset 500.\nRuns again: 2026-w46-IG2 went out Nov 9, exactly 60 days earlier. Same file; the caption's last line is now \"Free to try, link in bio.\"\nFormat test (HQ, Dec 24). Approved by HQ once checked against today's rules; Social checked every scene Dec 24. Silent.",
+    "notes": "Publishes through Buffer, automatically, on Instagram as a Reel (1080x1920).\nNo link in the caption; the bio link stays as it is.\nThe video's first frame is the cover: thumbnailOffset 500.\nRuns again: 2026-w46-IG2 went out Nov 9, exactly 60 days earlier. Same file; the caption's last line is now \"Free to try, link in bio.\"\nFormat test (HQ, Dec 24). Social checked every scene against today's rules; approved by HQ (Dec 24), \"Meet\" kept. Silent.",
     "postedVia": ""
   },
   {
@@ -6329,6 +6329,23 @@
     "postedVia": ""
   },
   {
+    "id": "2027-w03-FB-whattosay",
+    "week": "2027-w03",
+    "channel": "facebook",
+    "topic": "day60",
+    "date": "2027-01-23",
+    "time": "21:09",
+    "status": "approved",
+    "title": "What to say to someone looking",
+    "format": "text",
+    "text": "Someone you love is looking for work, and you don't know what to say. Here's some help.\n\nInstead of \"Any news?\", try \"Want to tell me about it, or talk about something else?\"\n\nInstead of \"Something will come up\", try \"Which job do you want most right now?\"\n\nInstead of \"Have you tried applying online?\", try \"Who would you like to meet? I may know someone.\"\n\nAnd sometimes just \"Do you want to go for a walk?\"\n\nLooking for work can get lonely. You don't have to fix it. It helps that you asked.\n\nShare this with someone who's cheering for someone.\n\nToday: send one of these to a person you're thinking of.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w03-FB-whattosay\n\n#jobsearch #careeradvice #day60",
+    "firstComment": "",
+    "link": "https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w03-FB-whattosay",
+    "files": [],
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nFills an empty day. Text approved by HQ (Dec 24); only the link's tag changed.",
+    "postedVia": ""
+  },
+  {
     "id": "2027-w03-IG-resumereel",
     "week": "2027-w03",
     "channel": "instagram",
@@ -6351,7 +6368,29 @@
         "alt": "Tailor your resume to one job, with no account: the free resume builder in 4 steps. getday60.com/resume-builder"
       }
     ],
-    "notes": "Publishes through Buffer, automatically, on Instagram as a Reel (1080x1920).\nNo link in the caption; the bio link stays as it is.\nThe video's first second is the cover (cover-first video): thumbnailOffset 500.\nRuns again: 2026-w48-IG-rb-reel-r2 went out Nov 24, exactly 60 days earlier. Rendered again: resume has no accent; pink cover.\n\"Day60 itself is free to try.\" added to the caption, as in IG-resume-r2.\nFormat test (HQ, Dec 24). Approved by HQ; HQ sees the new file before it loads.",
+    "notes": "Publishes through Buffer, automatically, on Instagram as a Reel (1080x1920).\nNo link in the caption; the bio link stays as it is.\nThe video's first second is the cover (cover-first video): thumbnailOffset 500.\nRuns again: 2026-w48-IG-rb-reel-r2 went out Nov 24, exactly 60 days earlier. Rendered again: resume has no accent; pink cover.\n\"Day60 itself is free to try.\" added to the caption, as in IG-resume-r2.\nFormat test (HQ, Dec 24). Approved by HQ, new file and caption line included (Dec 24).",
+    "postedVia": ""
+  },
+  {
+    "id": "2027-w04-FB-notaquestion",
+    "week": "2027-w04",
+    "channel": "facebook",
+    "topic": "day60",
+    "date": "2027-01-24",
+    "time": "09:52",
+    "status": "approved",
+    "title": "Ask something they can answer",
+    "format": "image",
+    "text": "\"How was school?\" \"Fine.\"\n\n\"What made you laugh at lunch?\" Now you get a story.\n\nNotes to hiring managers work the same way. \"Any thoughts?\" gets silence, because it's hard to know where to start. \"Is the backlog about people or process?\" gets a real answer, because it's easy to pick one. (Illustrative example.)\n\nSmall questions are kind. They tell the reader you know they're busy.\n\nShare this with someone who's waiting on a reply.\n\nToday: make one question smaller.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w04-FB-notaquestion\n\n#jobsearch #careeradvice #day60",
+    "firstComment": "",
+    "link": "https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w04-FB-notaquestion",
+    "files": [
+      {
+        "path": "evergreen/not_a_question_cobalt.png",
+        "alt": "Thoughts? isn't a question. It's homework. Illustrative example: is the backlog people or process?"
+      }
+    ],
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nFills an empty day. Text approved by HQ (Dec 24); only the link's tag changed.",
     "postedVia": ""
   },
   {
@@ -6446,6 +6485,28 @@
       }
     ],
     "notes": "Publishes through Buffer, automatically, on Instagram as a Reel (1080x1920) with its cover.\nNo link in the caption; the bio link stays as it is.\nRecycled from 2026-w47-IG-redpen (HQ, Nov 22): the original was cropped to a square when it was scheduled in the Instagram app. Same images at Instagram's size; the caption is lightly refreshed.\nBefore Buffer: a Reel goes in only once HQ says yes to it, as a cover-first video (the cover held for the first second) with thumbnailOffset 500.\nApproved: it keeps the original's approval (HQ, Nov 22).\nNew art (HQ, Nov 30; approved once rendered and checked): the Reel rendered again from today's source: the example message says \"resume\", not the accented spelling v2 still showed (Philip, Nov 25). The old file stays in the repo.\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).",
+    "postedVia": ""
+  },
+  {
+    "id": "2027-w04-FB-overqualified",
+    "week": "2027-w04",
+    "channel": "facebook",
+    "topic": "day60",
+    "date": "2027-01-25",
+    "time": "20:42",
+    "status": "approved",
+    "title": "Answer overqualified before they ask",
+    "format": "image",
+    "text": "If someone you know keeps hearing \"you're overqualified,\" it can feel like being told off for having worked hard.\n\nOften the employer is worried about one thing: will this person leave?\n\nSo say it early, and say it honestly. \"I want to do this work again, and I'd like to stay.\" Then give the real reason. Less travel. Closer to home. Missing the part of the job you were good at.\n\nShare this with someone who has more experience than the posting asks for.\n\nToday: say your reason out loud to someone who knows you. They'll tell you if it sounds true.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w04-FB-overqualified\n\n#jobsearch #careerchange #day60",
+    "firstComment": "",
+    "link": "https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w04-FB-overqualified",
+    "files": [
+      {
+        "path": "evergreen/overqualified_pink.png",
+        "alt": "Overqualified: answer it before they wonder. Say why this job in your first note."
+      }
+    ],
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nFills an empty day. Text approved by HQ (Dec 24); only the link's tag changed.",
     "postedVia": ""
   },
   {
