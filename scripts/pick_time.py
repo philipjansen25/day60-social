@@ -61,7 +61,7 @@ if __name__ == "__main__":
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     lib = json.load(open(os.path.join(root, "library.json")))
     taken = [(p["date"], tmin(p["time"]), p["channel"]) for p in lib
-             if p["id"] != key and p["status"] in ("draft", "approved")]
+             if p["id"] != key and p["date"] and p["status"] in ("draft", "approved")]  # undated rows hold no time
     extra = sys.argv[4:]
     if extra:
         assert extra[0] == "--taken" and (len(extra) - 1) % 3 == 0, "use --taken YYYY-MM-DD HH:MM channel ..."
