@@ -10,7 +10,7 @@
 
 ## LinkedIn (Philip's profile)
 
-### LI-fourpeople · Tue Mar 2 · 9:28 AM · DRAFT (HELD by HQ Nov 27 until Philip confirms) · BENCHED Nov 27 (weekday rule; check paid-mode wording before it loads) · I PASTED ONE JOB LINK AND MET THE 4 PEOPLE (founder lane)
+### LI-fourpeople · DROPPED (HQ, Dec 24) · was Tue Mar 2 · 9:28 AM · DRAFT (HELD by HQ Nov 27 until Philip confirms) · BENCHED Nov 27 (weekday rule; check paid-mode wording before it loads) · I PASTED ONE JOB LINK AND MET THE 4 PEOPLE (founder lane)
 - Status: draft for HQ (Social, Nov 27). Text only, through Buffer.
 - Replaces an earlier week 51 draft that repeated week 50's angle (main thread, Nov 27).
 - Tag: Day60 (first "Day60", page 144030699, annotation from linkedin-company-ids.md). Other company names stay plain text, no "@".

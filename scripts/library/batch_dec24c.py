@@ -40,3 +40,13 @@ def record(SPECS):
     n = by["2026-w52-LI-nopremium"]
     n["date"] = ""
     n["notes"] = "UNDATED (HQ, Dec 24): LI-stages takes Jan 21. Still approved; Social sends HQ the new slot.\n" + n["notes"]
+    # HQ, Dec 24: four benched LinkedIn posts get new dates (HQ holds them) and the free line; three drafts are dropped.
+    for i, what in (("2026-w50-LI-findhm", ""), ("2026-w52-LI-plainnote", ' "Sales development taught me" is now "Sales taught me".'),
+                    ("2026-w53-LI-subject", ""), ("2026-w53-LI-nudge", " The holiday-week lines are out.")):
+        by[i]["date"] = ""
+        by[i]["notes"] = ("UNDATED (HQ, Dec 24): approved; HQ holds the new date.\n" + by[i]["notes"]
+                          + '\nText changed (HQ, Dec 24): "Day60 is free to try." added above the link.' + what)
+    for i, why in (("2026-w49-LI-target", "LI-deel already told this story"), ("2026-w50-LI-checker", "never confirmed by Philip"),
+                   ("2026-w51-LI-fourpeople", "never confirmed by Philip")):
+        by[i]["status"] = "replaced"
+        by[i]["notes"] += f"\nDropped (HQ, Dec 24): {why}."

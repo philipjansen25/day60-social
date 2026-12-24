@@ -118,7 +118,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026
 
 Checks: "Day60" appears once. Ends with the try link (HQ approved, Nov 25, for the Nov 22 link rule). The week 46 wording, minus "Save the carousel" and the link. Ends on one next step for today, then a question. No em-dashes, no banned phrases, no competitor names.
 
-### LI-target · Tue Feb 23 · 9:33 AM · DRAFT · BENCHED Nov 27 (weekday rule; check paid-mode wording before it loads) · RUN YOUR SEARCH LIKE A TARGET ACCOUNT LIST (founder lane, HQ Nov 19)
+### LI-target · DROPPED (HQ, Dec 24) · was Tue Feb 23 · 9:33 AM · DRAFT · BENCHED Nov 27 (weekday rule; check paid-mode wording before it loads) · RUN YOUR SEARCH LIKE A TARGET ACCOUNT LIST (founder lane, HQ Nov 19)
 - **LinkedIn window (Philip, Tue Nov 24, via HQ: "All LinkedIn posts should go out between 8am-1pm"):** moved from 2:26 PM to 9:07 AM CT (pick_time.py).
 - Status: draft, for HQ's approval.
 - Lane: Phil's founder lane (Mon, Wed, Fri; HQ, Nov 19). First person, from his sales development work.

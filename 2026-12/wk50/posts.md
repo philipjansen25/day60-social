@@ -127,7 +127,7 @@ Today: open one job on a company's own careers page and send it to Day60. Then r
 
 HQ's brief (Nov 27): drafts for Mon Dec 7 to Sun Dec 13, approved in one pass. LinkedIn 6 (Sun to Fri, 8 AM to 12:59 PM CT), Instagram 7, Facebook 7 reusing the week's Instagram art. Humor: LI-asks; IG-rounds, IG-sticky; FB-rounds, FB-sticky.
 
-### LI-checker · Fri Feb 26 · 8:01 AM · DRAFT (Social, Nov 27; HELD by HQ Nov 27 until Philip confirms) · BENCHED Nov 27 (weekday rule; check paid-mode wording before it loads) · I RAN MY EMAIL THROUGH TICK
+### LI-checker · DROPPED (HQ, Dec 24) · was Fri Feb 26 · 8:01 AM · DRAFT (Social, Nov 27; HELD by HQ Nov 27 until Philip confirms) · BENCHED Nov 27 (weekday rule; check paid-mode wording before it loads) · I RAN MY EMAIL THROUGH TICK
 - Status: draft for HQ's one-pass approval (HQ brief, Nov 27). Nothing in Buffer yet.
 - Lane: Phil's founder lane (Wed). A Phil "I tried it" post (HQ's verdict, Nov 26). The example email is illustrative; the checker's behavior is from the live page and IG6 (13 rules, three message types, it checks rules, not facts).
 - [VERIFY] Phil confirms he ran a draft through the checker before approval. Nothing in the post claims a result beyond the checker's own rules.
@@ -154,7 +154,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026
 #jobsearch #networking #careeradvice
 ```
 
-### LI-findhm · Fri Dec 11 · 9:44 AM · APPROVED (HQ, Nov 27) · MOVED Nov 27 (weekday rule) · HOW TO FIND THE HIRING MANAGER
+### LI-findhm · UNDATED, HQ holds the new date (HQ, Dec 24) · was Fri Dec 11 · 9:44 AM · APPROVED (HQ, Nov 27) · MOVED Nov 27 (weekday rule) · HOW TO FIND THE HIRING MANAGER
 - Status: draft for HQ's one-pass approval (HQ brief, Nov 27). Nothing in Buffer yet.
 - Lane: the Day60 method (Thu). LinkedIn's guide of the week 1, how-to-find-the-hiring-manager (HQ, Nov 19; playbook §5 and §7b): the guide's steps, as Instagram and Facebook ran them in week 49, the guide link in the body and the try link as the last line before the hashtags (playbook §5: a guide post keeps its guide link in the body and still ends with the try link).
 - Tag: Day60 (the first "Day60" in the text, page 144030699; the annotation is in linkedin-company-ids.md). Other company names stay plain text, with no "@".
@@ -177,6 +177,8 @@ Today, pick one job and find its hiring manager's name.
 
 The full guide, with an example start to finish:
 https://getday60.com/guides/how-to-find-the-hiring-manager?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w50&utm_content=find-hiring-manager
+
+Day60 is free to try.
 
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w50-LI-findhm
 

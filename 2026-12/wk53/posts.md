@@ -83,7 +83,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026
 #jobsearch #networking #careeradvice
 ```
 
-### LI-nudge · Tue Feb 16 · 10:28 AM · APPROVED (HQ, Nov 27) · BENCHED Nov 27 (weekday rule; check paid-mode wording before it loads) · YOUR FOLLOW-UP NEEDS ONE NEW THING (message craft)
+### LI-nudge · UNDATED, HQ holds the new date (HQ, Dec 24) · was Tue Feb 16 · 10:28 AM · APPROVED (HQ, Nov 27) · BENCHED Nov 27 (weekday rule; check paid-mode wording before it loads) · YOUR FOLLOW-UP NEEDS ONE NEW THING (message craft)
 - Free-sprint line (HQ, Nov 27): "Free sprints end January 5. Start yours now." added, as approved in product-hunt/paid-launch-drafts.md part c.
 - Status: draft for HQ.
 - Lane: Day60 method (Tue). A short message-craft lesson.
@@ -103,11 +103,11 @@ One line on something you finished since you last wrote.
 
 Then stop at three touches: the first note, the nudge, and a kind last word a few days later.
 
-Holiday week is a good time to draft it. Inboxes are slow, and your nudge will be ready when people are back.
-
 Day60 drafts the first message, the hiring manager's day-2 connection note, and the day-7 follow-up when it's due. You send every one.
 
-Today, pick one message that hasn't had a reply and write its two-line nudge. Save it for next week.
+Today, pick one message that hasn't had a reply and write its two-line nudge.
+
+Day60 is free to try.
 
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w53-LI-nudge
 
@@ -142,7 +142,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026
 #jobsearch #careeradvice #hiring
 ```
 
-### LI-subject · Fri Feb 19 · 10:13 AM · APPROVED (HQ, Nov 27) · BENCHED Nov 27 (weekday rule; check paid-mode wording before it loads) · SHORT SUBJECT LINES GET OPENED (message craft)
+### LI-subject · UNDATED, HQ holds the new date (HQ, Dec 24) · was Fri Feb 19 · 10:13 AM · APPROVED (HQ, Nov 27) · BENCHED Nov 27 (weekday rule; check paid-mode wording before it loads) · SHORT SUBJECT LINES GET OPENED (message craft)
 - Status: draft for HQ.
 - Lane: Day60 method (Thu). A short message-craft lesson. The example subject lines are invented.
 - Format: text only.
@@ -166,6 +166,8 @@ Then make sure the email delivers what the subject promised: one line about thei
 Day60's free message checker flags a subject line that runs long, along with the rest of its rules.
 
 Today, rewrite the subject line of one email you plan to send next week. Cut it to five words or fewer.
+
+Day60 is free to try.
 
 https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w53-LI-subject
 
