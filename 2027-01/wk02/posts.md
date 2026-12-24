@@ -112,17 +112,17 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3ada
 
 HQ, Nov 30, from Philip's new prices: a sprint is $179 and a re-sprint $59 from the paid launch, now Mon Jan 11 (Philip via HQ, Dec 2; it was Tue Jan 12, and Jan 5 before that. Product Hunt Tue Jan 19). LinkedIn's launch post stays Tue Jan 12: Monday is an H day. The line is "60 days. Under $3 a day." Drafts for HQ to review by Fri Dec 11, in the library only, not Buffer. Every link carries utm_campaign=3aday, with the post id as utm_content so HQ can still count each post. Plan: "The $3-a-day push" in the paid launch plan doc (HQ has the link). Art: `2027-01/wk01/build_3aday.py`.
 
-### LI-45min · Fri Jan 22 · 12:43 PM · RETIRED (HQ, Dec 24: no time claims) · $3-A-DAY PUSH: WHERE THE 45 MINUTES GO
+### LI-45min · Fri Jan 22 · 12:43 PM · RETIRED (HQ, Dec 24); SPARE FOR AN EMPTY APRIL SLOT · A SPRINT DAY, STEP BY STEP
 - Status: DRAFT for HQ (Social, Nov 30). Library only, not Buffer, until HQ approves.
 - Lane: Day60 (Tue and Fri, Philip, Nov 27). Text only.
 - Tags: Day60, the first "Day60" (page 144030699).
-- Link: the try link on its own last line before the hashtags, utm_campaign=3aday (HQ, Nov 30), utm_content = the post id.
-- "Under 45 minutes a day" is the site's own line (plan doc). The five steps are the method, not a promise about time.
+- Link: the try link on its own last line before the hashtags, utm_campaign=3aday (HQ, Nov 30), utm_content=2027-w02-LI-sprintday (HQ, Dec 24).
+- Spare (HQ, Dec 24): rewritten to Philip's "simple, never quick" rule. Not scheduled. If it comes back, Phil approves it first. The old opening and title named a daily time; never reuse them.
 
 ```
-Under 45 minutes a day.
+Pick a job. Read the drafts. Send the notes that are ready.
 
-That's a Day60 sprint. Here's where the 45 minutes go.
+That's a day in a Day60 sprint. Here it is, step by step.
 
 1. Pick a job you'd say yes to tomorrow. Paste the link.
 2. Read who's closest to the hire: the hiring manager, their boss, an internal champion and the recruiter.
@@ -134,7 +134,7 @@ The same five steps on Day 1 and on Day 60.
 
 Day60 is free to try. Start on one job before lunch today.
 
-https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=2027-w02-LI-45min
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=2027-w02-LI-sprintday
 
 #jobsearch #jobsearchtips #careertips
 ```
