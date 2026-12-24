@@ -20,6 +20,7 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 
 ### Rules learned lately (date, who decided; detail in the playbook)
 
+- Dec 24, HQ: no "Under 45 minutes a day" or "45 minutes a day" in posts, and no new time claim; say what someone does that day instead. Playbook §1. One open draft has it, 2027-w02-LI-45min (text and title); its rewrite is with HQ. Nine replaced rows also have it (w01 LI-charging, LI-buys, IG-buys, FB-buys, IG-reel, FB-reel, IG-45min, FB-45min; w03 LI-math), in slides p02_buys_5, p04_45min_1, _6, _6_fb and scene 5 of p03_buys_reel (both versions): rewrite and re-render before any comes back. OCR missed p02_buys_5, so check art by eye.
 - Dec 23, Philip, his word: "finds" (asked in this session whether posts should say Day60 "helps you find" the four people instead of "finds" them). Posts may say Day60 "finds the four people" (or "finds the 4 people"). The pause is over and no post changes. Playbook §1.
 - Dec 21, Philip via HQ (his "yes" to Q1 of the Duet review): a Day60 post may fill an empty H day (Mon/Thu) while H's newsroom has nothing new; once H publishes something new, it takes its day back. Notes start "Day60 fill (H lane empty)"; HQ shows Philip the final set before fills go into Buffer. Playbook §4; checker allows it.
 - Dec 21, HQ: the three Product Hunt posts (LI, IG, FB-PH) are HELD until Philip sets the date; no SCHEDULE. Jobs line is "nearly 3 million", combined (playbook §1).
