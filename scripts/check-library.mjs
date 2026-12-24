@@ -370,28 +370,22 @@ for (const p of toPost) {
   if (!['linkedin', 'linkedin-page'].includes(p.channel) || p.date <= '2026-12-14') continue;
   if (bodyEnd(p.text).endsWith('?')) err(p.id, `LinkedIn body ends on a question: "${bodyEnd(p.text).split('\n').pop().slice(-80)}" (Philip, Dec 14: end on a strong statement or pure value)`);
 }
-// Free to try, no pricing-change posts (Philip, Dec 14, via HQ; Social's picks approved by HQ the same day): every Day60
-// post says "free to try"; no "Free sprints end"; no "$3 a day" or "$179" before Jan 11; from Jan 11 at most one
+// No pricing-change posts (Philip, Dec 14, via HQ). "Free to try" is welcome where it fits and required nowhere
+// (Philip, Dec 24, via HQ). No "Free sprints end"; no "$3 a day" or "$179" before Jan 11; from Jan 11 at most one
 // passing "$3 a day". Pipeline and H posts and greetings with no link or product line are exempt. Checked through
 // Jan 31 (the audited span); extend END when later posts get the same lines before they load.
 const PRICE_END = '2027-01-31';
-const priceWarnings = [];
 for (const p of toPost) {
   if (!['linkedin', 'linkedin-page', 'facebook', 'instagram'].includes(p.channel) || p.date <= '2026-12-14' || p.date > PRICE_END) continue;
   if (p.topic !== 'day60') continue;
   const t = p.text ?? '';
-  const greeting = /no link/i.test(p.notes ?? '') && !/link in bio/i.test(t) && !t.includes('/try');
-  if (!greeting && !/free to try/i.test(t)) {
-    if (p.status === 'draft') priceWarnings.push(`${p.id}: draft without "free to try"; fix before it's approved (Philip, Dec 14)`);
-    else err(p.id, 'Day60 post without "free to try" (Philip, Dec 14)');
-  }
   if (/free sprints end/i.test(t)) err(p.id, '"Free sprints end": no pricing-change lines (Philip, Dec 14)');
   const per = (t.match(/\$\s?3 a day/gi) ?? []).length;
   if (p.date < '2027-01-11' && (per || /\$179/.test(t))) err(p.id, 'price before Jan 11 (Philip, Dec 14: no "$3 a day" or "$179" in free mode)');
   if (per > 1) err(p.id, '"$3 a day" more than once: one passing mention at most (Philip, Dec 14)');
 }
 // Free mode (HQ, Mon Dec 21): paid mode isn't set (freeSprintsEndOn cleared Dec 16; Philip picks the launch date), so no
-// public post names a price, on any date. Posts HELD until the launch date are exempt: they stay drafts and don't load.
+// public post names a price, on any date (Philip, Dec 24, via HQ: no prices until HQ says so). Posts HELD until the launch date are exempt: they stay drafts and don't load.
 for (const p of toPost) {
   if (/HELD until the launch date/.test(p.notes ?? '')) continue;
   const words = [p.text, p.firstComment, ...(p.files ?? []).map((f) => f.alt)].filter(Boolean).join('\n').replace(/https?:\/\/\S+/g, '');
@@ -412,7 +406,6 @@ for (const p of toPost) {
   const j = [p.title, p.text, p.firstComment, ...(p.files ?? []).map((f) => f.alt)].filter(Boolean).join('\n').match(SPRINT_60);
   if (j) err(p.id, `"${j[0]}": 60 jobs is not a sprint's limit; it holds up to 180, up to three a day (Philip, Dec 24)`);
 }
-if (priceWarnings.length) { console.warn(`Free to try: ${priceWarnings.length} draft(s) to fix:`); for (const w of priceWarnings) console.warn('  ' + w); }
 // No repeats (HQ, Dec 13, standing): never the same post text, or the same carousel, on the same channel within 60 days.
 // A post counts once it has run or is set to run (posted or approved, or a draft still to post); a replaced one never ran.
 // Same art: the two posts share at least half of the smaller one's files (one shared file for single images).
