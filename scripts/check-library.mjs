@@ -404,9 +404,13 @@ for (const p of toPost) {
 }
 // No people totals (Philip, Dec 23, via HQ): never multiply jobs by people, never give a people total for a sprint.
 const PEOPLE_TOTAL = /\b(240|360)\b[^.\n]{0,20}\b(people|contacts|names)\b|\b\d+ (target |new )?jobs?,? (and|with|times|[x×]) \d{2,} (people|contacts|names)\b|\b\d{2,} (people|contacts|names) (in 60 days|(in|per|a|each|every) (a )?(60-day )?sprint)\b/i;
+const SPRINT_60 = /\bup to (60|sixty)\b|\b(60|sixty) (target |new )?(jobs|roles) (in|per|a|each|every) (a |your |each )?(60|sixty|sprint)|\b(60|sixty) in a sprint\b/i;
 for (const p of toPost) {
   const m = [p.title, p.text, p.firstComment, ...(p.files ?? []).map((f) => f.alt)].filter(Boolean).join('\n').match(PEOPLE_TOTAL);
-  if (m) err(p.id, `"${m[0]}": no people total for a sprint; say "Up to 60 target jobs in 60 days, and the four people closest to each hire." (Philip, Dec 23)`);
+  if (m) err(p.id, `"${m[0]}": no people total for a sprint; say "Add up to three jobs a day." (Philip, Dec 23)`);
+  // A sprint holds up to 180 jobs (Philip, Dec 24, via HQ): 60 is never its limit.
+  const j = [p.title, p.text, p.firstComment, ...(p.files ?? []).map((f) => f.alt)].filter(Boolean).join('\n').match(SPRINT_60);
+  if (j) err(p.id, `"${j[0]}": 60 jobs is not a sprint's limit; it holds up to 180, up to three a day (Philip, Dec 24)`);
 }
 if (priceWarnings.length) { console.warn(`Free to try: ${priceWarnings.length} draft(s) to fix:`); for (const w of priceWarnings) console.warn('  ' + w); }
 // No repeats (HQ, Dec 13, standing): never the same post text, or the same carousel, on the same channel within 60 days.

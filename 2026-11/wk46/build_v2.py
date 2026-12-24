@@ -77,7 +77,7 @@ def is_slide(i, ok, title, body, pose):
 
 
 out("p01_is_isnt_2", is_slide(2, True, "A 60-day job-search sprint.",
-    "Pick up to 3 new jobs a day, up to 60 in a sprint. A plan with a start, a finish and a job for every day.", "running"))
+    "Pick up to 3 new jobs a day. A plan with a start, a finish and a job for every day.", "running"))
 out("p01_is_isnt_3", is_slide(3, True, "The 4 people closest to the hire.",
     "For every job: the hiring manager, their boss, an internal champion and the recruiter. Verified work emails where available.", "pointing"))
 out("p01_is_isnt_4", is_slide(4, True, "A short note, in your voice.",
