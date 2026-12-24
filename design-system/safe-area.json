@@ -251,10 +251,22 @@
    "checked": "2026-11-25",
    "grid": true
   },
+  "2026-11/wk47/p02_resume_builder_2_of5_safe.png": {
+   "sha256": "727ea78dd459190aa0f1de92a948966f66948a492544681dca85a8380aa1b242",
+   "scale": 0.862,
+   "checked": "2026-12-24",
+   "grid": true
+  },
   "2026-11/wk47/p02_resume_builder_2_safe.png": {
    "sha256": "773bee6d6659dfdf93bbf682be4f10c8b3bd755b8e001aa910f39d4b2b9e7f1c",
    "scale": 0.862,
    "checked": "2026-11-25",
+   "grid": true
+  },
+  "2026-11/wk47/p02_resume_builder_3_of5_safe.png": {
+   "sha256": "e5c216011a5ad8d0659f5e017bf6bbe386522b76c5b297449e9ee431e8ac8644",
+   "scale": 0.862,
+   "checked": "2026-12-24",
    "grid": true
   },
   "2026-11/wk47/p02_resume_builder_3_safe.png": {
@@ -263,10 +275,22 @@
    "checked": "2026-11-25",
    "grid": true
   },
+  "2026-11/wk47/p02_resume_builder_4_of5_safe.png": {
+   "sha256": "8c41334fc5c153b1c2c405db335a0b979b5c9248a6ff119f7dab35516f27293a",
+   "scale": 0.862,
+   "checked": "2026-12-24",
+   "grid": true
+  },
   "2026-11/wk47/p02_resume_builder_4_safe.png": {
    "sha256": "b499f28a0f4494b1250e32d65181d0af66a4453df37f0d7786ba88d781fffcbc",
    "scale": 0.862,
    "checked": "2026-11-25",
+   "grid": true
+  },
+  "2026-11/wk47/p02_resume_builder_5_of5_safe.png": {
+   "sha256": "76802dcd32f6536ba69c9afc9e7cedc7f3d3823e1ce31bc5c470921b016c3780",
+   "scale": 0.848,
+   "checked": "2026-12-24",
    "grid": true
   },
   "2026-11/wk47/p02_resume_builder_5_safe.png": {

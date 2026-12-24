@@ -4981,13 +4981,13 @@
     "date": "2027-01-11",
     "time": "11:47",
     "status": "approved",
-    "title": "Three jobs today",
+    "title": "One job, done well",
     "format": "text",
-    "text": "Three jobs today. That's enough.\n\nJanuary searches often start with a burst. Thirty applications on Monday. Nothing left by Thursday.\n\nThree is enough to do each one properly:\n1. Find the people closest to the hire.\n2. Write each one a short note about their team's problem.\n3. Follow up once, a week later, with something new.\n\nThat's why Day60 stops at 3 new jobs a day.\n\nThree jobs done well beat thirty done fast.\n\nToday, pick your three and write them down before you open a job board.\n\nDay60 is free to try.\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w52-LI-threejobs&utm_content=li-0111-threejobs\n\n#jobsearch #careeradvice #networking",
+    "text": "Pick fewer jobs, and put real effort into each one.\n\nJanuary searches often start with a burst. Thirty applications on Monday. Nothing left by Thursday.\n\nDay60 lets you add up to 3 new jobs a day. Each one takes real work, so add only the ones you can do properly:\n1. Find the people closest to the hire.\n2. Write each one a short note about their team's problem.\n3. Follow up once, a week later, with something new.\n\nOne job, done well, beats thirty done fast.\n\nTonight, pick one job. Write it down before you open a job board tomorrow.\n\nDay60 is free to try.\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w52-LI-threejobs&utm_content=li-0111-threejobs\n\n#jobsearch #careeradvice #networking",
     "firstComment": "",
     "link": "",
     "files": [],
-    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nDay60 fill (H lane empty): Philip, Dec 21, via HQ. H takes the day back if its newsroom publishes something new.\nFrom Philip's Claude Duet January drafts (HQ, Dec 21), reviewed and rewritten by Social; final set goes to Philip before Buffer.\nDraft for HQ (Social, Dec 21).\nApproved by Philip (Dec 21, via HQ). HQ loads it into Buffer in date order as LinkedIn slots free.",
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nDay60 fill (H lane empty): Philip, Dec 21, via HQ. H takes the day back if its newsroom publishes something new.\nFrom Philip's Claude Duet January drafts (HQ, Dec 21), reviewed and rewritten by Social; final set goes to Philip before Buffer.\nDraft for HQ (Social, Dec 21).\nApproved by Philip (Dec 21, via HQ). HQ loads it into Buffer in date order as LinkedIn slots free.\nNew title and text (HQ, Dec 24). HQ changed the Post Library; matches.",
     "postedVia": "",
     "annotations": [
       {
@@ -4996,7 +4996,7 @@
         "vanityName": "day60",
         "localizedName": "Day60",
         "link": "https://www.linkedin.com/company/144030699",
-        "start": 340,
+        "start": 154,
         "length": 5
       }
     ]
@@ -5779,27 +5779,23 @@
         "alt": "One resume, tailored to one job: how the free resume builder works."
       },
       {
-        "path": "2026-11/wk47/p02_resume_builder_2_safe.png",
+        "path": "2026-11/wk47/p02_resume_builder_2_of5_safe.png",
         "alt": "Step 1: Add the job (a link to the posting, not LinkedIn, or the posting itself), then your resume."
       },
       {
-        "path": "2026-11/wk47/p02_resume_builder_3_safe.png",
+        "path": "2026-11/wk47/p02_resume_builder_3_of5_safe.png",
         "alt": "Step 2: See what the job wants: its keywords and the 3 problems the role solves."
       },
       {
-        "path": "2026-11/wk47/p02_resume_builder_4_safe.png",
+        "path": "2026-11/wk47/p02_resume_builder_4_of5_safe.png",
         "alt": "Step 3: Tailored, with only what's true. Your lines are reworded for the job, with no new skill, number or title."
       },
       {
-        "path": "2026-11/wk47/p02_resume_builder_5_safe.png",
+        "path": "2026-11/wk47/p02_resume_builder_5_of5_safe.png",
         "alt": "Step 4: Know the gap before they do. Keywords you can't claim yet stay off your resume."
-      },
-      {
-        "path": "2026-11/wk47/p02_resume_builder_6_v3.png",
-        "alt": "Read every line, add your email, get a Word file. Free, no account, resume not stored: getday60.com/resume-builder"
       }
     ],
-    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nSlides go up in the listed order, each with its alt text.\nNo link in the caption; the bio link stays as it is.\nRecycled from 2026-w47-IG-resume (HQ, Nov 22): the original was cropped to a square when it was scheduled in the Instagram app. Same images at Instagram's size; the caption is lightly refreshed.\nHQ fix Nov 23 (night), #967 email step: caption line and slide 6 changed. Approved by HQ (Nov 23, night); it goes into Buffer with the run that reaches Jan 7.\nMoved from Thu Jan 7 to Fri Jan 22 (Dec 13): IG-resume ran on Nov 15, and the same carousel can't run again within 60 days. Still 6 slides: trim to 5 before it loads.\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).",
+    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nSlides go up in the listed order, each with its alt text.\nNo link in the caption; the bio link stays as it is.\nRecycled from 2026-w47-IG-resume (HQ, Nov 22): the original was cropped to a square when it was scheduled in the Instagram app. Same images at Instagram's size; the caption is lightly refreshed.\nHQ fix Nov 23 (night), #967 email step: caption line and slide 6 changed. Approved by HQ (Nov 23, night); it goes into Buffer with the run that reaches Jan 7.\nMoved from Thu Jan 7 to Fri Jan 22 (Dec 13): IG-resume ran on Nov 15, and the same carousel can't run again within 60 days. Still 6 slides: trim to 5 before it loads.\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nTrimmed to 5 slides (Dec 24): slide 6 dropped; the caption carries it.\nSlides renumbered to 5 (Dec 24): new _of5_safe files, same words and art.",
     "postedVia": ""
   },
   {
@@ -6114,11 +6110,11 @@
     "status": "approved",
     "title": "Interview prep on one page",
     "format": "text",
-    "text": "Got an interview this week? Use the research you already did.\n\nThe note that got you the interview named one problem their team has. That's your prep.\n\nOne page, three parts:\n1. Their problem, in their words. From the posting, the team page or what the hiring manager told you.\n2. Your proof. Two stories, each with a number, that show you've solved something like it.\n3. Your questions. Three about the work, not the perks.\n\nTonight, write the page for your next interview.\n\nDay60 finds the four people closest to the hire and drafts a short note to each, so the research starts before the interview.\n\nDay60 is free to try.\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w52-LI-prep&utm_content=li-0202-prep\n\n#interviewtips #jobsearch #careeradvice",
+    "text": "Got an interview this week? Use the research you already did.\n\nThe note that got you the interview named one problem their team has. That's where your prep starts.\n\nOne page, three parts:\n1. Their problem, in their words. From the posting, the team page or what the hiring manager told you.\n2. Your proof. Two stories, each with a number, that show you've solved something like it.\n3. Your questions. Three about the work, not the perks.\n\nTonight, write the page for your next interview.\n\nDay60 finds the four people closest to the hire and drafts a short note to each, so the research starts before the interview.\n\nDay60 is free to try.\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w52-LI-prep&utm_content=li-0202-prep\n\n#interviewtips #jobsearch #careeradvice",
     "firstComment": "",
     "link": "",
     "files": [],
-    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nDay60 day.\nFrom Philip's Claude Duet January drafts (HQ, Dec 21), reviewed and rewritten by Social; final set goes to Philip before Buffer.\nDraft for HQ (Social, Dec 21).\nApproved by Philip (Dec 21, via HQ). HQ loads it into Buffer in date order as LinkedIn slots free.",
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nDay60 day.\nFrom Philip's Claude Duet January drafts (HQ, Dec 21), reviewed and rewritten by Social; final set goes to Philip before Buffer.\nDraft for HQ (Social, Dec 21).\nApproved by Philip (Dec 21, via HQ). HQ loads it into Buffer in date order as LinkedIn slots free.\n\"That's where your prep starts.\" (HQ, Dec 24). HQ changed the Post Library; matches.",
     "postedVia": "",
     "annotations": [
       {
@@ -6127,7 +6123,7 @@
         "vanityName": "day60",
         "localizedName": "Day60",
         "link": "https://www.linkedin.com/company/144030699",
-        "start": 476,
+        "start": 489,
         "length": 5
       }
     ]

@@ -49,7 +49,10 @@ NOTES_W51 = {
 def _files_of(lib_id):
     lib = json.load(open(os.path.join(ROOT, "library.json")))
     e = next(p for p in lib if p["id"] == lib_id)
-    return [{"path": f["path"], "alt": f["alt"]} for f in e["files"]]
+    # Dec 24: IG-firstjob-r2 runs renumbered _of5 slides; the Facebook copy was made from the slides before that.
+    was = {f"2026-11/wk47/p05_first_job_{k}_of5_safe.png": f"2026-11/wk47/p05_first_job_{k}{v}_safe.png"
+           for k, v in ((2, ""), (3, "_v3"), (4, "_v3"), (5, ""))}
+    return [{"path": was.get(f["path"], f["path"]), "alt": f["alt"]} for f in e["files"]]
 
 
 def specs(entry, one):

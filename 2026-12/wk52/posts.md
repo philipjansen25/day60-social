@@ -628,26 +628,24 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026
 #jobsearch #careeradvice #AI
 ```
 
-### LI-threejobs · Mon Jan 11 · 11:47 AM · APPROVED (Philip, Dec 21, via HQ) · THREE JOBS TODAY (DAY60 FILL ON AN EMPTY H DAY)
+### LI-threejobs · Mon Jan 11 · 11:47 AM · APPROVED (Philip, Dec 21, via HQ) · ONE JOB, DONE WELL (DAY60 FILL ON AN EMPTY H DAY)
 - Lane: Day60 fill on an empty H day (Philip, Dec 21, via HQ). From Duet #1.
 - Closing question cut (Philip, Dec 14). Pace line and opening changed by Philip (Post Library, Dec 21): "Day60 allows 3 new jobs a day. not a week". Moved from Sun Jan 3 (a pipeline day).
 - Change request 2026-12-21T21:20:59.459Z applied (Dec 22, 00:20Z; HQ marked it done).
 
 ```
-Three jobs today. That's enough.
+Pick fewer jobs, and put real effort into each one.
 
 January searches often start with a burst. Thirty applications on Monday. Nothing left by Thursday.
 
-Three is enough to do each one properly:
+Day60 lets you add up to 3 new jobs a day. Each one takes real work, so add only the ones you can do properly:
 1. Find the people closest to the hire.
 2. Write each one a short note about their team's problem.
 3. Follow up once, a week later, with something new.
 
-That's why Day60 stops at 3 new jobs a day.
+One job, done well, beats thirty done fast.
 
-Three jobs done well beat thirty done fast.
-
-Today, pick your three and write them down before you open a job board.
+Tonight, pick one job. Write it down before you open a job board tomorrow.
 
 Day60 is free to try.
 
@@ -874,7 +872,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026
 ```
 Got an interview this week? Use the research you already did.
 
-The note that got you the interview named one problem their team has. That's your prep.
+The note that got you the interview named one problem their team has. That's where your prep starts.
 
 One page, three parts:
 1. Their problem, in their words. From the posting, the team page or what the hiring manager told you.
