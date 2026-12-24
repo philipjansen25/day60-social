@@ -169,7 +169,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 
 Written early (Philip, Dec 24, via HQ); the post dates stay as they are. Art: `2027-01/wk02/build_jan.py`. Facebook reuses Instagram's cards, never on the same day.
 
-### IG-problems · Tue Jan 12 · 6:42 PM · DRAFT (Social, Dec 24) · A POSTING LISTS THE TEAM'S PROBLEMS
+### IG-problems · Tue Jan 12 · 4:46 PM · DRAFT (Social, Dec 24) · A POSTING LISTS THE TEAM'S PROBLEMS
 - Status: draft for HQ.
 - Image: `2027-01/wk02/p01_problem_list_coral.png`
 - Alt text: A posting is a list of problems. Look at the first three duties, pick one, and write about that.
@@ -192,7 +192,7 @@ Day60 drafts a first note to each of the 4 people closest to the hire. You make 
 #day60 #jobsearch #jobsearchtips #careertips #coverletter
 ```
 
-### FB-problems · Thu Jan 14 · 7:18 PM · DRAFT (Social, Dec 24) · A POSTING LISTS THE TEAM'S PROBLEMS
+### FB-problems · Thu Jan 14 · 10:34 AM · DRAFT (Social, Dec 24) · A POSTING LISTS THE TEAM'S PROBLEMS
 - Status: draft for HQ.
 - Image: `2027-01/wk02/p01_problem_list_coral.png`
 - Alt text: A posting is a list of problems. Look at the first three duties, pick one, and write about that.
@@ -216,7 +216,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027
 #jobsearch #day60 #careeradvice
 ```
 
-### IG-entrylevel · Thu Jan 14 · 7:37 AM · DRAFT (Social, Dec 24) · ENTRY LEVEL, 5 YEARS REQUIRED
+### IG-entrylevel · Thu Jan 14 · 7:22 AM · DRAFT (Social, Dec 24) · ENTRY LEVEL, 5 YEARS REQUIRED
 - Status: draft for HQ. Humor.
 - Image: `2027-01/wk02/p02_entry_level_cobalt.png`
 - Alt text: Entry level. 5 years required. Can you do the first three duties? Write to the manager.
@@ -239,7 +239,7 @@ Free to try, link in bio: paste a job link and Day60 finds the 4 people closest 
 #day60 #jobsearch #entrylevel #firstjob #jobsearchtips
 ```
 
-### FB-entrylevel · Sat Jan 16 · 9:33 AM · DRAFT (Social, Dec 24) · ENTRY LEVEL, 5 YEARS REQUIRED
+### FB-entrylevel · Sat Jan 16 · 10:22 PM · DRAFT (Social, Dec 24) · ENTRY LEVEL, 5 YEARS REQUIRED
 - Status: draft for HQ. Humor.
 - Image: `2027-01/wk02/p02_entry_level_cobalt.png`
 - Alt text: Entry level. 5 years required. Can you do the first three duties? Write to the manager.
@@ -261,7 +261,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027
 #jobsearch #day60 #firstjob
 ```
 
-### IG-yourself · Fri Jan 15 · 12:26 PM · DRAFT (Social, Dec 24) · THREE SENTENCES ABOUT YOURSELF
+### IG-yourself · Fri Jan 15 · 10:08 PM · DRAFT (Social, Dec 24) · THREE SENTENCES ABOUT YOURSELF
 - Status: draft for HQ.
 - Image: `2027-01/wk02/p03_about_yourself_ink.png`
 - Alt text: Tell me about yourself, in three sentences: what you do now, one thing you fixed, why this job.

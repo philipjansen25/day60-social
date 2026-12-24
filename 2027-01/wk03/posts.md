@@ -128,7 +128,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2027
 
 Written early (Philip, Dec 24, via HQ); the post dates stay as they are. Art: `2027-01/wk02/build_jan.py`. Facebook reuses Instagram's cards, never on the same day.
 
-### FB-yourself · Sun Jan 17 · 8:11 PM · DRAFT (Social, Dec 24) · THREE SENTENCES ABOUT YOURSELF
+### FB-yourself · Sun Jan 17 · 8:59 AM · DRAFT (Social, Dec 24) · THREE SENTENCES ABOUT YOURSELF
 - Status: draft for HQ.
 - Image: `2027-01/wk02/p03_about_yourself_ink.png`
 - Alt text: Tell me about yourself, in three sentences: what you do now, one thing you fixed, why this job.
@@ -155,7 +155,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027
 #jobsearch #day60 #interviewtips
 ```
 
-### IG-oneask · Sun Jan 17 · 4:44 PM · DRAFT (Social, Dec 24) · MAKE ONE CLEAR ASK
+### IG-oneask · Sun Jan 17 · 10:09 PM · DRAFT (Social, Dec 24) · MAKE ONE CLEAR ASK
 - Status: draft for HQ.
 - Image: `2027-01/wk02/p04_one_ask_pink.png`
 - Alt text: When a friend says let me know if I can help, make one clear ask: do you know anyone who works on this team?
@@ -180,7 +180,7 @@ Day60 finds the 4 people closest to the hire, so you know which names to ask abo
 #day60 #jobsearch #networking #careeradvice #jobsearchtips
 ```
 
-### FB-oneask · Mon Jan 18 · 8:52 AM · DRAFT (Social, Dec 24) · MAKE ONE CLEAR ASK
+### FB-oneask · Mon Jan 18 · 7:02 PM · DRAFT (Social, Dec 24) · MAKE ONE CLEAR ASK
 - Status: draft for HQ.
 - Image: `2027-01/wk02/p04_one_ask_pink.png`
 - Alt text: When a friend says let me know if I can help, make one clear ask: do you know anyone who works on this team?
@@ -206,7 +206,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027
 #jobsearch #day60 #networking
 ```
 
-### IG-outloud · Mon Jan 18 · 7:07 PM · DRAFT (Social, Dec 24) · SAY IT OUT LOUD FIRST
+### IG-outloud · Mon Jan 18 · 8:16 PM · DRAFT (Social, Dec 24) · SAY IT OUT LOUD FIRST
 - Status: draft for HQ.
 - Image: `2027-01/wk02/p05_out_loud_mint.png`
 - Alt text: Say it out loud first. An answer that reads well can still trip you up. Practice your first answer twice.
@@ -230,7 +230,7 @@ Day60 does the same for your messages: Tick checks every draft, you make it your
 #day60 #jobsearch #interviewtips #interviewprep #careertips
 ```
 
-### FB-outloud · Tue Jan 19 · 9:34 PM · DRAFT (Social, Dec 24) · SAY IT OUT LOUD FIRST
+### FB-outloud · Tue Jan 19 · 8:57 AM · DRAFT (Social, Dec 24) · SAY IT OUT LOUD FIRST
 - Status: draft for HQ.
 - Image: `2027-01/wk02/p05_out_loud_mint.png`
 - Alt text: Say it out loud first. An answer that reads well can still trip you up. Practice your first answer twice.
@@ -252,7 +252,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027
 #jobsearch #day60 #interviewtips
 ```
 
-### IG-onfile · Tue Jan 19 · 8:13 AM · DRAFT (Social, Dec 24) · YOUR RESUME IS ON FILE
+### IG-onfile · Tue Jan 19 · 5:09 PM · DRAFT (Social, Dec 24) · YOUR RESUME IS ON FILE
 - Status: draft for HQ. Humor.
 - Image: `2027-01/wk02/p06_on_file_cobalt.png`
 - Alt text: We'll keep your resume on file. It has never been opened. Write back in a month with something new.
@@ -277,7 +277,7 @@ Day60 finds the 4 people closest to the hire for the next job there. Free to try
 #day60 #jobsearch #careertips #jobsearchtips #jobhunt
 ```
 
-### FB-onfile · Wed Jan 20 · 6:56 PM · DRAFT (Social, Dec 24) · YOUR RESUME IS ON FILE
+### FB-onfile · Wed Jan 20 · 8:02 AM · DRAFT (Social, Dec 24) · YOUR RESUME IS ON FILE
 - Status: draft for HQ. Humor.
 - Image: `2027-01/wk02/p06_on_file_cobalt.png`
 - Alt text: We'll keep your resume on file. It has never been opened. Write back in a month with something new.
@@ -301,7 +301,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027
 #jobsearch #day60 #careeradvice
 ```
 
-### FB-four-r2 · Thu Jan 21 · 8:39 AM · DRAFT (Social, Dec 24) · FOUR PEOPLE WHO DECIDE
+### FB-four-r2 · Thu Jan 21 · 9:08 AM · DRAFT (Social, Dec 24) · FOUR PEOPLE WHO DECIDE
 - Status: draft for HQ.
 - Image: `2026-11/wk47/p01_four_people_1_ink_safe.png`
 - Alt text: Every job has 4 people who decide if you get it. An application reaches one of them. Maybe.
@@ -327,7 +327,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027
 #jobsearch #day60 #careeradvice
 ```
 
-### IG-nonumbers · Fri Jan 22 · 9:32 AM · DRAFT (Social, Dec 24) · PROOF WITHOUT ANY NUMBERS
+### IG-nonumbers · Fri Jan 22 · 9:06 PM · DRAFT (Social, Dec 24) · PROOF WITHOUT ANY NUMBERS
 - Status: draft for HQ.
 - Image: `2027-01/wk02/p07_no_numbers_ink.png`
 - Alt text: No numbers? Use before and after: what it was like when you started, and when you left.
@@ -355,7 +355,7 @@ Today: write one before and one after. Then use it in your next note. Day60 is f
 #day60 #jobsearch #resumetips #careertips #jobsearchtips
 ```
 
-### FB-email-r2 · Fri Jan 22 · 8:27 PM · DRAFT (Social, Dec 24) · EMAIL THE PERSON: WHICH ONE?
+### FB-email-r2 · Fri Jan 22 · 6:27 AM · DRAFT (Social, Dec 24) · EMAIL THE PERSON: WHICH ONE?
 - Status: draft for HQ.
 - Image: `2026-11/wk49/p01_which_person_1_ink.png`
 - Alt text: Email the person, but which one? Every job has 4 people who decide if you get it, and what to say to each.
@@ -381,7 +381,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027
 #jobsearch #day60 #careeradvice
 ```
 
-### IG-newname · Sat Jan 23 · 11:47 AM · DRAFT (Social, Dec 24) · YOUR OLD JOB, THEIR WORDS
+### IG-newname · Sat Jan 23 · 8:04 PM · DRAFT (Social, Dec 24) · YOUR OLD JOB, THEIR WORDS
 - Status: draft for HQ.
 - Image: `2027-01/wk02/p08_new_name_pink.png`
 - Alt text: Your old job has a new name here. Illustrative example: trained the new hires becomes onboarding.
@@ -406,7 +406,7 @@ Then send one short note about it. Day60 is free to try, link in bio.
 #day60 #careerchange #jobsearch #resumetips #jobsearchtips
 ```
 
-### FB-nonumbers · Sat Jan 23 · 10:14 AM · DRAFT (Social, Dec 24) · PROOF WITHOUT ANY NUMBERS
+### FB-nonumbers · Sat Jan 23 · 9:02 PM · DRAFT (Social, Dec 24) · PROOF WITHOUT ANY NUMBERS
 - Status: draft for HQ.
 - Image: `2027-01/wk02/p07_no_numbers_ink.png`
 - Alt text: No numbers? Use before and after: what it was like when you started, and when you left.
