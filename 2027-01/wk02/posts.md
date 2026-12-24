@@ -285,3 +285,92 @@ Today: write your three sentences. Need the interview first? Day60 drafts notes 
 
 #day60 #jobsearch #interviewtips #careertips #interviewprep
 ```
+
+---
+
+## DRAFTS, NOT APPROVED: a process you can run again (HQ, Dec 24; Phil sees them before anything is scheduled)
+
+Not in library.json until approved. Limits: name no program or coach; never "you don't need a coach"; no "proven", no success rate, no guarantee; simple and repeatable, never quick.
+Proposed swaps: IG-process takes Sun Jan 10, 12:14 PM (IG-wordfile out); FB-process takes Tue Jan 12, 7:02 AM (FB-nonumbers out); LI-process takes Tue Jan 19, 9:39 AM, LI-stages moves to Thu Jan 21, 8:07 AM (LI-nopremium out).
+
+### LI-process · DRAFT
+
+```
+A good coach can help your job search. The process should still be yours.
+
+Many job-search programs depend on the coach. The sessions help. It's the days in between where a search loses its shape.
+
+Sales taught me to look at it another way. A good manager coaches, but the salesperson runs the process: pick the account, find who decides, write to them, follow up, prepare for the meeting. Then the next account. I led teams doing that work for 5.5 years.
+
+A job search can run on the same five steps:
+
+1. Pick one job you'd take.
+2. Find the four people closest to the hire.
+3. Write each of them a short note.
+4. Follow up on day 2 and day 7, then stop.
+5. Prepare for the conversation.
+
+It's real work, and it doesn't guarantee an offer. But you always know what to do next. When one job says no, you go back to step 1 instead of starting from nothing.
+
+Day60 is built around those steps. If you have a coach you trust, bring them your list and your drafts. They'll have something real to work on.
+
+A coach can make you better at the process. You should own it.
+
+Day60 is free to try.
+
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2027-w03-LI-process
+
+#jobsearch #careeradvice #sales
+```
+
+### IG-process · DRAFT
+- Carousel (5): `2027-01/wk02/p12_process_1.png` to `_5.png` (`2027-01/wk02/build_process.py`). Ink cover.
+
+```
+Five steps you can run again.
+
+A job search is easier to keep going when you know what comes next. So here's the order, for this job and the one after it:
+
+1. Pick a job you'd take.
+2. Find the 4 people closest to the hire.
+3. Write each one a short note.
+4. Follow up on day 2 and day 7. Then stop.
+5. Prepare for the conversation.
+
+It takes real effort, and some jobs will still say no. When one does, you don't need a new plan. Go back to step 1.
+
+Working with a coach? Bring them your notes. A good coach helps. The process is still yours.
+
+Today: do step 1 for one job.
+
+Day60 walks you through each step. You send every message. Free to try, link in bio.
+
+#day60 #jobsearch #jobsearchtips #careertips #networking
+```
+
+### FB-process · DRAFT
+- Text only.
+
+```
+You can't do someone's job search for them. You can help them set one up that they can keep running.
+
+Sit down together and write these five lines on a piece of paper:
+
+Pick a job.
+Find the people closest to the hire.
+Write each of them a short note.
+Follow up.
+Prepare for the conversation.
+
+Then put it on the fridge. When a job says no, and some will, the paper still says what to do next. Back to the first line.
+
+If they have a coach, that's great. A good coach helps. The list is for all the days between the sessions, and it belongs to them.
+
+Share this with someone who's helping someone look.
+
+Today: ask which of the five lines they're on.
+Day60 is free to try.
+https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w02-FB-process
+
+#jobsearch #careeradvice #day60
+```
