@@ -643,7 +643,7 @@ January searches often start with a burst. Thirty applications on Monday. Nothin
 Day60 lets you add up to 3 new jobs a day. Each one takes real work, so add only the ones you can do properly:
 1. Find the people closest to the hire.
 2. Write each one a short note about their team's problem.
-3. Follow up once, a week later, with something new.
+3. Follow up on day 2 and day 7, with something new each time.
 
 One job, done well, beats thirty done fast.
 

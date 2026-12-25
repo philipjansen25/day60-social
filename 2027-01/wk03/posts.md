@@ -534,9 +534,7 @@ Day60 drafts the first message, the hiring manager's day-2 connection note, and 
 
 Today: open one page for the job you'd leave yours for.
 
-Day60 is free to try.
-
-https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2027-w03-LI-process-employed
+Day60 is free to try. The link is in the first comment.
 
 #jobsearch #careeradvice #networking
 ```

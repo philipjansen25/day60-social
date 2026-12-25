@@ -183,6 +183,7 @@ function checkSizes(p) {
 const QUICK = /\b45[ -]min|minutes? a day|\b(ten|five|fifteen|\d+)-minute (job|task|habit|routine)|\bin (just )?(\d+ )?(seconds|minutes)\b|effortless|quick fix|shortcut|in no time|skip the digging|for an hour\b|first hour/i;
 // "saves you time" is fine when it's true (Philip, Dec 24, via HQ)
 // "one click" may say how the button works (HQ, Dec 24); new copy doesn't lean on it
+const FIRST_COMMENT_TEST = ['2027-w03-LI-process-employed'];
 const NATIVE_UNTIL = '2026-11-28'; // posts through this date were scheduled natively (Philip, Nov 11 to 16) and stay as they are
 
 let lib;
@@ -271,8 +272,10 @@ for (const p of lib) {
     if (at.some((i) => i !== body.length - 1)) err(id, 'LinkedIn link is not the body\'s last line (before the hashtags)');
   }
   if (p.channel === 'linkedin' && live && p.date > NATIVE_UNTIL) {
-    if (p.firstComment) err(id, 'LinkedIn first comment: Buffer\'s plan can\'t post one (HQ, Nov 19); leave firstComment empty');
-    if (/first comment/i.test(p.text)) err(id, 'LinkedIn text points to a first comment (HQ, Nov 19: never)');
+    const fcTest = FIRST_COMMENT_TEST.includes(id);  // the link test (HQ, Dec 24): paid plan, Buffer posts the comment
+    if (fcTest && !(p.firstComment && /first comment/i.test(p.text))) err(id, 'link test: needs a first comment, and the text must point to it');
+    if (!fcTest && p.firstComment) err(id, 'LinkedIn first comment: Buffer\'s plan can\'t post one (HQ, Nov 19); leave firstComment empty');
+    if (!fcTest && /first comment/i.test(p.text)) err(id, 'LinkedIn text points to a first comment (HQ, Nov 19: never)');
     // Text only from Nov 19 (HQ); a video post is allowed from Dec 8 (HQ: the demo video on Phil's LinkedIn).
     if (!['text', 'video'].includes(p.format)) err(id, `LinkedIn is text only from Nov 19 (HQ; video allowed from Dec 8), not ${p.format}`);
   }
@@ -343,7 +346,7 @@ for (const p of toPost) {
   if (p.topic !== 'day60' || /no link/i.test(p.notes ?? '') || /-PH$/.test(p.id)) continue;
   if (p.channel === 'instagram' && !/link in bio/i.test(p.text)) err(p.id, 'Day60 Instagram caption without "Link in bio" (HQ, Nov 30)');
   if (p.channel !== 'instagram') {
-    const last = p.text.split(/\n\n#/)[0].trimEnd().split('\n').pop();
+    const last = (FIRST_COMMENT_TEST.includes(p.id) ? p.firstComment : p.text.split(/\n\n#/)[0]).trimEnd().split('\n').pop();
     const src = p.channel === 'linkedin-page' ? 'linkedin' : p.channel;  // the page posts on LinkedIn; utm_content tells it apart
     if (!new RegExp(`^https://getday60\\.com/try\\?utm_source=${src}&utm_medium=social&utm_campaign=`).test(last)) err(p.id, `Day60 ${p.channel} post does not end with the utm-tagged /try link (HQ, Nov 30)`);
   }
@@ -355,9 +358,8 @@ for (const p of toPost) {
   else if (p.channel !== 'instagram' && !p.text.includes(p.link)) err(p.id, `link field is not the URL in the text: ${p.link.slice(0, 70)}`);
 }
 // The Day60 LinkedIn page channel is locked on Buffer's free plan (3 channels): its posts stay drafts (HQ, Dec 11).
-// linkedin-page is locked in Buffer (HQ, Dec 11): page posts never load. Philip may approve one (HQ confirms; HQ, Dec 16),
-// so approved is allowed, but nothing on the page goes through Buffer.
-for (const p of toPost) if (p.channel === 'linkedin-page' && (!['draft', 'approved'].includes(p.status) || p.postedVia)) err(p.id, 'linkedin-page is locked in Buffer: page posts stay out of Buffer, as drafts or approved (HQ, Dec 11 and 16)');
+// linkedin-page is live in Buffer (Phil, Dec 24, via HQ): only an approved post may be loaded.
+for (const p of toPost) if (p.channel === 'linkedin-page' && p.postedVia && p.status !== 'approved') err(p.id, 'page post is in Buffer but not approved');
 for (const [k, ids] of perDay) if (ids.length > 1) err(ids.join(', '), `two posts on ${k}: one post a day on each platform (Philip, Nov 27)`);
 // No closing question on LinkedIn (Philip, Mon Dec 14, 2026, via HQ: "stop asking questions at the end of every LinkedIn
 // post. ending with a strong statement or pure value is better."). The sentence that closes the body is a statement or a
