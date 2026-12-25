@@ -16,12 +16,12 @@
 
 ### LI-resume · Tue Nov 24 · 12:43 PM · APPROVED (HQ, Nov 23) · RESUME BUILDER, PHIL'S OWN TRY (HQ, Nov 11)
 - **LinkedIn window (Philip, Tue Nov 24, via HQ: "All LinkedIn posts should go out between 8am-1pm"):** moved from 3:07 PM to 12:43 PM CT (HQ moved the Buffer post the same day).
-- **Back through Buffer (HQ, Nov 23):** Philip deleted the copy he scheduled natively on Nov 16, so it goes out through Buffer the same day at 3:07 PM (pick_time.py). The first-comment line is replaced by the try link as the body's last line (HQ, Nov 22; Buffer can't post a first comment).
+- **Back through Buffer (HQ, Nov 23):** Philip deleted the copy he scheduled natively on Nov 16, so it goes out through Buffer the same day at 3:07 PM (pick_time.py). The first-comment line is replaced by the try link as the body's last line (HQ, Nov 22).
 - Status: approved (HQ, Nov 23; Philip had scheduled it himself). It takes LI-story's slot; LI-story moved to Tue Dec 1 (`2026-11/wk49/posts.md`).
 - Format: text only (field note).
 - Source: Philip, Nov 11 (via HQ): he used the free resume builder on his own resume and a real job posting, and it worked very well. No detail of his resume or that job, and no numbers. Facts as in week 47's "Resume builder" section.
 - Tags: Day60 page (auto)
-- First comment: none (Buffer can't post one). Was: the resume builder link.
+- First comment: none. Was: the resume builder link.
 - In Buffer: scheduled Nov 23 by Social (Buffer post `6b04dc07f0d7b1e0de9b78d8`), Tue Nov 24, 3:07 PM CT, as a text post. Nothing for Philip to do.
 - HQ fix Nov 23: #967 email step. Since Nov 21 the free builders ask for an email before the Word file and Day60 keeps it, so "keeps none of what you add" became "doesn't store your resume. Give your email and you get a Word file." Buffer post edited the same day.
 - Link: `https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w48-LI-resume`, the body's last line.

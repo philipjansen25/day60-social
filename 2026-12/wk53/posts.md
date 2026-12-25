@@ -147,7 +147,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026
 - Lane: Day60 method (Thu). A short message-craft lesson. The example subject lines are invented.
 - Format: text only.
 - Tag: Day60 (first "Day60", page 144030699, annotation from linkedin-company-ids.md)
-- Link: the try link, the body's last line before the hashtags.
+- Link: the message checker (HQ, Dec 25), the body's last line before the hashtags.
 
 ```
 Short subject lines get opened.
@@ -169,7 +169,7 @@ Today, rewrite the subject line of one email you plan to send next week. Cut it 
 
 Day60 is free to try.
 
-https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w53-LI-subject
+https://getday60.com/message-checker?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w53-LI-subject
 
 #jobsearch #networking #careeradvice
 ```
@@ -385,7 +385,7 @@ Our free resume builder works the same way. It uses only what your resume and no
 
 Today: read your resume out loud once. Any line you wouldn't say to a hiring manager, rewrite it.
 
-Free, no account, at getday60.com/resume-builder. Day60 is free to try: link in bio.
+Free, no account, at getday60.com/resume-builder, or tap the link in bio and choose Free tools. Day60 itself is free to try.
 
 #day60 #jobsearch #resumetips #careertips #jobsearchtips
 ```

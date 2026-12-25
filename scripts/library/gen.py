@@ -708,6 +708,8 @@ from batch_dec25b import record as _dec25b  # noqa: E402  Phil's yes to 32 posts
 _dec25b(SPECS)
 from batch_dec25c import record as _dec25c  # noqa: E402  two wording fixes, Phil's yes (Dec 25)
 _dec25c(SPECS)
+from batch_dec25d import record as _dec25d  # noqa: E402  tool links, first-comment notes (HQ, Dec 25)
+_dec25d(SPECS)
 
 # Philip via HQ, Dec 2: every LinkedIn post tags every company it names (linkedin-company-ids.md).
 from tags import annotate as _annotate  # noqa: E402

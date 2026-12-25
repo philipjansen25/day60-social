@@ -108,8 +108,8 @@ It's the idea I built Day60 around.
 - Status: draft for HQ (Social, Nov 27). Text only, through Buffer.
 - Tag: Day60 (first "Day60", page 144030699, annotation from linkedin-company-ids.md). Other company names stay plain text, no "@".
 - Format: product walkthrough of the free resume builder; only facts already approved in the resume posts (weeks 47 and 48): the steps, "No new skill, number or title", keywords you can't claim yet, read every line, add your email, Word file, free, no account, resume not stored.
-- No other link in the body (check-library: a LinkedIn link only as the last line); the try link stays the last line (HQ, Nov 22).
-- Link: `https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w51-LI-resume` (last line before the hashtags)
+- No other link in the body (check-library: a LinkedIn link only as the last line); the tool's own link is the last line (HQ, Dec 25).
+- Link: `https://getday60.com/resume-builder?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w51-LI-resume` (last line before the hashtags)
 
 ```
 Tailoring a resume to a job shouldn't mean inventing one.
@@ -129,7 +129,7 @@ It's part of Day60.
 
 Today, run one job you actually want through it and read that list.
 
-https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w51-LI-resume
+https://getday60.com/resume-builder?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w51-LI-resume
 
 #jobsearch #resume #careeradvice
 ```
@@ -256,7 +256,7 @@ Pick the top bullet on your resume and ask: what changed because of my work? Rew
 
 Our free resume builder rewrites your bullets for one job, using only what your resume and your notes show. No new skill, number or title. If it isn't true, it isn't there. (The example on the card is illustrative.)
 
-Today: rewrite your top bullet as a result. Free to try, link in bio, or getday60.com/resume-builder.
+Today: rewrite your top bullet as a result. The resume builder is at getday60.com/resume-builder, or tap the link in bio and choose Free tools. Day60 itself is free to try.
 
 #day60 #jobsearch #resume #resumetips #careertips
 ```

@@ -4,7 +4,7 @@
 // Fails (exit 1) if a post's text differs from its posts.md code block, a listed file is
 // missing, a field is malformed, a LinkedIn draft/approved post has a link anywhere but its last line,
 // or a placeholder isn't marked in the notes.
-// HQ, Nov 19 (Buffer's plan can't post a LinkedIn first comment): every LinkedIn draft/approved post dated after
+// HQ, Nov 19 (first comments: only the link-test posts, HQ, Dec 24; Buffer posts them): every LinkedIn draft/approved post dated after
 // the natively scheduled ones (through Nov 28) is text only, has no first comment and never mentions one; a link,
 // if the post's point is one, is the body's last line before the hashtags.
 // Feed safe area (HQ, Nov 16): every feed PNG still to post (an Instagram or Facebook image or carousel, draft or
@@ -274,8 +274,8 @@ for (const p of lib) {
   if (p.channel === 'linkedin' && live && p.date > NATIVE_UNTIL) {
     const fcTest = FIRST_COMMENT_TEST.includes(id);  // the link test (HQ, Dec 24): paid plan, Buffer posts the comment
     if (fcTest && !(p.firstComment && /first comment/i.test(p.text))) err(id, 'link test: needs a first comment, and the text must point to it');
-    if (!fcTest && p.firstComment) err(id, 'LinkedIn first comment: Buffer\'s plan can\'t post one (HQ, Nov 19); leave firstComment empty');
-    if (!fcTest && /first comment/i.test(p.text)) err(id, 'LinkedIn text points to a first comment (HQ, Nov 19: never)');
+    if (!fcTest && p.firstComment) err(id, 'LinkedIn first comment: only the link-test posts have one (HQ, Dec 24); leave firstComment empty');
+    if (!fcTest && /first comment/i.test(p.text)) err(id, 'LinkedIn text points to a first comment (only the link-test posts may)');
     // Text only from Nov 19 (HQ); a video post is allowed from Dec 8 (HQ: the demo video on Phil's LinkedIn).
     if (!['text', 'video'].includes(p.format)) err(id, `LinkedIn is text only from Nov 19 (HQ; video allowed from Dec 8), not ${p.format}`);
   }
@@ -348,7 +348,9 @@ for (const p of toPost) {
   if (p.channel !== 'instagram') {
     const last = (FIRST_COMMENT_TEST.includes(p.id) ? p.firstComment : p.text.split(/\n\n#/)[0]).trimEnd().split('\n').pop();
     const src = p.channel === 'linkedin-page' ? 'linkedin' : p.channel;  // the page posts on LinkedIn; utm_content tells it apart
-    if (!new RegExp(`^https://getday60\\.com/try\\?utm_source=${src}&utm_medium=social&utm_campaign=`).test(last)) err(p.id, `Day60 ${p.channel} post does not end with the utm-tagged /try link (HQ, Nov 30)`);
+    // a post about one free tool ends with that tool's link (HQ, Dec 25)
+    const page = { '2026-w51-LI-resume': 'resume-builder', '2026-w53-LI-subject': 'message-checker' }[p.id] ?? 'try';
+    if (!new RegExp(`^https://getday60\\.com/${page}\\?utm_source=${src}&utm_medium=social&utm_campaign=`).test(last)) err(p.id, `Day60 ${p.channel} post does not end with the utm-tagged /${page} link (HQ, Nov 30)`);
   }
 }
 // The link field holds one bare URL, the one in a Facebook or LinkedIn post's text (HQ, Dec 2): no backticks, no prose.
