@@ -6,6 +6,8 @@ Saved Nov 23, 2026 from the old Day60 Social session's routine (prompt last upda
 
 **Since Dec 9 (HQ):** the live prompt starts with "Read the Operating Brain's '| Ruling' lines by script at the start of the run" and the doc's ID. That ID, session IDs and doc links stay in the live prompt only, never in this public repo.
 
+**Since Dec 24 (Phil, via HQ):** Facebook stopped. Skip every Facebook step in the prompt below: 2 channels, 13 posts a week (LinkedIn 6, Instagram 7), and the BUFFER line drops its Facebook count. The 10-post limit per channel is gone too.
+
 ## Prompt
 
 Buffer top-up, Sunday and Wednesday at 4:17 PM CT, set up by HQ for Philip's Nov 18 ruling: "I don't want to post manually anymore." Posting is automatic through Buffer or it doesn't go out. Philip never posts, approves or schedules anything by hand.

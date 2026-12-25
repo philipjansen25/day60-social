@@ -6,7 +6,7 @@
     "topic": "day60",
     "date": "",
     "time": "07:28",
-    "status": "approved",
+    "status": "retired",
     "title": "Product Hunt launch day",
     "format": "image",
     "text": "Day60 launched on Product Hunt today, and we'd like your honest take.\n\nIf you or someone you know is a few years into a career and applying online to silence, this is for you. Paste a job link, and Day60 finds the four people closest to the hire, and a verified work email for each when it can find one. It drafts a short note to each in your voice. Tick checks every draft. You send every message. It never applies for you and never logs in to your LinkedIn.\n\nIt's free to try on one job. Try it on one real job, then tell us where it got the people or the note wrong. You can comment on the launch here: <Product Hunt launch link>\n\n(The names on the image are invented.)\n\nShare this with someone who's looking.\n\nFree to try on one job:\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w49-FB-PH\n\n#jobsearch #day60 #producthunt",
@@ -18,7 +18,7 @@
         "alt": "On Product Hunt today: paste a job link and message the 4 people closest to the hire. Search Day60 on Product Hunt."
       }
     ],
-    "notes": "The text needs the Product Hunt launch link, a placeholder until it exists.\nPublishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nCut Nov 19 and restored the same day (Philip: Facebook 3 a week).\nNew price (HQ, Nov 30): \"$79\" became \"$179, one time. Under $3 a day.\" The try link carries utm_campaign=3aday, the post id as utm_content.\nNew art (HQ, Nov 30; approved once rendered and checked): \"Message the 4 people closest to the hire.\" and \"Work email when Day60 can find one\" on each card (product-hunt/build.py ig_launch_day_v2_safe). The old file stays in the repo.\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nFree mode (HQ, Dec 21): the price line came out (HQ approved Social's fix). HQ edits the Post Library row to match.\nUNDATED (HQ, Dec 24): no date in this repo. Doesn't load from here.",
+    "notes": "The text needs the Product Hunt launch link, a placeholder until it exists.\nPublishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nCut Nov 19 and restored the same day (Philip: Facebook 3 a week).\nNew price (HQ, Nov 30): \"$79\" became \"$179, one time. Under $3 a day.\" The try link carries utm_campaign=3aday, the post id as utm_content.\nNew art (HQ, Nov 30; approved once rendered and checked): \"Message the 4 people closest to the hire.\" and \"Work email when Day60 can find one\" on each card (product-hunt/build.py ig_launch_day_v2_safe). The old file stays in the repo.\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nFree mode (HQ, Dec 21): the price line came out (HQ approved Social's fix). HQ edits the Post Library row to match.\nUNDATED (HQ, Dec 24): no date in this repo. Doesn't load from here.\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": ""
   },
   {
@@ -50,7 +50,7 @@
     "topic": "day60",
     "date": "",
     "time": "07:44",
-    "status": "approved",
+    "status": "retired",
     "title": "A posting lists the team's problems",
     "format": "image",
     "text": "Before you write to anyone about a job, read the posting once more, slowly.\n\nIt's a list of problems. The first three duties are usually the ones that hurt most right now. Pick the one you've handled before, and ask the hiring manager about it.\n\nFor example: \"You're hiring for renewals. Is the harder part the timing or the pricing talk?\" (Illustrative example.)\n\nIt shows you read the posting, and it's a question about their work, not about you.\n\nShare this with someone who has a posting open in another tab.\n\nToday: find the one duty you know best.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w02-FB-problems\n\n#jobsearch #day60 #careeradvice",
@@ -62,7 +62,7 @@
         "alt": "A posting is a list of problems. Look at the first three duties, pick one, and write about that."
       }
     ],
-    "notes": "UNDATED (HQ, Dec 24): the process series takes its day; HQ holds the new date.\nPublishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDrafted by Social (Dec 24), for HQ's approval.\nApproved by HQ as written (Dec 24).",
+    "notes": "UNDATED (HQ, Dec 24): the process series takes its day; HQ holds the new date.\nPublishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDrafted by Social (Dec 24), for HQ's approval.\nApproved by HQ as written (Dec 24).\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": ""
   },
   {
@@ -94,7 +94,7 @@
     "topic": "day60",
     "date": "",
     "time": "07:59",
-    "status": "approved",
+    "status": "retired",
     "title": "Keep the person",
     "format": "image",
     "text": "The job went to someone else. But a person at that company took the time to write back and say so.\n\nKeep that person.\n\nWrite down their name, what they told you, and when you'll write again. A no came from the job. The person who sent it might hire again, change companies, or know somebody.\n\nA few weeks from now, send them a short hello with something useful in it. No asking, just the hello.\n\nIt's a small step, and people skip it because the no still stings. Phil ran this process on his own job search, and that's why we call it proven. Yours will look different.\n\nShare this with someone who got a kind no.\n\nToday: write down one name.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w08-FB-process-keepname\n\n#jobsearch #careeradvice #day60",
@@ -106,7 +106,7 @@
         "alt": "The job said no. Keep the person: their name, what they told you, and when to write again."
       }
     ],
-    "notes": "UNDATED (HQ, Dec 24): HQ holds the date.\nPublishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nSeries: a proven process you run yourself (playbook §3). Weekly on each channel (Philip, Dec 24, via HQ).\nApproved by HQ (Dec 24).",
+    "notes": "UNDATED (HQ, Dec 24): HQ holds the date.\nPublishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nSeries: a proven process you run yourself (playbook §3). Weekly on each channel (Philip, Dec 24, via HQ).\nApproved by HQ (Dec 24).\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": ""
   },
   {
@@ -116,7 +116,7 @@
     "topic": "day60",
     "date": "",
     "time": "08:03",
-    "status": "approved",
+    "status": "retired",
     "title": "The day after a no",
     "format": "image",
     "text": "Somebody at your kitchen table got a no yesterday.\n\nThey don't need a speech before breakfast. Try this instead:\n\nPour the coffee.\nAgree that it's rotten news.\nLater, when they're ready, ask: \"Want to show me the next one?\"\n\nThat question works because there is a next one. A no closes one job. The rest of the list is still there, with a next step on it.\n\nThat's the point of having a process. Phil, who built Day60, ran this one on his own job search, and that's why we call it proven. Theirs will look different, and some days it's hard work.\n\nShare this with someone who lives with a job seeker.\n\nToday: ask to see the next one.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w04-FB-process-dayafter\n\n#jobsearch #careeradvice #day60",
@@ -128,7 +128,7 @@
         "alt": "The day after a no: coffee first, then the next step. \"Want to show me the next one?\""
       }
     ],
-    "notes": "UNDATED (HQ, Dec 24): HQ holds the date.\nPublishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nSeries: a proven process you run yourself (playbook §3). Weekly on each channel (Philip, Dec 24, via HQ).\nApproved by HQ (Dec 24).",
+    "notes": "UNDATED (HQ, Dec 24): HQ holds the date.\nPublishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nSeries: a proven process you run yourself (playbook §3). Weekly on each channel (Philip, Dec 24, via HQ).\nApproved by HQ (Dec 24).\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": ""
   },
   {
@@ -183,7 +183,7 @@
     "topic": "day60",
     "date": "",
     "time": "08:57",
-    "status": "approved",
+    "status": "retired",
     "title": "Celebrate the step",
     "format": "image",
     "text": "If you only celebrate the offer, a job search is a very long time without cake.\n\nNobody can choose the day an offer comes. They can choose to read one posting properly, find who the job reports to, and send a note they're proud of.\n\nSo celebrate that. \"You sent it? Good. Dinner's on me.\"\n\nIt keeps people going through the part that's all effort and no applause. And that part is most of it.\n\nPhil, who built Day60, ran this process on his own job search, and that's why we call it proven. Theirs will look different, and it still needs dinner.\n\nShare this with someone who's cheering for a job seeker.\n\nToday: ask what they finished this week, and make a fuss about it.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w09-FB-process-celebrate\n\n#jobsearch #careeradvice #day60",
@@ -195,7 +195,7 @@
         "alt": "Celebrate the step, not just the offer. \"You sent it? Good. Dinner's on me.\""
       }
     ],
-    "notes": "UNDATED (HQ, Dec 24): HQ holds the date.\nPublishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nSeries: a proven process you run yourself (playbook §3). Weekly on each channel (Philip, Dec 24, via HQ).\nApproved by HQ (Dec 24).",
+    "notes": "UNDATED (HQ, Dec 24): HQ holds the date.\nPublishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nSeries: a proven process you run yourself (playbook §3). Weekly on each channel (Philip, Dec 24, via HQ).\nApproved by HQ (Dec 24).\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": ""
   },
   {
@@ -297,7 +297,7 @@
     "topic": "day60",
     "date": "",
     "time": "09:26",
-    "status": "approved",
+    "status": "retired",
     "title": "Be someone's second reader",
     "format": "image",
     "text": "You don't need to know anything about someone's industry to help with their job search. You need to read one note.\n\nBefore they send it, ask to see it. Then ask two questions:\n\n\"Is the first line about them, or about you?\"\n\"Could they answer this in one line?\"\n\nIf either answer is no, hand it back with a smile. That's all a second reader does.\n\nIf they have a coach, great. A good coach helps with the big picture. You're there on a Tuesday night when the note is about to go out.\n\nThe process is theirs to run, and it's a proven one: Phil, who built Day60, used it to land jobs at ClickUp, Deel and Google. Theirs will look different.\n\nShare this with someone who'd make a good second reader.\n\nToday: offer to read one note.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w06-FB-process-secondreader\n\n#jobsearch #careeradvice #day60",
@@ -309,7 +309,7 @@
         "alt": "Be someone's second reader. Two questions: Is it about them? Can they answer it?"
       }
     ],
-    "notes": "UNDATED (HQ, Dec 24): HQ holds the date.\nPublishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nSeries: a proven process you run yourself (playbook §3). Weekly on each channel (Philip, Dec 24, via HQ).\nApproved by HQ (Dec 24).",
+    "notes": "UNDATED (HQ, Dec 24): HQ holds the date.\nPublishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nSeries: a proven process you run yourself (playbook §3). Weekly on each channel (Philip, Dec 24, via HQ).\nApproved by HQ (Dec 24).\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": ""
   },
   {
@@ -710,7 +710,7 @@
     "topic": "day60",
     "date": "",
     "time": "10:33",
-    "status": "approved",
+    "status": "retired",
     "title": "Give the job search a chair",
     "format": "image",
     "text": "A job search on your phone follows you everywhere. The sofa, the bed, the line at the store.\n\nSo it never really starts, and it never really stops.\n\nGive it a chair. One chair, one notebook, one job at a time. When you sit down, open the page and do the next step. When you get up, you're off, and you're allowed to be.\n\nThe work isn't smaller that way. It just stays where you put it.\n\nIt's a proven process: Phil, who built Day60, used it to land jobs at ClickUp, Deel and Google. Yours will look different, and so will your chair.\n\nShare this with someone who's been looking at job postings in bed.\n\nToday: pick the chair.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w05-FB-process-place\n\n#jobsearch #careeradvice #day60",
@@ -722,7 +722,7 @@
         "alt": "Give the job search a chair: one chair, one notebook, one job at a time. When you leave it, you're off."
       }
     ],
-    "notes": "UNDATED (HQ, Dec 24): HQ holds the date.\nPublishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nSeries: a proven process you run yourself (playbook §3). Weekly on each channel (Philip, Dec 24, via HQ).\nApproved by HQ (Dec 24).",
+    "notes": "UNDATED (HQ, Dec 24): HQ holds the date.\nPublishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nSeries: a proven process you run yourself (playbook §3). Weekly on each channel (Philip, Dec 24, via HQ).\nApproved by HQ (Dec 24).\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": ""
   },
   {
@@ -788,7 +788,7 @@
     "topic": "day60",
     "date": "",
     "time": "10:51",
-    "status": "approved",
+    "status": "retired",
     "title": "Missed a week?",
     "format": "image",
     "text": "The kids were sick. Work was a lot. The job search didn't happen this week.\n\nYou don't have to start over.\n\nFind the last thing you did. Maybe you'd picked a job. Maybe you'd written two notes out of four. Do the next one.\n\nIf you missed a follow-up, send it late. A late note with something new in it beats an apology.\n\nThat's what a process gives you: a place to come back to. Phil, who built Day60, ran it on his own job search, and that's why we call it proven. Yours will look different, and it will have weeks like this one.\n\nShare this with someone who feels behind.\n\nToday: find the last thing you did, and do the next one.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w07-FB-process-restart\n\n#jobsearch #careeradvice #day60",
@@ -800,7 +800,7 @@
         "alt": "Missed a week? Pick up where you stopped. Find the last thing you did, then do the next one."
       }
     ],
-    "notes": "UNDATED (HQ, Dec 24): HQ holds the date.\nPublishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nSeries: a proven process you run yourself (playbook §3). Weekly on each channel (Philip, Dec 24, via HQ).\nApproved by HQ (Dec 24).",
+    "notes": "UNDATED (HQ, Dec 24): HQ holds the date.\nPublishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nSeries: a proven process you run yourself (playbook §3). Weekly on each channel (Philip, Dec 24, via HQ).\nApproved by HQ (Dec 24).\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": ""
   },
   {
@@ -810,7 +810,7 @@
     "topic": "day60",
     "date": "",
     "time": "10:57",
-    "status": "approved",
+    "status": "retired",
     "title": "Four people who decide",
     "format": "image",
     "text": "An application usually reaches one person. The decision often involves four.\n\nIf someone you care about keeps applying and hearing nothing, these are the other names to look for:\nThe hiring manager, who feels the empty seat.\nTheir boss, who approved the role.\nSomeone on the team, who knows what the job really needs.\nThe recruiter, who runs the process.\n\nA short note to the hiring manager is the place to start: one thing about their team, one line of proof, one clear question.\n\nShare this with someone who's looking.\n\nToday: find the name of one hiring manager.\nDay60 finds all four for one job. It's free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w03-FB-four-r2\n\n#jobsearch #day60 #careeradvice",
@@ -822,7 +822,7 @@
         "alt": "Every job has 4 people who decide if you get it. An application reaches one of them. Maybe."
       }
     ],
-    "notes": "UNDATED (HQ, Dec 24): the process series takes its day; HQ holds the new date.\nPublishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDrafted by Social (Dec 24), for HQ's approval.\nApproved by HQ as written (Dec 24).",
+    "notes": "UNDATED (HQ, Dec 24): the process series takes its day; HQ holds the new date.\nPublishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDrafted by Social (Dec 24), for HQ's approval.\nApproved by HQ as written (Dec 24).\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": ""
   },
   {
@@ -4931,14 +4931,14 @@
     "topic": "day60",
     "date": "2026-12-25",
     "time": "06:59",
-    "status": "approved",
+    "status": "retired",
     "title": "Merry Christmas from Day60",
     "format": "text",
     "text": "Merry Christmas from Tick and Phil at Day60.\n\nWhatever this year looked like for you and your family, we hope today is a good one. Today's only task: rest.\n\nDay60 is free to try when you're ready in January:\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w52-FB-christmas\n\n#jobsearch #day60 #merrychristmas",
     "firstComment": "",
     "link": "https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w52-FB-christmas",
     "files": [],
-    "notes": "Draft for HQ (Social, Nov 27): HQ approves the December batch in one pass.\nHoliday season (Dec 21 to Jan 1): lighter and kind, never about being laid off.\nPublishes through Buffer, automatically, as the Day60 Facebook Page, as a text post.\nA greeting: no try link, on purpose (HQ decides).\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nIn Buffer: scheduled by HQ from the Dec 20 SCHEDULE, post 6b2856fd544619e16041c860.",
+    "notes": "Draft for HQ (Social, Nov 27): HQ approves the December batch in one pass.\nHoliday season (Dec 21 to Jan 1): lighter and kind, never about being laid off.\nPublishes through Buffer, automatically, as the Day60 Facebook Page, as a text post.\nA greeting: no try link, on purpose (HQ decides).\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nIn Buffer: scheduled by HQ from the Dec 20 SCHEDULE, post 6b2856fd544619e16041c860.\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": "buffer"
   },
   {
@@ -5020,7 +5020,7 @@
     "topic": "day60",
     "date": "2026-12-26",
     "time": "22:24",
-    "status": "approved",
+    "status": "retired",
     "title": "Three jobs, not thirty",
     "format": "image",
     "text": "One job, done well.\n\nIf you or someone you love is planning a January job search, here's how to start this week:\n1. Pick one job you'd say yes to.\n2. Find the hiring manager's name.\n3. Write one short note for Monday.\n\nThen do the next job the same way. It takes real effort, and every step is one you can repeat.\n\nShare this with someone who's looking.\n\nDay60 is free to try.\nFind the 4 people for one job:\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w52-FB-threejobs\n\n#jobsearch #day60 #newyear",
@@ -5032,7 +5032,7 @@
         "alt": "Plan for January: three jobs, not thirty. Pick three, find each hiring manager's name, write one note for Monday."
       }
     ],
-    "notes": "Draft for HQ (Social, Nov 27): HQ approves the December batch in one pass.\nHoliday season (Dec 21 to Jan 1): lighter and kind, never about being laid off.\nPublishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nReuses the Instagram card of the same name (no Facebook-only creative).\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\n$3-a-day push (HQ, Nov 30): the dated line now reads \"Free sprints end January 11. Start yours now and keep all 60 days.\" and adds \"From January 11, a sprint is $179. Under $3 a day.\" (HQ's two lines for Dec 15 to Jan 10; the date moved from January 5 to 12 on Dec 2, then to 11 the same day). The try link carries utm_campaign=3aday, the post id as utm_content. Re-approved as written by HQ (Nov 30).\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nIn Buffer: scheduled by HQ from the Dec 20 SCHEDULE, post 6b285710544619e16041d37c.",
+    "notes": "Draft for HQ (Social, Nov 27): HQ approves the December batch in one pass.\nHoliday season (Dec 21 to Jan 1): lighter and kind, never about being laid off.\nPublishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nReuses the Instagram card of the same name (no Facebook-only creative).\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\n$3-a-day push (HQ, Nov 30): the dated line now reads \"Free sprints end January 11. Start yours now and keep all 60 days.\" and adds \"From January 11, a sprint is $179. Under $3 a day.\" (HQ's two lines for Dec 15 to Jan 10; the date moved from January 5 to 12 on Dec 2, then to 11 the same day). The try link carries utm_campaign=3aday, the post id as utm_content. Re-approved as written by HQ (Nov 30).\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nIn Buffer: scheduled by HQ from the Dec 20 SCHEDULE, post 6b285710544619e16041d37c.\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": "buffer"
   },
   {
@@ -5059,7 +5059,7 @@
     "topic": "day60",
     "date": "2026-12-27",
     "time": "09:51",
-    "status": "approved",
+    "status": "retired",
     "title": "Returns desk: 40 applications, unopened",
     "format": "image",
     "text": "Returns desk is open.\n\nReturning: 40 applications, unopened.\nExchanging for: one short note to the person who decides.\n\nIf you're looking, or helping someone who is, that's the swap worth making in January. Three lines: one problem their team has, one line of proof, one easy question. No receipt needed.\n\nShare this with someone who's looking.\n\nToday: pick one job you applied to and find the hiring manager's name.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w52-FB-returns\n\n#jobsearch #day60 #jobhunting",
@@ -5071,7 +5071,7 @@
         "alt": "Returns desk: return 40 unopened applications, exchange them for one short note to the person who decides."
       }
     ],
-    "notes": "humor\nDraft for HQ (Social, Nov 27): HQ approves the December batch in one pass.\nHoliday season (Dec 21 to Jan 1): lighter and kind, never about being laid off.\nPublishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nReuses the Instagram card of the same name (no Facebook-only creative).\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nIn Buffer: scheduled by HQ from the Dec 20 SCHEDULE, post 6b2857131ade8fa540ca9c63.",
+    "notes": "humor\nDraft for HQ (Social, Nov 27): HQ approves the December batch in one pass.\nHoliday season (Dec 21 to Jan 1): lighter and kind, never about being laid off.\nPublishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nReuses the Instagram card of the same name (no Facebook-only creative).\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nIn Buffer: scheduled by HQ from the Dec 20 SCHEDULE, post 6b2857131ade8fa540ca9c63.\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": "buffer"
   },
   {
@@ -5121,7 +5121,7 @@
     "topic": "day60",
     "date": "2026-12-28",
     "time": "19:07",
-    "status": "approved",
+    "status": "retired",
     "title": "Three things you did this year",
     "format": "image",
     "text": "Before the year ends, here's one job for anyone who's looking, or helping someone who is.\n\nWrite down three things you did at work this year. For each one: the problem, what you did, and what changed because of it. Rough is fine. Numbers only if you know them.\n\nThose three notes become the strongest resume bullets and the best interview stories. They're worth taking your time over, and memory fades fast in January.\n\nShare this with someone who's looking.\n\nToday: write the first one.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w53-FB-yearlist\n\n#jobsearch #day60 #resumetips",
@@ -5133,7 +5133,7 @@
         "alt": "Before the year ends, write down 3 things you did this year: the problem, what you did, what changed."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nReuses an Instagram card from this week, never on the same day (HQ, Nov 26: no Facebook-only creative).\nEnds with the try link on its own last line before the hashtags (HQ, Nov 22; utm_source=facebook).\nDraft for HQ (Nov 27 batch).\nCard: IG-yearlist (Wed Dec 30).\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\n$3-a-day push (HQ, Nov 30): the dated line now reads \"Free sprints end January 11. Start yours now and keep all 60 days.\" and adds \"From January 11, a sprint is $179. Under $3 a day.\" (HQ's two lines for Dec 15 to Jan 10; the date moved from January 5 to 12 on Dec 2, then to 11 the same day). The try link carries utm_campaign=3aday, the post id as utm_content. Re-approved as written by HQ (Nov 30).\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nIn Buffer: scheduled by HQ from the Dec 20 SCHEDULE, post 6b28571969ca630ae25603de.\nNo time claims (Philip, Dec 24, via HQ): \"a ten-minute job\" is now \"one job\". HQ edited it in Buffer; read back, matches.",
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nReuses an Instagram card from this week, never on the same day (HQ, Nov 26: no Facebook-only creative).\nEnds with the try link on its own last line before the hashtags (HQ, Nov 22; utm_source=facebook).\nDraft for HQ (Nov 27 batch).\nCard: IG-yearlist (Wed Dec 30).\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\n$3-a-day push (HQ, Nov 30): the dated line now reads \"Free sprints end January 11. Start yours now and keep all 60 days.\" and adds \"From January 11, a sprint is $179. Under $3 a day.\" (HQ's two lines for Dec 15 to Jan 10; the date moved from January 5 to 12 on Dec 2, then to 11 the same day). The try link carries utm_campaign=3aday, the post id as utm_content. Re-approved as written by HQ (Nov 30).\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nIn Buffer: scheduled by HQ from the Dec 20 SCHEDULE, post 6b28571969ca630ae25603de.\nNo time claims (Philip, Dec 24, via HQ): \"a ten-minute job\" is now \"one job\". HQ edited it in Buffer; read back, matches.\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": "buffer"
   },
   {
@@ -5165,7 +5165,7 @@
     "topic": "day60",
     "date": "2026-12-29",
     "time": "07:24",
-    "status": "approved",
+    "status": "retired",
     "title": "Out of office until Jan 4",
     "format": "image",
     "text": "Out of office until Jan 4. (Probably the 6th.)\n\nIf you or someone you know sent a job email this week and got an auto-reply, that's not a no. It's a date.\n\nDon't resend. Write down the return date, then follow up the day after, in two lines, with one new thing. And if the reply names a colleague who's covering, that's one more person worth knowing.\n\nShare this with someone who's looking.\n\nToday: check for an out-of-office reply and put its follow-up date in your calendar.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w53-FB-ooo\n\n#jobsearch #day60 #jobhunting",
@@ -5177,7 +5177,7 @@
         "alt": "Out of office: back on Jan 4, probably the 6th. Note the date and follow up the day after."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nReuses an Instagram card from this week, never on the same day (HQ, Nov 26: no Facebook-only creative).\nEnds with the try link on its own last line before the hashtags (HQ, Nov 22; utm_source=facebook).\nDraft for HQ (Nov 27 batch).\nCard: IG-ooo (Mon Dec 28).\nhumor.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nIn Buffer: scheduled by HQ from the Dec 23 SCHEDULE, post 6b2c4d55cf4001168b3a4e5a.",
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nReuses an Instagram card from this week, never on the same day (HQ, Nov 26: no Facebook-only creative).\nEnds with the try link on its own last line before the hashtags (HQ, Nov 22; utm_source=facebook).\nDraft for HQ (Nov 27 batch).\nCard: IG-ooo (Mon Dec 28).\nhumor.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nIn Buffer: scheduled by HQ from the Dec 23 SCHEDULE, post 6b2c4d55cf4001168b3a4e5a.\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": "buffer"
   },
   {
@@ -5264,7 +5264,7 @@
     "topic": "day60",
     "date": "2026-12-30",
     "time": "08:59",
-    "status": "approved",
+    "status": "retired",
     "title": "Last call for the year",
     "format": "image",
     "text": "Last call for the year.\n\nTomorrow night, the application portal closes. (It doesn't, but let's pretend.) So do you.\n\nIf this year's search was a long one, for you or someone you love, nobody needs a big plan for New Year's Eve. A night off is plenty.\n\nMonday is soon enough for the small version: one job, one person who decides, one short note.\n\nShare this with someone who's looking.\n\nHappy New Year from Day60. It's free to try when Monday comes:\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w53-FB-lastcall\n\n#jobsearch #day60 #newyear",
@@ -5276,7 +5276,7 @@
         "alt": "Last call: the application portal is closed for the night, and so are you. Happy New Year. Back to one job on Monday."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nReuses an Instagram card from this week, never on the same day (HQ, Nov 26: no Facebook-only creative).\nEnds with the try link on its own last line before the hashtags (HQ, Nov 22; utm_source=facebook).\nDraft for HQ (Nov 27 batch).\nCard: IG-lastcall (Thu Dec 31).\nhumor.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nIn Buffer: scheduled by HQ from the Dec 23 SCHEDULE, post 6b2c4d6aee91708c6ed8d707.",
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nReuses an Instagram card from this week, never on the same day (HQ, Nov 26: no Facebook-only creative).\nEnds with the try link on its own last line before the hashtags (HQ, Nov 22; utm_source=facebook).\nDraft for HQ (Nov 27 batch).\nCard: IG-lastcall (Thu Dec 31).\nhumor.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nIn Buffer: scheduled by HQ from the Dec 23 SCHEDULE, post 6b2c4d6aee91708c6ed8d707.\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": "buffer"
   },
   {
@@ -5348,7 +5348,7 @@
     "topic": "day60",
     "date": "2026-12-31",
     "time": "10:42",
-    "status": "approved",
+    "status": "retired",
     "title": "Happy New Year. Rest.",
     "format": "image",
     "text": "Happy New Year, a little early.\n\nIf you're looking for work, or cheering on someone who is: rest tomorrow. The postings will still be there on Monday, and so will the people who decide.\n\nOne small thing for the long weekend, if you want it: write down the one job you'd most like to hear back from. That's where Monday starts.\n\nShare this with someone who's looking.\n\nDay60 is free to try.\nFrom all of us at Day60:\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w53-FB-newyear\n\n#jobsearch #day60 #newyear",
@@ -5360,7 +5360,7 @@
         "alt": "Happy New Year. Rest today. The postings will still be there on Monday, and so will the people who decide."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nReuses an Instagram card from this week, never on the same day (HQ, Nov 26: no Facebook-only creative).\nEnds with the try link on its own last line before the hashtags (HQ, Nov 22; utm_source=facebook).\nDraft for HQ (Nov 27 batch).\nCard: IG-newyear (Fri Jan 1).\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nIn Buffer: scheduled by HQ from the Dec 23 SCHEDULE, post 6b2c4d86ee91708c6ed8dbbd.",
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nReuses an Instagram card from this week, never on the same day (HQ, Nov 26: no Facebook-only creative).\nEnds with the try link on its own last line before the hashtags (HQ, Nov 22; utm_source=facebook).\nDraft for HQ (Nov 27 batch).\nCard: IG-newyear (Fri Jan 1).\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nIn Buffer: scheduled by HQ from the Dec 23 SCHEDULE, post 6b2c4d86ee91708c6ed8dbbd.\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": "buffer"
   },
   {
@@ -5370,7 +5370,7 @@
     "topic": "day60",
     "date": "2027-01-01",
     "time": "07:52",
-    "status": "approved",
+    "status": "retired",
     "title": "One job at a time",
     "format": "image",
     "text": "Happy New Year. New year, one job at a time.\n\nIf someone you know is starting their search again in January, here's a calm way in:\n\n1. Write down five jobs you'd actually take.\n2. Pick the one you want most.\n3. Find the person that role reports to.\n4. Send a short note: one problem their team has, one line of proof, one easy question.\n\nFive good jobs beat fifty applications nobody remembers sending.\n\nShare this with someone who's looking.\n\nDay60 is free to try.\nFind the 4 people for one job:\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w53-FB-five\n\n#jobsearch #day60 #newyear",
@@ -5382,7 +5382,7 @@
         "alt": "New year, one job at a time. Start with a short list of 5 jobs you'd actually take, then one note to the person who decides."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nReuses an Instagram card from this week, never on the same day (HQ, Nov 26: no Facebook-only creative).\nEnds with the try link on its own last line before the hashtags (HQ, Nov 22; utm_source=facebook).\nDraft for HQ (Nov 27 batch).\nCard: IG-five (Sat Jan 2).\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).",
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nReuses an Instagram card from this week, never on the same day (HQ, Nov 26: no Facebook-only creative).\nEnds with the try link on its own last line before the hashtags (HQ, Nov 22; utm_source=facebook).\nDraft for HQ (Nov 27 batch).\nCard: IG-five (Sat Jan 2).\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": ""
   },
   {
@@ -5480,14 +5480,14 @@
     "topic": "day60",
     "date": "2027-01-02",
     "time": "22:57",
-    "status": "approved",
+    "status": "retired",
     "title": "Read every line",
     "format": "text",
     "text": "Read every line before you send it.\n\nA tailored resume is still your resume. If a line isn't true, or you couldn't talk about it for two minutes in an interview, cut it.\n\nOur free resume builder works the same way: it uses only what your resume and notes show, and asks questions to make the true parts stronger. Add your email and you get a Word file. Your resume isn't stored. Free, no account: https://getday60.com/resume-builder?utm_source=facebook&utm_medium=social&utm_campaign=2026-w53-FB-readline&utm_content=resume-builder\n\nShare this with someone who's looking.\n\nToday: read your resume out loud once.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w53-FB-readline\n\n#jobsearch #day60 #resumetips",
     "firstComment": "",
     "link": "https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w53-FB-readline",
     "files": [],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe link stays in the text, as written.\nEnds with the try link on its own last line before the hashtags (HQ, Nov 22; utm_source=facebook).\nDraft for HQ (Nov 27 batch).\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nFormat test (HQ, Dec 24). Runs as text with no card, for this post only. Once live, note whether the link shows its own preview picture.",
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe link stays in the text, as written.\nEnds with the try link on its own last line before the hashtags (HQ, Nov 22; utm_source=facebook).\nDraft for HQ (Nov 27 batch).\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nFormat test (HQ, Dec 24). Runs as text with no card, for this post only. Once live, note whether the link shows its own preview picture.\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": ""
   },
   {
@@ -5532,14 +5532,14 @@
     "topic": "day60",
     "date": "2027-01-03",
     "time": "10:07",
-    "status": "approved",
+    "status": "retired",
     "title": "Bring one real question",
     "format": "text",
     "text": "Bring one question you really want answered.\n\nIf you or someone you know has an interview coming up in January, here's one small thing to prepare: a real question for the end.\n\n\"What's the culture like?\" gets a polished answer. A question about the work gets a real one:\nWhat would make the first 90 days a success?\nWhat's the team stuck on right now?\nWhat did the last person in this role do really well?\n\nWrite the answer down. It's the best material for the thank-you note and the next round.\n\nShare this with someone who's looking.\n\nToday: write one question for the next interview.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w53-FB-question\n\n#jobsearch #day60 #interviewtips",
     "firstComment": "",
     "link": "https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2026-w53-FB-question",
     "files": [],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe link stays in the text, as written.\nEnds with the try link on its own last line before the hashtags (HQ, Nov 22; utm_source=facebook).\nDraft for HQ (Nov 27 batch).\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\n$3-a-day push (HQ, Nov 30): the dated line now reads \"Free sprints end January 11. Start yours now and keep all 60 days.\" and adds \"From January 11, a sprint is $179. Under $3 a day.\" (HQ's two lines for Dec 15 to Jan 10; the date moved from January 5 to 12 on Dec 2, then to 11 the same day). The try link carries utm_campaign=3aday, the post id as utm_content. Re-approved as written by HQ (Nov 30).\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nFormat test (HQ, Dec 24). Runs as text with no card, for this post only. Once live, note whether the link shows its own preview picture.",
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe link stays in the text, as written.\nEnds with the try link on its own last line before the hashtags (HQ, Nov 22; utm_source=facebook).\nDraft for HQ (Nov 27 batch).\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\n$3-a-day push (HQ, Nov 30): the dated line now reads \"Free sprints end January 11. Start yours now and keep all 60 days.\" and adds \"From January 11, a sprint is $179. Under $3 a day.\" (HQ's two lines for Dec 15 to Jan 10; the date moved from January 5 to 12 on Dec 2, then to 11 the same day). The try link carries utm_campaign=3aday, the post id as utm_content. Re-approved as written by HQ (Nov 30).\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nFormat test (HQ, Dec 24). Runs as text with no card, for this post only. Once live, note whether the link shows its own preview picture.\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": ""
   },
   {
@@ -5638,7 +5638,7 @@
     "topic": "day60",
     "date": "2027-01-04",
     "time": "21:26",
-    "status": "approved",
+    "status": "retired",
     "title": "Your first job, step by step",
     "format": "image",
     "text": "Just started looking, or helping someone who has? Here's the whole first step in Day60, in four moves.\n\n1. Paste one job link, from the company's own site.\n2. Get the 4 people closest to the hire.\n3. Start with the hiring manager.\n4. Read the draft, make it sound like you, and send it.\n\nThat's day 0. Day60 drafts the day-2 connection note and the day-7 follow-up when they're due, and you send every one.\n\nShare this with someone who's looking.\n\nToday: pick the job you'd start with and paste its link.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-firstjob\n\n#jobsearch #day60 #jobsearchtips",
@@ -5650,7 +5650,7 @@
         "alt": "One job. Four people. One message. Your first job in Day60, step by step."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nImages go up in the listed order, each with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDraft for HQ's one-pass approval (Social, Nov 27).\nSame 6 slides as IG-firstjob-r2 (Thu Dec 17); none says \"Link in bio\".\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nNew art (HQ, Nov 30; approved once rendered and checked): slide 3 says \"Get your 4 people.\" and each row \"Work email when Day60 can find one\"; slide 4 the same email line (2026-11/wk47/build_first_nov30.py). The old file stays in the repo.\nHQ, Nov 30: step 2 of the caption says \"Get the 4 people\", not \"Meet\" (approved; no other word changed).\nMOVED Dec 6: the news hook takes Mon Dec 14 (HQ, Dec 2).\n9:26 PM, not 7:02 PM (HQ, Dec 24): 7:02 was 15 minutes after the Instagram post.\nTrimmed to its first card (Dec 13); the text already lists the four steps.\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).",
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nImages go up in the listed order, each with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDraft for HQ's one-pass approval (Social, Nov 27).\nSame 6 slides as IG-firstjob-r2 (Thu Dec 17); none says \"Link in bio\".\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nNew art (HQ, Nov 30; approved once rendered and checked): slide 3 says \"Get your 4 people.\" and each row \"Work email when Day60 can find one\"; slide 4 the same email line (2026-11/wk47/build_first_nov30.py). The old file stays in the repo.\nHQ, Nov 30: step 2 of the caption says \"Get the 4 people\", not \"Meet\" (approved; no other word changed).\nMOVED Dec 6: the news hook takes Mon Dec 14 (HQ, Dec 2).\n9:26 PM, not 7:02 PM (HQ, Dec 24): 7:02 was 15 minutes after the Instagram post.\nTrimmed to its first card (Dec 13); the text already lists the four steps.\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": ""
   },
   {
@@ -5660,7 +5660,7 @@
     "topic": "day60",
     "date": "2027-01-05",
     "time": "07:52",
-    "status": "approved",
+    "status": "retired",
     "title": "Six lines to swap",
     "format": "image",
     "text": "Six lines to swap before the next note.\n\nIf you or someone you know is writing to hiring managers, start here. Instead of \"I hope this finds you well,\" write a dated fact about them. Instead of \"Just following up,\" give one new reason to write. And \"Sorry to bother you\" can go.\n\nEvery line on the left is about you. Every line on the right is about them.\n\nShare this with someone who's looking.\n\nDay60 is free to try.\n\nFind the 4 people for one job:\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=2027-w01-FB-instead\n\n#jobsearch #day60 #careeradvice",
@@ -5672,7 +5672,7 @@
         "alt": "Instead of / Write: six weak lines struck out, each with what to write instead. Save this for your next note."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nDrafted by Social (Wed Dec 2 top-up). Approved by HQ (Dec 2); LI-H-samescreen with HQ's quote fix (single quotes inside).\ninstead-of (HQ, Dec 2: the \"Instead of / Write\" format; HQ compares its saves and shares in the weekly review).\nNames the launch date, Mon Jan 11, which HQ confirmed (Dec 2, Philip's pick): it goes into Buffer in a normal top-up as the cap allows. The two dated lines are HQ's, word for word; utm_campaign=3aday, utm_content = the post id.\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).",
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nDrafted by Social (Wed Dec 2 top-up). Approved by HQ (Dec 2); LI-H-samescreen with HQ's quote fix (single quotes inside).\ninstead-of (HQ, Dec 2: the \"Instead of / Write\" format; HQ compares its saves and shares in the weekly review).\nNames the launch date, Mon Jan 11, which HQ confirmed (Dec 2, Philip's pick): it goes into Buffer in a normal top-up as the cap allows. The two dated lines are HQ's, word for word; utm_campaign=3aday, utm_content = the post id.\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": ""
   },
   {
@@ -5748,14 +5748,14 @@
     "topic": "day60",
     "date": "2027-01-06",
     "time": "09:17",
-    "status": "approved",
+    "status": "retired",
     "title": "Five lines for the fridge",
     "format": "text",
     "text": "You can't do someone's job search for them. You can help them set one up that they can keep running.\n\nSit down together and write these five lines on a piece of paper:\n\nPick a job.\nFind the people closest to the hire.\nWrite each of them a short note.\nFollow up.\nPrepare for the conversation.\n\nThen put it on the fridge. When a job says no, and some will, the paper still says what to do next. Back to the first line.\n\nIf they have a coach, that's great. A good coach helps. The list is for all the days between the sessions, and it belongs to them.\n\nShare this with someone who's helping someone look.\n\nToday: ask which of the five lines they're on.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w02-FB-process\n\n#jobsearch #careeradvice #day60",
     "firstComment": "",
     "link": "",
     "files": [],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nApproved by Philip (Dec 24, via HQ). Series: a proven process you run yourself (playbook §3).\nText only.\nBuffer ID: 6b2d7a7861e424a9f8b5f65f (HQ, Dec 24; read back by Social). Don't load again.\nMoved up from Jan 12; same Buffer post.",
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nApproved by Philip (Dec 24, via HQ). Series: a proven process you run yourself (playbook §3).\nText only.\nBuffer ID: 6b2d7a7861e424a9f8b5f65f (HQ, Dec 24; read back by Social). Don't load again.\nMoved up from Jan 12; same Buffer post.\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": ""
   },
   {
@@ -5901,7 +5901,7 @@
     "topic": "day60",
     "date": "2027-01-07",
     "time": "21:21",
-    "status": "approved",
+    "status": "retired",
     "title": "Your best results, in your head",
     "format": "image",
     "text": "Your best results are in your head, not on your resume.\n\nDay60's free resume builder reads the job you want, then asks about your work. Answer what's true and skip what isn't. It never adds a skill, number or title you didn't give it.\n\nYou read every line, then download a Word file. Day60 keeps none of it.\n\nShare this with someone who's looking.\n\nTry it on one job, free:\nhttps://getday60.com/resume-builder?utm_source=facebook&utm_medium=social&utm_campaign=2026-w49-FB-stronger\n\nThen see the four people behind that job. Day60 is free to try:\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w49-FB-stronger\n\n#jobsearch #day60 #resume",
@@ -5913,7 +5913,7 @@
         "alt": "Resume builder: your best results are in your head. Answer its questions, and only what's true goes in."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nApproved by HQ (Nov 27); fills an empty slot in the week of Nov 30. Load at Sunday Nov 29 top-up.\nIn Buffer: scheduled by HQ Nov 29 (Sunday top-up), post 6b0cb257f3fb620256777bb5.\nMoved Dec 1 (HQ): FB-thennow takes Sat Dec 5; Buffer post 6b0cb257f3fb620256777bb5 moved to Thu Jan 7, 9:21 PM CT (HQ, Dec 1).\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).",
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nApproved by HQ (Nov 27); fills an empty slot in the week of Nov 30. Load at Sunday Nov 29 top-up.\nIn Buffer: scheduled by HQ Nov 29 (Sunday top-up), post 6b0cb257f3fb620256777bb5.\nMoved Dec 1 (HQ): FB-thennow takes Sat Dec 5; Buffer post 6b0cb257f3fb620256777bb5 moved to Thu Jan 7, 9:21 PM CT (HQ, Dec 1).\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": "buffer"
   },
   {
@@ -5923,7 +5923,7 @@
     "topic": "day60",
     "date": "2027-01-08",
     "time": "08:12",
-    "status": "approved",
+    "status": "retired",
     "title": "Sort your jobs into piles",
     "format": "image",
     "text": "If the job search feels like forty open tabs, sort it into three piles.\n\nWrite this week. Jobs you want, where you haven't written to a person yet.\nWait. You've written, and you know when you'll follow up.\nLet go. You wouldn't take it, or you've followed up and it's gone quiet.\n\nLetting go isn't giving up. It makes room for the ones you want.\n\nShare this with someone who has too many tabs open.\n\nToday: choose one job from the first pile and start there.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w04-FB-piles\n\n#jobsearch #day60 #careeradvice",
@@ -5935,7 +5935,7 @@
         "alt": "Sort your jobs into three piles: write this week, wait for a reply, let go. The third pile makes room."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDrafted by Social (Dec 24), for HQ's approval.\nApproved by HQ as written (Dec 24).\nMoved from Mon Jan 25 to an empty day (HQ, Dec 24).",
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDrafted by Social (Dec 24), for HQ's approval.\nApproved by HQ as written (Dec 24).\nMoved from Mon Jan 25 to an empty day (HQ, Dec 24).\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": ""
   },
   {
@@ -6068,7 +6068,7 @@
     "topic": "day60",
     "date": "2027-01-09",
     "time": "22:32",
-    "status": "approved",
+    "status": "retired",
     "title": "Your old job, their words",
     "format": "image",
     "text": "For anyone changing careers: some of your work already has a name in the new field. You may not know it yet.\n\nOpen three postings for the job you want. Underline the words that show up in all three. Then write down where you've done each one.\n\nIf you trained the new hires, that's \"onboarding.\" If you never did something on the list, leave it off. (Illustrative example.)\n\nIt helps to do this with someone who knows your work. They'll see matches you miss.\n\nShare this with someone who's starting over in a new field.\n\nToday: three postings, one list of shared words.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w04-FB-newname\n\n#careerchange #day60 #jobsearch",
@@ -6080,7 +6080,7 @@
         "alt": "Your old job has a new name here. Illustrative example: trained the new hires becomes onboarding."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDrafted by Social (Dec 24), for HQ's approval.\nApproved by HQ as written (Dec 24).\nMoved from Sun Jan 24 to an empty day (HQ, Dec 24).",
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDrafted by Social (Dec 24), for HQ's approval.\nApproved by HQ as written (Dec 24).\nMoved from Sun Jan 24 to an empty day (HQ, Dec 24).\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": ""
   },
   {
@@ -6090,7 +6090,7 @@
     "topic": "day60",
     "date": "2027-01-10",
     "time": "08:32",
-    "status": "approved",
+    "status": "retired",
     "title": "Email in, Word file out",
     "format": "image",
     "text": "Add your email. Get a Word file.\n\nThat's the last step in Day60's free resume builder: a resume tailored to one job, as a Word file you can edit and send. It's free, there's no account, and the resume isn't stored. It's at getday60.com/resume-builder.\n\nShare this with someone who's looking.\n\nDay60 is free to try.\nToday: make the version of your resume for one job you want. Then find the 4 people closest to that hire:\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-wordfile\n\n#jobsearch #day60 #resume",
@@ -6102,7 +6102,7 @@
         "alt": "Free resume builder: add your email, get a Word file. Free, no account, and your resume isn't stored."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDraft for HQ's one-pass approval (Social, Nov 27).\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nBENCHED Dec 6: FB-varemail takes Thu Dec 17.\nMoved 2027-02-04 -> 2027-01-10 (Dec 14, HQ approved): fills a slot freed by Philip's pricing rule; now says free to try.",
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDraft for HQ's one-pass approval (Social, Nov 27).\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nBENCHED Dec 6: FB-varemail takes Thu Dec 17.\nMoved 2027-02-04 -> 2027-01-10 (Dec 14, HQ approved): fills a slot freed by Philip's pricing rule; now says free to try.\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": ""
   },
   {
@@ -6410,7 +6410,7 @@
     "topic": "day60",
     "date": "2027-01-11",
     "time": "21:26",
-    "status": "approved",
+    "status": "retired",
     "title": "Dear Hiring Team",
     "format": "image",
     "text": "\"Dear Hiring Team,\"\n\nPeople on the Hiring Team who think it's for them: zero.\n\nIf you or someone you know is writing to employers, a message to everyone lands with no one. Find the hiring manager's name and write to that one person, with a short note and one easy question.\n\nShare this with someone who's looking.\n\nToday: take one message that starts \"Dear Hiring Team\" and put a name on it.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-dearteam\n\n#jobsearch #day60 #careeradvice",
@@ -6422,7 +6422,7 @@
         "alt": "Dear Hiring Team: people who think it's for them, zero. Write to one person, by name."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDraft for HQ's one-pass approval (Social, Nov 27).\nhumor\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nBENCHED Dec 6: FB-demo (image test b) takes Sat Dec 19.\nMoved 2027-02-05 -> 2027-01-11 (Dec 14, HQ approved): fills a slot freed by Philip's pricing rule; now says free to try.",
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDraft for HQ's one-pass approval (Social, Nov 27).\nhumor\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nBENCHED Dec 6: FB-demo (image test b) takes Sat Dec 19.\nMoved 2027-02-05 -> 2027-01-11 (Dec 14, HQ approved): fills a slot freed by Philip's pricing rule; now says free to try.\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": ""
   },
   {
@@ -6432,7 +6432,7 @@
     "topic": "day60",
     "date": "2027-01-12",
     "time": "07:02",
-    "status": "approved",
+    "status": "retired",
     "title": "A 13-page plan got the job",
     "format": "image",
     "text": "A 13-page plan got the job. You need three lines.\n\nClickUp had an opening for a Sales Development Manager. Phil, who built Day60, sent them a 13-page plan for building their sales development team, with a 90-day action plan inside. They hired him as employee number 169 to build that team.\n\nThe plan wasn't magic. It showed the people who decide what his first 90 days would look like.\n\nYou don't need 13 pages. You do need the homework. Then write three lines about their team: one thing they're working on, one line of proof, one easy question.\n\nShare this with someone who's looking.\n\nToday: pick one job you want and write down one problem that team is probably trying to solve.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=3aday&utm_content=fb-0106-plan\n\n#jobsearch #day60 #careeradvice",
@@ -6444,7 +6444,7 @@
         "alt": "A 13-page plan got the job. You need three lines: their team, your proof, your question."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nVariant 1 of 2 of last week's best Day60 post (HQ, Dec 4): LinkedIn Tue Dec 8, Phil's story, \"ClickUp had an opening for a Sales Development Manager.\" (5,309 reach, 8,135 impressions, 17 reactions, 2 comments; Buffer, read Dec 9). The Facebook copy of IG-varplan.\nThe story's facts are LI-story's founder.ts lines, word for word; nothing added. No year, no result numbers.\nNames the launch date, Mon Jan 11; the two dated lines are HQ's, word for word; utm_campaign=3aday.\nDrafted by Social (Wed Dec 9 top-up), for HQ's approval.\nutm_content slug (HQ, Dec 4): fb-0106-plan.\nApproved by HQ as written (Dec 9); the facts match founder.ts.\nWaits for room: Facebook was at 10 of 10 on Dec 9 (HQ). Goes in the next top-up.\nScheduled by HQ on Dec 13 from schedule/2026-12-13.json: Buffer post 6b1f1c2ebee0e9daae0936d1, Wed Jan 6, 9:17 AM CT.\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\n\"You do need the homework\" (HQ, Dec 24). HQ edited it in Buffer; read back, matches.\nMoved from Jan 6 (HQ, Dec 24); same Buffer post.",
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nVariant 1 of 2 of last week's best Day60 post (HQ, Dec 4): LinkedIn Tue Dec 8, Phil's story, \"ClickUp had an opening for a Sales Development Manager.\" (5,309 reach, 8,135 impressions, 17 reactions, 2 comments; Buffer, read Dec 9). The Facebook copy of IG-varplan.\nThe story's facts are LI-story's founder.ts lines, word for word; nothing added. No year, no result numbers.\nNames the launch date, Mon Jan 11; the two dated lines are HQ's, word for word; utm_campaign=3aday.\nDrafted by Social (Wed Dec 9 top-up), for HQ's approval.\nutm_content slug (HQ, Dec 4): fb-0106-plan.\nApproved by HQ as written (Dec 9); the facts match founder.ts.\nWaits for room: Facebook was at 10 of 10 on Dec 9 (HQ). Goes in the next top-up.\nScheduled by HQ on Dec 13 from schedule/2026-12-13.json: Buffer post 6b1f1c2ebee0e9daae0936d1, Wed Jan 6, 9:17 AM CT.\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\n\"You do need the homework\" (HQ, Dec 24). HQ edited it in Buffer; read back, matches.\nMoved from Jan 6 (HQ, Dec 24); same Buffer post.\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": "buffer",
     "utm_content": "fb-0106-plan"
   },
@@ -6616,7 +6616,7 @@
     "topic": "day60",
     "date": "2027-01-13",
     "time": "08:34",
-    "status": "approved",
+    "status": "retired",
     "title": "One bullet, one result",
     "format": "image",
     "text": "One bullet, one result.\n\nIf you're helping someone with a resume this season, start with the top bullet. Ask what changed because of their work, and rewrite the line to say that.\n\nDay60's free resume builder rewrites bullets for one job, using only what the resume and the notes show. No new skill, number or title. It's at getday60.com/resume-builder. (The example on the card is illustrative.)\n\nShare this with someone who's looking.\n\nDay60 is free to try.\nToday: rewrite your top bullet as a result. Then find the 4 people closest to the hire for the job you want:\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-bullet\n\n#jobsearch #day60 #resume",
@@ -6628,7 +6628,7 @@
         "alt": "One bullet, one result: a resume line rewritten for one job, using only what's true. Illustrative example."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDraft for HQ's one-pass approval (Social, Nov 27).\nThe bullets on the card are illustrative.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nBENCHED Dec 6: FB-guide (image test a) takes Wed Dec 16.\nMoved 2027-02-03 -> 2027-01-13 (Dec 14, HQ approved): fills a slot freed by Philip's pricing rule; now says free to try.",
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDraft for HQ's one-pass approval (Social, Nov 27).\nThe bullets on the card are illustrative.\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\nBENCHED Dec 6: FB-guide (image test a) takes Wed Dec 16.\nMoved 2027-02-03 -> 2027-01-13 (Dec 14, HQ approved): fills a slot freed by Philip's pricing rule; now says free to try.\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": ""
   },
   {
@@ -6768,7 +6768,7 @@
     "topic": "day60",
     "date": "2027-01-14",
     "time": "10:34",
-    "status": "approved",
+    "status": "retired",
     "title": "Bring your coach one page",
     "format": "image",
     "text": "Seeing a career coach soon? Bring one page.\n\nThe job you want most.\nThe four people closest to that hire.\nThe note you sent, word for word.\nWhat came back, even if it was nothing.\n\nThen ask: \"What would you change?\"\n\nNow your coach has something real to work on, and you leave knowing your next step.\n\nA good coach helps. The process is still yours, and it's a proven one: Phil, who built Day60, ran it on his own job search. Yours will look different.\n\nShare this with someone who has a coach, or someone who is one.\n\nToday: fill in the first line.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w06-FB-process-coach\n\n#jobsearch #careeradvice #day60",
@@ -6780,7 +6780,7 @@
         "alt": "Bring your coach one page: the job you want, the 4 people, the note you sent, what came back."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nSeries: a proven process you run yourself (playbook §3). Weekly on each channel (Philip, Dec 24, via HQ).\nWords approved by HQ (Dec 24).",
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nSeries: a proven process you run yourself (playbook §3). Weekly on each channel (Philip, Dec 24, via HQ).\nWords approved by HQ (Dec 24).\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": ""
   },
   {
@@ -6895,14 +6895,14 @@
     "topic": "day60",
     "date": "2027-01-15",
     "time": "18:13",
-    "status": "approved",
+    "status": "retired",
     "title": "All you need is one yes",
     "format": "text",
     "text": "\"All You Need is 1 YES\"\n\nThat's the title of an episode of On Purpose, Jay Shetty's podcast, about pushing through rejection. Jay and his best friend talk about starting over: Jay going from life as a monk to the corporate world, and his friend leaving a career in law to follow what he cared about.\n\nThe title is the part to keep if you're looking for work.\n\nA job search can feel like a long string of no's. You don't need every company to say yes. You need one offer, and each no is part of the search, not a verdict on you.\n\nSo give each try a better chance. Pick one job you'd say yes to tomorrow, and write to the person who decides, not the inbox.\n\nShare this with someone who's had a week of no's.\n\nToday: send one short note to the hiring manager for a job you want.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-podoneyes&utm_content=fb-0115-oneyes\n\n#jobsearch #careeradvice #day60",
     "firstComment": "",
     "link": "https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2026-w51-FB-podoneyes&utm_content=fb-0115-oneyes",
     "files": [],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe link stays in the text, as written.\nPublic figures (playbook §4): named in plain text, never @-tagged; no picture, clip, logo or cover art of anyone; nothing says or implies they know, use or recommend Day60. Quotes checked word for word on the page below, fetched once.\nSource: On Purpose with Jay Shetty, \"All You Need is 1 YES (How To Push Through Rejection)\", released 3.14.2025 as shown on the page. https://www.jayshetty.me/podcast/all-you-need-is-1-yes-how-to-push-through-rejection read Tue Dec 15, 2026.\nQuote: the episode title, exact. The second sentence paraphrases the page's description; the friend is not named.\nDay60 idea: one offer is the goal, so make each try count. Text only, no image.\nDrafted by Social (Tue Dec 15, public figures), for HQ's approval. Not in Buffer.\nutm_content slug (HQ, Dec 4): fb-0115-oneyes.\nApproved by HQ as drafted, on this date and time (Dec 15). HQ loads it into Buffer.",
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe link stays in the text, as written.\nPublic figures (playbook §4): named in plain text, never @-tagged; no picture, clip, logo or cover art of anyone; nothing says or implies they know, use or recommend Day60. Quotes checked word for word on the page below, fetched once.\nSource: On Purpose with Jay Shetty, \"All You Need is 1 YES (How To Push Through Rejection)\", released 3.14.2025 as shown on the page. https://www.jayshetty.me/podcast/all-you-need-is-1-yes-how-to-push-through-rejection read Tue Dec 15, 2026.\nQuote: the episode title, exact. The second sentence paraphrases the page's description; the friend is not named.\nDay60 idea: one offer is the goal, so make each try count. Text only, no image.\nDrafted by Social (Tue Dec 15, public figures), for HQ's approval. Not in Buffer.\nutm_content slug (HQ, Dec 4): fb-0115-oneyes.\nApproved by HQ as drafted, on this date and time (Dec 15). HQ loads it into Buffer.\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": "",
     "utm_content": "fb-0115-oneyes"
   },
@@ -7015,7 +7015,7 @@
     "topic": "day60",
     "date": "2027-01-16",
     "time": "22:22",
-    "status": "approved",
+    "status": "retired",
     "title": "Entry level, 5 years required",
     "format": "image",
     "text": "Entry level. Five years required. We've all read that posting.\n\nIf someone you know is looking for a first job, tell them the years are often a wish, and the first three duties are the job.\n\nCan they do those three? Can they point to one time they did something close, at school, at work or as a volunteer? Then it's worth a short note to the hiring manager.\n\nShare this with a new graduate who just closed a tab.\n\nToday: help them pick one posting and check three duties.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w02-FB-entrylevel\n\n#jobsearch #day60 #firstjob",
@@ -7027,7 +7027,7 @@
         "alt": "Entry level. 5 years required. Can you do the first three duties? Write to the manager."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDrafted by Social (Dec 24), for HQ's approval.\nhumor\nApproved by HQ as written (Dec 24).",
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDrafted by Social (Dec 24), for HQ's approval.\nhumor\nApproved by HQ as written (Dec 24).\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": ""
   },
   {
@@ -7037,7 +7037,7 @@
     "topic": "day60",
     "date": "2027-01-17",
     "time": "08:59",
-    "status": "approved",
+    "status": "retired",
     "title": "Three sentences about yourself",
     "format": "image",
     "text": "If someone you love has an interview this week, ask them this tonight: \"So, tell me about yourself.\"\n\nIt's often the first question, and it's easy to answer for too long. Three sentences are enough:\nWhat you do now, or did last.\nOne thing you fixed, and what changed.\nWhy this job, at this company.\n\nThen stop talking. The next question will come.\n\nBeing the person who listens to the first try is real help. The second try is always better.\n\nShare this with someone who has an interview coming up.\n\nToday: ask one person, and listen.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w03-FB-yourself\n\n#jobsearch #day60 #interviewtips",
@@ -7049,7 +7049,7 @@
         "alt": "Tell me about yourself, in three sentences: what you do now, one thing you fixed, why this job."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDrafted by Social (Dec 24), for HQ's approval.\nApproved by HQ as written (Dec 24).",
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDrafted by Social (Dec 24), for HQ's approval.\nApproved by HQ as written (Dec 24).\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": ""
   },
   {
@@ -7145,7 +7145,7 @@
     "topic": "day60",
     "date": "2027-01-18",
     "time": "19:02",
-    "status": "approved",
+    "status": "retired",
     "title": "Make one clear ask",
     "format": "image",
     "text": "Has someone told you they're looking for work, and you said \"Let me know if I can help\"?\n\nYou meant it. They may not know what to ask for. So offer one thing:\n\n\"Send me the job you want most. I'll check if I know anyone there.\"\n\"Send me your note. I'll tell you what's unclear.\"\n\"I'll introduce you to my old manager this week.\"\n\nAnd if you're the one looking, turn it around: one person, one clear ask, easy to answer.\n\nShare this with a friend who keeps offering to help.\n\nToday: make one offer, or one ask.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w03-FB-oneask\n\n#jobsearch #day60 #networking",
@@ -7157,7 +7157,7 @@
         "alt": "When a friend says let me know if I can help, make one clear ask: do you know anyone who works on this team?"
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDrafted by Social (Dec 24), for HQ's approval.\nApproved by HQ as written (Dec 24).",
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDrafted by Social (Dec 24), for HQ's approval.\nApproved by HQ as written (Dec 24).\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": ""
   },
   {
@@ -7189,7 +7189,7 @@
     "topic": "day60",
     "date": "2027-01-19",
     "time": "08:57",
-    "status": "approved",
+    "status": "retired",
     "title": "Say it out loud first",
     "format": "image",
     "text": "The first time you say an answer out loud shouldn't be in the interview.\n\nIf you or someone you know has one coming up, try this at the kitchen table. Pick the question you dread. Answer it out loud. Where you stumble, the sentence is too long. Cut it and say it again.\n\nThe same trick works on a message. If you wouldn't say it to someone's face, don't send it.\n\nShare this with someone who has an interview coming up.\n\nToday: one hard question, out loud, twice.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w03-FB-outloud\n\n#jobsearch #day60 #interviewtips",
@@ -7201,7 +7201,7 @@
         "alt": "Say it out loud first. An answer that reads well can still trip you up. Practice your first answer twice."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDrafted by Social (Dec 24), for HQ's approval.\nApproved by HQ as written (Dec 24).",
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDrafted by Social (Dec 24), for HQ's approval.\nApproved by HQ as written (Dec 24).\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": ""
   },
   {
@@ -7326,7 +7326,7 @@
     "topic": "day60",
     "date": "2027-01-20",
     "time": "08:02",
-    "status": "approved",
+    "status": "retired",
     "title": "Your resume is on file",
     "format": "image",
     "text": "\"We'll keep your resume on file.\"\n\nIt's a lovely file. Nobody has ever met it.\n\nIf you or someone you know got that email from a company you really liked, the story isn't over. Wait about a month. Look for something new there: a new posting, a new team, a bit of news. Then write three lines to the hiring manager, not to the file.\n\nThey said no to one application. They didn't say no to you.\n\nShare this with someone who's in a drawer somewhere.\n\nToday: pick one company worth a second try.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w03-FB-onfile\n\n#jobsearch #day60 #careeradvice",
@@ -7338,7 +7338,7 @@
         "alt": "We'll keep your resume on file. It has never been opened. Write back in a month with something new."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDrafted by Social (Dec 24), for HQ's approval.\nhumor\nApproved by HQ as written (Dec 24).",
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDrafted by Social (Dec 24), for HQ's approval.\nhumor\nApproved by HQ as written (Dec 24).\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": ""
   },
   {
@@ -7438,7 +7438,7 @@
     "topic": "day60",
     "date": "2027-01-21",
     "time": "09:08",
-    "status": "approved",
+    "status": "retired",
     "title": "Ask a salesperson how",
     "format": "image",
     "text": "You probably know someone who works in sales. Ask them how they start with a person who's never heard of them.\n\nThe answer will sound something like this:\n\nPick a company.\nFind the person who owns the problem.\nWrite something short.\nFollow up with something new.\nPrepare before you talk.\n\nThen ask what they do after a no. They start again with the next one.\n\nThat's a job search, too. Phil led sales teams doing this work for 5.5 years, and he ran the same process on his own job search. That's why we call it proven. Yours will look different, and it takes real effort.\n\nShare this with someone who's looking, and tell them who to ask.\n\nToday: send that salesperson one message.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w12-FB-process-sales\n\n#jobsearch #careeradvice #day60",
@@ -7450,7 +7450,7 @@
         "alt": "Ask a salesperson how they do it: how do you start with someone who's never heard of you?"
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nSeries: a proven process you run yourself (playbook §3). Weekly on each channel (Philip, Dec 24, via HQ).\nWords approved by HQ (Dec 24).",
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nSeries: a proven process you run yourself (playbook §3). Weekly on each channel (Philip, Dec 24, via HQ).\nWords approved by HQ (Dec 24).\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": ""
   },
   {
@@ -7478,7 +7478,7 @@
     "topic": "day60",
     "date": "2027-01-22",
     "time": "06:27",
-    "status": "approved",
+    "status": "retired",
     "title": "Email the person: which one?",
     "format": "image",
     "text": "\"Just email someone at the company\" is good advice with a piece missing. Which someone?\n\nStart with these, and say something different to each:\nThe hiring manager: one problem their team has, and one easy question.\nTheir boss: why their team's goal is one you'd want to work on.\nSomeone on the team: one real question about the work.\nThe recruiter: that you applied, and why.\n\nNever the same note to all four. They sit near each other.\n\nShare this with someone who's about to press Apply again.\n\nToday: pick one of the four and write to them.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w03-FB-email-r2\n\n#jobsearch #day60 #careeradvice",
@@ -7490,7 +7490,7 @@
         "alt": "Email the person, but which one? Every job has 4 people who decide if you get it, and what to say to each."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDrafted by Social (Dec 24), for HQ's approval.\nApproved by HQ as written (Dec 24).",
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nDrafted by Social (Dec 24), for HQ's approval.\nApproved by HQ as written (Dec 24).\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": ""
   },
   {
@@ -7568,14 +7568,14 @@
     "topic": "day60",
     "date": "2027-01-23",
     "time": "21:09",
-    "status": "approved",
+    "status": "retired",
     "title": "What to say to someone looking",
     "format": "text",
     "text": "Someone you love is looking for work, and you don't know what to say. Here's some help.\n\nInstead of \"Any news?\", try \"Want to tell me about it, or talk about something else?\"\n\nInstead of \"Something will come up\", try \"Which job do you want most right now?\"\n\nInstead of \"Have you tried applying online?\", try \"Who would you like to meet? I may know someone.\"\n\nAnd sometimes just \"Do you want to go for a walk?\"\n\nLooking for work can get lonely. You don't have to fix it. It helps that you asked.\n\nShare this with someone who's cheering for someone.\n\nToday: send one of these to a person you're thinking of.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w03-FB-whattosay\n\n#jobsearch #careeradvice #day60",
     "firstComment": "",
     "link": "https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w03-FB-whattosay",
     "files": [],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nFills an empty day. Text approved by HQ (Dec 24); only the link's tag changed.",
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nFills an empty day. Text approved by HQ (Dec 24); only the link's tag changed.\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": ""
   },
   {
@@ -7611,7 +7611,7 @@
     "topic": "day60",
     "date": "2027-01-24",
     "time": "09:52",
-    "status": "approved",
+    "status": "retired",
     "title": "Ask something they can answer",
     "format": "image",
     "text": "\"How was school?\" \"Fine.\"\n\n\"What made you laugh at lunch?\" Now you get a story.\n\nNotes to hiring managers work the same way. \"Any thoughts?\" gets silence, because it's hard to know where to start. \"Is the backlog about people or process?\" gets a real answer, because it's easy to pick one. (Illustrative example.)\n\nSmall questions are kind. They tell the reader you know they're busy.\n\nShare this with someone who's waiting on a reply.\n\nToday: make one question smaller.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w04-FB-notaquestion\n\n#jobsearch #careeradvice #day60",
@@ -7623,7 +7623,7 @@
         "alt": "Thoughts? isn't a question. It's homework. Illustrative example: is the backlog people or process?"
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nFills an empty day. Text approved by HQ (Dec 24); only the link's tag changed.",
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nFills an empty day. Text approved by HQ (Dec 24); only the link's tag changed.\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": ""
   },
   {
@@ -7727,7 +7727,7 @@
     "topic": "day60",
     "date": "2027-01-25",
     "time": "20:42",
-    "status": "approved",
+    "status": "retired",
     "title": "Answer overqualified before they ask",
     "format": "image",
     "text": "If someone you know keeps hearing \"you're overqualified,\" it can feel like being told off for having worked hard.\n\nOften the employer is worried about one thing: will this person leave?\n\nSo say it early, and say it honestly. \"I want to do this work again, and I'd like to stay.\" Then give the real reason. Less travel. Closer to home. Missing the part of the job you were good at.\n\nShare this with someone who has more experience than the posting asks for.\n\nToday: say your reason out loud to someone who knows you. They'll tell you if it sounds true.\nDay60 is free to try.\nhttps://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027-w04-FB-overqualified\n\n#jobsearch #careerchange #day60",
@@ -7739,7 +7739,7 @@
         "alt": "Overqualified: answer it before they wonder. Say why this job in your first note."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nFills an empty day. Text approved by HQ (Dec 24); only the link's tag changed.",
+    "notes": "Publishes through Buffer, automatically, as the Day60 Facebook Page.\nThe image goes up with its alt text.\nThe link stays in the text, as written.\nNo Facebook-only creative: the art is Instagram's (HQ, Nov 26).\nFills an empty day. Text approved by HQ (Dec 24); only the link's tag changed.\nRetired: Facebook stopped (Phil, Dec 24, via HQ).",
     "postedVia": ""
   },
   {

@@ -28,7 +28,7 @@ const WEEK_DIR = { '2026-w45': '2026-11/wk1' }; // week 1 kept its first folder 
 
 const ENUMS = {
   channel: ['linkedin', 'instagram', 'facebook', 'linkedin-page'],  // linkedin-page: the Day60 LinkedIn page (HQ, Dec 11), drafts only
-  status: ['posted', 'approved', 'draft', 'replaced'],
+  status: ['posted', 'approved', 'draft', 'replaced', 'retired'],  // retired: won't run, text and pictures kept
   format: ['text', 'image', 'carousel', 'document', 'video'],
   postedVia: ['buffer', 'native', ''],
 };
@@ -211,7 +211,7 @@ for (const p of lib) {
   seen.add(id);
   for (const [k, vals] of Object.entries(ENUMS)) if (!vals.includes(p[k])) err(id, `bad ${k} "${p[k]}"`);
   if (!/^\d{4}-w\d{2}$/.test(p.week)) err(id, `bad week "${p.week}"`);
-  const undated = p.date === '' && (p.status === 'replaced' || /^UNDATED /m.test(p.notes ?? ''));  // no date in this repo (HQ, Dec 24)
+  const undated = p.date === '' && (['replaced', 'retired'].includes(p.status) || /^UNDATED /m.test(p.notes ?? ''));  // no date in this repo (HQ, Dec 24)
   if (!undated && !/^\d{4}-\d{2}-\d{2}$/.test(p.date)) err(id, `bad date "${p.date}"`);
   if (!/^\d{2}:\d{2}$/.test(p.time)) err(id, `bad time "${p.time}"`);
   if (p.status === 'posted' && !p.postedVia) err(id, 'posted but postedVia is empty');
@@ -253,6 +253,8 @@ for (const p of lib) {
   }
 
   const live = ['draft', 'approved'].includes(p.status);
+  // Facebook stopped (Phil, Dec 24, via HQ): nothing new for the Page
+  if (p.channel === 'facebook' && live && (p.date === '' || p.date > '2026-12-24')) err(id, 'Facebook stopped (Phil, Dec 24, via HQ): retire the row');
   // simple, never quick (Philip, Dec 24, via HQ; playbook section 1): no time claims, nothing that sounds effortless
   if (live && p.date >= '2026-12-24') {
     const said = [p.title, p.text, ...(p.files ?? []).map((f) => f?.alt ?? '')].join('\n').match(QUICK);
@@ -413,7 +415,7 @@ const REPEAT_OK = {
   '2026-w46-IG4-r2': 'HQ, Dec 13: already queued, too close to swap; leave it',
   '2026-w51-FB-touches': 'HQ, Dec 13: already queued, too close to swap; leave it',
 };
-const ran = lib.filter((p) => p && p.status !== 'replaced' && typeof p.date === 'string' && p.date !== '' && (p.status !== 'draft' || toPost.includes(p)));
+const ran = lib.filter((p) => p && !['replaced', 'retired'].includes(p.status) && typeof p.date === 'string' && p.date !== '' && (p.status !== 'draft' || toPost.includes(p)));
 const norm = (t) => (t ?? '').replace(/\s+/g, ' ').trim();
 const art = (p) => (p.files ?? []).map((f) => f.path);
 const dayNo = (d) => Date.parse(`${d}T12:00:00Z`) / 86400000;
