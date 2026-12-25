@@ -698,6 +698,8 @@ from batch_dec24f import record as _dec24f_buffer  # noqa: E402  Buffer IDs (HQ,
 _dec24f_buffer(SPECS)
 from batch_dec24g import record as _dec24g_fbstop  # noqa: E402  Facebook stopped (Phil, Dec 24, via HQ)
 _dec24g_fbstop(SPECS)
+from batch_dec24h import record as _dec24h_plan  # noqa: E402  Reels on their covers, page links (Phil via HQ, Dec 24)
+_dec24h_plan(SPECS)
 
 # Philip via HQ, Dec 2: every LinkedIn post tags every company it names (linkedin-company-ids.md).
 from tags import annotate as _annotate  # noqa: E402

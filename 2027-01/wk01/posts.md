@@ -569,7 +569,7 @@ Channel `linkedin-page` (HQ, Dec 11: added to the library and checker, drafts on
 
 ### LIP-ghosted · Wed Jan 6 · 9:41 AM · DRAFT (Social, Dec 11) · REDDIT PROBLEM: A GOOD INTERVIEW, THEN SILENCE
 - Problem count: about 1 in 10 of the Reddit threads (24 of 233) told this story.
-- utm_content: li-0106-ghosted
+- utm_content: lip-0106-ghosted
 
 ```
 A good interview, then silence.
@@ -590,14 +590,14 @@ Today: find one interview that went quiet and send that note.
 
 Day60 is free to try.
 
-https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0106-ghosted
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2027-w01-LIP-ghosted&utm_content=lip-0106-ghosted
 
 #jobsearch #interviewtips #careeradvice
 ```
 
-### LIP-noreply · Thu Jan 7 · 10:23 AM · DRAFT (Social, Dec 11) · REDDIT PROBLEM: HUNDREDS OF APPLICATIONS, NO INTERVIEWS
+### LIP-noreply · Thu Jan 7 · 11:43 AM · DRAFT (Social, Dec 11) · REDDIT PROBLEM: HUNDREDS OF APPLICATIONS, NO INTERVIEWS
 - Problem count: about 1 in 12 threads (20 of 233).
-- utm_content: li-0107-pile
+- utm_content: lip-0107-pile
 
 ```
 Hundreds of applications and no interviews.
@@ -618,7 +618,7 @@ Today: pick the one job you want most this week and find its hiring manager.
 
 Day60 is free to try.
 
-https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0107-pile
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2027-w01-LIP-noreply&utm_content=lip-0107-pile
 
 #jobsearch #jobhunting #careeradvice
 ```
@@ -647,8 +647,8 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 #jobsearch #careeradvice #networking
 ```
 
-### LIP-firsthour · Wed Jan 13 · 8:47 AM · DRAFT (Social, Dec 11) · LAUNCH WEEK: THE FIRST STEPS OF A SPRINT
-- utm_content: li-0113-firsthour
+### LIP-firsthour · Wed Jan 13 · 8:57 AM · DRAFT (Social, Dec 11) · LAUNCH WEEK: THE FIRST STEPS OF A SPRINT
+- utm_content: lip-0113-firsthour
 
 ```
 The first steps of a sprint.
@@ -664,14 +664,14 @@ Today: do steps 1 and 2 for one job, even if you send nothing yet.
 
 Day60 is free to try.
 
-https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0113-firsthour
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2027-w01-LIP-firsthour&utm_content=lip-0113-firsthour
 
 #jobsearch #jobsearchtips #networking
 ```
 
 ### LIP-notyet · Thu Jan 14 · 11:06 AM · DRAFT (Social, Dec 11) · LAUNCH WEEK: THE FOUR REASONS A SEND WAITS
 - The four reasons are the options on Today's "Not sending yet?" list, as the demo video shows them. The fixes are ours.
-- utm_content: li-0114-notyet
+- utm_content: lip-0114-notyet
 
 ```
 Under each send on Today, a "Not sending yet?" button asks why. These are four of the answers on that list, and what to do about each.
@@ -692,14 +692,14 @@ Today: pick the reason that sounds most like you and do its fix once.
 
 Day60 is free to try.
 
-https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0114-notyet
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2027-w01-LIP-notyet&utm_content=lip-0114-notyet
 
 #jobsearch #careeradvice #networking
 ```
 
-### LIP-switch · Wed Jan 20 · 10:52 AM · DRAFT (Social, Dec 11) · REDDIT PROBLEM: CHANGING CAREERS OR STARTING OUT WITH NO NETWORK
+### LIP-switch · Wed Jan 20 · 11:52 AM · DRAFT (Social, Dec 11) · REDDIT PROBLEM: CHANGING CAREERS OR STARTING OUT WITH NO NETWORK
 - Problem count: the largest group, about 1 in 7 threads (34 of 233): career changers, new grads and students.
-- utm_content: li-0120-switch
+- utm_content: lip-0120-switch
 
 ```
 Changing careers, or just starting out, with no one to ask?
@@ -718,14 +718,14 @@ Today: write down one result from your last job or your studies that matters to 
 
 Day60 is free to try.
 
-https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0120-switch
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2027-w01-LIP-switch&utm_content=lip-0120-switch
 
 #careerchange #jobsearch #newgrad
 ```
 
 ### LIP-askonce · Thu Jan 21 · 9:28 AM · DRAFT (Social, Dec 11) · REDDIT PROBLEM: AN OFFER, AND HOW HARD TO PUSH
 - Problem count: about 1 in 15 threads (16 of 233).
-- utm_content: li-0121-askonce
+- utm_content: lip-0121-askonce
 
 ```
 You have an offer. How hard should you push?
@@ -742,14 +742,14 @@ Today: write your number, your one reason, and your walk-away number on one card
 
 Day60 is free to try.
 
-https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0121-askonce
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2027-w01-LIP-askonce&utm_content=lip-0121-askonce
 
 #salarynegotiation #jobsearch #careeradvice
 ```
 
 ### LIP-finalround · Wed Jan 27 · 11:43 AM · DRAFT (Social, Dec 11) · REDDIT PROBLEM: MAKING THE SHORTLIST, LOSING THE FINAL ROUND
 - Problem count: about 1 in 18 threads (13 of 233).
-- utm_content: li-0127-finalround
+- utm_content: lip-0127-finalround
 
 ```
 Shortlisted again. Second choice again.
@@ -768,14 +768,14 @@ Today: send that note for the last final round you lost.
 
 Day60 is free to try.
 
-https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0127-finalround
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2027-w01-LIP-finalround&utm_content=lip-0127-finalround
 
 #jobsearch #interviewtips #careeradvice
 ```
 
 ### LIP-noshow · Thu Jan 28 · 10:37 AM · DRAFT (Social, Dec 11) · REDDIT PROBLEM: THE INTERVIEWER DIDN'T SHOW
 - Problem count: about 1 in 20 threads (12 of 233): interviewers who didn't show and recruiters who went quiet.
-- utm_content: li-0128-noshow
+- utm_content: lip-0128-noshow
 
 ```
 You're on the call. The interviewer isn't.
@@ -792,7 +792,7 @@ Today: if you're waiting on a reschedule, send the follow-up with two times.
 
 Day60 is free to try.
 
-https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0128-noshow
+https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2027-w01-LIP-noshow&utm_content=lip-0128-noshow
 
 #jobsearch #interviewtips #careeradvice
 ```

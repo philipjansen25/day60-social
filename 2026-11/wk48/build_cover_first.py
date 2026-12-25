@@ -16,6 +16,9 @@ REELS = [
     ("2027-01/wk03/p03_one_job_cover_coral_grid.png", "2026-11/wk47/p03_one_job_reel_fb.mp4", "2026-11/wk47/p03_one_job_reel_fb_cover.mp4"),
     # HQ fix Nov 23 (night), #967 email step: the resume Reel with its fixed end scene.
     ("2027-01/wk04/p03_resume_cover_cobalt_grid.png", "2026-11/wk48/p03_resume_reel_v4.mp4", "2026-11/wk48/p03_resume_reel_v4_cover.mp4"),
+    # Phil's yes, Dec 24 (via HQ): the One Job and Red Pen Reels run again, opening on their covers.
+    ("2027-01/wk03/p03_one_job_cover_coral_grid.png", "2026-11/wk47/p03_one_job_reel_v2.mp4", "2026-11/wk47/p03_one_job_reel_v2_cover.mp4"),
+    ("2027-01/wk04/p04_red_pen_cover_mint_grid.png", "2026-11/wk47/p04_red_pen_reel_v3.mp4", "2026-11/wk47/p04_red_pen_reel_v3_cover.mp4"),
 ]
 for cover, video, out in REELS:
     if os.path.exists(out):  # never re-encode a file library.json already uses

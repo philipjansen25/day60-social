@@ -21,9 +21,9 @@ NEW = [  # pid, date, time, title, extra notes
     ("LIP-finalround", "2027-01-27", "11:43", "Shortlisted, then second choice", [REDDIT.format("about 1 in 18 threads")]),
     ("LIP-noshow", "2027-01-28", "10:37", "The interviewer didn't show", [REDDIT.format("about 1 in 20 threads")]),
 ]
-SLUG = {"LIP-ghosted": "li-0106-ghosted", "LIP-noreply": "li-0107-pile", "LIP-launch": "li-0111-launch", "LIP-firsthour": "li-0113-firsthour",
-        "LIP-notyet": "li-0114-notyet", "LIP-switch": "li-0120-switch", "LIP-askonce": "li-0121-askonce", "LIP-finalround": "li-0127-finalround",
-        "LIP-noshow": "li-0128-noshow"}
+SLUG = {"LIP-ghosted": "lip-0106-ghosted", "LIP-noreply": "lip-0107-pile", "LIP-launch": "li-0111-launch", "LIP-firsthour": "lip-0113-firsthour",
+        "LIP-notyet": "lip-0114-notyet", "LIP-switch": "lip-0120-switch", "LIP-askonce": "lip-0121-askonce", "LIP-finalround": "lip-0127-finalround",
+        "LIP-noshow": "lip-0128-noshow"}
 NOTES_D11 = {f"2027-w01-{p}": PAGE_N + n + [DRAFT, f"utm_content slug (HQ, Dec 4): {SLUG[p]}."] for (p, d, t, ti, n) in NEW}
 LATER = set(NOTES_D11)
 
