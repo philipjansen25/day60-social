@@ -226,7 +226,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027
 #jobsearch #careerchange #day60
 ```
 
-### IG-process-google · Tue Jan 12 · 4:46 PM CT · APPROVED (HQ, Dec 24) · FOUR APPLICATIONS TO GOOGLE
+### IG-process-google · Tue Jan 12 · 9:47 AM CT · APPROVED (HQ, Dec 24) · FOUR APPLICATIONS TO GOOGLE
 - Series: a proven process you run yourself (playbook §3).
 
 ```

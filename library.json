@@ -5367,7 +5367,7 @@
     "channel": "instagram",
     "topic": "day60",
     "date": "2026-12-29",
-    "time": "17:58",
+    "time": "13:34",
     "status": "approved",
     "title": "Bring one real question",
     "format": "image",
@@ -5380,7 +5380,7 @@
         "alt": "Bring one question you really want answered. Something about the work, like what would make the first 90 days a success."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nDraft for HQ (Nov 27 batch).\nInterview tip. Replaces IG-keywords (week 50 has the keywords card).\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\n$3-a-day push (HQ, Nov 30): the dated line now reads \"Free sprints end January 11. Start yours now and keep all 60 days.\" and adds \"From January 11, a sprint is $179. Under $3 a day.\" (HQ's two lines for Dec 15 to Jan 10; the date moved from January 5 to 12 on Dec 2, then to 11 the same day). The try link carries utm_campaign=3aday, the post id as utm_content. Re-approved as written by HQ (Nov 30).\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nIn Buffer: scheduled by HQ from the Dec 23 SCHEDULE, post 6b2c4d5f3503cc1080d0fdce.\nLast line changed by HQ in Buffer (Dec 23): \"Day60 starts with one job link.\"",
+    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nDraft for HQ (Nov 27 batch).\nInterview tip. Replaces IG-keywords (week 50 has the keywords card).\nApproved by HQ (Nov 27), one-pass approval of the Dec 7 to Jan 3 batch.\n$3-a-day push (HQ, Nov 30): the dated line now reads \"Free sprints end January 11. Start yours now and keep all 60 days.\" and adds \"From January 11, a sprint is $179. Under $3 a day.\" (HQ's two lines for Dec 15 to Jan 10; the date moved from January 5 to 12 on Dec 2, then to 11 the same day). The try link carries utm_campaign=3aday, the post id as utm_content. Re-approved as written by HQ (Nov 30).\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nIn Buffer: scheduled by HQ from the Dec 23 SCHEDULE, post 6b2c4d5f3503cc1080d0fdce.\nLast line changed by HQ in Buffer (Dec 23): \"Day60 starts with one job link.\"\nTime moved earlier by HQ in Buffer (Phil's rule, Dec 25); same post, same words.",
     "postedVia": "buffer"
   },
   {
@@ -5835,7 +5835,7 @@
     "channel": "instagram",
     "topic": "day60",
     "date": "2027-01-05",
-    "time": "15:41",
+    "time": "14:08",
     "status": "approved",
     "title": "Five steps you can run again",
     "format": "carousel",
@@ -5864,7 +5864,7 @@
         "alt": "Next job? Back to step 1. The five steps in one list. A good coach helps. The process is still yours."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nApproved by Philip (Dec 24, via HQ). Series: a proven process you run yourself (playbook §3).\nBuffer ID: 6b2d7a857d6a8c0c228f8c3a (HQ, Dec 24; read back by Social). Don't load again.\nMoved up from Jan 10; same Buffer post.",
+    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nApproved by Philip (Dec 24, via HQ). Series: a proven process you run yourself (playbook §3).\nBuffer ID: 6b2d7a857d6a8c0c228f8c3a (HQ, Dec 24; read back by Social). Don't load again.\nMoved up from Jan 10; same Buffer post.\nTime moved earlier by HQ in Buffer (Phil's rule, Dec 25); same post, same words.",
     "postedVia": ""
   },
   {
@@ -5918,7 +5918,7 @@
     "channel": "instagram",
     "topic": "day60",
     "date": "2027-01-06",
-    "time": "16:14",
+    "time": "13:42",
     "status": "approved",
     "title": "Your old job, their words",
     "format": "image",
@@ -5931,7 +5931,7 @@
         "alt": "Your old job has a new name here. Illustrative example: trained the new hires becomes onboarding."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nDrafted by Social (Dec 24), for HQ's approval.\nApproved by HQ as written (Dec 24).\nMoved from Sat Jan 23 to an empty day (HQ, Dec 24).\nAPPROVED by Phil himself (Dec 25, via HQ).\nIn Buffer: scheduled by HQ (Dec 25), post 6b2dfac73b7750b7ea6a8f3d.",
+    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nDrafted by Social (Dec 24), for HQ's approval.\nApproved by HQ as written (Dec 24).\nMoved from Sat Jan 23 to an empty day (HQ, Dec 24).\nAPPROVED by Phil himself (Dec 25, via HQ).\nIn Buffer: scheduled by HQ (Dec 25), post 6b2dfac73b7750b7ea6a8f3d.\nTime moved earlier by HQ in Buffer (Phil's rule, Dec 25); same post, same words.",
     "postedVia": "buffer"
   },
   {
@@ -6561,6 +6561,40 @@
     "postedVia": ""
   },
   {
+    "id": "2027-w04-IG-process-google",
+    "week": "2027-w04",
+    "channel": "instagram",
+    "topic": "day60",
+    "date": "2027-01-12",
+    "time": "09:47",
+    "status": "approved",
+    "title": "Four applications to Google",
+    "format": "carousel",
+    "text": "It took Phil four applications to get hired at Google.\n\nThe one that worked ran on the playbook Day60 is built on. Here's that process today:\n\n1. Pick the job.\n2. Find the 4 people closest to the hire.\n3. Write each one a short note.\n4. Follow up on day 2 and day 7.\n5. Prepare for the conversation.\n\nIt's a proven process: Phil ran it on his own job search. Yours will look different. The method is the same.\n\nIt's real work, and a no is part of it. After a no, you still know what comes next.\n\nToday: think of one company that said no. Is there a new job open there you'd take?\n\nYou send every message. Free to try, link in bio.\n\n#day60 #jobsearch #jobsearchtips #careertips #networking",
+    "firstComment": "",
+    "link": "https://getday60.com/try?utm_source=instagram&utm_medium=social&utm_campaign=bio",
+    "files": [
+      {
+        "path": "evergreen/process_google_1.png",
+        "alt": "Phil's own search: four applications to Google. The one that worked ran on a process."
+      },
+      {
+        "path": "evergreen/process_google_2.png",
+        "alt": "One, two, three, then the fourth. It took Phil four applications to get hired at Google."
+      },
+      {
+        "path": "evergreen/process_google_3.png",
+        "alt": "The process, step by step: pick the job, find the 4 people, write to each, follow up, prepare."
+      },
+      {
+        "path": "evergreen/process_google_4.png",
+        "alt": "A proven process: Phil ran it on his own job search. Yours will look different. The method is the same."
+      }
+    ],
+    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nSeries: a proven process you run yourself (playbook §3). Weekly on each channel (Philip, Dec 24, via HQ).\nWords approved by HQ (Dec 24).\nAPPROVED by Phil himself (Dec 25, via HQ).\nIn Buffer: scheduled by HQ (Dec 25), post 6b2dfaca2b0a871074ae5862.\nTime moved earlier by HQ in Buffer (Phil's rule, Dec 25); same post, same words.",
+    "postedVia": "buffer"
+  },
+  {
     "id": "2026-w50-LI-ats",
     "week": "2026-w50",
     "channel": "linkedin",
@@ -6604,40 +6638,6 @@
     "files": [],
     "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment.\nTag Day60: the first \"Day60\" in the text, page 144030699 (Philip, Nov 26; linkedin-company-ids.md).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24). Day60 lane: Tue and Fri (Philip, Nov 27).\nDraft for HQ (Social, Nov 30): the $3-a-day push. HQ reviews by Fri Dec 11. Library only, not Buffer, until HQ approves.\nThe line: \"60 days. Under $3 a day.\" Every getday60.com link carries utm_campaign=3aday, with the post id as utm_content (HQ, Nov 30). No price comparisons and no coffee lines.\nLinkedIn's launch post, Tue Jan 12. The paid launch is Mon Jan 11 (Philip via HQ, Dec 2; it was Tue Jan 12, and Tue Jan 5 before that), but Monday is an H day on LinkedIn (Philip, Nov 27), so the text says \"As of January 11\", not \"from today\" (HQ, Dec 2).\nGoes out only after Phil tells HQ \"paid is live\". Phil's two or three sentences on why Day60 starts charging go after \"One time, no subscription.\"; without them this text is the fallback.\n[VERIFY] One job free with no card after Jan 11 is decision 5 in the paid launch plan (HQ's pick, on at 1 job).\nRetired Dec 14 (Philip's pricing rule, HQ approved): built around the paid switch (\"As of January 11, a Day60 sprint is $179\").",
     "postedVia": ""
-  },
-  {
-    "id": "2027-w04-IG-process-google",
-    "week": "2027-w04",
-    "channel": "instagram",
-    "topic": "day60",
-    "date": "2027-01-12",
-    "time": "16:46",
-    "status": "approved",
-    "title": "Four applications to Google",
-    "format": "carousel",
-    "text": "It took Phil four applications to get hired at Google.\n\nThe one that worked ran on the playbook Day60 is built on. Here's that process today:\n\n1. Pick the job.\n2. Find the 4 people closest to the hire.\n3. Write each one a short note.\n4. Follow up on day 2 and day 7.\n5. Prepare for the conversation.\n\nIt's a proven process: Phil ran it on his own job search. Yours will look different. The method is the same.\n\nIt's real work, and a no is part of it. After a no, you still know what comes next.\n\nToday: think of one company that said no. Is there a new job open there you'd take?\n\nYou send every message. Free to try, link in bio.\n\n#day60 #jobsearch #jobsearchtips #careertips #networking",
-    "firstComment": "",
-    "link": "https://getday60.com/try?utm_source=instagram&utm_medium=social&utm_campaign=bio",
-    "files": [
-      {
-        "path": "evergreen/process_google_1.png",
-        "alt": "Phil's own search: four applications to Google. The one that worked ran on a process."
-      },
-      {
-        "path": "evergreen/process_google_2.png",
-        "alt": "One, two, three, then the fourth. It took Phil four applications to get hired at Google."
-      },
-      {
-        "path": "evergreen/process_google_3.png",
-        "alt": "The process, step by step: pick the job, find the 4 people, write to each, follow up, prepare."
-      },
-      {
-        "path": "evergreen/process_google_4.png",
-        "alt": "A proven process: Phil ran it on his own job search. Yours will look different. The method is the same."
-      }
-    ],
-    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nSeries: a proven process you run yourself (playbook §3). Weekly on each channel (Philip, Dec 24, via HQ).\nWords approved by HQ (Dec 24).\nAPPROVED by Phil himself (Dec 25, via HQ).\nIn Buffer: scheduled by HQ (Dec 25), post 6b2dfaca2b0a871074ae5862.",
-    "postedVia": "buffer"
   },
   {
     "id": "2026-w46-IG5-r2",
@@ -7329,7 +7329,7 @@
     "channel": "instagram",
     "topic": "day60",
     "date": "2027-01-19",
-    "time": "17:09",
+    "time": "11:04",
     "status": "approved",
     "title": "One page for one job",
     "format": "carousel",
@@ -7350,7 +7350,7 @@
         "alt": "The same sheet filled in with an invented example: Account Executive at a small software firm."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nSeries: a proven process you run yourself (playbook §3). Weekly on each channel (Philip, Dec 24, via HQ).\nWords approved by HQ (Dec 24).\nAPPROVED by Phil himself (Dec 25, via HQ).\nIn Buffer: scheduled by HQ (Dec 25), post 6b2dfb0c2b0a871074ae6964.",
+    "notes": "Publishes through Buffer, automatically, on Instagram at 1080x1350 (no expand step).\nThe image goes up with its alt text.\nNo link in the caption; the bio link stays as it is.\nSeries: a proven process you run yourself (playbook §3). Weekly on each channel (Philip, Dec 24, via HQ).\nWords approved by HQ (Dec 24).\nAPPROVED by Phil himself (Dec 25, via HQ).\nIn Buffer: scheduled by HQ (Dec 25), post 6b2dfb0c2b0a871074ae6964.\nTime moved earlier by HQ in Buffer (Phil's rule, Dec 25); same post, same words.",
     "postedVia": "buffer"
   },
   {

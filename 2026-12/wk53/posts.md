@@ -251,7 +251,7 @@ Day60 tells you when each follow-up is due. You send it. Free to try, link in bi
 #day60 #jobsearch #jobsearchtips #careertips #networking
 ```
 
-### IG-question · Tue Dec 29 · 5:58 PM · APPROVED (HQ, Nov 27) · BRING ONE QUESTION YOU REALLY WANT ANSWERED (interview tip)
+### IG-question · Tue Dec 29 · 1:34 PM · APPROVED (HQ, Nov 27) · BRING ONE QUESTION YOU REALLY WANT ANSWERED (interview tip)
 - Free-sprint line (HQ, Nov 27): "Free sprints end January 5. Start yours now." added, as approved in product-hunt/paid-launch-drafts.md part c.
 - Status: draft for HQ. Replaces IG-keywords (week 50 has the keywords card). Interview prep for January; the example questions are general advice, no claims.
 - Image: `2026-12/wk53/p02_question_mint.png`. Ground: mint.

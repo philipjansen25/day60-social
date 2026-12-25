@@ -294,7 +294,7 @@ Step 5 is true: every job page has "Prep for this interview" (HQ). Series rules:
 
 LI-process is in `2027-01/wk03/posts.md`.
 
-### IG-process · Tue Jan 5 · 3:41 PM · APPROVED (Philip, Dec 24, via HQ) · FIVE STEPS YOU CAN RUN AGAIN
+### IG-process · Tue Jan 5 · 2:08 PM · APPROVED (Philip, Dec 24, via HQ) · FIVE STEPS YOU CAN RUN AGAIN
 - Carousel (5): `2027-01/wk02/p12_process_1.png` to `_5.png` (`2027-01/wk02/build_process.py`). Ink cover.
 
 ```

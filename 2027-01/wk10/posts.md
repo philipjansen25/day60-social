@@ -2,7 +2,7 @@
 
 The id keeps its first week number; the date is the one in the heading (Philip, Dec 24, via HQ: the series runs weekly).
 
-### IG-process-onepage · Tue Jan 19 · 5:09 PM CT · APPROVED (HQ, Dec 24) · ONE PAGE FOR ONE JOB
+### IG-process-onepage · Tue Jan 19 · 11:04 AM CT · APPROVED (HQ, Dec 24) · ONE PAGE FOR ONE JOB
 - Series: a proven process you run yourself (playbook §3).
 
 ```

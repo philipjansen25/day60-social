@@ -381,7 +381,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027
 #jobsearch #day60 #careeradvice
 ```
 
-### IG-newname · Wed Jan 6 · 4:14 PM · APPROVED (HQ, Dec 24) · YOUR OLD JOB, THEIR WORDS
+### IG-newname · Wed Jan 6 · 1:42 PM · APPROVED (HQ, Dec 24) · YOUR OLD JOB, THEIR WORDS
 - Moved from Sat Jan 23 (HQ, Dec 24).
 - Status: approved (HQ, Dec 24).
 - Image: `2027-01/wk02/p08_new_name_pink.png`

@@ -1,6 +1,11 @@
 """Phil, Dec 25, via HQ: Instagram before 3 PM CT, and nothing on any channel at 6 PM or later (playbook 5).
 BUFFER: HQ moved these in Buffer, times only; read back by Social. DRAFTS: not in Buffer yet."""
 BUFFER = {
+    "2026-w53-IG-question": "13:34",
+    "2027-w02-IG-process": "14:08",
+    "2027-w03-IG-newname": "13:42",
+    "2027-w04-IG-process-google": "09:47",
+    "2027-w10-IG-process-onepage": "11:04",
     "2026-w52-IG-christmas": "14:07",
     "2026-w52-IG-returns": "10:31",
     "2026-w52-IG-threejobs": "10:24",
