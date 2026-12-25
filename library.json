@@ -6113,20 +6113,20 @@
     "status": "approved",
     "title": "How it works Reel",
     "format": "video",
-    "text": "Paste a job link. Meet the 4 people who decide.\n\nHere's one job, start to finish (an invented company, as an example). Day60 finds the four people closest to the hire: the hiring manager, their boss, an internal champion and the recruiter. It drafts a short note to each, and Tick checks every draft against the rules before you see it. You edit it. You send it.\n\nFree to try, link in bio.\n\n#day60 #jobsearch #jobsearchtips #careertips #jobhunting",
+    "text": "Paste a job link. Meet the 4 people closest to the hire.\n\nHere's one job, start to finish (an invented company, as an example). Day60 finds all four: the hiring manager, their boss, an internal champion and the recruiter. It drafts a short note to each, and Tick checks every draft against the rules before you see it. You edit it. You send it.\n\nFree to try, link in bio.\n\n#day60 #jobsearch #jobsearchtips #careertips #jobhunting",
     "firstComment": "",
     "link": "https://getday60.com/try?utm_source=instagram&utm_medium=social&utm_campaign=bio",
     "files": [
       {
-        "path": "2026-11/wk46/p13_how_it_works_reel.mp4",
+        "path": "2027-01/wk01/p10_how_it_works_reel_v2.mp4",
         "alt": "Reel: paste a job link, Day60 finds the 4 people, Tick checks the message, you send it. Invented example."
       },
       {
-        "path": "2027-01/wk01/p10_how_it_works_cover_cream.png",
-        "alt": "Paste a job link. Meet the 4 people who decide. Tick the stopwatch: here's one job, start to finish."
+        "path": "2027-01/wk01/p10_how_it_works_cover_cream_v2.png",
+        "alt": "Paste a job link. Meet the 4 people closest to the hire. Tick the stopwatch: here's one job, start to finish."
       }
     ],
-    "notes": "Publishes through Buffer, automatically, on Instagram as a Reel (1080x1920).\nNo link in the caption; the bio link stays as it is.\nThe video's first frame is the cover: thumbnailOffset 500.\nRuns again: 2026-w46-IG2 went out Nov 9, exactly 60 days earlier. Same file; the caption's last line is now \"Free to try, link in bio.\"\nFormat test (HQ, Dec 24). Social checked every scene against today's rules; approved by HQ (Dec 24), \"Meet\" kept. Silent.\nAPPROVED by Phil himself (Dec 25, via HQ).\nIn Buffer: scheduled by HQ (Dec 25), post 6b2dfac82b0a871074ae5821.",
+    "notes": "Publishes through Buffer, automatically, on Instagram as a Reel (1080x1920).\nNo link in the caption; the bio link stays as it is.\nThe video's first frame is the cover: thumbnailOffset 500.\nRuns again: 2026-w46-IG2 went out Nov 9, exactly 60 days earlier. Same file; the caption's last line is now \"Free to try, link in bio.\"\nFormat test (HQ, Dec 24). Social checked every scene against today's rules; approved by HQ (Dec 24), \"Meet\" kept. Silent.\nAPPROVED by Phil himself (Dec 25, via HQ).\nIn Buffer: scheduled by HQ (Dec 25), post 6b2dfac82b0a871074ae5821.\nNew opening scene and caption (Phil's yes, Dec 25, via HQ): `build_how_reel_v2.py`. The other scenes are the same as the first run's. Same Buffer post.",
     "postedVia": "buffer"
   },
   {
@@ -7286,11 +7286,11 @@
     "status": "approved",
     "title": "Email who posted the job",
     "format": "text",
-    "text": "Email the person who posted the job. Good advice. It's also a quarter of the work.\n\nEvery job has four people who decide whether you get it. Each one needs a different note.\n\nThe hiring manager feels the empty seat. Name one problem their team has (the posting usually tells you), add one line of proof you can help, and ask one easy question.\n\nTheir boss approved the role. Say why their team's goal is the one you want to work on, and keep it shorter.\n\nSomeone on the team knows what the job really needs. Ask one real question about the work. Not for a referral, not yet.\n\nThe recruiter runs the process. Say you applied and why: the role, one line on fit, and when you're free to talk.\n\nFour people, four short notes, each in your own words.\n\nThat's the method I used to land jobs at ClickUp, Deel and Google, and it's what we built Day60 to run: it finds the four people for one job and drafts a first note to each. You rewrite it until it sounds like you, then you send it.\n\nBeing good at the work still matters most. This just gets the right people to see it.\n\nDay60 is free to try.\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0105-email\n\n#jobsearch #networking #hiring",
+    "text": "Email the person who posted the job. Good advice. It's also a quarter of the work.\n\nFour people are close to every hire. Each one needs a different note.\n\nThe hiring manager feels the empty seat. Name one problem their team has (the posting usually tells you), add one line of proof you can help, and ask one easy question.\n\nTheir boss approved the role. Say why their team's goal is the one you want to work on, and keep it shorter.\n\nSomeone on the team knows what the job really needs. Ask one real question about the work. Not for a referral, not yet.\n\nThe recruiter runs the process. Say you applied and why: the role, one line on fit, and when you're free to talk.\n\nFour people, four short notes, each in your own words.\n\nThat's the method I used to land jobs at ClickUp, Deel and Google, and it's what we built Day60 to run: it finds the four people for one job and drafts a first note to each. You rewrite it until it sounds like you, then you send it.\n\nBeing good at the work still matters most. This just gets the right people to see it.\n\nDay60 is free to try.\n\nhttps://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3aday&utm_content=li-0105-email\n\n#jobsearch #networking #hiring",
     "firstComment": "",
     "link": "",
     "files": [],
-    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nVariant 2 of 2 of last week's best Day60 post (HQ, Dec 4): LinkedIn Tue Dec 1, \"They're right about the email.\" (706 reach, 1,037 impressions, 2 comments; Buffer, read Dec 6).\nTakes Tue Jan 5; LI-moltsets moves to Tue Mar 30 (Social's pick, Dec 6). Deel and Google named untagged (IDs pending).\nNames the launch date, Mon Jan 11; the two dated lines are HQ's, word for word; utm_campaign=3aday.\nDrafted by Social (Sun Dec 6 top-up), for HQ's approval.\nutm_content slug (HQ, Dec 4): li-0105-email.\nApproved by HQ as written (Dec 7). Goes in Wednesday's SCHEDULE (Dec 9).\nIn Buffer: scheduled by HQ from the Dec 9 SCHEDULE, post 6b19d735c48a849739601b47.\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nMoved from Jan 5: LI-process takes it. OUT of Buffer (HQ, Dec 24); load it again for this date.\nAPPROVED by Phil himself (Dec 25, via HQ).\nIn Buffer: scheduled by HQ (Dec 25), post 6b2dfa1f1190b2fe8473d9f7.",
+    "notes": "Publishes through Buffer, automatically, on Philip's LinkedIn profile, as a text post.\nNo first comment: Buffer's plan doesn't allow one (HQ, Nov 19).\nInside 8 AM to 12:59 PM CT (Philip, Nov 24).\nCompany tags: every company the post names, on its first mention, written as the page's exact name (Philip and HQ, Dec 2; linkedin-company-ids.md).\nVariant 2 of 2 of last week's best Day60 post (HQ, Dec 4): LinkedIn Tue Dec 1, \"They're right about the email.\" (706 reach, 1,037 impressions, 2 comments; Buffer, read Dec 6).\nTakes Tue Jan 5; LI-moltsets moves to Tue Mar 30 (Social's pick, Dec 6). Deel and Google named untagged (IDs pending).\nNames the launch date, Mon Jan 11; the two dated lines are HQ's, word for word; utm_campaign=3aday.\nDrafted by Social (Sun Dec 6 top-up), for HQ's approval.\nutm_content slug (HQ, Dec 4): li-0105-email.\nApproved by HQ as written (Dec 7). Goes in Wednesday's SCHEDULE (Dec 9).\nIn Buffer: scheduled by HQ from the Dec 9 SCHEDULE, post 6b19d735c48a849739601b47.\nDec 14 pricing rule (Philip): edited to say free to try, no pricing-change lines (HQ approved Social's audit).\nMoved from Jan 5: LI-process takes it. OUT of Buffer (HQ, Dec 24); load it again for this date.\nAPPROVED by Phil himself (Dec 25, via HQ).\nIn Buffer: scheduled by HQ (Dec 25), post 6b2dfa1f1190b2fe8473d9f7.\nSecond paragraph reworded (Phil's yes, Dec 25, via HQ): \"Four people are close to every hire.\" Same Buffer post.",
     "postedVia": "buffer",
     "utm_content": "li-0105-email",
     "annotations": [
@@ -7300,7 +7300,7 @@
         "vanityName": "clickup-app",
         "localizedName": "ClickUp",
         "link": "https://www.linkedin.com/company/12949663",
-        "start": 788,
+        "start": 768,
         "length": 7
       },
       {
@@ -7309,7 +7309,7 @@
         "vanityName": "deel",
         "localizedName": "Deel",
         "link": "https://www.linkedin.com/company/18922914",
-        "start": 797,
+        "start": 777,
         "length": 4
       },
       {
@@ -7318,7 +7318,7 @@
         "vanityName": "day60",
         "localizedName": "Day60",
         "link": "https://www.linkedin.com/company/144030699",
-        "start": 837,
+        "start": 817,
         "length": 5
       }
     ]

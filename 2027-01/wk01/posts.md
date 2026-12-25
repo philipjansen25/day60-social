@@ -433,7 +433,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 ```
 Email the person who posted the job. Good advice. It's also a quarter of the work.
 
-Every job has four people who decide whether you get it. Each one needs a different note.
+Four people are close to every hire. Each one needs a different note.
 
 The hiring manager feels the empty seat. Name one problem their team has (the posting usually tells you), add one line of proof you can help, and ask one easy question.
 
@@ -881,13 +881,13 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2027
 ## Format test (HQ, Dec 24)
 
 ### IG-howreel · Fri Jan 8 · 10:04 PM · APPROVED (HQ, Dec 24) · HOW IT WORKS, AS A REEL, AGAIN
-- Reel: `2026-11/wk46/p13_how_it_works_reel.mp4` (18 s, silent). First ran Nov 9.
+- Reel: `2027-01/wk01/p10_how_it_works_reel_v2.mp4` (18 s, silent). New opening scene, Dec 25; the first version ran Nov 9.
 - Link: the bio link stays /try.
 
 ```
-Paste a job link. Meet the 4 people who decide.
+Paste a job link. Meet the 4 people closest to the hire.
 
-Here's one job, start to finish (an invented company, as an example). Day60 finds the four people closest to the hire: the hiring manager, their boss, an internal champion and the recruiter. It drafts a short note to each, and Tick checks every draft against the rules before you see it. You edit it. You send it.
+Here's one job, start to finish (an invented company, as an example). Day60 finds all four: the hiring manager, their boss, an internal champion and the recruiter. It drafts a short note to each, and Tick checks every draft against the rules before you see it. You edit it. You send it.
 
 Free to try, link in bio.
 

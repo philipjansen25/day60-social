@@ -1508,6 +1508,11 @@
    "sha256": "e0a02a6230cdd4602896deda7c5116dec554ac50bf90919a3ea1f3f373409af4",
    "checked": "2026-12-24",
    "note": "By eye: a still of the Reel's first frame. Headline, Tick and his bubble inside y 240 to 1680; the small label and the footer sit outside and the grid crops them whole"
+  },
+  "2027-01/wk01/p10_how_it_works_cover_cream_v2.png": {
+   "sha256": "d095ea37efe711466a3503455aa9d4c7b2c3b913dc81abb1140c8571bad31761",
+   "checked": "2026-12-25",
+   "note": "By eye: a still of the Reel's first frame. Headline, Tick and his bubble inside y 240 to 1680; the small label and the footer sit outside and the grid crops them whole; the crop touches only the pink star, which is decoration"
   }
  }
 }

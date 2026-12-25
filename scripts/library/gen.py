@@ -706,6 +706,8 @@ from batch_dec25 import record as _dec25  # noqa: E402  two Page posts moved in 
 _dec25(SPECS)
 from batch_dec25b import record as _dec25b  # noqa: E402  Phil's yes to 32 posts, loaded by HQ (Dec 25)
 _dec25b(SPECS)
+from batch_dec25c import record as _dec25c  # noqa: E402  two wording fixes, Phil's yes (Dec 25)
+_dec25c(SPECS)
 
 # Philip via HQ, Dec 2: every LinkedIn post tags every company it names (linkedin-company-ids.md).
 from tags import annotate as _annotate  # noqa: E402

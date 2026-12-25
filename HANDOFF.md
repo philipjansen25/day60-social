@@ -20,6 +20,7 @@ This file is Social's memory, kept up to date. `playbook.md` stays the rulebook:
 
 ### Rules learned lately (date, who decided; detail in the playbook)
 
+- Dec 25, Phil, via HQ: "Schedule 46 and fix 2". 25 TikToks, 14 X posts and 7 page posts are in Buffer; Social read all 46 back (text, time, tag, picture or video) and all match. Their words, dates and Buffer IDs are on the private approval page, not here. The two fixes are LI-varemail and IG-howreel (`scripts/library/batch_dec25c.py`). The next X, TikTok and page batch goes to HQ for Phil's yes by Sun Jan 17; the private page says where each channel runs out.
 - Dec 25, HQ: never write "every job has 4 people who decide" in new copy. The recruiter and a teammate don't decide. Write "4 people are close to every hire" or "the four people closest to the hire".
 - Dec 25, Phil, via HQ: "Schedule all 32 posts". HQ loaded them (8 LinkedIn, 2 page, 22 Instagram; `scripts/library/batch_dec25b.py`). Social read Buffer back: all 32 there, text, times, tags and slide counts match. Nothing in the library waits for his yes from that list any more. LI-threejobs, LI-firstline and LI-stages carry their link in the first comment, like LI-process-employed.
 - Dec 25, Phil, via HQ: "the LI page posts 3 days a week, m-f. try different days and times m-f but always 3x a week". This replaces the page's 2 a week in every line below. Vary the openings too: no more "About 1 in N of the threads we read" for now. HQ holds the page's dates; the day-and-time record is on a private page.
