@@ -45,7 +45,7 @@ MOVE = {
     "2026-w53-LI-extension": ("2026-12-11", "09:44", "PROPOSED for Fri Dec 11 (HQ, Dec 3), pending HQ's approval of the 1.2.0 text."),
     "2026-w50-LI-findhm": ("2027-03-26", "10:53", "MOVED Dec 6: LI-extension takes Fri Dec 11 (HQ, Dec 3); the first open LinkedIn Day60 day is Fri Mar 26."),
     "2027-w01-LI-moltsets": ("2027-03-30", "10:38", "MOVED Dec 6: LI-varemail takes Tue Jan 5 (Social's pick; HQ may reverse it). Before it loads, the dated lines come out (paid mode)."),
-    "2026-w51-FB-firstjob": ("2027-01-04", "19:02", "MOVED Dec 6: the news hook takes Mon Dec 14 (HQ, Dec 2)."),
+    "2026-w51-FB-firstjob": ("2027-01-04", "21:26", "MOVED Dec 6: the news hook takes Mon Dec 14 (HQ, Dec 2).\n9:26 PM, not 7:02 PM (HQ, Dec 24): 7:02 was 15 minutes after the Instagram post."),
     "2026-w51-IG-bullet": ("2027-02-03", "18:37", "BENCHED Dec 6: IG-guide (image test a) takes Tue Dec 15."),
     "2026-w51-FB-bullet": ("2027-02-03", "08:34", "BENCHED Dec 6: FB-guide (image test a) takes Wed Dec 16."),
     "2026-w51-IG-wordfile": ("2027-02-04", "12:14", "BENCHED Dec 6: IG-varemail (variant of the best post) takes Wed Dec 16."),
