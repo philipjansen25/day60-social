@@ -1,4 +1,4 @@
-"""TikTok cuts of the approved silent Reels: evergreen/tiktok/tt_*.mp4 (1080x1920, 30 fps, silent AAC).
+"""TikTok cuts of the approved silent Reels: evergreen/tiktok/tt_*.mp4 (1080x1920, 30 fps, music in the file).
 
 TikTok puts its tabs over the top, its buttons down the right side and the caption along the bottom, so each scene is
 scaled to 84% and moved up and left: words and Tick stay inside x 48 to 900 and y 150 to 1550. The footer goes (it
@@ -11,7 +11,8 @@ Run from the repo root: python3 evergreen/build_tiktok.py [name ...]
 import importlib.util, os, re, sys, tempfile
 EV = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(EV)
-sys.path.insert(0, os.path.join(ROOT, "design-system"))
+sys.path[:0] = [os.path.join(ROOT, "design-system"), os.path.join(ROOT, "scripts")]
+import music  # noqa
 import reel  # noqa
 
 
@@ -57,10 +58,12 @@ def scenes():
 
 if __name__ == "__main__":
     want = sys.argv[1:]
-    for name, sc in scenes().items():
+    for j, (name, sc) in enumerate(scenes().items()):
         if want and name not in want:
             continue
         done = [(n, h if name == "sixlines" else fit(h), d) for n, h, d in sc]
         if name == "resume":  # its last scene already names the resume builder's address
             done = [(n, h.replace(">getday60.com</span>", ">Free tool</span>") if n == "rb_end" else h, d) for n, h, d in done]
-        reel.make_reel(done, os.path.join(EV, "tiktok", f"tt_{name}.mp4"), tempfile.mkdtemp())
+        out = os.path.join(EV, "tiktok", f"tt_{name}.mp4")
+        reel.make_reel(done, out, tempfile.mkdtemp())
+        music.add(out, list(music.TRACKS)[j % len(music.TRACKS)], out)  # neighbors differ; stops if the result is silent

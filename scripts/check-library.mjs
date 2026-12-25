@@ -20,6 +20,7 @@
 import { execFileSync } from 'node:child_process';
 import crypto from 'node:crypto';
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -319,6 +320,18 @@ for (const p of toPost) {
   for (const f of p.files ?? []) if (typeof f.alt === 'string' && f.alt.length > 125) err(p.id, `alt text for ${f.path} is ${f.alt.length} characters (125 or less, playbook §10c)`);
   const bad = checkSizes(p);
   for (const b of bad) err(p.id, `size: ${b}`);
+  // music in every video file except Instagram's, which gets a song from Instagram's library in Buffer (Phil and HQ, Dec 25)
+  if (p.channel !== 'instagram' && p.format === 'video') {
+    for (const f of (p.files ?? []).slice(0, 1)) {
+      const b = hasFile(f) ? blob(f) : null;
+      if (!b) continue;
+      const tmp = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'd60-')), 'v.mp4');
+      fs.writeFileSync(tmp, b);
+      try { execFileSync('python3', [path.join(ROOT, 'scripts', 'music.py'), 'check', tmp], { stdio: 'pipe' }); }
+      catch { bad.push('sound'); err(p.id, `${f.path} has no sound, or the check couldn't run: python3 scripts/music.py check (Phil, Dec 25)`); }
+      finally { fs.rmSync(path.dirname(tmp), { recursive: true, force: true }); }
+    }
+  }
   // an Instagram Reel's cover: key content inside the center 1080x1440 the grid shows (HQ, Nov 22)
   if (p.channel === 'instagram' && p.format === 'video') {
     for (const f of (p.files ?? []).slice(1)) {

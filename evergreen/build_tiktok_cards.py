@@ -1,4 +1,4 @@
-"""TikTok videos made from approved Instagram cards and carousels: evergreen/tiktok/tt_*.mp4 (1080x1920, 30 fps, silent AAC).
+"""TikTok videos made from approved Instagram cards and carousels: evergreen/tiktok/tt_*.mp4 (1080x1920, 30 fps, music in the file).
 
 Same rules as build_tiktok.py: no footer, "getday60.com" on the last scene, and every word and Tick stays inside
 x 48 to 900 and y 150 to 1550. The page is measured before it is recorded, and the build stops if anything is outside or overlaps.
@@ -8,7 +8,8 @@ Run from the repo root: python3 evergreen/build_tiktok_cards.py [name ...]
 import os, sys, tempfile
 EV = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(EV)
-sys.path.insert(0, os.path.join(ROOT, "design-system"))
+sys.path[:0] = [os.path.join(ROOT, "design-system"), os.path.join(ROOT, "scripts")]
+import music  # noqa
 import reel  # noqa
 from reel import page, sticker, spark, tick, check, lbl, RW, RH  # noqa
 from grounds import INK_KEYLINES, GROUNDS  # noqa
@@ -270,5 +271,7 @@ if __name__ == "__main__":
             f = os.path.join(tmp, f"{n}_{i}.html"); open(f, "w").write(h); fs.append(f)
     if subprocess.run(["node", js] + fs).returncode:
         sys.exit("outside the safe area or overlapping: fix before recording")
-    for n in want:
-        reel.make_reel([(f"s{i}", h, d) for i, (h, d) in enumerate(V[n])], os.path.join(EV, "tiktok", f"tt_{n}.mp4"), os.path.join(tmp, n))
+    for j, n in enumerate(want):
+        out = os.path.join(EV, "tiktok", f"tt_{n}.mp4")
+        reel.make_reel([(f"s{i}", h, d) for i, (h, d) in enumerate(V[n])], out, os.path.join(tmp, n))
+        music.add(out, list(music.TRACKS)[j % len(music.TRACKS)], out)  # neighbors differ; stops if the result is silent
