@@ -702,6 +702,8 @@ from batch_dec24h import record as _dec24h_plan  # noqa: E402  Reels on their co
 _dec24h_plan(SPECS)
 from batch_dec24i import record as _dec24i_load  # noqa: E402  loaded by HQ, and waiting for Phil (Dec 24)
 _dec24i_load(SPECS)
+from batch_dec25 import record as _dec25  # noqa: E402  two Page posts moved in Buffer (HQ, Dec 25)
+_dec25(SPECS)
 
 # Philip via HQ, Dec 2: every LinkedIn post tags every company it names (linkedin-company-ids.md).
 from tags import annotate as _annotate  # noqa: E402
