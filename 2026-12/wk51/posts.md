@@ -71,9 +71,7 @@ Day60 drafts first lines like this for each of the 4 people closest to the hire,
 
 Today, rewrite the first line of one message you haven't sent yet.
 
-Day60 is free to try.
-
-https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w51-LI-firstline
+Day60 is free to try. The link is in the first comment.
 
 #jobsearch #coldemail #careeradvice
 ```
@@ -161,9 +159,7 @@ Day60 drafts the first message, the hiring manager's day-2 connection note and t
 
 Today, find one message with no reply and write its day-2 note.
 
-Day60 is free to try.
-
-https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w51-LI-stages
+Day60 is free to try. The link is in the first comment.
 
 #jobsearch #sales #networking
 ```

@@ -649,9 +649,7 @@ One job, done well, beats thirty done fast.
 
 Tonight, pick one job. Write it down before you open a job board tomorrow.
 
-Day60 is free to try.
-
-https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026-w52-LI-threejobs&utm_content=li-0111-threejobs
+Day60 is free to try. The link is in the first comment.
 
 #jobsearch #careeradvice #networking
 ```
