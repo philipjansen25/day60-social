@@ -261,7 +261,7 @@ Send this to someone who's helping a friend look. Free to try, link in bio.
 #day60 #jobsearch #careertips #networking #holidays
 ```
 
-### IG-christmas · Fri Dec 25 · 9:24 PM · APPROVED (HQ, Nov 27) · MERRY CHRISTMAS: TODAY'S ONLY TASK IS REST (seasonal)
+### IG-christmas · Fri Dec 25 · 2:07 PM · APPROVED (HQ, Nov 27) · MERRY CHRISTMAS: TODAY'S ONLY TASK IS REST (seasonal)
 - Status: draft, for HQ (Social, Nov 27; HQ's brief of Nov 27). Publishes through Buffer only; nothing for Philip to do.
 - Image: `2026-12/wk52/p05_merry_christmas_ink.png` (1080x1350, ground ink).
 - Alt text: Merry Christmas from Tick and Phil at Day60. Today's only task: rest.
@@ -276,7 +276,7 @@ Today's only task: rest. The notes can wait until next week. When you're ready: 
 #day60 #merrychristmas #jobsearch #careertips #networking
 ```
 
-### IG-returns · Sat Dec 26 · 9:23 PM · APPROVED (HQ, Nov 27) · RETURNS DESK: 40 APPLICATIONS, UNOPENED (humor)
+### IG-returns · Sat Dec 26 · 10:31 AM · APPROVED (HQ, Nov 27) · RETURNS DESK: 40 APPLICATIONS, UNOPENED (humor)
 - Status: draft, for HQ (Social, Nov 27; HQ's brief of Nov 27). Publishes through Buffer only; nothing for Philip to do.
 - Image: `2026-12/wk52/p06_returns_desk_lime.png` (1080x1350, ground lime).
 - Alt text: Returns desk: return 40 unopened applications, exchange them for one short note to the person who decides.
@@ -298,7 +298,7 @@ Paste a job link. Get your 4 people. Free to try, link in bio.
 #day60 #jobsearch #jobsearchtips #careertips #networking
 ```
 
-### IG-threejobs · Sun Dec 27 · 9:26 PM · APPROVED (HQ, Nov 27) · THREE JOBS, NOT THIRTY (plan for January)
+### IG-threejobs · Sun Dec 27 · 10:24 AM · APPROVED (HQ, Nov 27) · THREE JOBS, NOT THIRTY (plan for January)
 - Free-sprint line (HQ, Nov 27): "Free sprints end January 5. Start yours now." added, as approved in product-hunt/paid-launch-drafts.md part c.
 - Status: draft, for HQ (Social, Nov 27; HQ's brief of Nov 27). Publishes through Buffer only; nothing for Philip to do.
 - Image: `2026-12/wk52/p07_three_jobs_pink.png` (1080x1350, ground pink).

@@ -531,7 +531,7 @@ Day60 drafts a short first note to each of the 4 people closest to the hire. You
 #day60 #jobsearch #careeradvice #networkingtips #coldemail
 ```
 
-### IG-stronger · Sun Dec 6 · 9:04 PM · APPROVED (HQ, Nov 27) · YOUR BEST RESULTS ARE IN YOUR HEAD (resume builder)
+### IG-stronger · Sun Dec 6 · 9:16 AM · APPROVED (HQ, Nov 27) · YOUR BEST RESULTS ARE IN YOUR HEAD (resume builder)
 - Status: approved (HQ, Nov 27, with edits to IG-review and LI-week). Drafted by Social Nov 27. Instagram resume-tool post (HQ's verdict, Nov 26).
 - Product claim: the resume builder's "Make it stronger" step asks about the work, and "Rebuild with my answers" uses only what you tell it (playbook §1, HQ Nov 11). Never a new skill, number or title. Free; the user downloads a Word file or copies the text; "Day60 keeps none of it."
 - Image: `2026-11/wk49/p06_make_stronger_cobalt.png` (1080x1350, cobalt). The question on the card is illustrative and labeled "Example question". No "Link in bio", so FB-stronger reuses it.

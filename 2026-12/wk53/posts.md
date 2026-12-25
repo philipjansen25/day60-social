@@ -226,7 +226,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=2026
 
 ## Instagram (@getday60, through Buffer)
 
-### IG-ooo · Mon Dec 28 · 8:03 PM · APPROVED (HQ, Nov 27) · OUT OF OFFICE: BACK ON JAN 4 (humor)
+### IG-ooo · Mon Dec 28 · 11:31 AM · APPROVED (HQ, Nov 27) · OUT OF OFFICE: BACK ON JAN 4 (humor)
 - Status: draft for HQ. Humor: a one-line seasonal card. The joke is on holiday auto-replies; the tip is when to follow up.
 - Image: `2026-12/wk53/p01_out_of_office_cobalt.png`. Ground: cobalt.
 - Alt text: Out of office: back on Jan 4, probably the 6th. Note the date and follow up the day after.
@@ -325,7 +325,7 @@ Happy New Year from Tick and everyone at Day60. Free to try, link in bio.
 #day60 #jobsearch #newyear #careertips #networking
 ```
 
-### IG-newyear · Fri Jan 1 · 9:42 PM · APPROVED (HQ, Nov 27) · HAPPY NEW YEAR. REST TODAY.
+### IG-newyear · Fri Jan 1 · 10:49 AM · APPROVED (HQ, Nov 27) · HAPPY NEW YEAR. REST TODAY.
 - Status: draft for HQ. New Year's Day: short and warm.
 - Image: `2026-12/wk53/p05_new_year_pink.png`. Ground: pink.
 - Alt text: Happy New Year. Rest today. The postings will still be there on Monday, and so will the people who decide.
@@ -343,7 +343,7 @@ From Tick and everyone at Day60. Free to try, link in bio.
 #day60 #newyear #jobsearch #careertips #networking
 ```
 
-### IG-five · Sat Jan 2 · 8:32 PM · APPROVED (HQ, Nov 27) · NEW YEAR, ONE JOB AT A TIME
+### IG-five · Sat Jan 2 · 9:13 AM · APPROVED (HQ, Nov 27) · NEW YEAR, ONE JOB AT A TIME
 - **Changed Dec 24 (HQ, format test):** now a 5-slide carousel, the lime tile, then `p08_one_job_2.png` to `_5.png` (`2027-01/wk01/build_carousels.py`). Caption unchanged. This replaces the single image below.
 - Free-sprint line (HQ, Nov 27): "Free sprints end January 5. Start yours now." added, as approved in product-hunt/paid-launch-drafts.md part c.
 - Status: draft for HQ. The gentle restart theme from Sat Jan 2: no resolutions, no pressure.
@@ -370,7 +370,7 @@ Paste one job link and Day60 shows you the 4 people closest to the hire. Free to
 #day60 #jobsearch #jobsearchtips #careertips #networking
 ```
 
-### IG-readline · Sun Jan 3 · 9:56 PM · APPROVED (HQ, Nov 27) · READ EVERY LINE (resume tool)
+### IG-readline · Sun Jan 3 · 10:42 AM · APPROVED (HQ, Nov 27) · READ EVERY LINE (resume tool)
 - Status: draft for HQ. Resume-tool post. The builder's facts are the ones already approved (HQ fix Nov 23, #967 email step: add your email, get a Word file, the resume isn't stored).
 - Image: `2026-12/wk53/p07_read_every_line_mint.png`. Ground: mint.
 - Alt text: Read every line. A tailored resume is still your resume. If a line isn't true, cut it.

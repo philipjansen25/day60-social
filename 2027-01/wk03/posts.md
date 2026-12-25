@@ -155,7 +155,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027
 #jobsearch #day60 #interviewtips
 ```
 
-### IG-oneask · Sun Jan 17 · 10:09 PM · APPROVED (HQ, Dec 24) · MAKE ONE CLEAR ASK
+### IG-oneask · Sun Jan 17 · 10:03 AM · APPROVED (HQ, Dec 24) · MAKE ONE CLEAR ASK
 - Status: approved (HQ, Dec 24).
 - Image: `2027-01/wk02/p04_one_ask_pink.png`
 - Alt text: When a friend says let me know if I can help, make one clear ask: do you know anyone who works on this team?
@@ -206,7 +206,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027
 #jobsearch #day60 #networking
 ```
 
-### IG-outloud · Mon Jan 18 · 8:16 PM · APPROVED (HQ, Dec 24) · SAY IT OUT LOUD FIRST
+### IG-outloud · Mon Jan 18 · 9:52 AM · APPROVED (HQ, Dec 24) · SAY IT OUT LOUD FIRST
 - Status: approved (HQ, Dec 24).
 - Image: `2027-01/wk02/p05_out_loud_mint.png`
 - Alt text: Say it out loud first. An answer that reads well can still trip you up. Practice your first answer twice.
@@ -327,7 +327,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027
 #jobsearch #day60 #careeradvice
 ```
 
-### IG-nonumbers · Fri Jan 22 · 9:06 PM · APPROVED (HQ, Dec 24) · PROOF WITHOUT ANY NUMBERS
+### IG-nonumbers · Fri Jan 22 · 10:02 AM · APPROVED (HQ, Dec 24) · PROOF WITHOUT ANY NUMBERS
 - Status: approved (HQ, Dec 24).
 - Image: `2027-01/wk02/p07_no_numbers_ink.png`
 - Alt text: No numbers? Use before and after: what it was like when you started, and when you left.
@@ -436,7 +436,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027
 
 ## Format test (HQ, Dec 24)
 
-### IG-resumereel · Sat Jan 23 · 10:53 PM · APPROVED (HQ, Dec 24) · THE RESUME BUILDER, AS A REEL, AGAIN
+### IG-resumereel · Sat Jan 23 · 9:32 AM · APPROVED (HQ, Dec 24) · THE RESUME BUILDER, AS A REEL, AGAIN
 - Reel: `2026-11/wk48/p03_resume_reel_v5_cover.mp4` (21 s, silent; `2027-01/wk04/build_resume_reel.py`). Cover: `2027-01/wk04/p03_resume_cover_pink_grid.png`. First ran Nov 24.
 - Link: the bio link stays /try.
 

@@ -243,7 +243,7 @@ Today: pick the job you'd start with and paste its link.
 #day60 #jobsearch #jobsearchtips #careertips #networking
 ```
 
-### IG-bullet · Tue Dec 15 · 6:37 PM · APPROVED (HQ, Nov 27) · ONE BULLET, ONE RESULT (resume tool)
+### IG-bullet · Tue Dec 15 · 11:29 AM · APPROVED (HQ, Nov 27) · ONE BULLET, ONE RESULT (resume tool)
 - Status: draft for HQ (Social, Nov 27). Through Buffer at 1080x1350.
 - Replaces an earlier week 51 draft that repeated week 50's angle (main thread, Nov 27).
 - Image: `2026-12/wk51/p01_one_bullet_coral.png`. Ground: coral. Source: `2026-12/wk51/build.py`. Both bullets are the illustrative pair already approved on the week 47 resume builder slide 4. Facebook reuses it Wed Dec 16 (FB-bullet).

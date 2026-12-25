@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
 """Pick a post's time: a random minute inside its channel's window for that weekday (playbook §5; Philip, Nov 22).
 
-Usage: python3 scripts/pick_time.py <library id> <linkedin|instagram|facebook> <YYYY-MM-DD> [--taken YYYY-MM-DD HH:MM channel ...]
+Usage: python3 scripts/pick_time.py <library id> <linkedin|instagram|x|tiktok|linkedin-page> <YYYY-MM-DD> [--taken YYYY-MM-DD HH:MM channel ...]
+
+Phil, Dec 25: Instagram before 3 PM, and nothing on any channel at 6 PM or later. No window claims to be a best time.
 
 Rules: Central Time; the minute is never a multiple of 5; any two posts on one day are at least 20 minutes apart
 (so no two channels share a minute); a channel never posts at the same clock time two days running. The pick is
 seeded by the library id, so a re-run gives the same answer. Times already taken come from library.json (posts still
 to post) plus any --taken triples (HQ's own posts in Buffer, which aren't in this repo).
-Sources for the windows: Buffer's 2026 best-time studies (median engagement per post), Sprout Social's March 2026
+Sources for the first windows (Nov 22; Phil's Dec 25 rule now comes first): Buffer's 2026 best-time studies (median engagement per post), Sprout Social's March 2026
 data where Buffer's is thin, and Indeed Hiring Lab's "Timing matters in the job search" (2017) as the tie-breaker.
 """
 import datetime, hashlib, json, os, random, sys
@@ -17,10 +19,15 @@ H = lambda h, m=0: h * 60 + m
 WINDOWS = {
     # Philip, Tue Nov 24, 2026 (via HQ): "All LinkedIn posts should go out between 8am-1pm". Latest 12:59 PM CT, every day.
     "linkedin":  {d: (H(8), H(13)) for d in (6, 0, 1, 2, 3, 4)},
-    "instagram": {6: (H(20), H(23)), 0: (H(18), H(21)), 1: (H(15), H(20)), 2: (H(12), H(19)), 3: (H(7), H(10)), 4: (H(21), H(23)), 5: (H(20), H(23))},
-    "facebook":  {6: (H(8), H(11)), 0: (H(19), H(23)), 1: (H(7), H(9)), 2: (H(8), H(10)), 3: (H(8), H(11)), 4: (H(6), H(9)), 5: (H(21), H(23))},
+    # Phil, Dec 25 (via HQ): Instagram before 3 PM; nothing on any channel at 6 PM or later.
+    "instagram": {6: (H(9), H(15)), 0: (H(9), H(15)), 1: (H(9), H(15)), 2: (H(12), H(15)), 3: (H(7), H(10)), 4: (H(9), H(15)), 5: (H(9), H(15))},
+    "x":         {d: (H(9), H(18)) for d in range(7)},
+    "tiktok":    {d: (H(12), H(18)) for d in range(7)},
+    "linkedin-page": {d: (H(7), H(18)) for d in range(5)},  # Mon to Fri, varied
 }
 GAP = 20
+LATEST = {"instagram": H(15)}  # Phil, Dec 25; every other channel: before 6 PM
+assert all(b <= LATEST.get(c, H(18)) for c, w in WINDOWS.items() for _, b in w.values())
 
 
 def tmin(s):
@@ -43,8 +50,10 @@ def ok(channel, day, m, taken):
 
 def pick(key, channel, day, taken):
     wd = datetime.date.fromisoformat(day).weekday()
+    if channel not in WINDOWS:
+        raise SystemExit(f"no windows for {channel} (Facebook stopped Dec 24)")
     if wd not in WINDOWS[channel]:
-        raise SystemExit(f"{channel} doesn't post on {day} (LinkedIn is Sun to Fri)")
+        raise SystemExit(f"{channel} doesn't post on {day} (LinkedIn is Sun to Fri, the page Mon to Fri)")
     a, b = WINDOWS[channel][wd]
     cands = [m for m in range(a, b) if m % 5]
     random.Random(int(hashlib.sha256(key.encode()).hexdigest(), 16)).shuffle(cands)

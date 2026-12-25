@@ -710,6 +710,8 @@ from batch_dec25c import record as _dec25c  # noqa: E402  two wording fixes, Phi
 _dec25c(SPECS)
 from batch_dec25d import record as _dec25d  # noqa: E402  tool links, first-comment notes (HQ, Dec 25)
 _dec25d(SPECS)
+from batch_dec25e import record as _dec25e  # noqa: E402  Instagram before 3 PM (Phil via HQ, Dec 25)
+_dec25e(SPECS)
 
 # Philip via HQ, Dec 2: every LinkedIn post tags every company it names (linkedin-company-ids.md).
 from tags import annotate as _annotate  # noqa: E402

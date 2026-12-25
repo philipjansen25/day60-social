@@ -261,7 +261,7 @@ https://getday60.com/try?utm_source=facebook&utm_medium=social&utm_campaign=2027
 #jobsearch #day60 #firstjob
 ```
 
-### IG-yourself · Fri Jan 15 · 10:08 PM · APPROVED (HQ, Dec 24) · THREE SENTENCES ABOUT YOURSELF
+### IG-yourself · Fri Jan 15 · 9:03 AM · APPROVED (HQ, Dec 24) · THREE SENTENCES ABOUT YOURSELF
 - Status: approved (HQ, Dec 24).
 - Image: `2027-01/wk02/p03_about_yourself_ink.png`
 - Alt text: Tell me about yourself, in three sentences: what you do now, one thing you fixed, why this job.

@@ -10,7 +10,7 @@
 
 ## Instagram
 
-### IG-redpen-r2 · Mon Jan 25 · 7:28 PM · APPROVED (recycled, HQ Nov 22) · CUT YOUR FIRST MESSAGE
+### IG-redpen-r2 · Mon Jan 25 · 1:29 PM · APPROVED (recycled, HQ Nov 22) · CUT YOUR FIRST MESSAGE
 - **Recycled (HQ, Nov 22):** a new copy of `2026-w47-IG-redpen` (Cut your first message, 2026-11/wk47), which was cropped to a square when it was scheduled in the Instagram app. Library id: `2026-w47-IG-redpen-r2`. The caption is lightly refreshed so it isn't a word-for-word repeat.
 - Status: approved. The recycled copy keeps the original's approval: the words and images were approved before (HQ, Nov 22).
 - Publishes through Buffer only, at the sizes in playbook §9b. Nothing for Philip to do.
@@ -104,7 +104,7 @@ https://getday60.com/try?utm_source=linkedin&utm_medium=social&utm_campaign=3ada
 
 Written early (Philip, Dec 24, via HQ); the post dates stay as they are. Art: `2027-01/wk02/build_jan.py`. Facebook reuses Instagram's cards, never on the same day.
 
-### IG-piles · Sun Jan 24 · 8:27 PM · APPROVED (HQ, Dec 24) · SORT YOUR JOBS INTO PILES
+### IG-piles · Sun Jan 24 · 2:06 PM · APPROVED (HQ, Dec 24) · SORT YOUR JOBS INTO PILES
 - Status: approved (HQ, Dec 24).
 - Image: `2027-01/wk02/p09_three_piles_cobalt.png`
 - Alt text: Sort your jobs into three piles: write this week, wait for a reply, let go. The third pile makes room.

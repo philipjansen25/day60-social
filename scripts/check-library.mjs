@@ -300,6 +300,15 @@ const SAFE = path.join(ROOT, 'design-system', 'safe-area.json');
 const safe = fs.existsSync(SAFE) ? JSON.parse(fs.readFileSync(SAFE, 'utf8')) : { files: {}, waived: {}, reelCovers: {} };
 const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Chicago' }).format(new Date());
 const toPost = lib.filter((p) => ['draft', 'approved'].includes(p?.status) && typeof p?.date === 'string' && p.date >= today);
+// nothing at 6 PM CT or later on any channel, Instagram before 3 PM, undated drafts included (Phil, Dec 25; playbook §5)
+for (const p of lib.filter((p) => ['draft', 'approved'].includes(p?.status) && p.postedVia !== 'native' && (!p.date || p.date >= today))) {
+  const latest = p.channel === 'instagram' ? '15:00' : '18:00';
+  if (p.time < latest) continue;
+  const msg = `time ${p.time}: ${p.channel === 'instagram' ? 'Instagram goes out before 3 PM CT' : 'nothing goes out at 6 PM CT or later'} (Phil, Dec 25; playbook §5)`;
+  // already in Buffer and before 6 PM: HQ moves it, so it's a warning until then
+  if (p.time < '18:00' && /post [0-9a-f]{24}|Buffer ID: [0-9a-f]{24}/.test(p.notes)) console.log(`waiting on HQ: ${p.id}: ${msg}`);
+  else err(p.id, msg);
+}
 let sizeOk = 0;
 for (const p of toPost) {
   // a random minute inside the window, never a multiple of 5 (Philip, Nov 22; playbook §5), except posts Philip scheduled natively
