@@ -694,6 +694,8 @@ from batch_dec24d import record as _dec24d_moves  # noqa: E402
 _dec24d_moves(SPECS)
 from batch_dec24e import record as _dec24e_held  # noqa: E402
 _dec24e_held(SPECS)
+from batch_dec24f import record as _dec24f_buffer  # noqa: E402  Buffer IDs (HQ, Dec 24)
+_dec24f_buffer(SPECS)
 
 # Philip via HQ, Dec 2: every LinkedIn post tags every company it names (linkedin-company-ids.md).
 from tags import annotate as _annotate  # noqa: E402
