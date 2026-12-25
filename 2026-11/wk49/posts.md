@@ -545,7 +545,7 @@ You did the work. You just never wrote it down in a way the next hiring manager 
 
 Day60's free resume builder reads the job, then asks you about your work. Answer what's true, skip what isn't, and tap "Rebuild with my answers". It never adds a skill, number or title you didn't give it.
 
-You read every line, then download a Word file or copy the text. Day60 keeps none of it.
+You read every line, then give your email to download a Word file or copy the text. Day60 doesn't store your resume.
 
 Today: paste one job you want and answer three of its questions. It's at getday60.com/resume-builder, or tap the link in bio and choose Free tools. Day60 itself is free to try.
 

@@ -14,3 +14,7 @@ def record(SPECS):
             r["notes"] += f"\nLinks to /{LI[r['id']]}, not /try (HQ, Dec 25). Not in Buffer yet."
         if r["id"] in IG:
             r["notes"] += "\nCaption line changed (HQ, Dec 25): the link in bio opens the job preview, so it now says \"choose Free tools\"."
+        if r["id"] in IG:
+            r["notes"] += " HQ saved it in Buffer."
+        if r["id"] == "2026-w49-IG-stronger":
+            r["notes"] += "\nThe email step is in the caption now (HQ, Dec 25)."
