@@ -301,6 +301,12 @@ const SAFE = path.join(ROOT, 'design-system', 'safe-area.json');
 const safe = fs.existsSync(SAFE) ? JSON.parse(fs.readFileSync(SAFE, 'utf8')) : { files: {}, waived: {}, reelCovers: {} };
 const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Chicago' }).format(new Date());
 const toPost = lib.filter((p) => ['draft', 'approved'].includes(p?.status) && typeof p?.date === 'string' && p.date >= today);
+// Jobs count (HQ, Dec 26): "millions of open jobs", never a number written ahead of time.
+for (const p of toPost) {
+  const words = [p.title, p.text, p.firstComment, ...(p.files || []).map((f) => f.alt)].join('\n');
+  const m = words.match(/\b(half a million|(nearly |more than |over )?[\d.]+ million|[\d]{2,3},000)( open| live)? jobs\b/i);
+  if (m) err(p.id, `"${m[0]}": write "millions of open jobs" (HQ, Dec 26; playbook §1)`);
+}
 // nothing at 6 PM CT or later on any channel, Instagram before 3 PM, undated drafts included (Phil, Dec 25; playbook §5)
 for (const p of lib.filter((p) => ['draft', 'approved'].includes(p?.status) && p.postedVia !== 'native' && (!p.date || p.date >= today))) {
   const latest = p.channel === 'instagram' ? '15:00' : '18:00';
